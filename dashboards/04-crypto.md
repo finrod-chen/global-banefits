@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-28T18:05:17.393Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-28T20:05:16.660Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,14 +13,14 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [GAIB (GAIB) 新幣空投活動](https://www.kucoin.com/announcement) | Crypto | 提供 2,600,000 個 GAIB 代幣作為空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kinetiq (KNTQ) 新幣空投活動](https://www.kucoin.com/announcement) | Crypto | 提供 328,400 個 KNTQ 代幣作為空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 註冊獲取 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可申請領取超過 10,000 USDT 的獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Launchpool 項目 #388：XAUT (Tether Gold) 存款領空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT 空投 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 2026 年度盛典參與獲獎](https://www.gate.com/announcements) | Crypto | 支持年度之星並參與抽獎以獲得驚喜獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GAIB (GAIB) 新幣空投活動](https://www.kucoin.com/announcement) | Crypto | 提供 2,600,000 個 GAIB 代幣作為空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kinetiq (KNTQ) 新幣空投活動](https://www.kucoin.com/announcement) | Crypto | 提供 328,400 個 KNTQ 代幣作為空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate 註冊獲取 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可申請領取超過 10,000 USDT 的獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Launchpool 項目 #388：XAUT (Tether Gold) 存款領空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT 空投 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate 2026 年度盛典參與獲獎](https://www.gate.com/announcements) | Crypto | 支持年度之星並參與抽獎以獲得驚喜獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate BTC 和 ETH 質押 APR 提升至 5.50%](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年化收益率提升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest 錦標賽分享 20,000 USDT](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎池並獲勝可領取 5% APR 加成券 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD 黃金空投交易獎勵](https://www.gate.com/announcements) | Crypto | 交易分享價值 850,000 USDx 的獎勵，最高可賺取 4,432 USDT (XAUT) | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Auto-Invest 錦標賽分享 20,000 USDT](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎池並獲勝可領取 5% APR 加成券 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD 黃金空投交易獎勵](https://www.gate.com/announcements) | Crypto | 交易分享價值 850,000 USDx 的獎勵，最高可賺取 4,432 USDT (XAUT) | 約 TWD 25,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate NVDA 期貨交易挑戰首筆獎勵](https://www.gate.com/announcements) | Crypto | 首筆交易獎勵 3 USDT，總獎勵高達 8,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 閒置與簡易理財限時活動第三階段](https://www.gate.com/announcements) | Crypto | USDT 可享最高 9% APR 的限時獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 感恩節 VIP 迎新季升級獎勵](https://www.gate.com/announcements) | Crypto | 首次升級至 VIP 5 可解鎖新的 LV 滑雪裝備 | 免費（價值視使用而定） | 長期活動 | 待核實 |
