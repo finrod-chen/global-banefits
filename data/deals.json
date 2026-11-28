@@ -2633,386 +2633,6 @@
     }
   },
   {
-    "id": "suno-pricing-20261128-1",
-    "sourceId": "suno-pricing",
-    "name": "Suno 黑色星期五銷售",
-    "category": "ai",
-    "summary": "年繳方案額外享受30%折扣，宣稱為全年最大促銷活動。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往Suno定價頁面",
-      "選擇年繳方案（Pro、Premier或Platinum）",
-      "完成訂閱以獲得額外折扣"
-    ],
-    "officialUrl": "https://suno.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Suno 定價頁」，待人工核實，提取時間 2026-11-28T04:07:09.871Z",
-    "lastVerified": "2026-11-28",
-    "risks": "促銷有時限，頁面顯示倒數計時，錯過將無法享受額外折扣,年繳方案通常需一次性支付全年費用",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-28T10:05:18.018Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動明確標示為黑色星期五限時促銷，提供年繳方案額外30%折扣。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Extra 30% off annual plans\nBlack Friday Sale\nGet more Suno for less in our biggest sale of the year.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "copilot-plans-20261128-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生方案",
-    "category": "ai",
-    "summary": "經驗證的學生可存取 GitHub Copilot Student 方案",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是經驗證的學生",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "完成學生身分驗證"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-11-28T04:07:30.203Z",
-    "lastVerified": "2026-11-28",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-28T10:05:18.018Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "該內容僅提及經驗證學生可存取方案，未標註免費額度、限時折扣或特定優惠價格，屬於常態的方案說明與定價頁面內容。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan. Learn more",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan. Learn more",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "wise-home-20261128-1",
-    "sourceId": "wise-home",
-    "name": "Wise 免費帳戶",
-    "category": "banking",
-    "summary": "開設 Wise 個人帳戶免費（Open a free account）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "United Kingdom"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊 'Open a free account' 或 'Sign up' 連結",
-      "完成帳戶開設程序"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-11-28T06:05:38.742Z",
-    "lastVerified": "2026-11-28",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-28T12:05:17.221Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示可免費開戶，屬於新用戶可獲得的免費帳戶方案。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Open a free account",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "Wise: The international account | Money without borders | Wise United Kingdom",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "wise-home-20261128-2",
-    "sourceId": "wise-home",
-    "name": "Wise Assets 資產回報",
-    "category": "banking",
-    "summary": "選擇加入 Wise Assets 可於日常餘額賺取 3.47% 的可變利率回報。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需選擇加入 Wise Assets 服務。",
-    "regions": [
-      "United Kingdom"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊 'Find out more' 或 'Explore' 以了解詳情並選擇加入 Wise Assets"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-11-28T06:05:38.742Z",
-    "lastVerified": "2026-11-28",
-    "risks": "貨幣價值可能因政府違約或負利率而下跌,當前利率不保證未來表現,可能涉及稅務",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-28T12:05:17.221Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是常態性的資產回報利率方案，並非限時折扣或新戶專屬獎勵，且需要用戶主動選擇加入。",
-      "passed": false,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Earn a return on your everyday balance by opting in to Wise Assets. 1",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "opting in to Wise Assets",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "Wise United Kingdom",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "wise-home-20261128-3",
-    "sourceId": "wise-home",
-    "name": "Wise 大額匯款費用折扣",
-    "category": "banking",
-    "summary": "匯款金額超過 20,000 GBP 或等值貨幣時，Wise 將對其收取的費用進行折扣（You send over 20,000 GBP or equivalent? We'll discount our fee）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "單次匯款金額需超過 20,000 GBP 或等值貨幣。",
-    "regions": [
-      "United Kingdom"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "進行超過 20,000 GBP 或等值金額的匯款交易"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-11-28T06:05:38.742Z",
-    "lastVerified": "2026-11-28",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-28T12:05:17.221Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "針對特定金額門檻（超過 20,000 GBP）提供費用折扣。",
-      "passed": true,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Sending over 20,000 GBP or equivalent?",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "Wise: The international account | Money without borders | Wise United Kingdom",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5000,
-      "basis": "ai-estimate",
-      "note": "假設匯款 20,000 GBP 的標準手續費約 30-50 美元，折扣幅度不明，估算折扣價值約為 15 美元。",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "aws-free-20261128-1",
-    "sourceId": "aws-free",
-    "name": "AWS 短期免費試用 (Short-term trial)",
-    "category": "vps-cloud",
-    "summary": "可免費試用選定的付費方案 (Paid plan) 服務。試用期從啟動服務時開始，若使用量超出試用限制，適用的信用額度 (credits) 將自動套用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 AWS 帳號",
-      "啟動選定的付費方案服務"
-    ],
-    "officialUrl": "https://aws.amazon.com/free/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-11-28T06:06:13.275Z",
-    "lastVerified": "2026-11-28",
-    "risks": "若使用量超出免費試用限制，系統會自動套用信用額度；若信用額度用盡或方案變更，可能產生費用。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-28T12:05:17.221Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該內容描述特定服務的有限期免費試用 (limited free trials)，屬於典型的優惠與體驗活動。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Try selected Paid plan services through limited free trials. Your trial begins when you activate the service, and any eligible credits automatically apply to usage beyond the trial limits.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "aws-free-20261128-2",
-    "sourceId": "aws-free",
-    "name": "AWS 永久免費方案服務 (Always free)",
-    "category": "vps-cloud",
-    "summary": "超過 30 項 AWS 服務在 Free 和 Paid 方案下均提供每月使用限制內的永久免費使用。若超過限制或存取付費功能，系統會自動套用信用額度以覆蓋成本。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 AWS 帳號"
-    ],
-    "officialUrl": "https://aws.amazon.com/free/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-11-28T06:06:13.275Z",
-    "lastVerified": "2026-11-28",
-    "risks": "超過每月使用限制或存取付費功能時，會自動套用信用額度；若額度不足可能產生費用。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-28T12:05:17.221Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提到「Always free」與每月使用限制的免費額度，屬於常態的免費方案與額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "30+ AWS services are always free within monthly usage limits on both the Free and Paid plans. If you go beyond these limits or access paid features, credits are automatically applied to cover the costs.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "cloudflare-plans-20261128-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare 免費方案",
@@ -4073,7 +3693,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-28T08:31:56.201Z",
     "lastVerified": "2026-11-28",
     "risks": "超過 $10 額度後的計算資源費用將額外計費，依小時計價。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-28T18:05:17.393Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "計算資源額度（Compute Credits）是付費方案定價結構中常態包含的一部分，並非額外的限時優惠或空頭支票。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance or offset the cost of any other instance.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pro\n$ 25 /month\nEverything in the Free Plan, plus:",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance or offset the cost of any other instance.",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "supabase-pricing-20261128-3",
@@ -4102,7 +3757,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-28T08:31:56.201Z",
     "lastVerified": "2026-11-28",
     "risks": "此處指訂閱費包含首個專案的基礎費用，但若選用高階計算資源或儲存空間超過預設額度，仍可能產生額外按量計費費用。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-28T18:05:17.393Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態付費方案中對首個專案訂閱費的定價規則，並非限時優惠或額外贈送。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "First project included. Additional from $10/mo.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "From $ 25 / month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261128-1",
@@ -4133,7 +3815,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-28T10:05:45.575Z",
     "lastVerified": "2026-11-28",
     "risks": "代幣受 AWS 促銷代幣條款與條件約束。代幣為美元計算。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-28T18:05:17.393Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供針對新創公司的免費優惠代幣額度（Credits），屬於推廣性質的免費額度方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Up to $5,000 USD in Activate Credits\n*Start with $1,000 USD in Activate Credits. Select participants may qualify for additional credits up to $5,000",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000,
+      "basis": "explicit-amount",
+      "usd": 5000,
+      "quote": "Up to $5,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "aws-startups-credits-20261128-2",
@@ -4165,7 +3880,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-28T10:05:45.575Z",
     "lastVerified": "2026-11-28",
     "risks": "代幣受 AWS 促銷代幣條款與條件約束。代幣為美元計算。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-28T18:05:17.393Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該計劃為創新的公司提供促銷額度（Credits），屬於額度或新戶獎勵性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Up to $200,000 USD in Activate Credits\n*You must have an Organization ID (Org ID) from your Activate Provider, such as an accelerator, angel investor, and venture capital firm",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Up to $200,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "aws-startups-credits-20261128-3",
@@ -4194,7 +3942,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-28T10:05:45.575Z",
     "lastVerified": "2026-11-28",
     "risks": "代幣受 AWS 促銷代幣條款與條件約束。代幣為美元計算。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-28T18:05:17.393Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供針對特定對象（AI新創）的雲端代幣額度優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$200,000+ USD in AWS Credits\n*Our investment scales with the size of the startup's workload. We have deployed credit offers to startups ranging from thousands into the millions.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Invite only, after Activate Portfolio\n...Talk with your Account Manager\n*Our investment scales with the size of the startup's workload.",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "$200,000+ USD in AWS Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "aws-startups-credits-20261128-4",
@@ -4223,7 +4006,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-28T10:05:45.575Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-28T18:05:17.393Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Kiro Startup Credits 是針對特定創新的公司提供的促銷額度方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Turn prompts into working code, structured designs, and implementation tasks with an agentic development environment built on frontier models. Start with Kiro Startup Credits, then grow into Activate Credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "(Available to eligible startups without current Activate Credits)",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "openai-pricing-20261128-2",
@@ -4251,7 +4059,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-11-28T12:05:45.051Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-28T18:05:17.393Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此優惠為提供免費方案，讓使用者可以無付費使用 ChatGPT 的基本功能。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unlimited text chats with GPT-6\nLimited messages with uploads\nLimited image creation\nLimited voice chats\nLimited deep research\nLimited memory and context\nLimited Codex access\nLimited ChatGPT Work access on desktop",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "anthropic-pricing-20261128-1",
@@ -4280,7 +4108,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Anthropic Claude 定價頁」，待人工核實，提取時間 2026-11-28T12:06:02.210Z",
     "lastVerified": "2026-11-28",
     "risks": "需一次付清全年費用,方案與價格可能隨時調整",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-28T18:05:17.393Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的年繳定價結構，而非限時或特殊活動優惠",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$17\nPer month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400,
+      "basis": "explicit-amount",
+      "usd": 200,
+      "quote": "$200 billed up front",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kucoin-announce-20261128-1",
@@ -5101,6 +4959,238 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-11-28T14:07:52.644Z",
     "lastVerified": "2026-11-28",
     "risks": "需一次性支付一年費用",
+    "status": "pending"
+  },
+  {
+    "id": "gemini-plans-20261128-1",
+    "sourceId": "gemini-plans",
+    "name": "Google AI Pro 每月 Google Cloud 額度",
+    "category": "ai",
+    "summary": "每月提供 $10 的 Google Cloud 額度，來自 Google Developer Program。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Pro 方案"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-28T18:05:44.059Z",
+    "lastVerified": "2026-11-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gemini-plans-20261128-2",
+    "sourceId": "gemini-plans",
+    "name": "Google AI Ultra 每月 Google Cloud 額度",
+    "category": "ai",
+    "summary": "每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Ultra 方案"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-28T18:05:44.059Z",
+    "lastVerified": "2026-11-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gemini-plans-20261128-3",
+    "sourceId": "gemini-plans",
+    "name": "Google AI Ultra 贈送 YouTube Premium 家庭方案",
+    "category": "ai",
+    "summary": "訂閱 Google AI Ultra 可免費獲得 YouTube Premium 家庭方案，包含無廣告的 YouTube 和 YouTube Music，支援離線及背景播放，可供最多 5 位家庭成員使用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "YouTube Premium 家庭方案在 100 多個國家和地區提供。",
+    "regions": [
+      "100 多個國家和地區"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Ultra 方案"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-28T18:05:44.059Z",
+    "lastVerified": "2026-11-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "suno-pricing-20261128-1",
+    "sourceId": "suno-pricing",
+    "name": "Suno 黑五促銷：年繳方案額外 30% 折扣",
+    "category": "ai",
+    "summary": "年繳方案（Pro、Premier、Platinum）額外在原年繳價基礎上享有 30% 折扣。Pro 月價 $10，年繳原價 $96，現享額外 30% 折後約 $67.2；Premier 月價 $30，年繳原價 $288，現約 $201.6；Platinum 月價 $120，年繳原價 $1,200，現約 $840。頁面顯示「Sale ends: 1d 10h 00m 00s」。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "選擇年繳方案並完成付款。頁面未明確說明是否需要綁定信用卡或特定地區限制。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Suno 定價頁",
+      "選擇 Pro、Premier 或 Platinum 的年繳方案",
+      "完成付款以鎖定黑五 30% 額外折扣"
+    ],
+    "officialUrl": "https://suno.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Suno 定價頁」，待人工核實，提取時間 2026-11-28T18:06:02.192Z",
+    "lastVerified": "2026-11-28",
+    "risks": "促銷有截止時間（頁面顯示剩 1 天 10 小時），過期後價格恢復原狀,年繳方案會自動續約，取消後仍有剩餘期限",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261128-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 30% 折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量享 30% 折扣，直到 12 月 31 日",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "未指定特定參與條件",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2023-12-31",
+    "ongoing": false,
+    "steps": [
+      "前往 https://github.com/features/copilot/plans 了解詳情並加入"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-11-28T18:06:19.271Z",
+    "lastVerified": "2026-11-28",
+    "risks": "折扣期限為 12 月 31 日，過期後恢復原價",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261128-1",
+    "sourceId": "wise-home",
+    "name": "Wise 高額轉帳費率折扣",
+    "category": "banking",
+    "summary": "匯款金額超過 20,000 英鎊或等值貨幣時，Wise 會提供費用折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "單筆匯款金額需超過 20,000 GBP 或等值外幣。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇匯款金額超過 20,000 GBP 或等值外幣",
+      "系統自動應用費用折扣"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-11-28T18:06:53.830Z",
+    "lastVerified": "2026-11-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261128-2",
+    "sourceId": "wise-home",
+    "name": "Wise Assets 日常貨幣收益",
+    "category": "banking",
+    "summary": "透過 Wise Assets 在 GBP、EUR 和 USD 中獲得即時存取收益，當前 GBP 變動利率為 3.47%。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需選擇加入（Opt in）Wise Assets 服務。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "開立 Wise 帳戶",
+      "選擇加入 Wise Assets 以賺取收益"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-11-28T18:06:53.830Z",
+    "lastVerified": "2026-11-28",
+    "risks": "貨幣價值可能因政府違約或負利率而下跌；當前利率不保證未來表現；變動物利率是基於 2026/10/11 的 7 天表現；可能徵收稅款。",
+    "status": "pending"
+  },
+  {
+    "id": "aws-free-20261128-1",
+    "sourceId": "aws-free",
+    "name": "AWS Free Tier 免費額度與服務使用權限",
+    "category": "vps-cloud",
+    "summary": "新戶立即獲得 $100 信用額度，透過探索關鍵服務最高可再獲得 $100，6 個月內共計最高 $200 信用額度。包含 30+ 項 AWS 服務在月度使用限额內的永久免費，以及 90+ 項服務在 6 個月內的免費體驗。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需建立新的 AWS Free Tier 賬戶",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "建立免費 AWS 賬戶",
+      "立即獲得 $100 信用額度",
+      "探索關鍵服務以賺取更多信用額度",
+      "使用 30+ 項服務在月度額度內的免費部分",
+      "體驗 90+ 項服務在 6 個月內的免費部分"
+    ],
+    "officialUrl": "https://aws.amazon.com/free/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-11-28T18:07:28.227Z",
+    "lastVerified": "2026-11-28",
+    "risks": "賬戶在開啟後 6 個月或信用額度用盡時自動關閉,若轉換為付費方案或啟用僅限付費的服務，將開始計費,超出免費使用限额或訪問付費功能時，信用額度將自動應用於覆蓋成本，若額度不足則需付費",
     "status": "pending"
   }
 ]
