@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-28T14:05:17.346Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-28T16:05:18.213Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,8 +26,8 @@
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 1 GB 儲存數據、每日 100,000 次讀取請求及每日 1,000 次寫入/刪除/列表請求的免費額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 5 GB 總儲存空間、每日 500 萬次行讀取及每日 100,000 次行寫入的免費額度。 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10,000 次標準操作的免費額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 免費平台功能與配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建立 3 個靜態網站；資料中心內跨 VPC 傳輸免費；建立無限 VPC 無額外成本；Ingress 資料傳輸免費；綁定 Droplet  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍用戶（MAU）、500 MB 資料庫大小、5 GB 出站流量、1 GB 檔案儲存、500,000 Ed | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費平台功能與配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建立 3 個靜態網站；資料中心內跨 VPC 傳輸免費；建立無限 VPC 無額外成本；Ingress 資料傳輸免費；綁定 Droplet  | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍用戶（MAU）、500 MB 資料庫大小、5 GB 出站流量、1 GB 檔案儲存、500,000 Ed | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 方案訂閱費中每月包含 $10 的計算資源額度（Compute Credits），足以涵蓋一個 Micro 實例（$10 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個專案免費](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 或 Team 方案時，訂閱費中已包含首個專案的費用（First project included），額外專案從每月 $10 起 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Founders 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 5,000 美元 AWS 優惠代幣。初始提供 1,000 美元，部分符合資格的自籌資金創業者可申请額外代幣至 5,000 美元上限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
