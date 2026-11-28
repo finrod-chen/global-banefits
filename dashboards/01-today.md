@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-28T20:36:33.070Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-28T22:05:21.346Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -8,13 +8,6 @@
 | [ZA Bank PowerDraw Up to 11% Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 提供最高 11% 的消費回饋 (Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Them's Fightin' Herds，原價 289 TWD，活動期間免費。 | 約 TWD 289（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Model Builder: Complete Edition，原價 318 TWD，活動期間免費。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍用戶（MAU）、500 MB 資料庫大小、5 GB 出站流量、1 GB 檔案儲存、500,000 Ed | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 方案訂閱費中每月包含 $10 的計算資源額度（Compute Credits），足以涵蓋一個 Micro 實例（$10 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Supabase 付費方案首個專案免費](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 或 Team 方案時，訂閱費中已包含首個專案的費用（First project included），額外專案從每月 $10 起 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Founders 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 5,000 美元 AWS 優惠代幣。初始提供 1,000 美元，部分符合資格的自籌資金創業者可申请額外代幣至 5,000 美元上限。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Portfolio 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 200,000 美元 AWS 優惠代幣。需提供來自 Accelerator、天使投資人或風險投資公司等 Activate 提供商的組織 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS AI Startups 代幣](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上的 AWS 代幣。投資規模隨創新的公司工作負載規模擴大，代幣範圍可從數千到數百萬美元。此為邀請制，通常在獲得 Act | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
-| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發環境的代幣，幫助創新的公司將提示轉化為可用代碼。可作為成長為 Activate Credits 的起點。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供免費方案，包含不限次數的文字聊天（GPT-6，受濫用防範機制限制）、有限制的上傳訊息、圖片生成、語音聊天、深度研究、記憶與上下文、Cod | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Claude Pro 年繳優惠](https://www.anthropic.com/pricing) | AI 工具 | 年繳方案每月 $17（總計 $200 一次付清），低於月繳 $20 的價格 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [GAIB (GAIB) 新幣空投活動](https://www.kucoin.com/announcement) | Crypto | 提供 2,600,000 個 GAIB 代幣作為空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -39,12 +32,12 @@
 | [Kraken Futures USDG 500 萬美元挑戰賽](https://blog.kraken.com/) | Crypto | 在 2026 年 10 月 12 日至 12 月 10 日期間，交易黃金、現實世界資產及加密貨幣期貨，依排名爭奪高達 5,000,000 U | 免費（價值視使用而定） | 2026-12-10 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，無需信用卡，包含最多 100 個專案、每專案每月 100 CU-hrs 運算時數、每專案 1 GB 儲存空間、5 GB 物件儲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期階段的新創企業提供最高 $100,000 的額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源專案計畫](https://neon.com/pricing) | VPS/雲服務 | 為維護開源專案的開發者提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源專案計畫](https://neon.com/pricing) | VPS/雲服務 | 為維護開源專案的開發者提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Humble Bundle Black Friday & Cyber Monday 限時優惠](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 年度訂閱限時特價 $114.99 USD，每月不到 $10 USD，並可在商店節省最高 20%，5% 會費用於慈 | 免費（價值視使用而定） | 2026-11-30 | 待核實 |
-| [Humble Bundle Pay What You Want 任意價格購買](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲與書籍組合（如 Ultimate AI Agents and Applications Bundle、Humble Tech Boo | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle Black Friday Store Deals 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，包括 FINAL FANTASY VII REBIRTH (-85%, $7.50)、Life is Strange Re | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用，期間內可獲得1,000或2,000點AI積分（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月 0 美元（每席位），包含有限儲存空間、Notion AI 試驗功能、基本表單、發布頁面至網路、基本網站功能、Notion 日曆、資料庫 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle Pay What You Want 任意價格購買](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲與書籍組合（如 Ultimate AI Agents and Applications Bundle、Humble Tech Boo | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
+| [Humble Bundle Black Friday Store Deals 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，包括 FINAL FANTASY VII REBIRTH (-85%, $7.50)、Life is Strange Re | 約 TWD 199（AI 估） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用，期間內可獲得1,000或2,000點AI積分（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月 0 美元（每席位），包含有限儲存空間、Notion AI 試驗功能、基本表單、發布頁面至網路、基本網站功能、Notion 日曆、資料庫 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳節省活動](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳支付模式可節省最多 20%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Pro 每月 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $10 的 Google Cloud 額度，來自 Google Developer Program。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Ultra 每月 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -95,3 +88,7 @@
 | [DigitalOcean 免費雲端防火牆](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的雲端防火牆功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費監控指標與警報](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可收集可見性指標、監控 Droplet 效能，並免費接收問題警報。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費保留 IP](https://www.digitalocean.com/pricing) | VPS/雲服務 | 指派給 Droplet 的保留 IP 是免費的。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 起。包含 2 個活躍專案限制、50,000 個月活用戶、500 MB 資料庫容量、5 GB 出口流量、5 GB 緩存出口流量、1 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算額度回饋](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案包含每月 $10 的計算額度（Compute Credits），足以覆蓋一個 Micro 實例或抵銷其他實例的 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案首個實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個計算實例（Micro 級別起）免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS  Activate Credits。自籌資金新創可獲得最高 5,000 美元額度，其中 1,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
