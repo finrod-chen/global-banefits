@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-28T12:05:17.221Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-28T14:05:17.346Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -25,7 +25,5 @@
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
 | [Suno 黑色星期五銷售](https://suno.com/pricing) | AI 工具 | 年繳方案額外享受30%折扣，宣稱為全年最大促銷活動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ChatGPT Business 限時加倍用量與快速模式](https://openai.com/chatgpt/pricing/) | AI 工具 | 在 11 月 30 日前註冊 ChatGPT Business，所有席位在 12 月 31 日前可免費享有 2 倍包含用量（2x inclu | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供免費方案，包含不限次數的文字聊天（GPT-6，受濫用防範機制限制）、有限制的上傳訊息、圖片生成、語音聊天、深度研究、記憶與上下文、Cod | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Claude Pro 年繳優惠](https://www.anthropic.com/pricing) | AI 工具 | 年繳方案每月 $17（總計 $200 一次付清），低於月繳 $20 的價格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 黑色星期五年度折扣](https://elevenlabs.io/pricing) | AI 工具 | 最高 55% 折扣，活動於 12 月 1 日結束。Creator 年度方案第一年 $99，Pro 新戶年度方案第一年 $445.50。年繳方 | 免費（價值視使用而定） | 2025-12-01 | 待核實 |
