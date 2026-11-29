@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T10:05:21.384Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T12:05:16.381Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,9 +13,9 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [GAIB (GAIB) Listing Campaign — 2,600,000 GAIB Giveaway](https://www.kucoin.com/announcement) | Crypto | 2,600,000 GAIB Giveaway | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kinetiq (KNTQ) Listing Campaign — 328,400 KNTQ Giveaway](https://www.kucoin.com/announcement) | Crypto | 328,400 KNTQ Giveaway | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Sign up Rewards 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GAIB (GAIB) Listing Campaign — 2,600,000 GAIB Giveaway](https://www.kucoin.com/announcement) | Crypto | 2,600,000 GAIB Giveaway | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kinetiq (KNTQ) Listing Campaign — 328,400 KNTQ Giveaway](https://www.kucoin.com/announcement) | Crypto | 328,400 KNTQ Giveaway | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Sign up Rewards 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 90,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Launchpool XAUT Airdrop](https://www.gate.com/announcements) | Crypto |  Stake USDT、GT 或 XAUT 以領取空投 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Auto-Invest Championship](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎勵池並贏取 5% APR 加息券 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate CFD Gold Airdrop](https://www.gate.com/announcements) | Crypto | 交易可分得總價值 850,000 USDx 的獎勵，最高贏取 4,432 USDT 的 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
