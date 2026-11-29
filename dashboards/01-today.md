@@ -1,18 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T04:05:15.858Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T06:05:23.613Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Them's Fightin' Herds，原價 289 TWD，活動期間免費。 | 約 TWD 289（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Model Builder: Complete Edition，原價 318 TWD，活動期間免費。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
-| [Google AI Pro 每月 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $10 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 每月 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 YouTube Premium 家庭方案，包含無廣告的 YouTube 和 YouTube | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
-| [Suno 黑五促銷：年繳方案額外 30% 折扣](https://suno.com/pricing) | AI 工具 | 年繳方案（Pro、Premier、Platinum）額外在原年繳價基礎上享有 30% 折扣。Pro 月價 $10，年繳原價 $96，現享額外 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 高額轉帳費率折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 英鎊或等值貨幣時，Wise 會提供費用折扣。 | 約 TWD 490（AI 估） | 長期活動 | AI 預審通過 |
-| [Wise Assets 日常貨幣收益](https://wise.com/) | 海外銀行/卡 | 透過 Wise Assets 在 GBP、EUR 和 USD 中獲得即時存取收益，當前 GBP 變動利率為 3.47%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Free Tier 免費額度與服務使用權限](https://aws.amazon.com/free/) | VPS/雲服務 | 新戶立即獲得 $100 信用額度，透過探索關鍵服務最高可再獲得 $100，6 個月內共計最高 $200 信用額度。包含 30+ 項 AWS  | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd 黑色星期五特價 VPS](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年度訂閱方案限時特價，價格範圍從 $15.98/年（1 GB RAM）至 $94.98/年（8 GB RAM）。方案包含免費 | 約 TWD 511（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -27,12 +20,12 @@
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存、1,000,000 次 A 類操作、10,000,000 次 B 類操作。 | 約 TWD 8,150（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存數據、每日 100,000 次讀取請求、每日 1,000 次寫入/刪除/列出請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 總計 5 GB 儲存空間、每日 5,000,000 行讀取、每日 100,000 行寫入。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10,000 次標準操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次查詢。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取超過 25 項 Microsoft Azure 雲端服務，並提供 100 美元的 Azure 點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次程式碼自動完成功能、一定量的 GitHub AI 點數，以及有限次數的 AI 聊天與智能代理使用額度（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 每月提供 13 美元的額度，期限為 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DataCamp 學生免費試用](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 時，提供 3 個月的免費存取權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10,000 次標準操作。 | 約 TWD 410（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次查詢。 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft Azure 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取超過 25 項 Microsoft Azure 雲端服務，並提供 100 美元的 Azure 點數。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次程式碼自動完成功能、一定量的 GitHub AI 點數，以及有限次數的 AI 聊天與智能代理使用額度（僅限自動模型選擇）。 | 約 TWD 2,970（AI 估） | 長期活動 | AI 預審通過 |
+| [Heroku 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 每月提供 13 美元的額度，期限為 24 個月。 | 約 TWD 312（AI 估） | 長期活動 | AI 預審通過 |
+| [DataCamp 學生免費試用](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 時，提供 3 個月的免費存取權限。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Boot.dev 學生免費試用](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月的免費存取權限，涵蓋完整的互動式會員課程。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 長達 2 年，包含 1Password Developer Tools。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [MongoDB 學生回饋額度](https://education.github.com/pack) | 軟體/數位服務 | 提供 50 美元的 MongoDB Atlas 點數，以及存取 MongoDB Compass 和 MongoDB University 的 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -86,3 +79,11 @@
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供7天免費試用，並包含AI點數（Mac/Mac+iOS方案為1,000點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每月 $0，提供有限儲存空間、Notion AI 功能試用（如生成文件或自動填充數據庫）、基本表單與發佈網頁功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion AI 試用](https://www.notion.com/pricing) | 軟體/數位服務 | 在 Plus 及 Business 方案中，提供 Notion AI 功能的試用，包括生成文件、自動填充數據庫等 AI 能力。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 每月 Google Cloud 點數回饋](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得每月 $10 的 Google Cloud 點數（來自 Google Developer Pro | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 每月 Google Cloud 點數回饋](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得每月 $40 的 Google Cloud 點數（來自 Google Developer P | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Suno 黑色星期五特賣](https://suno.com/pricing) | AI 工具 | 年繳方案額外享 30% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 30% 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用費用享有 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [Wise 大額匯款手續費折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 GBP 或等值貨幣時，Wise 將對其收取的手續費進行折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise Assets 投資報酬率](https://wise.com/) | 海外銀行/卡 | 提供 3.47% 的可變報酬率（基於 2026 年 10 月 11 日過去 7 天績效），適用於 GBP、EUR 和 USD 貨幣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS 短試用計畫](https://aws.amazon.com/free/) | VPS/雲服務 | 可透過有限的免費試用期體驗指定的付費方案服務，試用開始時任何適用額度會自動用於超出試用限制的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS 永久免費服務](https://aws.amazon.com/free/) | VPS/雲服務 | 30 多種 AWS 服務在每月使用限制內永久免費，適用於免費與付費方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
