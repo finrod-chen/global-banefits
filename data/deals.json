@@ -2074,183 +2074,6 @@
     }
   },
   {
-    "id": "supabase-pricing-20261128-1",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 $0 起。包含 2 個活躍專案限制、50,000 個月活用戶、500 MB 資料庫容量、5 GB 出口流量、5 GB 緩存出口流量、1 GB 檔案儲存空間。專案在不活躍 1 週後會被暫停。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Supabase 帳號",
-      "選擇 Free 方案"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-28T22:06:00.903Z",
-    "lastVerified": "2026-11-28",
-    "risks": "專案若不活躍 1 週將被暫停",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-29T10:05:21.384Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面描述的是 Supabase 的 Free 方案定價與功能限制，屬於常態的免費額度方案，非限時促銷或折扣。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\nPerfect for passion projects & simple websites.\n$ 0\n/ month\nStart for Free Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.\nGet started with:\nUnlimited API requests\n50,000 monthly active users\n500 MB dat",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "supabase-pricing-20261128-2",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 付費方案計算額度回饋",
-    "category": "vps-cloud",
-    "summary": "Pro 和 Team 付費方案包含每月 $10 的計算額度（Compute Credits），足以覆蓋一個 Micro 實例或抵銷其他實例的成本。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "訂閱 Pro 或 Team 付費方案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Supabase Pro 或 Team 方案",
-      "額度自動包含在訂閱費用中"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-28T22:06:00.903Z",
-    "lastVerified": "2026-11-28",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-29T12:05:16.381Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "該內容描述的是付費方案中常態包含的計算額度（Compute Credits），屬於一般定價結構的一部分，而非限時折扣或新戶專屬獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance or offset the cost of any other instance.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Choose a plan, add projects, and see your total cost\nWhat is “compute”? About compute\n1. Choose your plan\nPro Team",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 320,
-      "basis": "explicit-amount",
-      "usd": 10,
-      "quote": "$10 /month in compute credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "supabase-pricing-20261128-3",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 付費方案首個實例免費",
-    "category": "vps-cloud",
-    "summary": "在付費方案中，第一個計算實例（Micro 級別起）免費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "訂閱 Supabase 付費方案（Pro 或更高）",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Supabase 付費方案",
-      "建立專案並選擇計算大小"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-28T22:06:00.903Z",
-    "lastVerified": "2026-11-28",
-    "risks": "超過首個實例後需額外付費",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-29T12:05:16.381Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是付費方案的標準定價結構與包含額度，並非限時優惠或新戶專屬獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "First instance free on paid plans",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance or offset the cost of any other instance.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 4000,
-      "basis": "ai-estimate",
-      "note": "付費方案每月包含 $10 的計算額度，用於抵銷一個 Micro 實例的費用，第一年價值約 $120 USD，換算成新台幣約 4000 元。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "cloudflare-plans-20261129-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare Free 方案",
@@ -2768,7 +2591,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-11-29T12:05:47.926Z",
     "lastVerified": "2026-11-29",
     "risks": "頁面未明確列出風險，但使用付費功能可能產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T20:56:39.748Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示 App Platform 為起價 $0/月，屬於一般服務的階梯定價（用量付費），而非限時的促銷、試用額度或新戶專屬獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "App Platform\nStarting at\n$0 /month Simple, fully-managed infrastructure solution",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261129-2",
@@ -2796,7 +2641,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-11-29T12:05:47.926Z",
     "lastVerified": "2026-11-29",
     "risks": "超過免費額度或頻寬後將產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T20:56:39.748Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是常態定價結構中的功能包含（免費控制平面與頻寬），而非限時的促銷活動或試用額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free control plane, free bandwidth allowance, and more",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2000,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者節省了自架 Kubernetes 控制平面（如使用其他雲端供應商約 $40-50/月）及少量頻寬成本，第一年約可節省 2400-3000 美元，保守估算為 2000 美元，約換算為 60000 新台幣；但由於頁面未明確標示「免費額度」的具體金額價值，且主要目的是提供基礎功能而非補貼現金，保守估計其額外價值有限。",
+      "confidence": "low"
+    }
   },
   {
     "id": "digitalocean-pricing-20261129-3",
@@ -2824,7 +2697,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-11-29T12:05:47.926Z",
     "lastVerified": "2026-11-29",
     "risks": "超過 90,000 GiB-seconds 額度後可能產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T20:56:39.748Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的 Functions 免費額度（90,000 GiB-seconds）是該服務常態定價與免費層級的一部分，並非限時或專屬優惠活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Use 90,000 GiB-seconds per month for free with DigitalOcean Functions. There are no additional charges for function invocations",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261129-4",
@@ -2852,7 +2747,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-11-29T12:05:47.926Z",
     "lastVerified": "2026-11-29",
     "risks": "超出免費資源限制（如 VPC NAT Gateway 或數據傳輸）可能產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T20:56:39.748Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面「Platform benefits」區塊列出了一項免附加費的免費額度與服務（3 個靜態網站、特定 VPC 數據傳輸及 DNS 管理）。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build and deploy 3 static sites for free\nData transfer within and across VPCs in a data center is free. Ingress data transfer is free. Create as many VPCs as you want for no additional cost\n...\nFree DNS management",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2500,
+      "basis": "ai-estimate",
+      "note": "保守估算：1 個基礎託管服務約 10 美元/月 x 3 個月 x 3 個網站，加上 100 美元/年的免費網路與 DNS 管理服務費，約 150 美元，換算成新台幣約 4500 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20261129-5",
@@ -2880,7 +2803,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-11-29T12:05:47.926Z",
     "lastVerified": "2026-11-29",
     "risks": "超過 500 MiB 儲存空間或 1 個 repo 限制後可能產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T20:56:39.748Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "此為平台提供的常態免費基礎額度與功能，非限時或特殊針對新戶的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free container registry with 1 repository and 500 MiB storage\nFree cloud firewalls",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 400,
+      "basis": "ai-estimate",
+      "note": "保守估算：容器註冊表與防火牆的基礎額度若單獨購買或無免費額度，可能產生少量費用，但實際價值極低，約以每月100新臺幣估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20261129-6",
@@ -2908,7 +2859,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-11-29T12:05:47.926Z",
     "lastVerified": "2026-11-29",
     "risks": "超過 500 GiB / 月額度後，出站流量按 $0.01 / GiB 計費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T20:56:39.748Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是標準 Droplet 方案中常態包含的免費出站流量額度，屬於定價機制的一部分而非限時或一次性優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Industry leading bandwidth pricing, Droplets include free outbound data transfer, starting at 500 GiB / mo",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 450,
+      "basis": "ai-estimate",
+      "note": "依頁面說明 500 GiB 免額若超出需付費 $0.01/GiB，假設一般使用者每年用滿額度並節省約 1.5 美元（或依比例估算），換算成新台幣約 450 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20261129-7",
@@ -2936,7 +2915,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-11-29T12:05:47.926Z",
     "lastVerified": "2026-11-29",
     "risks": "資料庫本身起價 $15 /月，為付費方案，但備份功能免費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T20:56:39.748Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是常態付費方案下的標準功能（免費備份與故障轉移），而非限時優惠、試用額度或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Fully managed and maintained\nManaged MongoDB, Kafka, PostgreSQL, MySQL, Caching, Valkey, and OpenSearch\nWorry-free setup, maintenance, and easy migration\nFree daily backups, automated failover, and more!",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261129-8",
@@ -2964,7 +2965,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-11-29T12:05:47.926Z",
     "lastVerified": "2026-11-29",
     "risks": "VPC NAT Gateway 超過 100 GiB 頻寬後，超额部分按 $0.01/GiB 計費；跨數據中心 peering 按 $0.01/GiB 計費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T20:56:39.748Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面內容描述的是 VPC 網路連接與 NAT Gateway 的標準定價結構，包含免費的數據中心內流量與付費的 NAT Gateway 節點費用，並非限時優惠或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Intra-datacenter VPC peering is free. Inter-datacenter VPC peering is $0.01/GiB.\nVPC NAT Gateway: $40.00 per node, includes 100 GiB bandwidth (overage $0.01/GiB), supports up to 500,000 connections.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1280,
+      "basis": "explicit-amount",
+      "usd": 40,
+      "quote": "VPC NAT Gateway: $40.00 per node, includes 100 GiB bandwidth",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "porkbun-domains-20261129-1",
@@ -3708,6 +3739,62 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-11-29T20:07:30.021Z",
     "lastVerified": "2026-11-29",
     "risks": "超過每月免費用量限制或存取付費功能時，將產生費用",
+    "status": "pending"
+  },
+  {
+    "id": "supabase-pricing-20261129-1",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月 $0。包含：無限制 API 請求、50,000 個每月活躍用戶（MAU）、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存空間、200 個並發峰值連線、每月 200 萬條訊息、每月 500,000 次 Edge Functions 調用。最多 2 個活躍專案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "專案在 1 週不活動後會被暫停。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊頁面中的 'Start for Free' 按鈕開始建立專案。"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-29T20:57:25.081Z",
+    "lastVerified": "2026-11-29",
+    "risks": "專案若超過 1 週沒有活動，將自動暫停。",
+    "status": "pending"
+  },
+  {
+    "id": "gog-free-games-20261129-1",
+    "sourceId": "gog-free-games",
+    "name": "GOG 免費遊戲",
+    "category": "software",
+    "summary": "提供免費遊戲供用戶下載遊玩",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "瀏覽 GOG 免費遊戲頁面"
+    ],
+    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-11-29T20:57:42.121Z",
+    "lastVerified": "2026-11-29",
+    "risks": "",
     "status": "pending"
   }
 ]
