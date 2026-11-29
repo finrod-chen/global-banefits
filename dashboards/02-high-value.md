@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T20:56:39.748Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T22:05:17.727Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -62,14 +62,14 @@
 | [DigitalOcean Droplets 免費出站頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的出站數據傳輸，起價為 500 GiB / 月。 | 約 TWD 450（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Managed Databases 免費備份與故障轉移](https://www.digitalocean.com/pricing) | VPS/雲服務 | 託管資料庫 (如 PostgreSQL, MySQL 等) 提供免費的每日備份 (Free daily backups) 和自動化故障轉移  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 免費數據中心內流量與 NAT Gateway 額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 數據中心內的 VPC peering 免費；VPC NAT Gateway 每節點 $40，包含 100 GiB 頻寬額度。 | 約 TWD 1,280（AI 估） | 長期活動 | 待核實 |
-| [Porkbun 網域首日特惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域副標首年註冊特惠價格，例如 .xyz 首年 $1.29（常態 $14.21）、.lol 首年 $1.54（常態 $26.26）、.n | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無上限文字聊天（受濫用防護措施限制）、有限制的訊息上傳、圖片生成、語音聊天、深度研究、記憶與上下文、Codex及桌面端ChatGPT W | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首日特惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域副標首年註冊特惠價格，例如 .xyz 首年 $1.29（常態 $14.21）、.lol 首年 $1.54（常態 $26.26）、.n | 約 TWD 39（AI 估） | 長期活動 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無上限文字聊天（受濫用防護措施限制）、有限制的訊息上傳、圖片生成、語音聊天、深度研究、記憶與上下文、Codex及桌面端ChatGPT W | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [ChatGPT Pro 方案 API 額度](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月包含一定金額的API額度（頁面顯示為「Up to in monthly API credits」，具體金額未在文字中明確顯示，僅提及可用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [v0 Plus 方案限時折扣](https://v0.app/pricing) | AI 工具 | v0 Plus 方案每月價格從 $90 下調至 $30。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [v0 Plus 方案限時折扣](https://v0.app/pricing) | AI 工具 | v0 Plus 方案每月價格從 $90 下調至 $30。 | 約 TWD 960（AI 估） | 長期活動 | AI 預審通過 |
 | [v0 學生專屬頁面](https://v0.app/pricing) | AI 工具 | 頁面連結至「v0 for Students」及「Students」專區，暗示針對學生提供特定服務或方案，但具體折扣金額未在此頁明確寫出。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GAIB 上市活動贈送一 Million GAIB](https://www.kucoin.com/announcement) | Crypto | GAIB (GAIB) 上市活動，提供 2,600,000 個 GAIB 空頭/贈送 (Giveaway)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kinetiq 上市活動贈送一 Million KNTQ](https://www.kucoin.com/announcement) | Crypto | Kinetiq (KNTQ) 上市活動，提供 328,400 個 KNTQ 空頭/贈送 (Giveaway)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易挑戰，最高可贏取 $100,000 獎金。在 Kraken Pro 上交易越多 xStocks，獎金池越大。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GAIB 上市活動贈送一 Million GAIB](https://www.kucoin.com/announcement) | Crypto | GAIB (GAIB) 上市活動，提供 2,600,000 個 GAIB 空頭/贈送 (Giveaway)。 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kinetiq 上市活動贈送一 Million KNTQ](https://www.kucoin.com/announcement) | Crypto | Kinetiq (KNTQ) 上市活動，提供 328,400 個 KNTQ 空頭/贈送 (Giveaway)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易挑戰，最高可贏取 $100,000 獎金。在 Kraken Pro 上交易越多 xStocks，獎金池越大。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | 使用新 Krak 信用卡消費，最高可獲 4% 現金回饋，以美元或比特幣支付。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Holiday Season Deposit Promotion](https://blog.kraken.com/) | Crypto | 在節日季（截至 1 月 7 日），每存入 1 歐元即獲得一次抽獎機會，一位客戶可贏取 €500,000。 | 免費（價值視使用而定） | 2027-01-07 | 待核實 |
 | [Kraken Pro ANTx Trading Prizes](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx（追蹤 Anthropic 股價的產品），可贏取總計 $5,000 的獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

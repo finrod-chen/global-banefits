@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T20:56:39.748Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T22:05:17.727Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,9 +13,9 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [GAIB 上市活動贈送一 Million GAIB](https://www.kucoin.com/announcement) | Crypto | GAIB (GAIB) 上市活動，提供 2,600,000 個 GAIB 空頭/贈送 (Giveaway)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kinetiq 上市活動贈送一 Million KNTQ](https://www.kucoin.com/announcement) | Crypto | Kinetiq (KNTQ) 上市活動，提供 328,400 個 KNTQ 空頭/贈送 (Giveaway)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易挑戰，最高可贏取 $100,000 獎金。在 Kraken Pro 上交易越多 xStocks，獎金池越大。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GAIB 上市活動贈送一 Million GAIB](https://www.kucoin.com/announcement) | Crypto | GAIB (GAIB) 上市活動，提供 2,600,000 個 GAIB 空頭/贈送 (Giveaway)。 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kinetiq 上市活動贈送一 Million KNTQ](https://www.kucoin.com/announcement) | Crypto | Kinetiq (KNTQ) 上市活動，提供 328,400 個 KNTQ 空頭/贈送 (Giveaway)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易挑戰，最高可贏取 $100,000 獎金。在 Kraken Pro 上交易越多 xStocks，獎金池越大。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | 使用新 Krak 信用卡消費，最高可獲 4% 現金回饋，以美元或比特幣支付。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Holiday Season Deposit Promotion](https://blog.kraken.com/) | Crypto | 在節日季（截至 1 月 7 日），每存入 1 歐元即獲得一次抽獎機會，一位客戶可贏取 €500,000。 | 免費（價值視使用而定） | 2027-01-07 | 待核實 |
 | [Kraken Pro ANTx Trading Prizes](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx（追蹤 Anthropic 股價的產品），可贏取總計 $5,000 的獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

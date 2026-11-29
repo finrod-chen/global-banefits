@@ -3025,7 +3025,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-11-29T12:06:05.858Z",
     "lastVerified": "2026-11-29",
     "risks": "特惠價格僅限首年，次年續約將按常態價格（Regular Price）計算。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T22:05:17.727Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出多種網域的首年特惠價格，低於常態價格。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".xyz\n1.29 first year sale\n$14.21 regular price\n.lol\n1.54 first year sale\n$26.26 regular price\n.now\n10.81 first year sale\n$31.41 regular price\n.inc\n257.98 first year sale\n$2,060.25 regular price\n.io\n20.91 first year sale\n$51.80 regular price",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "Prices shown are for non-premium single year registrations, renewals and transfers. Most transfers include a one year domain renewal.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 39,
+      "basis": "ai-estimate",
+      "note": "以 .xyz 首年優惠價 $1.29 估算，約合台幣 39 元（按 1:30 換算率，保守取整數）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "openai-pricing-20261129-2",
@@ -3053,7 +3086,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-11-29T16:05:47.463Z",
     "lastVerified": "2026-11-29",
     "risks": "無上限文字聊天受濫用防護措施限制；部分功能如上傳、圖片生成、語音等有限制。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T22:05:17.727Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該草稿針對ChatGPT的「Free」免費方案進行推廣，屬於提供免費服務或額度的類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unlimited text chats with GPT-6 Limited messages with uploads Limited image creation Limited voice chats Limited deep research Limited memory and context Limited Codex access Limited ChatGPT Work access on desktop",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "openai-pricing-20261129-3",
@@ -3082,7 +3135,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-11-29T16:05:47.463Z",
     "lastVerified": "2026-11-29",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T22:05:17.727Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "Pro 方案是常態付費訂閱項目，API 額度是其內含功能之一，非限時優惠或免費贈送。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Up to in monthly API credits to build your own apps and agents.****",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "From\n/ month\nGet Pro\nEverything in Plus and:",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "v0-pricing-20261129-1",
@@ -3111,7 +3191,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「v0 定價頁」，待人工核實，提取時間 2026-11-29T16:06:55.976Z",
     "lastVerified": "2026-11-29",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T22:05:17.727Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示 Plus 方案價格從 $90 劃掉變為 $30，屬於限時折扣或促銷價格。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$30 $ 90 /user/month",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 960,
+      "basis": "ai-estimate",
+      "usd": 30,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
+      "confidence": "low"
+    }
   },
   {
     "id": "v0-pricing-20261129-2",
@@ -3139,7 +3246,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「v0 定價頁」，待人工核實，提取時間 2026-11-29T16:06:55.976Z",
     "lastVerified": "2026-11-29",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T22:05:17.727Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅列出連結文字與一般定價表，未提供明確的學生折扣金額、免費額度或特定優惠條款。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "v0 for Students",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kucoin-announce-20261129-1",
@@ -3167,7 +3302,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-11-29T16:07:29.920Z",
     "lastVerified": "2026-11-29",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T22:05:17.727Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題明確標示為 Listing Campaign 且包含 Giveaway 贈送機制，屬於新幣上市的行銷優惠活動。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "GAIB (GAIB) Listing Campaign — 2,600,000 GAIB Giveaway",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5000,
+      "basis": "ai-estimate",
+      "note": "因缺乏GAIB幣種當時市價，無法計算2,600,000 GAIB的具體價值。此處填入極低數值作為無實質市場價值參考之保守佔位估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "kucoin-announce-20261129-2",
@@ -3195,7 +3356,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-11-29T16:07:29.920Z",
     "lastVerified": "2026-11-29",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T22:05:17.727Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動為新幣種上市時提供的空投贈送（Giveaway），符合免費額度或新戶獎勵定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Kinetiq (KNTQ) Listing Campaign — 328,400 KNTQ Giveaway",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kraken-blog-20261129-1",
@@ -3224,7 +3405,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-29T18:06:02.821Z",
     "lastVerified": "2026-11-29",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T22:05:17.727Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個交易挑戰競賽，提供獎金池，屬於限時獎勵性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Compete for up to $100,000 in the xStocks Trading Challenge on Kraken Pro\nThe more xStocks are traded on Kraken Pro, the bigger the prize pool gets.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Compete for up to $100,000 in the xStocks Trading Challenge on Kraken Pro\nThe more xStocks are traded on Kraken Pro, the bigger the prize pool gets.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200000,
+      "basis": "explicit-amount",
+      "usd": 100000,
+      "quote": "up to $100,000 in the xStocks Trading Challenge on Kraken Pro",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261129-2",

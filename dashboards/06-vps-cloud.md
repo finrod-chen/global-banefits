@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T20:56:39.748Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T22:05:17.727Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -28,7 +28,7 @@
 | [DigitalOcean Droplets 免費出站頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的出站數據傳輸，起價為 500 GiB / 月。 | 約 TWD 450（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Managed Databases 免費備份與故障轉移](https://www.digitalocean.com/pricing) | VPS/雲服務 | 託管資料庫 (如 PostgreSQL, MySQL 等) 提供免費的每日備份 (Free daily backups) 和自動化故障轉移  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 免費數據中心內流量與 NAT Gateway 額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 數據中心內的 VPC peering 免費；VPC NAT Gateway 每節點 $40，包含 100 GiB 頻寬額度。 | 約 TWD 1,280（AI 估） | 長期活動 | 待核實 |
-| [Porkbun 網域首日特惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域副標首年註冊特惠價格，例如 .xyz 首年 $1.29（常態 $14.21）、.lol 首年 $1.54（常態 $26.26）、.n | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首日特惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域副標首年註冊特惠價格，例如 .xyz 首年 $1.29（常態 $14.21）、.lol 首年 $1.54（常態 $26.26）、.n | 約 TWD 39（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，無需信用卡，可建立最多 100 個專案，每個專案每月 100 CU-hours 運算時數，每專案 1 GB 儲存空間，最多 2 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 針對早期階段新創企業，提供最高 100,000 美元 (up to $100k) 的代幣 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS 短期免費試用方案](https://aws.amazon.com/free/) | VPS/雲服務 | 特定付費方案的服務提供限時免費試用，試用在啟用服務時開始，符合資格的信用額度會自動應用在超出試用限制的用量上。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
