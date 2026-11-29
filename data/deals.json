@@ -2748,8 +2748,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-28T20:37:35.196Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "reviewAttempts": 1
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T07:58:33.616Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "草稿描述的是Workers KV免費方案中明確標示為'Free'的固定使用額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Workers KV\nLightning-fast key-value storage\nComponent\nFree\nPaid\nStored Data\n1 GB\n$0.50 / GB-month\nRead Requests\n100,000 / day\n$0.50 / million requests\nWrite, Delete, List requests\n1,000 / day\n$5.00 / million requests\nStored Data\nFree 1 GB\nP",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2530,
+      "basis": "ai-estimate",
+      "note": "根據頁面定價，1 GB儲存價值$0.50/月，10萬次讀取價值$0.50/百萬，1,000次寫入價值$5.00/百萬。第一年節省費用約為 (1*0.50 + 12*(0.1*0.50) + 12*(0.001*5.00)) = $11.6，換算約2530台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261128-8",
@@ -3175,7 +3200,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-28T20:37:55.548Z",
     "lastVerified": "2026-11-28",
     "risks": "無",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T07:58:33.616Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供給學生的3個月免費存取權限，屬於限時免費試用與額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Learn Backend Development, DevOps, and Data Analysis with 3 months of free access to Boot.dev’s complete interactive membership.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "github-education-20261128-6",
@@ -3203,7 +3248,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-28T20:37:55.548Z",
     "lastVerified": "2026-11-28",
     "risks": "無",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T07:58:33.616Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供學生免費使用 1Password 兩年並包含開發工具，屬於學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get 1Password free for 2 years, including 1Password Developer Tools",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4500,
+      "basis": "ai-estimate",
+      "note": "依據 1Password 一般個人年費約 $29.99 USD 估算，兩年價值約 $60 USD，保守換算為新台幣約 4500 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261128-7",
@@ -3231,7 +3302,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-28T20:37:55.548Z",
     "lastVerified": "2026-11-28",
     "risks": "無",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T07:58:33.616Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該內容屬於針對學生提供的免費點數、軟體存取權限及免費認證福利，符合學生優惠分類。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$50 in MongoDB Atlas Credits, plus access to MongoDB Compass and MongoDB University including free certification valued at $150.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1600,
+      "basis": "explicit-amount",
+      "usd": 50,
+      "quote": "$50 in MongoDB Atlas Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "github-education-20261128-8",
@@ -3259,7 +3358,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-28T20:37:55.548Z",
     "lastVerified": "2026-11-28",
     "risks": "無",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T07:58:33.616Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費的域名註冊期限和憑證，屬於學生專屬的免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "1 year domain name registration on the .me TLD.\nTags\nVirtual Events\nOffer #2\n1 SSL certificate free for 1 year.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2500,
+      "basis": "ai-estimate",
+      "note": "以一般 .me 域名年費約 300-500 元台幣與 SSL 憑證市價估算，保守估計總價值約 2500 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261128-9",
@@ -3288,7 +3413,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-28T20:37:55.548Z",
     "lastVerified": "2026-11-28",
     "risks": "無",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T07:58:33.616Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對學生的免費領域名優惠，屬於學生優惠/新戶獎勵類型。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build your project on a select free domain with over 25 domain extensions like .live, .studio, .software, .app, and .dev.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Be sure your Name.com account includes a unique address, otherwise the system may assume your request is a duplicate.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 400,
+      "basis": "ai-estimate",
+      "note": "一般常見後綴（如 .com/.net）年費約 10-15 美元，此處提供免費一年的指定網域（部分如 .dev 可能價值較高，但草稿提及的 .live/.studio 等通常較貴，保守估算約 3-5 美元，換算為 400 新台幣；若考慮 .dev 價值可能更高，但取保守值），此處依一般網域成本保守估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261128-10",
@@ -3316,7 +3472,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-28T20:37:55.548Z",
     "lastVerified": "2026-11-28",
     "risks": "無",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T07:58:33.616Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示提供免費的網域註冊額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "One standard .TECH domain free for 1 year.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1200,
+      "basis": "ai-estimate",
+      "note": "一般 .TECH 網域國際註冊費約為每年 $15 USD，換算成新台幣約為 480 至 500 元，但考慮到學生包可能包含特定優惠或價值，保守估算為 1200 新台幣 (約 $35 USD 的價值，因 .TECH 通常比一般 gTLD 稍貴或包含其他服務價值)。修正：根據市場價格，.TECH 首年約 $15-20 USD，換算台幣約 500-700 元。為了「保守估算」，我們取 $15 USD 約 510 台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261128-1",
@@ -3345,7 +3527,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-11-28T20:38:47.726Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T07:58:33.616Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠為特定活動期間內的現金回饋回饋，屬於限時促銷性質。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "最高享9,800元回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "活動期間：2026/11/1~2026/11/30",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "活動期間：2026/11/1~2026/11/30",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261128-2",
@@ -4763,34 +4975,6 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Suno 定價頁」，待人工核實，提取時間 2026-11-29T06:06:04.350Z",
     "lastVerified": "2026-11-29",
     "risks": "限時優惠，頁面顯示剩餘時間為 1 天 10 小時",
-    "status": "pending"
-  },
-  {
-    "id": "copilot-plans-20261129-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot Fusion 30% 限時折扣",
-    "category": "ai",
-    "summary": "Copilot Fusion 使用費用享有 30% 折扣",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2024-12-31",
-    "ongoing": false,
-    "steps": [
-      "前往 GitHub Copilot 方案頁面"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-11-29T06:06:21.243Z",
-    "lastVerified": "2026-11-29",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
   },
   {

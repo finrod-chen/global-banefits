@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T06:05:23.613Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T07:58:33.616Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -27,4 +27,3 @@
 | [Google AI Pro 每月 Google Cloud 點數回饋](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得每月 $10 的 Google Cloud 點數（來自 Google Developer Pro | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Ultra 每月 Google Cloud 點數回饋](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得每月 $40 的 Google Cloud 點數（來自 Google Developer P | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Suno 黑色星期五特賣](https://suno.com/pricing) | AI 工具 | 年繳方案額外享 30% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 30% 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用費用享有 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |

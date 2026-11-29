@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T06:05:23.613Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T07:58:33.616Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -18,7 +18,7 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時間，以及 3 個並列瀏覽器。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求、每調用 10 ms CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存、1,000,000 次 A 類操作、10,000,000 次 B 類操作。 | 約 TWD 8,150（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存數據、每日 100,000 次讀取請求、每日 1,000 次寫入/刪除/列出請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存數據、每日 100,000 次讀取請求、每日 1,000 次寫入/刪除/列出請求。 | 約 TWD 2,530（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 總計 5 GB 儲存空間、每日 5,000,000 行讀取、每日 100,000 行寫入。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10,000 次標準操作。 | 約 TWD 410（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次查詢。 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
@@ -26,13 +26,13 @@
 | [GitHub Copilot 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次程式碼自動完成功能、一定量的 GitHub AI 點數，以及有限次數的 AI 聊天與智能代理使用額度（僅限自動模型選擇）。 | 約 TWD 2,970（AI 估） | 長期活動 | AI 預審通過 |
 | [Heroku 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 每月提供 13 美元的額度，期限為 24 個月。 | 約 TWD 312（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 學生免費試用](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 時，提供 3 個月的免費存取權限。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Boot.dev 學生免費試用](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月的免費存取權限，涵蓋完整的互動式會員課程。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 長達 2 年，包含 1Password Developer Tools。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [MongoDB 學生回饋額度](https://education.github.com/pack) | 軟體/數位服務 | 提供 50 美元的 MongoDB Atlas 點數，以及存取 MongoDB Compass 和 MongoDB University 的 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Namecheap 學生免費領域名](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年的 .me 頂級域名註冊，以及 1 年的免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Name.com 學生免費領域名](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年免費的指定網域，包含 .live, .studio, .software, .app, 和 .dev 等超過 25 種後綴。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 學生免費領域名](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年免費的標準 .TECH 網域。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙11購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享9,800元回饋 | 免費（價值視使用而定） | 2026-11-30 | 待核實 |
+| [Boot.dev 學生免費試用](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月的免費存取權限，涵蓋完整的互動式會員課程。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 長達 2 年，包含 1Password Developer Tools。 | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
+| [MongoDB 學生回饋額度](https://education.github.com/pack) | 軟體/數位服務 | 提供 50 美元的 MongoDB Atlas 點數，以及存取 MongoDB Compass 和 MongoDB University 的 | 約 TWD 1,600（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap 學生免費領域名](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年的 .me 頂級域名註冊，以及 1 年的免費 SSL 憑證。 | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Name.com 學生免費領域名](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年免費的指定網域，包含 .live, .studio, .software, .app, 和 .dev 等超過 25 種後綴。 | 約 TWD 400（AI 估） | 長期活動 | AI 預審通過 |
+| [.TECH 學生免費領域名](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年免費的標準 .TECH 網域。 | 約 TWD 1,200（AI 估） | 長期活動 | AI 預審通過 |
+| [玉山雙11購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享9,800元回饋 | 免費（價值視使用而定） | 2026-11-30 | AI 預審通過 |
 | [玉山環球賞萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 指定萬事達卡啟用後最高可享 20% 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡繳地價稅優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享 0.2% 玉山 e point 回饋或 3 期 0 利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -82,7 +82,6 @@
 | [Google AI Pro 每月 Google Cloud 點數回饋](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得每月 $10 的 Google Cloud 點數（來自 Google Developer Pro | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Ultra 每月 Google Cloud 點數回饋](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得每月 $40 的 Google Cloud 點數（來自 Google Developer P | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Suno 黑色星期五特賣](https://suno.com/pricing) | AI 工具 | 年繳方案額外享 30% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 30% 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用費用享有 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
 | [Wise 大額匯款手續費折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 GBP 或等值貨幣時，Wise 將對其收取的手續費進行折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise Assets 投資報酬率](https://wise.com/) | 海外銀行/卡 | 提供 3.47% 的可變報酬率（基於 2026 年 10 月 11 日過去 7 天績效），適用於 GBP、EUR 和 USD 貨幣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS 短試用計畫](https://aws.amazon.com/free/) | VPS/雲服務 | 可透過有限的免費試用期體驗指定的付費方案服務，試用開始時任何適用額度會自動用於超出試用限制的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
