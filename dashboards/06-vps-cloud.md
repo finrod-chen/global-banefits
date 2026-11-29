@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T00:05:15.899Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T02:05:16.738Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,10 +14,10 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，無需信用卡，包含最多 100 個專案、每專案每月 100 CU-hrs 運算時數、每專案 1 GB 儲存空間、5 GB 物件儲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期階段的新創企業提供最高 $100,000 的額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源專案計畫](https://neon.com/pricing) | VPS/雲服務 | 為維護開源專案的開發者提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Free Tier 免費額度與服務使用權限](https://aws.amazon.com/free/) | VPS/雲服務 | 新戶立即獲得 $100 信用額度，透過探索關鍵服務最高可再獲得 $100，6 個月內共計最高 $200 信用額度。包含 30+ 項 AWS  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 黑色星期五特價 VPS](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年度訂閱方案限時特價，價格範圍從 $15.98/年（1 GB RAM）至 $94.98/年（8 GB RAM）。方案包含免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier 免費額度與服務使用權限](https://aws.amazon.com/free/) | VPS/雲服務 | 新戶立即獲得 $100 信用額度，透過探索關鍵服務最高可再獲得 $100，6 個月內共計最高 $200 信用額度。包含 30+ 項 AWS  | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
+| [RackNerd 黑色星期五特價 VPS](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年度訂閱方案限時特價，價格範圍從 $15.98/年（1 GB RAM）至 $94.98/年（8 GB RAM）。方案包含免費 | 約 TWD 511（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域第一年促銷優惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多種頂級網域（TLD）提供第一年註冊促銷價，例如 .xyz 首年 $1.29（原價 $14.21）、.lol 首年 $1.54（原價 $26 | 免費（價值視使用而定） | 長期活動 | 待核實 |

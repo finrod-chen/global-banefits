@@ -1,15 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T00:05:15.899Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T02:05:16.738Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Them's Fightin' Herds，原價 289 TWD，活動期間免費。 | 約 TWD 289（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Model Builder: Complete Edition，原價 318 TWD，活動期間免費。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供免費方案，包含不限次數的文字聊天（GPT-6，受濫用防範機制限制）、有限制的上傳訊息、圖片生成、語音聊天、深度研究、記憶與上下文、Cod | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Claude Pro 年繳優惠](https://www.anthropic.com/pricing) | AI 工具 | 年繳方案每月 $17（總計 $200 一次付清），低於月繳 $20 的價格 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
-| [GAIB (GAIB) 新幣空投活動](https://www.kucoin.com/announcement) | Crypto | 提供 2,600,000 個 GAIB 代幣作為空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kinetiq (KNTQ) 新幣空投活動](https://www.kucoin.com/announcement) | Crypto | 提供 328,400 個 KNTQ 代幣作為空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate 註冊獲取 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可申請領取超過 10,000 USDT 的獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Launchpool 項目 #388：XAUT (Tether Gold) 存款領空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT 空投 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate 2026 年度盛典參與獲獎](https://www.gate.com/announcements) | Crypto | 支持年度之星並參與抽獎以獲得驚喜獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -41,12 +37,12 @@
 | [Google AI Ultra 每月 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 YouTube Premium 家庭方案，包含無廣告的 YouTube 和 YouTube | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
 | [Suno 黑五促銷：年繳方案額外 30% 折扣](https://suno.com/pricing) | AI 工具 | 年繳方案（Pro、Premier、Platinum）額外在原年繳價基礎上享有 30% 折扣。Pro 月價 $10，年繳原價 $96，現享額外 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 高額轉帳費率折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 英鎊或等值貨幣時，Wise 會提供費用折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 高額轉帳費率折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 英鎊或等值貨幣時，Wise 會提供費用折扣。 | 約 TWD 490（AI 估） | 長期活動 | AI 預審通過 |
 | [Wise Assets 日常貨幣收益](https://wise.com/) | 海外銀行/卡 | 透過 Wise Assets 在 GBP、EUR 和 USD 中獲得即時存取收益，當前 GBP 變動利率為 3.47%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Free Tier 免費額度與服務使用權限](https://aws.amazon.com/free/) | VPS/雲服務 | 新戶立即獲得 $100 信用額度，透過探索關鍵服務最高可再獲得 $100，6 個月內共計最高 $200 信用額度。包含 30+ 項 AWS  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 黑色星期五特價 VPS](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年度訂閱方案限時特價，價格範圍從 $15.98/年（1 GB RAM）至 $94.98/年（8 GB RAM）。方案包含免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier 免費額度與服務使用權限](https://aws.amazon.com/free/) | VPS/雲服務 | 新戶立即獲得 $100 信用額度，透過探索關鍵服務最高可再獲得 $100，6 個月內共計最高 $200 信用額度。包含 30+ 項 AWS  | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
+| [RackNerd 黑色星期五特價 VPS](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年度訂閱方案限時特價，價格範圍從 $15.98/年（1 GB RAM）至 $94.98/年（8 GB RAM）。方案包含免費 | 約 TWD 511（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域第一年促銷優惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多種頂級網域（TLD）提供第一年註冊促銷價，例如 .xyz 首年 $1.29（原價 $14.21）、.lol 首年 $1.54（原價 $26 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -90,3 +86,8 @@
 | [Supabase 付費方案計算額度回饋](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案包含每月 $10 的計算額度（Compute Credits），足以覆蓋一個 Micro 實例或抵銷其他實例的 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個計算實例（Micro 級別起）免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS  Activate Credits。自籌資金新創可獲得最高 5,000 美元額度，其中 1,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 免費註冊即可使用，包含無限文字對話（受限於濫用防護）、有限的上傳訊息、有限的圖像創建、有限的語音對話、有限的深度研究、有限的記憶與上下文、有 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Business 限時促銷](https://openai.com/chatgpt/pricing/) | AI 工具 | 在 11 月 30 日前註冊 ChatGPT Business，所有席位可在 12 月 31 日前免費獲得 2 倍的包含使用量與快速模式。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [ElevenLabs 黑五限時折扣](https://elevenlabs.io/pricing) | AI 工具 | 最高 55% 折扣：年費 Creator 方案首年 $99，Pro 方案首年 $445.50；其他年費方案（Starter, Scale,  | 免費（價值視使用而定） | 2025-12-01 | 待核實 |
+| [GAIB (GAIB) Listing Campaign — 2,600,000 GAIB Giveaway](https://www.kucoin.com/announcement) | Crypto | 2,600,000 GAIB Giveaway | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kinetiq (KNTQ) Listing Campaign — 328,400 KNTQ Giveaway](https://www.kucoin.com/announcement) | Crypto | 328,400 KNTQ Giveaway | 免費（價值視使用而定） | 長期活動 | 待核實 |

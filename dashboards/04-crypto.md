@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T00:05:15.899Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T02:05:16.738Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,8 +13,6 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [GAIB (GAIB) 新幣空投活動](https://www.kucoin.com/announcement) | Crypto | 提供 2,600,000 個 GAIB 代幣作為空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kinetiq (KNTQ) 新幣空投活動](https://www.kucoin.com/announcement) | Crypto | 提供 328,400 個 KNTQ 代幣作為空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate 註冊獲取 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可申請領取超過 10,000 USDT 的獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Launchpool 項目 #388：XAUT (Tether Gold) 存款領空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT 空投 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate 2026 年度盛典參與獲獎](https://www.gate.com/announcements) | Crypto | 支持年度之星並參與抽獎以獲得驚喜獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -33,3 +31,5 @@
 | [Kraken Pro Anthropic Pre-IPO 挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上交易 Anthropic 價格暴露代幣 (ANTHROPICX)，最高可使用 10 倍槓桿，依交易量排名以分享  | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Prop 商品交易半價手續費](https://blog.kraken.com/) | Crypto | 黃金、白銀、油及其他商品現已在 Kraken Prop 上線，所有非加密貨幣市場的手續費降至每邊 2 基點 (2bps)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Futures USDG 500 萬美元挑戰賽](https://blog.kraken.com/) | Crypto | 在 2026 年 10 月 12 日至 12 月 10 日期間，交易黃金、現實世界資產及加密貨幣期貨，依排名爭奪高達 5,000,000 U | 約 TWD 160,000,000（AI 估） | 2026-12-10 | 待核實 |
+| [GAIB (GAIB) Listing Campaign — 2,600,000 GAIB Giveaway](https://www.kucoin.com/announcement) | Crypto | 2,600,000 GAIB Giveaway | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kinetiq (KNTQ) Listing Campaign — 328,400 KNTQ Giveaway](https://www.kucoin.com/announcement) | Crypto | 328,400 KNTQ Giveaway | 免費（價值視使用而定） | 長期活動 | 待核實 |
