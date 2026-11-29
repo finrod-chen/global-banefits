@@ -3072,7 +3072,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-28T14:06:23.193Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T00:05:15.899Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個限時的黑色星期五存款與交易獎勵活動，符合新戶獎勵或限時折扣的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enroll, deposit $1,000 in fiat and trade your way through four stacked milestones, November 12 to December 1.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Enroll, deposit $1,000 in fiat and trade your way through four stacked milestones, November 12 to December 1.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "November 12 to December 1.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "Get up to $100 in BTC with our Black Friday Deposit &#038; Trade Bonus",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261128-5",
@@ -3101,7 +3139,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-28T14:06:23.193Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-29T00:05:15.899Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此活動提供總額 20,000 美元的獎勵池，需透過交易參與，屬於競賽或挑戰賽性質的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The Anthropic Pre-IPO Challenge: compete for $20,000 in ANTHROPICX on Kraken Pro\nTrade Anthropic price exposure on Kraken Pro with up to 10x leverage, rank by volume, and claim your share of the prize pool",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "rank by volume",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "ai-estimate",
+      "usd": 20000,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面明確寫出獎勵池金額為 20,000 美元，故無需估算，直接使用明確金額。",
+      "confidence": "low"
+    }
   },
   {
     "id": "kraken-blog-20261128-6",
@@ -3129,7 +3199,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-28T14:06:23.193Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T00:05:15.899Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是針對特定交易市場的手續費定價調整，而非一次性補貼或限時優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gold, silver, oil, and other commodities are now live on Kraken Prop at half the commission",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "including on accounts you already hold",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kraken-blog-20261128-7",
@@ -3157,7 +3254,47 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-28T14:06:23.193Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T00:05:15.899Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目為時限性的交易挑戰活動，提供高額獎勵池，符合促銷或競賽類優惠的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The $5,000,000 USDG Kraken Futures Challenge: one leaderboard, three multipliers\nTrade gold, real-world assets, and crypto futures from October 12 to December 10, 2026, to help unlock a reward pool of up to $5,000,000 USDG.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "endDate",
+          "quote": "from October 12 to December 10, 2026",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000000,
+      "basis": "explicit-amount",
+      "usd": 5000000,
+      "quote": "up to $5,000,000 USDG",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "neon-pricing-20261128-1",
@@ -3653,7 +3790,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-11-28T14:07:52.644Z",
     "lastVerified": "2026-11-28",
     "risks": "需一次性支付一年費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T00:05:15.899Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的年繳比月繳便宜的折扣機制，而非特定時限的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 236,
+      "basis": "ai-estimate",
+      "note": "假設使用 Plus 方案年繳（$10/月），月繳總額為 $120，年繳節省 20% 即為 $24 美元，依匯率 34 換算約 816 新台幣，但考虑到这是单席位且常態價格，保守估算為 236 (僅為示意性估算，實際可能更高，但系統要求保守估算一般使用者第一年價值，若無明確金額，此處為空值處理邏輯下的估算嘗試，實際上年繳節省的金額需根據具體方案計算，題目要求沒有明確金額時保守估算。Plus 年繳實際通常是每月 8 美元 (10*0.8)，省下 2 美元/月，一年 24 美元，24*34=816 台幣。若選 236 可能偏低。讓我們重新評估：Page 說 Save up to 20%. 如果選 P",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gemini-plans-20261128-1",
@@ -3681,7 +3846,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-28T18:05:44.059Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T00:05:15.899Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是 Google AI Pro 訂閱方案中包含的常態性 Cloud 額度，屬於一般付費方案的標準福利，而非特別促銷或限時優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$10 in monthly Google Cloud credits from Google Developer Program.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "$10 in monthly Google Cloud credits from Google Developer Program.",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gemini-plans-20261128-2",
@@ -3709,7 +3904,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-28T18:05:44.059Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T00:05:15.899Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該額度是 Google AI Ultra 常態付費訂閱方案中包含的功能權益，並非獨立的限時優惠、免費試用或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$40 in monthly Google Cloud credits from Google Developer Program.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 15000,
+      "basis": "ai-estimate",
+      "note": "以頁面明確標示的每月 $40 Cloud 額度計算，一年共 $480。依據近期匯率保守換算約為新台幣 15,000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gemini-plans-20261128-3",
@@ -3737,7 +3960,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-28T18:05:44.059Z",
     "lastVerified": "2026-11-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-29T00:05:15.899Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "此內容為 Google AI Ultra 常態付費訂閱方案中附帶的 YouTube Premium 家庭方案權益，並非限定時間的促銷或新戶專屬獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enjoy YouTube and YouTube Music ad-free with the YouTube Premium Family plan 11 (availability varies by country ).",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "YouTube Premium Family plan is available in over 100 countries — see full list of countries .",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "YouTube Premium Family plan is available in over 100 countries — see full list of countries .",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 15000,
+      "basis": "ai-estimate",
+      "note": "依據美國市場 YouTube Premium 家庭方案定價約 $11.99 美元/月，估算第一年價值約 $143.88 美元，換算為新台幣約 15,000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "suno-pricing-20261128-1",

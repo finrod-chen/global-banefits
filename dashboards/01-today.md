@@ -1,11 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-28T22:05:21.346Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T00:05:15.899Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [ZA Bank Millionaire PowerDraw: Win HKD 1m!](https://bank.za.group/en/promotions) | 海外銀行/卡 | 參與活動有機會贏取 100 萬港幣 (HKD 1,000,000) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ZA Bank PowerDraw Up to 11% Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 提供最高 11% 的消費回饋 (Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Them's Fightin' Herds，原價 289 TWD，活動期間免費。 | 約 TWD 289（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Model Builder: Complete Edition，原價 318 TWD，活動期間免費。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供免費方案，包含不限次數的文字聊天（GPT-6，受濫用防範機制限制）、有限制的上傳訊息、圖片生成、語音聊天、深度研究、記憶與上下文、Cod | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -26,10 +24,10 @@
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上交易 xStocks 即可爭奪總獎金達 100,000 美元的獎勵池，交易量越大，獎金池越高。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken 節日存款抽獎活動](https://blog.kraken.com/) | Crypto | 在節日期間，每存入 1 歐元即可獲得 1 次抽獎機會，一名客戶可贏取 500,000 歐元。 | 約 TWD 16,000,000（AI 估） | 2027-01-07 | 待核實 |
 | [Kraken Pro ANTx 交易獎勵](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上交易追蹤 Anthropic 股價的 ANTx 代幣，即可爭奪 5,000 美元的獎金。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken 黑色星期五存款與交易獎勵](https://blog.kraken.com/) | Crypto | 報名活動，存入 1,000 美元法定貨幣並透過四個疊加階段進行交易，最高可獲得 100 美元 BTC 獎勵。 | 免費（價值視使用而定） | 2026-12-01 | 待核實 |
-| [Kraken Pro Anthropic Pre-IPO 挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上交易 Anthropic 價格暴露代幣 (ANTHROPICX)，最高可使用 10 倍槓桿，依交易量排名以分享  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken 黑色星期五存款與交易獎勵](https://blog.kraken.com/) | Crypto | 報名活動，存入 1,000 美元法定貨幣並透過四個疊加階段進行交易，最高可獲得 100 美元 BTC 獎勵。 | 約 TWD 3,200（AI 估） | 2026-12-01 | AI 預審通過 |
+| [Kraken Pro Anthropic Pre-IPO 挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上交易 Anthropic 價格暴露代幣 (ANTHROPICX)，最高可使用 10 倍槓桿，依交易量排名以分享  | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Prop 商品交易半價手續費](https://blog.kraken.com/) | Crypto | 黃金、白銀、油及其他商品現已在 Kraken Prop 上線，所有非加密貨幣市場的手續費降至每邊 2 基點 (2bps)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Futures USDG 500 萬美元挑戰賽](https://blog.kraken.com/) | Crypto | 在 2026 年 10 月 12 日至 12 月 10 日期間，交易黃金、現實世界資產及加密貨幣期貨，依排名爭奪高達 5,000,000 U | 免費（價值視使用而定） | 2026-12-10 | 待核實 |
+| [Kraken Futures USDG 500 萬美元挑戰賽](https://blog.kraken.com/) | Crypto | 在 2026 年 10 月 12 日至 12 月 10 日期間，交易黃金、現實世界資產及加密貨幣期貨，依排名爭奪高達 5,000,000 U | 約 TWD 160,000,000（AI 估） | 2026-12-10 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，無需信用卡，包含最多 100 個專案、每專案每月 100 CU-hrs 運算時數、每專案 1 GB 儲存空間、5 GB 物件儲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期階段的新創企業提供最高 $100,000 的額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源專案計畫](https://neon.com/pricing) | VPS/雲服務 | 為維護開源專案的開發者提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -38,10 +36,10 @@
 | [Humble Bundle Black Friday Store Deals 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，包括 FINAL FANTASY VII REBIRTH (-85%, $7.50)、Life is Strange Re | 約 TWD 199（AI 估） | 長期活動 | 待核實 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用，期間內可獲得1,000或2,000點AI積分（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月 0 美元（每席位），包含有限儲存空間、Notion AI 試驗功能、基本表單、發布頁面至網路、基本網站功能、Notion 日曆、資料庫 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳節省活動](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳支付模式可節省最多 20%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 每月 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $10 的 Google Cloud 額度，來自 Google Developer Program。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Ultra 每月 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 YouTube Premium 家庭方案，包含無廣告的 YouTube 和 YouTube | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳節省活動](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳支付模式可節省最多 20%。 | 約 TWD 236（AI 估） | 長期活動 | 待核實 |
+| [Google AI Pro 每月 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $10 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Google AI Ultra 每月 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 YouTube Premium 家庭方案，包含無廣告的 YouTube 和 YouTube | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
 | [Suno 黑五促銷：年繳方案額外 30% 折扣](https://suno.com/pricing) | AI 工具 | 年繳方案（Pro、Premier、Platinum）額外在原年繳價基礎上享有 30% 折扣。Pro 月價 $10，年繳原價 $96，現享額外 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 高額轉帳費率折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 英鎊或等值貨幣時，Wise 會提供費用折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise Assets 日常貨幣收益](https://wise.com/) | 海外銀行/卡 | 透過 Wise Assets 在 GBP、EUR 和 USD 中獲得即時存取收益，當前 GBP 變動利率為 3.47%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

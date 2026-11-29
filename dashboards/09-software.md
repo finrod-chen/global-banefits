@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-28T22:05:21.346Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T00:05:15.899Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | [Humble Bundle Black Friday Store Deals 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，包括 FINAL FANTASY VII REBIRTH (-85%, $7.50)、Life is Strange Re | 約 TWD 199（AI 估） | 長期活動 | 待核實 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用，期間內可獲得1,000或2,000點AI積分（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月 0 美元（每席位），包含有限儲存空間、Notion AI 試驗功能、基本表單、發布頁面至網路、基本網站功能、Notion 日曆、資料庫 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳節省活動](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳支付模式可節省最多 20%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳節省活動](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳支付模式可節省最多 20%。 | 約 TWD 236（AI 估） | 長期活動 | 待核實 |
 | [Microsoft Azure 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取超過 25 項 Microsoft Azure 雲端服務，並提供 100 美元的 Azure 點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次程式碼自動完成功能、一定量的 GitHub AI 點數，以及有限次數的 AI 聊天與智能代理使用額度（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Heroku 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 每月提供 13 美元的額度，期限為 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
