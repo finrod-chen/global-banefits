@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T07:58:33.616Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T08:05:17.431Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,7 +45,6 @@
 | [ZA Bank PowerDraw Up to 11% Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 提供最高 11% 的消費回饋 (Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Them's Fightin' Herds，原價 289 TWD，活動期間免費。 | 約 TWD 289（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Model Builder: Complete Edition，原價 318 TWD，活動期間免費。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
-| [RackNerd 黑色星期五特價 VPS](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年度訂閱方案限時特價，價格範圍從 $15.98/年（1 GB RAM）至 $94.98/年（8 GB RAM）。方案包含免費 | 約 TWD 511（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -72,14 +71,14 @@
 | [Name.com 學生免費領域名](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年免費的指定網域，包含 .live, .studio, .software, .app, 和 .dev 等超過 25 種後綴。 | 約 TWD 400（AI 估） | 長期活動 | AI 預審通過 |
 | [.TECH 學生免費領域名](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年免費的標準 .TECH 網域。 | 約 TWD 1,200（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山雙11購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享9,800元回饋 | 免費（價值視使用而定） | 2026-11-30 | AI 預審通過 |
-| [玉山環球賞萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 指定萬事達卡啟用後最高可享 20% 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山環球賞萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 指定萬事達卡啟用後最高可享 20% 現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡繳地價稅優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享 0.2% 玉山 e point 回饋或 3 期 0 利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 綁定全支付繳稅費可享 3% 全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Trip.com 玉山信用卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 綁定全支付繳稅費可享 3% 全點回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Trip.com 玉山信用卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣無上限 | 約 TWD 3,920（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean App Platform 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起價為 $0 /月，提供簡單且完全託管的基礎設施解決方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Functions 起價為 $0 /月，每個月提供 90,000 GiB-seconds 的免費使用量，且無函式調用次數費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Kubernetes 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 起價為 $12 /月，但包含免費的控制平面（Control Plane）及免費的頻寬額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Kubernetes 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 起價為 $12 /月，但包含免費的控制平面（Control Plane）及免費的頻寬額度。 | 約 TWD 4,900（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean 免費建站額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建置並部署 3 個靜態網站。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費 VPC 與資料傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立無限數量的 VPC；資料中心內及跨 VPC 的資料傳輸免費；Ingress 資料傳輸免費；VPC NAT Gateway 包含 1 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費 DNS 管理](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -125,3 +124,4 @@
 | [Wise Assets 投資報酬率](https://wise.com/) | 海外銀行/卡 | 提供 3.47% 的可變報酬率（基於 2026 年 10 月 11 日過去 7 天績效），適用於 GBP、EUR 和 USD 貨幣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS 短試用計畫](https://aws.amazon.com/free/) | VPS/雲服務 | 可透過有限的免費試用期體驗指定的付費方案服務，試用開始時任何適用額度會自動用於超出試用限制的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS 永久免費服務](https://aws.amazon.com/free/) | VPS/雲服務 | 30 多種 AWS 服務在每月使用限制內永久免費，適用於免費與付費方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd Black Friday 2026 VPS 特價](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供 KVM VPS 年度訂閱優惠，最低 $15.98/年。包含多個規格：1GB RAM ($15.98/年)、2.5GB RAM ($27 | 免費（價值視使用而定） | 2026-11-25 | 待核實 |
