@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T14:05:15.724Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T16:05:16.157Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -9,28 +9,17 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 起。包含 2 個活躍專案限制、50,000 個月活用戶、500 MB 資料庫容量、5 GB 出口流量、5 GB 緩存出口流量、1 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案計算額度回饋](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案包含每月 $10 的計算額度（Compute Credits），足以覆蓋一個 Micro 實例或抵銷其他實例的 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個計算實例（Micro 級別起）免費。 | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 免費註冊即可使用，包含無限文字對話（受限於濫用防護）、有限的上傳訊息、有限的圖像創建、有限的語音對話、有限的深度研究、有限的記憶與上下文、有 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GAIB (GAIB) Listing Campaign — 2,600,000 GAIB Giveaway](https://www.kucoin.com/announcement) | Crypto | 2,600,000 GAIB Giveaway | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kinetiq (KNTQ) Listing Campaign — 328,400 KNTQ Giveaway](https://www.kucoin.com/announcement) | Crypto | 328,400 KNTQ Giveaway | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Sign up Rewards 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 90,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Launchpool XAUT Airdrop](https://www.gate.com/announcements) | Crypto |  Stake USDT、GT 或 XAUT 以領取空投 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest Championship](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎勵池並贏取 5% APR 加息券 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD Gold Airdrop](https://www.gate.com/announcements) | Crypto | 交易可分得總價值 850,000 USDx 的獎勵，最高贏取 4,432 USDT 的 XAUT | 約 TWD 27,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate NVDA Futures Trading Challenge](https://www.gate.com/announcements) | Crypto | 首筆交易立得 3 USDT，總獎金池高達 8,000 USDT | 約 TWD 256,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Idle Earn & Simple Earn Limited-Time Event](https://www.gate.com/announcements) | Crypto | 限時活動第三階段：USDT 賺取最高可達 9% APR | 約 TWD 2,700（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Thanksgiving VIP Welcome Season](https://www.gate.com/announcements) | Crypto | 首次升級至 VIP 5 解鎖新 LV 滑雪裝備獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Square Event Trading Challenge](https://www.gate.com/announcements) | Crypto | 分享預測與交易，每週贏取 USDT | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken xStocks 交易挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上參加 xStocks 交易挑戰，爭奪最高 $100,000 的獎金池。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken 節日存款抽獎活動](https://blog.kraken.com/) | Crypto | 節日期間贏取 €500,000。每存入 1 歐元即可獲得 1 次抽獎機會。 | 免費（價值視使用而定） | 2027-01-07 | AI 預審通過 |
 | [Kraken Pro ANTx 交易獎勵活動](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上交易追蹤 Anthropic 股價的 ANTx，有機會贏取 $5,000 的獎金。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken 黑色星期五存款與交易紅利](https://blog.kraken.com/) | Crypto | 在 11 月 12 日至 12 月 1 日透過四個疊加里程碑進行交易，最高可獲得 $100 的 BTC 獎勵。 | 免費（價值視使用而定） | 2026-12-01 | 待核實 |
-| [Kraken Pro Anthropic Pre-IPO 挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上交易 Anthropic 價格 exposure，最高可使用 10 倍槓桿，按交易量排名以分配 $20,000  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken 黑色星期五存款與交易紅利](https://blog.kraken.com/) | Crypto | 在 11 月 12 日至 12 月 1 日透過四個疊加里程碑進行交易，最高可獲得 $100 的 BTC 獎勵。 | 約 TWD 3,200（AI 估） | 2026-12-01 | AI 預審通過 |
+| [Kraken Pro Anthropic Pre-IPO 挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上交易 Anthropic 價格 exposure，最高可使用 10 倍槓桿，按交易量排名以分配 $20,000  | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Prop 貴金屬與大宗商品交易](https://blog.kraken.com/) | Crypto | 黃金、白銀、原油、銅、天然氣等大宗商品現已在 Kraken Prop 上開啓交易，所有非加密貨幣市場的佣金降至 2bps/邊，包括舊有帳戶。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken USDG 期貨交易挑戰](https://blog.kraken.com/) | Crypto | 在 2026 年 10 月 12 日至 12 月 10 日，交易黃金、實際資產和加密貨幣期貨，以幫助解鎖最高 $5,000,000 USDG | 免費（價值視使用而定） | 2026-12-10 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 100 個專案，每個專案每月 100 CU-hrs 運算、1 GB 儲存空間、最大 2 CU (8 GB RAM) 規格、無限團隊成員 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100k 的信貸 (credits) 以加速發布產品。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken USDG 期貨交易挑戰](https://blog.kraken.com/) | Crypto | 在 2026 年 10 月 12 日至 12 月 10 日，交易黃金、實際資產和加密貨幣期貨，以幫助解鎖最高 $5,000,000 USDG | 約 TWD 160,000,000（AI 估） | 2026-12-10 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 100 個專案，每個專案每月 100 CU-hrs 運算、1 GB 儲存空間、最大 2 CU (8 GB RAM) 規格、無限團隊成員 | 約 TWD 7,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100k 的信貸 (credits) 以加速發布產品。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 提供贊助給您維護的開源專案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice BFCM 限時優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 以 114.99 美元購買一年的 Humble Choice 會員資格。會員可在商店享有最高 20% 的折扣，且每月可獲得精選 PC 遊戲。 | 免費（價值視使用而定） | 2026-11-30 | 待核實 |
+| [Humble Choice BFCM 限時優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 以 114.99 美元購買一年的 Humble Choice 會員資格。會員可在商店享有最高 20% 的折扣，且每月可獲得精選 PC 遊戲。 | 約 TWD 3,680（AI 估） | 2026-11-30 | AI 預審通過 |
 | [Pay What You Want 遊戲與書籍組合](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲、書籍及軟件組合提供「自定價」模式，用戶可支付任意金額（包括 0 美元）獲得內容。例如 Ultimate AI Agents and | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Bundle 慈善捐款回饋](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員費用的 5% 將捐給慈善機構。自 2010 年以來，社區已累計超過 2.84 億美元用於慈善。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供7天免費試用，並包含AI點數（Mac/Mac+iOS方案為1,000點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -61,3 +50,11 @@
 | [DigitalOcean Managed Databases 免費備份與故障轉移](https://www.digitalocean.com/pricing) | VPS/雲服務 | 託管資料庫 (如 PostgreSQL, MySQL 等) 提供免費的每日備份 (Free daily backups) 和自動化故障轉移  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 免費數據中心內流量與 NAT Gateway 額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 數據中心內的 VPC peering 免費；VPC NAT Gateway 每節點 $40，包含 100 GiB 頻寬額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域首日特惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域副標首年註冊特惠價格，例如 .xyz 首年 $1.29（常態 $14.21）、.lol 首年 $1.54（常態 $26.26）、.n | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Business 限時用量加倍與快速模式](https://openai.com/chatgpt/pricing/) | AI 工具 | 於11月30日前註冊ChatGPT Business，可在12月31日前所有座位免費獲得2倍包含用量及快速模式。 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無上限文字聊天（受濫用防護措施限制）、有限制的訊息上傳、圖片生成、語音聊天、深度研究、記憶與上下文、Codex及桌面端ChatGPT W | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Pro 方案 API 額度](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月包含一定金額的API額度（頁面顯示為「Up to in monthly API credits」，具體金額未在文字中明確顯示，僅提及可用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs Black Friday Sale](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案最高可享 55% 折扣（至 12 月 1 日）。Creator 年費第一年 $99（每月 $8.25），Pro 年費第一年 $445 | 免費（價值視使用而定） | 2025-12-01 | 待核實 |
+| [v0 Plus 方案限時折扣](https://v0.app/pricing) | AI 工具 | v0 Plus 方案每月價格從 $90 下調至 $30。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [v0 學生專屬頁面](https://v0.app/pricing) | AI 工具 | 頁面連結至「v0 for Students」及「Students」專區，暗示針對學生提供特定服務或方案，但具體折扣金額未在此頁明確寫出。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GAIB 上市活動贈送一 Million GAIB](https://www.kucoin.com/announcement) | Crypto | GAIB (GAIB) 上市活動，提供 2,600,000 個 GAIB 空頭/贈送 (Giveaway)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kinetiq 上市活動贈送一 Million KNTQ](https://www.kucoin.com/announcement) | Crypto | Kinetiq (KNTQ) 上市活動，提供 328,400 個 KNTQ 空頭/贈送 (Giveaway)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

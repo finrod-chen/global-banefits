@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T14:05:15.724Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T16:05:16.157Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -23,7 +23,12 @@
 | [Mistral 學生教育優惠](https://mistral.ai/pricing) | AI 工具 | 經驗證的學生可於獲得授權的高等教育機構中，以每月 5.99 美元（通常為 14.99 美元）使用 Mistral Pro 方案。 | 約 TWD 192 | 長期活動 | 已核實 |
 | [v0 免費方案](https://v0.app/pricing) | AI 工具 | 每月 $0，包含 v0 免費存取、部署應用程式到 Vercel、使用 Design Mode 視覺編輯、與 GitHub 同步，限制為每日  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 免費註冊即可使用，包含無限文字對話（受限於濫用防護）、有限的上傳訊息、有限的圖像創建、有限的語音對話、有限的深度研究、有限的記憶與上下文、有 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Google AI Pro 每月 Google Cloud 點數回饋](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得每月 $10 的 Google Cloud 點數（來自 Google Developer Pro | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Ultra 每月 Google Cloud 點數回饋](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得每月 $40 的 Google Cloud 點數（來自 Google Developer P | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Suno 黑色星期五特賣](https://suno.com/pricing) | AI 工具 | 年繳方案額外享 30% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Business 限時用量加倍與快速模式](https://openai.com/chatgpt/pricing/) | AI 工具 | 於11月30日前註冊ChatGPT Business，可在12月31日前所有座位免費獲得2倍包含用量及快速模式。 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無上限文字聊天（受濫用防護措施限制）、有限制的訊息上傳、圖片生成、語音聊天、深度研究、記憶與上下文、Codex及桌面端ChatGPT W | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Pro 方案 API 額度](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月包含一定金額的API額度（頁面顯示為「Up to in monthly API credits」，具體金額未在文字中明確顯示，僅提及可用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs Black Friday Sale](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案最高可享 55% 折扣（至 12 月 1 日）。Creator 年費第一年 $99（每月 $8.25），Pro 年費第一年 $445 | 免費（價值視使用而定） | 2025-12-01 | 待核實 |
+| [v0 Plus 方案限時折扣](https://v0.app/pricing) | AI 工具 | v0 Plus 方案每月價格從 $90 下調至 $30。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [v0 學生專屬頁面](https://v0.app/pricing) | AI 工具 | 頁面連結至「v0 for Students」及「Students」專區，暗示針對學生提供特定服務或方案，但具體折扣金額未在此頁明確寫出。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

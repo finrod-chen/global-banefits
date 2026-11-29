@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T14:05:15.724Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T16:05:16.157Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,8 +14,8 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 起。包含 2 個活躍專案限制、50,000 個月活用戶、500 MB 資料庫容量、5 GB 出口流量、5 GB 緩存出口流量、1 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案計算額度回饋](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案包含每月 $10 的計算額度（Compute Credits），足以覆蓋一個 Micro 實例或抵銷其他實例的 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個計算實例（Micro 級別起）免費。 | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 100 個專案，每個專案每月 100 CU-hrs 運算、1 GB 儲存空間、最大 2 CU (8 GB RAM) 規格、無限團隊成員 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100k 的信貸 (credits) 以加速發布產品。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 100 個專案，每個專案每月 100 CU-hrs 運算、1 GB 儲存空間、最大 2 CU (8 GB RAM) 規格、無限團隊成員 | 約 TWD 7,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100k 的信貸 (credits) 以加速發布產品。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 提供贊助給您維護的開源專案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS 短試用計畫](https://aws.amazon.com/free/) | VPS/雲服務 | 可透過有限的免費試用期體驗指定的付費方案服務，試用開始時任何適用額度會自動用於超出試用限制的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS 永久免費服務](https://aws.amazon.com/free/) | VPS/雲服務 | 30 多種 AWS 服務在每月使用限制內永久免費，適用於免費與付費方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
