@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-29T02:05:16.738Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-29T04:05:15.858Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -28,5 +28,3 @@
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 YouTube Premium 家庭方案，包含無廣告的 YouTube 和 YouTube | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
 | [Suno 黑五促銷：年繳方案額外 30% 折扣](https://suno.com/pricing) | AI 工具 | 年繳方案（Pro、Premier、Platinum）額外在原年繳價基礎上享有 30% 折扣。Pro 月價 $10，年繳原價 $96，現享額外 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 免費註冊即可使用，包含無限文字對話（受限於濫用防護）、有限的上傳訊息、有限的圖像創建、有限的語音對話、有限的深度研究、有限的記憶與上下文、有 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ChatGPT Business 限時促銷](https://openai.com/chatgpt/pricing/) | AI 工具 | 在 11 月 30 日前註冊 ChatGPT Business，所有席位可在 12 月 31 日前免費獲得 2 倍的包含使用量與快速模式。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
-| [ElevenLabs 黑五限時折扣](https://elevenlabs.io/pricing) | AI 工具 | 最高 55% 折扣：年費 Creator 方案首年 $99，Pro 方案首年 $445.50；其他年費方案（Starter, Scale,  | 免費（價值視使用而定） | 2025-12-01 | 待核實 |
