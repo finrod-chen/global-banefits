@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T06:05:16.116Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T08:05:17.582Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,9 +26,9 @@
 | [Suno 黑五促銷：年繳方案額外 30% 折扣](https://suno.com/pricing) | AI 工具 | 年繳方案（Annual plans）額外享有 30% 折扣，標榜為全年最大促銷。 | 約 TWD 534（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣，截止至 12 月 31 日。 | 約 TWD 111,000（AI 估） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經認證的學生可獲得 GitHub Copilot 學生方案存取權。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 免費使用 ChatGPT，包含無限制文字聊天（GPT-6）、有限次數的訊息上傳、圖片生成、語音聊天、深度研究、記憶與上下文、Codex 存取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max 方案 API 額度贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Max 方案（$100/月）每月可獲得 $100 的 API 額度（API credits），用於在 Claude Pl | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Ultra 方案 API 額度贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Ultra 方案（$200/月）每月可獲得 $200 的 API 額度（API credits），用於在 Claude  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 免費使用 ChatGPT，包含無限制文字聊天（GPT-6）、有限次數的訊息上傳、圖片生成、語音聊天、深度研究、記憶與上下文、Codex 存取 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Claude Max 方案 API 額度贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Max 方案（$100/月）每月可獲得 $100 的 API 額度（API credits），用於在 Claude Pl | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Claude Ultra 方案 API 額度贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Ultra 方案（$200/月）每月可獲得 $200 的 API 額度（API credits），用於在 Claude  | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案兩個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳計費方案可獲得 2 個月免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [v0 Plus 方案限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案原價 $90 降價至 $30/user/month，並包含每用戶每月 $30 額度及登入時每用戶每日 $2 免費額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [v0 每日登入免費額度](https://v0.app/pricing) | AI 工具 | Plus 與 Business 方案用戶每登入一次獲得 $2 免費額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
