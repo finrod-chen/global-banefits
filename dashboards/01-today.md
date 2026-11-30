@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T20:05:16.995Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T22:05:16.505Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -17,13 +17,6 @@
 | [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用。 | 約 TWD 35（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每個席位每月 $0，提供有限儲存空間、10 位外部賓客限制、512 MB 檔案儲存空間、7 天頁面歷史記錄、1 個基本表單、1 個已發布頁面 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最高 20%。 | 約 TWD 2,280（AI 估） | 長期活動 | 待核實 |
-| [Google Cloud 每月額度回饋 (Google AI Pro)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $10 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Google Cloud 每月額度回饋 (Google AI Ultra)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 1,280（AI 估） | 長期活動 | AI 預審通過 |
-| [YouTube Premium Lite 贈送優惠 (Google AI Pro)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案即可免費獲得 YouTube Premium Lite 個人方案，可享受較少廣告、離線播放與背景播放（ | 約 TWD 4,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年繳方案額外折扣30% | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 免費帳戶開立](https://wise.com/) | 海外銀行/卡 | Open a free account | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Free Tier Always Free 服務](https://aws.amazon.com/free/) | VPS/雲服務 | 30 種以上 AWS 服務在每月使用限制內永遠免費，適用於 Free 與 Paid 方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd Black Friday 2026 VPS 特價](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年度方案限時折扣：1 GB 方案 $15.98/年、2.5 GB 方案 $27.98/年、4 GB 方案 $47.98/年（ | 約 TWD 550（AI 估） | 長期活動 | 待核實 |
 | [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 主機控管面板，享有 30 天免費試用。AdminBolt 是現代化的 hosting 控管面板 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 提供 $0/月 免費方案，包含 2 個活躍專案、無限 API 請求、每月 50,000 名活躍使用者、500 MB 資料庫大小、共享 CPU | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -45,13 +38,13 @@
 | [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 0 美元，包含無限 DDoS 保護、CDN、Universal SSL 證書，適用於個人或閒置專案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE / Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0 forever），支援 50 人以下團隊，包含社群論壇與 Discord 支援。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求免費，以及每請求 10 ms CPU 時間免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間以及 1 TB 網路出站流量（北美/歐洲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求、13,000 GB-s 持續時間、50M 行讀取、100K 行寫入、5 GB 儲存空間免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時數及 3 個並行瀏覽器免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、每調用 10 ms CPU 時間及 1 GB 儲存空間免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次 A 類操作、1000 萬次 B 類操作免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存空間、每日 100,000 次讀取請求、每日 1,000 次寫入/刪除/列表請求免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 5 GB 總儲存空間、每日 500 萬行讀取、每日 10 萬行寫入免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間以及 1 TB 網路出站流量（北美/歐洲 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求、13,000 GB-s 持續時間、50M 行讀取、100K 行寫入、5 GB 儲存空間免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時數及 3 個並行瀏覽器免費。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、每調用 10 ms CPU 時間及 1 GB 儲存空間免費。 | 約 TWD 36（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次 A 類操作、1000 萬次 B 類操作免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存空間、每日 100,000 次讀取請求、每日 1,000 次寫入/刪除/列表請求免費。 | 約 TWD 562（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 5 GB 總儲存空間、每日 500 萬行讀取、每日 10 萬行寫入免費。 | 約 TWD 450（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10,000 次標準操作免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇 Starter、Scale 或 Business 的年度計費方案時，可獲得 2 個月免費服務（例如 Starter 年繳 $60 相當 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [KuCoin GAIB (GAIB) 上幣活動 — 2,600,000 GAIB 贈送](https://www.kucoin.com/announcement) | Crypto | 上幣活動期間贈送 2,600,000 GAIB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -78,3 +71,18 @@
 | [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案包含免費控制平面 (Free control plane) 與免費頻寬額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立和部署 3 個靜態網站。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 其他免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費的 Reserved IPs（指派給 Droplet 時）、免費 DNS 管理、免費 Cloud Firewalls、以及當基礎架構 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案，享有減少廣告觀看體驗。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，讓使用者及最多 5 名同住成員享受無廣告、離 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 每月 $10 雲端抵用金](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得每月 $10 的 Google Cloud 抵用金（來自 Google 開發者計劃）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 每月 $40 雲端抵用金](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得每月 $40 的 Google Cloud 抵用金（來自 Google 開發者計劃）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 每月 200 Colab 計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得擴大的 Google Colab 存取權限，包括每月 200 個計算單元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 每月 2,000 Colab 計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得擴大的 Google Colab 存取權限，包括每月 2,000 個計算單元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 免費獲得 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium，享受基於 Gemini 的健康教練服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 免費獲得 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium，享受基於 Gemini 的健康教練服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年繳方案享有額外 30% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 30% 折扣優惠](https://github.com/features/copilot/plans) | AI 工具 | 12月31日前，Copilot Fusion 使用量享有 30% 折扣。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值貨幣時，Wise 將對其費用進行折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 免費開戶](https://wise.com/) | 海外銀行/卡 | 免費開啟 Wise 帳戶（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier Always Free Services](https://aws.amazon.com/free/) | VPS/雲服務 | 超過30項AWS服務在Free和Paid方案下均提供每月用量限制的永久免費使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier Short-Term Trial](https://aws.amazon.com/free/) | VPS/雲服務 | 可透過有限的免費試用體驗選定的 Paid plan 服務。試用從啟用服務時開始，超過試用限制的合格信用額度將自動應用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
