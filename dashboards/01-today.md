@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T10:05:15.999Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T12:05:20.995Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,7 +14,6 @@
 | [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 5 GB 儲存空間、500 萬行讀取及 10 萬行寫入。 | 約 TWD 340（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天包含 10,000 次標準操作。 | 約 TWD 126（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天包含 100,000 次查詢，且查詢費用為免費。 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的促銷額度，根據新創公司的資金階段分為不同層級：自資新創（Activate Founders）提供最高  | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山雙11購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享9,800元回饋 | 約 TWD 5,875（AI 估） | 2026-11-30 | 待核實 |
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -38,13 +37,13 @@
 | [Gate Idle Earn 與 Simple Earn 限時活動 第 3 階段](https://www.gate.com/announcements) | Crypto | USDT 的 APR 最高可達 9%。 | 約 TWD 17,000（AI 估） | 長期活動 | 待核實 |
 | [Gate VIP 5 首次升級感恩回饋](https://www.gate.com/announcements) | Crypto | 首次升級至 VIP 5 即可解鎖新的 LV 滑雪裝備。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 期貨領頭交易者競賽](https://www.gate.com/announcements) | Crypto | 為領頭交易者提供 18 克金條，並擁有 5,000 USDT 的獎勵池。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 競爭最高 $100,000 獎金池。在 Kraken Pro 交易越多 xStocks，獎金池越大。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Pro ANTx 交易挑戰](https://blog.kraken.com/) | Crypto | 交易 ANTx（追蹤 Anthropic 股價）可獲得最高 $5,000 的獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken 黑色星期五存款與交易獎勵](https://blog.kraken.com/) | Crypto | 透過黑色星期五存款與交易獎勵獲得最多 $100 的比特幣。註冊、存入 1,000 美元的法定貨幣，並在 11 月 12 日至 12 月 1  | 免費（價值視使用而定） | 2026-12-01 | 待核實 |
-| [Kraken Pro Anthropic Pre-IPO 挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 Anthropic 價格敞口（最高可達 10 倍槓桿），按交易量排名，分享最高 $20,000 的 ANTH | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Futures Challenge](https://blog.kraken.com/) | Crypto | 5,000,000 USDG 的 Kraken 期貨挑戰：一個排行榜，三個倍數。在 2026 年 10 月 12 日至 2026 年 12  | 免費（價值視使用而定） | 2026-12-10 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，包含 100 個專案，每個專案每月 100 CU-hrs、1 GB 儲存空間，以及 5 GB 物件儲存。無需信用卡。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創公司計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創公司提供最高 10 萬美元的點數（credits）支持，以幫助更快啟動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 競爭最高 $100,000 獎金池。在 Kraken Pro 交易越多 xStocks，獎金池越大。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Pro ANTx 交易挑戰](https://blog.kraken.com/) | Crypto | 交易 ANTx（追蹤 Anthropic 股價）可獲得最高 $5,000 的獎金。 | 約 TWD 156,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken 黑色星期五存款與交易獎勵](https://blog.kraken.com/) | Crypto | 透過黑色星期五存款與交易獎勵獲得最多 $100 的比特幣。註冊、存入 1,000 美元的法定貨幣，並在 11 月 12 日至 12 月 1  | 約 TWD 3,200（AI 估） | 2026-12-01 | AI 預審通過 |
+| [Kraken Pro Anthropic Pre-IPO 挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 Anthropic 價格敞口（最高可達 10 倍槓桿），按交易量排名，分享最高 $20,000 的 ANTH | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Futures Challenge](https://blog.kraken.com/) | Crypto | 5,000,000 USDG 的 Kraken 期貨挑戰：一個排行榜，三個倍數。在 2026 年 10 月 12 日至 2026 年 12  | 約 TWD 160,000,000（AI 估） | 2026-12-10 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，包含 100 個專案，每個專案每月 100 CU-hrs、1 GB 儲存空間，以及 5 GB 物件儲存。無需信用卡。 | 約 TWD 7,344（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創公司計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創公司提供最高 10 萬美元的點數（credits）支持，以幫助更快啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Humble Choice 黑五網一優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 以 114.99 美元訂閱一年的 Humble Choice，每個月獲得精選 PC 遊戲，會員在商店購物最高可節省 20%，且訂閱費低於 1 | 免費（價值視使用而定） | 2026-11-30 | 待核實 |
 | [Humble Bundle 任意價格付費方案](https://www.humblebundle.com/) | 軟體/數位服務 | 多種遊戲與書籍捆綁包（如 AI 書籍、Azure 認證、Clip Studio Paint 等）提供「Pay What You Want」模 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [黑五遊戲商店折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，例如 STARFIELD 50% 折扣（25.00 美元）、FINAL FANTASY VII REBIRTH 85% | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -62,3 +61,17 @@
 | [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 主機控管面板，享有 30 天免費試用。AdminBolt 是現代化的 hosting 控管面板 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 提供 $0/月 免費方案，包含 2 個活躍專案、無限 API 請求、每月 50,000 名活躍使用者、500 MB 資料庫大小、共享 CPU | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案計算額度贈送](https://supabase.com/pricing) | VPS/雲服務 | Pro 及 Team 付費方案每月包含 $10 的計算額度 (compute credits)，足以覆蓋一個 Micro 實例或抵銷其他實例 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 免費額度與點數](https://education.github.com/pack) | 軟體/數位服務 | 提供 25 項以上 Microsoft Azure 雲端服務之免費存取權限，以及 100 美元 Azure 點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間可免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft 365 學生免費或優惠方案](https://education.github.com/pack) | 軟體/數位服務 | 提供內建 AI 的生產力應用、1TB 雲端儲存空間及進階資料與裝置安全性的免費或優惠存取權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 教育方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion 教育方案（包含 Plus 方案所有功能、增強的共享與協作功能、更長頁面歷史記錄）以及額外的 AI 回應。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 每月額度](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元的額度，期限為 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼自動完成、GitHub AI 點數配額，以及有限制的聊天與代理使用（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DataCamp 免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號訂閱 DataCamp 時，可享三個月免費存取權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱，每年續約一次。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Boot.dev 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月 Boot.dev 完整互動式會員資格免費存取權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [1Password 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 1Password 免費使用 2 年，包含 1Password 開發者工具。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Termius Pro 免費存取](https://education.github.com/pack) | 軟體/數位服務 | 學生期間可免費存取 Termius Pro 和 Termius Team 的所有功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure (13-17歲) 免費存取](https://education.github.com/pack) | 軟體/數位服務 | 提供 Azure App Services、Azure Functions、Notification Hubs、MySQL 資料庫（來自應用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 免費額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。分兩層：1. Activate Founders：最高 $5,000 USD，起始 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kiro Startup Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 新創額度，可用於將提示詞轉化為可運行的程式碼、結構化設計與實作任務（基於尖端模型）。此額度可作為進入 Activate Cr | 免費（價值視使用而定） | 長期活動 | 待核實 |

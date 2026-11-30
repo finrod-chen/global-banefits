@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T10:05:15.999Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T12:05:20.995Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -25,8 +25,8 @@
 | [Gate Idle Earn 與 Simple Earn 限時活動 第 3 階段](https://www.gate.com/announcements) | Crypto | USDT 的 APR 最高可達 9%。 | 約 TWD 17,000（AI 估） | 長期活動 | 待核實 |
 | [Gate VIP 5 首次升級感恩回饋](https://www.gate.com/announcements) | Crypto | 首次升級至 VIP 5 即可解鎖新的 LV 滑雪裝備。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 期貨領頭交易者競賽](https://www.gate.com/announcements) | Crypto | 為領頭交易者提供 18 克金條，並擁有 5,000 USDT 的獎勵池。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 競爭最高 $100,000 獎金池。在 Kraken Pro 交易越多 xStocks，獎金池越大。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Pro ANTx 交易挑戰](https://blog.kraken.com/) | Crypto | 交易 ANTx（追蹤 Anthropic 股價）可獲得最高 $5,000 的獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken 黑色星期五存款與交易獎勵](https://blog.kraken.com/) | Crypto | 透過黑色星期五存款與交易獎勵獲得最多 $100 的比特幣。註冊、存入 1,000 美元的法定貨幣，並在 11 月 12 日至 12 月 1  | 免費（價值視使用而定） | 2026-12-01 | 待核實 |
-| [Kraken Pro Anthropic Pre-IPO 挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 Anthropic 價格敞口（最高可達 10 倍槓桿），按交易量排名，分享最高 $20,000 的 ANTH | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Futures Challenge](https://blog.kraken.com/) | Crypto | 5,000,000 USDG 的 Kraken 期貨挑戰：一個排行榜，三個倍數。在 2026 年 10 月 12 日至 2026 年 12  | 免費（價值視使用而定） | 2026-12-10 | 待核實 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 競爭最高 $100,000 獎金池。在 Kraken Pro 交易越多 xStocks，獎金池越大。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Pro ANTx 交易挑戰](https://blog.kraken.com/) | Crypto | 交易 ANTx（追蹤 Anthropic 股價）可獲得最高 $5,000 的獎金。 | 約 TWD 156,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken 黑色星期五存款與交易獎勵](https://blog.kraken.com/) | Crypto | 透過黑色星期五存款與交易獎勵獲得最多 $100 的比特幣。註冊、存入 1,000 美元的法定貨幣，並在 11 月 12 日至 12 月 1  | 約 TWD 3,200（AI 估） | 2026-12-01 | AI 預審通過 |
+| [Kraken Pro Anthropic Pre-IPO 挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 Anthropic 價格敞口（最高可達 10 倍槓桿），按交易量排名，分享最高 $20,000 的 ANTH | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Futures Challenge](https://blog.kraken.com/) | Crypto | 5,000,000 USDG 的 Kraken 期貨挑戰：一個排行榜，三個倍數。在 2026 年 10 月 12 日至 2026 年 12  | 約 TWD 160,000,000（AI 估） | 2026-12-10 | AI 預審通過 |

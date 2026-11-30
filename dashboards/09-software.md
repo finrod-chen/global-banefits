@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T10:05:15.999Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T12:05:20.995Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,3 +14,15 @@
 | [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每個席位每月 $0，提供有限儲存空間、10 位外部賓客限制、512 MB 檔案儲存空間、7 天頁面歷史記錄、1 個基本表單、1 個已發布頁面 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最高 20%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 免費額度與點數](https://education.github.com/pack) | 軟體/數位服務 | 提供 25 項以上 Microsoft Azure 雲端服務之免費存取權限，以及 100 美元 Azure 點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間可免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft 365 學生免費或優惠方案](https://education.github.com/pack) | 軟體/數位服務 | 提供內建 AI 的生產力應用、1TB 雲端儲存空間及進階資料與裝置安全性的免費或優惠存取權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 教育方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion 教育方案（包含 Plus 方案所有功能、增強的共享與協作功能、更長頁面歷史記錄）以及額外的 AI 回應。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 每月額度](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元的額度，期限為 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼自動完成、GitHub AI 點數配額，以及有限制的聊天與代理使用（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DataCamp 免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號訂閱 DataCamp 時，可享三個月免費存取權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱，每年續約一次。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Boot.dev 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月 Boot.dev 完整互動式會員資格免費存取權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [1Password 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 1Password 免費使用 2 年，包含 1Password 開發者工具。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Termius Pro 免費存取](https://education.github.com/pack) | 軟體/數位服務 | 學生期間可免費存取 Termius Pro 和 Termius Team 的所有功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure (13-17歲) 免費存取](https://education.github.com/pack) | 軟體/數位服務 | 提供 Azure App Services、Azure Functions、Notification Hubs、MySQL 資料庫（來自應用 | 免費（價值視使用而定） | 長期活動 | 待核實 |

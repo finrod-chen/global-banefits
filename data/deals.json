@@ -2675,70 +2675,6 @@
     }
   },
   {
-    "id": "aws-startups-credits-20261130-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate Credits",
-    "category": "vps-cloud",
-    "summary": "提供最高 $200,000 USD 的促銷額度，根據新創公司的資金階段分為不同層級：自資新創（Activate Founders）提供最高 $5,000 USD（起始 $1,000 USD，部分參與者可能符合最高 $5,000 條件）；Pre-Series B 組合（Activate Portfolio）提供最高 $200,000 USD；AI 新創專屬額度（Invite only）可達 $200,000 USD 以上。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "資格須為 Pre-Series B 階段、成立於過去 10 年內、AWS 帳戶為付費方案、且為首次申請 Activate Credits 或申請額度高於之前獲得的金額。Activate Founders 層級需為自資或啟動資金；Activate Portfolio 層級需持有來自 Activate Provider（如加速器、天使投資人、風投機構）的組織 ID (Org ID)。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用專業電子郵件建立 AWS Builder ID 或登入現有帳戶並完成個人檔案驗證",
-      "選擇信用額度層級：自資者申請 Activate Founders，由 VC 或加速器支持者使用其 Org ID 申請 Activate Portfolio",
-      "提供新創產品、資金階段及公司檔案詳細資訊以確認資格",
-      "將 AWS 帳戶連結至 Builder ID 並提交申請，於 5-10 個工作天內收到回覆"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-30T00:06:53.673Z",
-    "lastVerified": "2026-11-30",
-    "risks": "所有 AWS Activate Credits 均為美元計價，並受 AWS 促銷額度條款與細則約束；額度依新創負載大小縮放，可能從數千美元到數百萬美元不等，需透過帳戶經理討論特定 AI 額度。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-30T06:05:16.116Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提供基於新創公司資格的促銷信用額度（Credits）。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400000,
-      "basis": "explicit-amount",
-      "usd": 200000,
-      "quote": "Up to $200,000 USD in Activate Credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "esun-card-offers-20261130-1",
     "sourceId": "esun-card-offers",
     "name": "玉山雙11購物盛典",
@@ -4034,7 +3970,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-30T08:06:03.385Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T12:05:20.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供最高 $100,000 的獎金池競爭活動，屬於限時獎勵性质的促銷。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Compete for up to $100,000 in the xStocks Trading Challenge on Kraken Pro\nThe more xStocks are traded on Kraken Pro, the bigger the prize pool gets.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200000,
+      "basis": "explicit-amount",
+      "usd": 100000,
+      "quote": "up to $100,000",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261130-3",
@@ -4060,7 +4024,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-30T08:06:03.385Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T12:05:20.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "活動提供交易獎金池，屬於限時獎勵或競賽性質。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Trade ANTx on Kraken Pro, with $5,000 in prizes",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 156000,
+      "basis": "ai-estimate",
+      "note": "以頁面標示的獎金總額 $5,000 換算（約台幣 31 元/美元）",
+      "confidence": "medium"
+    }
   },
   {
     "id": "kraken-blog-20261130-4",
@@ -4086,7 +4076,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-30T08:06:03.385Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T12:05:20.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是限時的新戶存款與交易里程碑獎勵活動。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enroll, deposit $1,000 in fiat and trade your way through four stacked milestones, November 12 to December 1.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Enroll, deposit $1,000 in fiat and trade your way through four stacked milestones, November 12 to December 1.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Enroll, deposit $1,000 in fiat and trade your way through four stacked milestones, November 12 to December 1.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "Get up to $100 in BTC with our Black Friday Deposit &#038; Trade Bonus",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261130-5",
@@ -4112,7 +4140,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-30T08:06:03.385Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T12:05:20.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動提供獎金池供交易者競逐，屬於限時獎勵或競賽性質的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The Anthropic Pre-IPO Challenge: compete for $20,000 in ANTHROPICX on Kraken Pro",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "explicit-amount",
+      "usd": 20000,
+      "quote": "The Anthropic Pre-IPO Challenge: compete for $20,000 in ANTHROPICX on Kraken Pro",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261130-6",
@@ -4138,7 +4194,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-30T08:06:03.385Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T12:05:20.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出限時交易挑戰，提供高達500萬美元獎勵池，符合限時折扣或額度獎勵特徵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The $5,000,000 USDG Kraken Futures Challenge: one leaderboard, three multipliers\nTrade gold, real-world assets, and crypto futures from October 12 to December 10, 2026, to help unlock a reward pool of up to $5,000,000 USDG.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "December 10, 2026",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000000,
+      "basis": "explicit-amount",
+      "usd": 5000000,
+      "quote": "$5,000,000 USDG",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "neon-pricing-20261130-1",
@@ -4167,7 +4256,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-11-30T08:06:37.904Z",
     "lastVerified": "2026-11-30",
     "risks": "達到每月 100 CU-hrs 或 5 GB 網路傳輸限制後，專案運算將暫停直至下個計費週期或升級方案。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T12:05:20.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供永久免費方案，包含專案數量、運算時數與儲存空間額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build and learn free with no time limits and no credit card required.\nTry Neon\nLakebase Postgres\n100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\nSizes up to 2 CU (8 GB RAM)\nUnlimited team members\nBackend\nManaged Bett",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "no credit card required",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 7344,
+      "basis": "ai-estimate",
+      "note": "保守估算：以標準方案 Launch plan 的定價為基準，免費方案提供的每專案 100 CU-hrs（約 $10.6）與 1 GB 儲存空間（$0.35）的月費價值約為 $10.95，一年總價值約 $131.4，換算成新台幣約 7344 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "neon-pricing-20261130-2",
@@ -4195,7 +4315,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-11-30T08:06:37.904Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T12:05:20.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供針對特定群體（早期新創公司）的點數（credits）獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Startup Program Early-stage startups\nLaunch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Startup Program Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261130-1",
@@ -4226,7 +4371,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-11-30T08:06:58.210Z",
     "lastVerified": "2026-11-30",
     "risks": "訂閱可能涉及自動續約（頁面提及可隨時跳過，但未明確說明取消機制）,優惠代碼 HOLIDAY26 於 2026-11-30 過期",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T12:05:20.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是限時折扣與贈品活動，提供年度訂閱折扣價格及透過代碼贈送訂閱的資格，而非一般定價或免費額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Score 1 year of Humble Choice for $114.99 USD this BFCM! Use code HOLIDAY26 at checkout to give a year of Choice to a friend or yourself!",
+          "found": false
+        },
+        {
+          "field": "endDate",
+          "quote": "C oupon expires on November 30, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261130-2",
@@ -4685,6 +4857,403 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-30T10:06:16.346Z",
     "lastVerified": "2026-11-30",
     "risks": "付費方案包含自動續約與扣款風險。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-1",
+    "sourceId": "github-education",
+    "name": "Microsoft Azure 免費額度與點數",
+    "category": "software",
+    "summary": "提供 25 項以上 Microsoft Azure 雲端服務之免費存取權限，以及 100 美元 Azure 點數。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "18 歲以上的學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-2",
+    "sourceId": "github-education",
+    "name": "GitHub Pro 學生免費方案",
+    "category": "software",
+    "summary": "學生期間可免費使用 GitHub Pro。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "須為學生身分。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-3",
+    "sourceId": "github-education",
+    "name": "Microsoft 365 學生免費或優惠方案",
+    "category": "software",
+    "summary": "提供內建 AI 的生產力應用、1TB 雲端儲存空間及進階資料與裝置安全性的免費或優惠存取權限。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-4",
+    "sourceId": "github-education",
+    "name": "Notion 教育方案",
+    "category": "software",
+    "summary": "提供 Notion 教育方案（包含 Plus 方案所有功能、增強的共享與協作功能、更長頁面歷史記錄）以及額外的 AI 回應。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-5",
+    "sourceId": "github-education",
+    "name": "Heroku 每月額度",
+    "category": "software",
+    "summary": "每月 13 美元的額度，期限為 24 個月。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-6",
+    "sourceId": "github-education",
+    "name": "GitHub Copilot 學生方案",
+    "category": "software",
+    "summary": "提供無限代碼自動完成、GitHub AI 點數配額，以及有限制的聊天與代理使用（僅限自動模型選擇）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "經驗證的學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-7",
+    "sourceId": "github-education",
+    "name": "DataCamp 免費存取",
+    "category": "software",
+    "summary": "使用 GitHub 學生帳號訂閱 DataCamp 時，可享三個月免費存取權限。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack",
+      "使用 GitHub 學生帳號訂閱 DataCamp"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-8",
+    "sourceId": "github-education",
+    "name": "JetBrains 免費訂閱",
+    "category": "software",
+    "summary": "提供學生免費訂閱，每年續約一次。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "需每年續約以維持服務。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-9",
+    "sourceId": "github-education",
+    "name": "Boot.dev 免費會員",
+    "category": "software",
+    "summary": "提供 3 個月 Boot.dev 完整互動式會員資格免費存取權限。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-10",
+    "sourceId": "github-education",
+    "name": "1Password 免費方案",
+    "category": "software",
+    "summary": "提供 1Password 免費使用 2 年，包含 1Password 開發者工具。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-11",
+    "sourceId": "github-education",
+    "name": "Termius Pro 免費存取",
+    "category": "software",
+    "summary": "學生期間可免費存取 Termius Pro 和 Termius Team 的所有功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261130-12",
+    "sourceId": "github-education",
+    "name": "Microsoft Azure (13-17歲) 免費存取",
+    "category": "software",
+    "summary": "提供 Azure App Services、Azure Functions、Notification Hubs、MySQL 資料庫（來自應用程式內的 MySQL）、Application Insights、Azure DevOps 的免費存取權限。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "13-17 歲的學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "簽名申請 Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "aws-startups-credits-20261130-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Credits 免費額度",
+    "category": "vps-cloud",
+    "summary": "提供最高 $200,000 USD 的 AWS 促銷額度。分兩層：1. Activate Founders：最高 $5,000 USD，起始為 $1,000 USD，部分參與者資格可額外取得至 $5,000 USD。2. Activate Portfolio：最高 $200,000 USD。此外，AI 新創在取得 Activate Portfolio 後，可依工作負載規模獲得 $200,000+ USD 的 AWS Credits（範圍從數千到數百萬美元）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "符合以下所有條件：Pre-series B 階段、成立於過去 10 年內、AWS 帳戶為 Paid Tier Plan、且為新申請 Activate Credits 或申請額度超過過去已獲額度。Activate Portfolio 需擁有來自 Activate Provider（如加速器、天使投資人、風投）的 Organization ID (Org ID)。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "建立 AWS Builder ID（使用專業電子郵件驗證並完善個人資料）",
+      "選擇額度層級：若自創資金則申請 Activate Founders；若有風投或加速器支持，確認其是否為 Activate Provider 並使用其 Org ID 申請 Activate Portfolio",
+      "填寫新創詳情：產品、融資階段、公司檔案以確認資格",
+      "連結 AWS 帳戶至 Builder ID 並提交申請",
+      "在 5-10 個工作天內收到通知"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-30T12:06:46.803Z",
+    "lastVerified": "2026-11-30",
+    "risks": "額度為促銷性質，受 AWS Promotional Credit Terms & Conditions 約束,需滿足特定融資階段與帳戶類型條件，不符資格將無法申請,Activate Portfolio 需依賴第三方機構（VC/Accelerator）的 Org ID，若無支持機構則限 Founders 層級額度",
+    "status": "pending"
+  },
+  {
+    "id": "aws-startups-credits-20261130-2",
+    "sourceId": "aws-startups-credits",
+    "name": "Kiro Startup Credits 新創額度",
+    "category": "vps-cloud",
+    "summary": "提供 Kiro 新創額度，可用於將提示詞轉化為可運行的程式碼、結構化設計與實作任務（基於尖端模型）。此額度可作為進入 Activate Credits 的起點。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "適用於沒有目前 Activate Credits 的符合資格新創。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "申請 Kiro Startup Credits"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-30T12:06:46.803Z",
+    "lastVerified": "2026-11-30",
+    "risks": "僅限於沒有現有 Activate Credits 的符合資格新創",
     "status": "pending"
   }
 ]
