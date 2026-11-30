@@ -2074,298 +2074,6 @@
     }
   },
   {
-    "id": "suno-pricing-20261129-1",
-    "sourceId": "suno-pricing",
-    "name": "Suno 黑五促銷：年繳方案額外 30% 折扣",
-    "category": "ai",
-    "summary": "年繳方案（Annual plans）額外享有 30% 折扣，標榜為全年最大促銷。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇年繳方案",
-      "在結帳前確認適用黑五折扣"
-    ],
-    "officialUrl": "https://suno.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Suno 定價頁」，待人工核實，提取時間 2026-11-29T20:06:04.295Z",
-    "lastVerified": "2026-11-29",
-    "risks": "促銷有期限，頁面顯示剩餘時間約 1 天 10 小時,年繳方案需一次性支付全年費用,付費方案預設自動續約，可随时取消",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-30T02:05:20.920Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示為 Black Friday Sale 的限時折扣活動。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Extra 30% off annual plans",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 534,
-      "basis": "ai-estimate",
-      "note": "以 Pro 方案為例，原價年繳 $96 美元，30% 折扣後節省約 $28.8 美元，換算成新台幣約 534 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "copilot-plans-20261129-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot Fusion 限時折扣",
-    "category": "ai",
-    "summary": "Copilot Fusion 使用量享 30% 折扣，截止至 12 月 31 日。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 GitHub Copilot 方案頁面"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-11-29T20:06:21.748Z",
-    "lastVerified": "2026-11-29",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-30T02:05:20.920Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標題明確標示為限時折扣（30% off ... until Dec 31）。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "30% off Copilot Fusion usage until Dec 31. Learn more",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "12"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 111000,
-      "basis": "ai-estimate",
-      "note": "假設使用者使用最頂級的 Max 方案（$100/月）進行一年，享有 30% 折扣即節省 $300，換算成新台幣約為 111,000 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "copilot-plans-20261129-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生方案",
-    "category": "ai",
-    "summary": "經認證的學生可獲得 GitHub Copilot 學生方案存取權。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須為經認證的學生",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "完成學生身分驗證"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-11-29T20:06:21.748Z",
-    "lastVerified": "2026-11-29",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-30T02:05:20.920Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提及針對驗證學生提供的專屬方案，符合學生優惠的定義。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "aws-free-20261129-1",
-    "sourceId": "aws-free",
-    "name": "AWS 短期免費試用方案",
-    "category": "vps-cloud",
-    "summary": "特定付費方案的服務提供限時免費試用，試用在啟用服務時開始，符合資格的信用額度會自動應用在超出試用限制的用量上。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無明確寫到",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "啟用指定的付費方案服務"
-    ],
-    "officialUrl": "https://aws.amazon.com/free/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-11-29T20:07:30.021Z",
-    "lastVerified": "2026-11-29",
-    "risks": "超出試用限制或啟用付費功能後，將開始計費",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-30T04:05:18.471Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供了特定付費方案的限時免費試用及新客戶信用額度，屬於推廣性質的優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Try selected Paid plan services through limited free trials. Your trial begins when you activate the service, and any eligible credits automatically apply to usage beyond the trial limits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400,
-      "basis": "explicit-amount",
-      "usd": 200,
-      "quote": "up to $200 in credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "aws-free-20261129-2",
-    "sourceId": "aws-free",
-    "name": "AWS 永久免費服務額度",
-    "category": "vps-cloud",
-    "summary": "超過 30 個 AWS 服務在免費與付費方案中均提供永久免費的每月用量額度。若超過這些限制或存取付費功能，信用額度將自動應用以支付費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無明確寫到",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用超過 30 個指定 AWS 服務，且不超過每月用量限制"
-    ],
-    "officialUrl": "https://aws.amazon.com/free/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-11-29T20:07:30.021Z",
-    "lastVerified": "2026-11-29",
-    "risks": "超過每月免費用量限制或存取付費功能時，將產生費用",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-30T04:05:18.471Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面內容主要介紹 AWS Free Tier 的免費額度與信用點，屬於長期性的免費方案與額度推廣。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "30+ AWS services are always free within monthly usage limits on both the Free and Paid plans. If you go beyond these limits or access paid features, credits are automatically applied to cover the costs.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400,
-      "basis": "explicit-amount",
-      "usd": 200,
-      "quote": "Get started for free with up to $200 in credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "supabase-pricing-20261129-1",
     "sourceId": "supabase-pricing",
     "name": "Supabase 免費方案",
@@ -3607,7 +3315,8 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-11-30T04:06:38.316Z",
     "lastVerified": "2026-11-30",
     "risks": "年繳預付 12 個月費用，實際支付 10 個月費用。",
-    "status": "pending"
+    "status": "pending",
+    "reviewAttempts": 1
   },
   {
     "id": "v0-pricing-20261130-1",
@@ -3636,7 +3345,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「v0 定價頁」，待人工核實，提取時間 2026-11-30T04:06:55.842Z",
     "lastVerified": "2026-11-30",
     "risks": "訂閱制服務,需按月付費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T09:03:42.410Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面上標示Plus方案有 \"$30 $ 90\" 的價格對比，顯示出原價與現價的差異，屬於折扣型的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Plus\nPopular\n$30 $ 90 /user/month\nEverything from Free\nAccess to all models\n$30 of included monthly credits per user\n$2 of free daily credits on login per user",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 21000,
+      "basis": "ai-estimate",
+      "note": "依據頁面標註的月費原價 $90 降至 $30，估算第一年節省 60 美元；再依據頁面提供每用戶每月 $30 額度加上每日 $2 額度，估算第一年約 900 美元，合計節省及包含額度價值約 960 美元，以 1:20 匯率保守折算為 19,200 元，四捨五入為 21,000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "v0-pricing-20261130-2",
@@ -3665,7 +3400,43 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「v0 定價頁」，待人工核實，提取時間 2026-11-30T04:06:55.842Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T09:03:42.410Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是付費方案（Plus 與 Business）中包含的常態每日額度，並非限時或一次性優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$2 of free daily credits on login per user",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Plus",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 64,
+      "basis": "explicit-amount",
+      "usd": 2,
+      "quote": "$2 of free daily credits on login per user",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kucoin-announce-20261130-1",
@@ -3691,7 +3462,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-11-30T04:07:29.464Z",
     "lastVerified": "2026-11-30",
     "risks": "",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T09:03:42.410Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "公告明確標示為新幣種上線活動，並提供總額 2,600,000 GAIB 的空投贈送。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "GAIB (GAIB) Listing Campaign — 2,600,000 GAIB Giveaway",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kucoin-announce-20261130-2",
@@ -3717,7 +3508,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-11-30T04:07:29.464Z",
     "lastVerified": "2026-11-30",
     "risks": "",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T09:03:42.410Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此活動屬於新幣種上線時的空投/贈送性質，為典型的促銷手段。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Kinetiq (KNTQ) Listing Campaign — 328,400 KNTQ Giveaway",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261130-1",
@@ -3745,7 +3556,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-11-30T04:07:49.852Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T09:03:42.410Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "註冊新戶即可領取 USDT 獎勵，屬於新戶獎勵或空投類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sign up to claim 10,000+ USDT rewards",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320000,
+      "basis": "explicit-amount",
+      "usd": 10000,
+      "quote": "Sign up to claim 10,000+ USDT rewards",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261130-2",
@@ -3773,7 +3612,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-11-30T04:07:49.852Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T09:03:42.410Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目為存證空投活動，符合空投積分/免費額度之類型。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Launchpool Project #388: XAUT (Tether Gold). Stake USDT, GT, or XAUT to Claim Airdrops",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Stake USDT, GT, or XAUT to Claim Airdrops",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261130-3",
@@ -3802,7 +3666,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-11-30T04:07:49.852Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T09:03:42.410Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動為限定活動，用戶透過支持明星並參與抽獎以獲取驚喜獎勵，屬於新戶或一般用戶獎勵機制。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate 2026 Annual Gala: Support the Stars of the Year and Enter to Win Surprise Rewards",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261130-4",
@@ -4023,32 +3907,6 @@
     "startDate": null,
     "endDate": null,
     "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-30T08:06:03.385Z",
-    "lastVerified": "2026-11-30",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
-  },
-  {
-    "id": "kraken-blog-20261130-2",
-    "sourceId": "kraken-blog",
-    "name": "Kraken 假日存款獎勵活動",
-    "category": "crypto",
-    "summary": "贏得 €500,000 獎金。在這個假日季節，每一歐元存款都是一次抽獎機會。參與並將資產帶入帳戶，抽獎次數會累積至 1 月 7 日。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2026-01-07",
-    "ongoing": false,
     "steps": [],
     "officialUrl": "https://blog.kraken.com/",
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-30T08:06:03.385Z",
@@ -4392,6 +4250,232 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-11-30T08:07:33.184Z",
     "lastVerified": "2026-11-30",
     "risks": "年繳通常需要一次性支付全年費用，請確認退款政策。",
+    "status": "pending"
+  },
+  {
+    "id": "gemini-plans-20261130-1",
+    "sourceId": "gemini-plans",
+    "name": "Google Cloud 每月額度回饋 (Google AI Pro)",
+    "category": "ai",
+    "summary": "每月提供 $10 的 Google Cloud 額度，來自 Google Developer Program。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為 Google AI Pro 訂閱者。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Pro 方案"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-30T09:04:07.731Z",
+    "lastVerified": "2026-11-30",
+    "risks": "需維持訂閱資格以持續獲得每月額度。",
+    "status": "pending"
+  },
+  {
+    "id": "gemini-plans-20261130-2",
+    "sourceId": "gemini-plans",
+    "name": "Google Cloud 每月額度回饋 (Google AI Ultra)",
+    "category": "ai",
+    "summary": "每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為 Google AI Ultra 訂閱者。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Ultra 方案"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-30T09:04:07.731Z",
+    "lastVerified": "2026-11-30",
+    "risks": "需維持訂閱資格以持續獲得每月額度。",
+    "status": "pending"
+  },
+  {
+    "id": "gemini-plans-20261130-3",
+    "sourceId": "gemini-plans",
+    "name": "YouTube Premium Lite 贈送優惠 (Google AI Pro)",
+    "category": "ai",
+    "summary": "訂閱 Google AI Pro 方案即可免費獲得 YouTube Premium Lite 個人方案，可享受較少廣告、離線播放與背景播放（可用性視國家而定）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需訂閱 Google AI Pro 方案；部分國家可能無法使用。",
+    "regions": [
+      "可用性因國家而异，詳見完整清單。"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Pro 方案"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-30T09:04:07.731Z",
+    "lastVerified": "2026-11-30",
+    "risks": "若退訂 Google AI Pro，附帶的 YouTube Premium Lite 權益將隨之失效。",
+    "status": "pending"
+  },
+  {
+    "id": "suno-pricing-20261130-1",
+    "sourceId": "suno-pricing",
+    "name": "Suno 黑五促銷",
+    "category": "ai",
+    "summary": "年繳方案額外折扣30%",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇年繳方案",
+      "完成結帳"
+    ],
+    "officialUrl": "https://suno.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Suno 定價頁」，待人工核實，提取時間 2026-11-30T09:04:24.994Z",
+    "lastVerified": "2026-11-30",
+    "risks": "促銷活動有倒數計時（約剩1天10小時），逾期可能失效",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261130-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 限時折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量享有 30% 折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "點選「Learn more」連結以了解詳細資訊並參與活動"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-11-30T09:04:51.689Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261130-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生方案",
+    "category": "ai",
+    "summary": "經驗證的學生可存取 GitHub Copilot Student 方案",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是經驗證的學生 (Verified students)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-11-30T09:04:51.689Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261130-1",
+    "sourceId": "wise-home",
+    "name": "Wise 免費帳戶開立",
+    "category": "banking",
+    "summary": "Open a free account",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "Click 'Open an account' or 'Sign up' on the Wise website"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-11-30T09:05:25.624Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "aws-free-20261130-1",
+    "sourceId": "aws-free",
+    "name": "AWS Free Tier Always Free 服務",
+    "category": "vps-cloud",
+    "summary": "30 種以上 AWS 服務在每月使用限制內永遠免費，適用於 Free 與 Paid 方案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需在每月使用限制內，超過限制或存取付費功能時將自動應用額度（若有）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 AWS 帳號",
+      "使用支援 Always Free 的服務並保持每月用量在限制內"
+    ],
+    "officialUrl": "https://aws.amazon.com/free/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-11-30T09:05:59.975Z",
+    "lastVerified": "2026-11-30",
+    "risks": "若超出每月使用限制或啟用付費功能，將可能產生費用（額度內自動抵扣）。",
     "status": "pending"
   }
 ]
