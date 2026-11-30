@@ -2074,498 +2074,6 @@
     }
   },
   {
-    "id": "cloudflare-plans-20261129-1",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Free 方案",
-    "category": "vps-cloud",
-    "summary": "提供每月 $0 的免費方案，包含無限 DDoS 保護、CDN、Universal SSL 憑證及 WAF 等核心功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訪問 Cloudflare 官網",
-      "選擇 Free 方案並點擊 Get started"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-29T10:06:06.244Z",
-    "lastVerified": "2026-11-29",
-    "risks": "此為常態定價方案，非限時優惠；若升級至付費方案將開始計費。",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-29T18:05:21.154Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出了 Cloudflare 的常態定價方案（Free, Pro, Business, Contract），而非限時或針對特定群體（如學生、新戶）的額外促銷優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Unmetered DDoS Protection",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261129-2",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Workers 免費額度",
-    "category": "vps-cloud",
-    "summary": "每日 10 萬次請求，每次 10 毫秒 CPU 時間，超過額度後依量計費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 Cloudflare 帳號",
-      "部署 Workers 服務即可享有每日免費額度"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-29T10:06:06.244Z",
-    "lastVerified": "2026-11-29",
-    "risks": "超過免費額度後將按 $0.30/百萬次請求及 $0.02/百萬 CPU 毫秒計費。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-29T20:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確列出 Cloudflare Workers 的免費額度與超出額度的付費標準。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Requests\nFree 100k / day\nPaid $0.30 / million requests\nCPU Time\nFree 10 ms / request\nPaid $0.02 / million CPU ms",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261129-3",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Containers 免費額度",
-    "category": "vps-cloud",
-    "summary": "每月包含 25 GiB-小時記憶體、375 vCPU-分鐘 CPU、200 GB-小時磁碟空間及 1 TB 網路出站流量（北美/歐洲）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 Cloudflare 帳號",
-      "運行容器服務即可享有每月免費額度"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-29T10:06:06.244Z",
-    "lastVerified": "2026-11-29",
-    "risks": "超過免費額度後將依量計費。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-29T20:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "此草稿描述的是 Containers 免費方案中包含的特定資源額度，屬於免費方案或額度類型。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Memory\n25 GiB-hrs included\n$0.0000025 / GiB-second\nCPU\n375 vCPU-min included\n$0.000020 / vCPU-second\nDisk\n200 GB-hrs included\n$0.00000007 / GB-second\nNetwork Egress (NA/EU)\n1 TB included\n$0.025 / GB",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261129-4",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Durable Objects 免費額度",
-    "category": "vps-cloud",
-    "summary": "每日 10 萬次請求、13,000 GB-s 持續時間、5000 萬次 SQL 讀取、10 萬次 SQL 寫入、5 GB 儲存空間及 1 GB KV 儲存空間。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 Cloudflare 帳號",
-      "使用 Durable Objects 服務即可享有每日免費額度"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-29T10:06:06.244Z",
-    "lastVerified": "2026-11-29",
-    "risks": "超過免費額度後將依量計費。",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-29T20:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面顯示 Durable Objects 有多項功能提供永久免費額度（Free tier），屬於「免費方案或額度」。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Requests\nFree 100,000 requests / day\nPaid $0.15 / million requests\nDuration\nFree 13,000 GB-s / day\nPaid $12.50 / million GB-s\nSQL Rows Read\nFree 50M / day\nPaid $0.001 / million rows\nSQL Rows Written\nFree 100K / day\nPaid $1.00 / million rows",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "5000"
-      ]
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261129-5",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare R2 免費額度",
-    "category": "vps-cloud",
-    "summary": "每月 10 GB 標準儲存空間、100 萬次 Class A 操作及 1000 萬次 Class B 操作，且無出站流量費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 Cloudflare 帳號",
-      "使用 R2 儲存服務即可享有每月免費額度"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-29T10:06:06.244Z",
-    "lastVerified": "2026-11-29",
-    "risks": "超過免費額度後將依量計費。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-29T20:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該內容描述了 R2 服務中免費層級包含的固定儲量和操作次數額度，屬於免費方案或額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Standard Storage\nFree 10 GB-month\nPaid $0.015 / GB-month\nStandard Class A operations\nFree 1 million\nPaid $4.50 / million requests\nStandard Class B operations\nFree 10 million\nPaid $0.36 / million requests",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1500,
-      "basis": "ai-estimate",
-      "note": "依據頁面付費標準計算免費額度的價值：10GB儲存約$0.15，100萬次Class A操作約$4.50，1000萬次Class B操作約$3.60，每月合計約$8.25美元，一年約$99美元，換算成新台幣約$3,500元，考量到操作次數通常不易用完或儲存量較少，保守估算為$1,500元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261129-6",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Workers KV 免費額度",
-    "category": "vps-cloud",
-    "summary": "每月 1 GB 儲存空間、每日 10 萬次讀取請求及 1,000 次寫入/刪除/列出請求。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 Cloudflare 帳號",
-      "使用 Workers KV 服務即可享有每月免費額度"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-29T10:06:06.244Z",
-    "lastVerified": "2026-11-29",
-    "risks": "超過免費額度後將依量計費。",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-29T20:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出的是 Cloudflare Workers KV 常態免費方案的使用額度，而非限時促銷或折扣活動。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Stored Data\nFree 1 GB\nRead Requests\nFree 100,000 / day\nWrite, Delete, List requests\nFree 1,000 / day",
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 250,
-      "basis": "ai-estimate",
-      "note": "依付費價目（1GB月租0.5美元、讀取100萬次0.5美元、寫入100萬次5美元），每月1GB儲存值約0.5美元，每日額度值低於1美元，保守估算每月價值約1美元，一年約12美元，換算新台幣約372元，保守取整為250元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261129-7",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare D1 免費額度",
-    "category": "vps-cloud",
-    "summary": "每月 5 GB 總儲存空間、每日 500 萬行讀取及 10 萬行寫入。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 Cloudflare 帳號",
-      "使用 D1 資料庫服務即可享有每月免費額度"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-29T10:06:06.244Z",
-    "lastVerified": "2026-11-29",
-    "risks": "超過免費額度後將依量計費。",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-29T20:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出了 D1 服務的免費層級（Free），提供了固定的每月/每日免費額度。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Storage\n5 GB (total)\n$0.75 / GB-month\nRows Read\n5 million / day\n$0.001 / million rows\nRows Written\n100,000 / day\n$1.00 / million rows\nStorage\nFree 5 GB (total)\nPaid $0.75 / GB-month\nRows Read\nFree 5 million / day\nPaid $0.001 / million rows\n",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "500"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 450,
-      "basis": "ai-estimate",
-      "note": "計算方式：儲存 (5 GB * $0.75/GB-month = $3.75/月) + 讀取 (5 million rows/day * 30 days * $0.001/million = $15/月) + 寫入 (100,000 rows/day * 30 days * $1.00/million = $3/月)。總計約 $21.75/月，一年約 $261。換算成新台幣 (約 32 TWD/USD) 約為 8,352 元。但考虑到这是保守估算一般用户价值，通常免费额度对于小型项目可能用不满全部读取量，且D1是Serverless SQL，并非所有用户都会用到。若按满额计算一年价值约 8,3",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261129-8",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Zero Trust Free 方案",
-    "category": "vps-cloud",
-    "summary": "免費提供最多 50 名使用者的 SASE / Zero Trust 服務，包含社群論壇與 Discord 支援。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "團隊成員數不超過 50 人，或企業概念驗證測試。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訪問 Cloudflare 官網",
-      "選擇 Zero Trust Free 方案並點擊 Get started"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-29T10:06:06.244Z",
-    "lastVerified": "2026-11-29",
-    "risks": "使用者數超過 50 人後需升級至付費方案。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-29T20:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提供免費層級方案，限定 50 人以下的團隊或企業概念驗證可免費使用 Zero Trust 功能。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Teams under 50 users or enterprise proof-of-concept tests.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Teams under 50 users or enterprise proof-of-concept tests.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "aws-startups-credits-20261129-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate 新創額度",
-    "category": "vps-cloud",
-    "summary": "提供符合資格的新創公司最高 200,000 美元AWS Activate Credits；自資新創最高可獲 5,000 美元（起始 1,000 美元，部分合格者可增至 5,000 美元）；投資機構支持下且為Pre-Series B之前的新創最高可獲 200,000 美元；AI新創在Activate Portfolio後可邀請制獲得 200,000 美元以上的額外額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "須為Pre-Series B之前成立、成立年限在10年內、AWS帳戶須為付費層級、且為Activate Credits新手或申請額度高於先前獲得額度的新創；Activate Founders適用自資或自籌資金者；Activate Portfolio需透過Accelerator、天使投資人或風投等Activate Provider的組織ID申請；AI Credits需經帳戶經理邀請。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立AWS Builder ID（使用專業電子郵件註冊或登入現有帳戶）",
-      "選擇額度層級：自資選擇Activate Founders，有VC或加速器支持則使用其Org ID選擇Activate Portfolio",
-      "提供產品、融資階段及公司檔案等詳細資訊以確認資格",
-      "連結AWS帳戶至Builder ID並提交申請"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-29T10:07:32.712Z",
-    "lastVerified": "2026-11-29",
-    "risks": "額度受AWS Promotional Credit條款與細則約束；AI Credits額度取決於工作負載規模",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-29T20:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供最高200,000美元的促銷額度（credits）予符合資格的創新的新創公司，屬於免費方案或額度類型的推廣。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400000,
-      "basis": "explicit-amount",
-      "usd": 200000,
-      "quote": "Up to $200,000 USD in Activate Credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "digitalocean-pricing-20261129-1",
     "sourceId": "digitalocean-pricing",
     "name": "DigitalOcean App Platform 免費方案",
@@ -3467,7 +2975,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-29T18:06:02.821Z",
     "lastVerified": "2026-11-29",
     "risks": "現金回饋可能設有上限，頁面提及 'up to 4%' 且備註 'No points to chase'，暗示直接給現金而非積分兌換。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T00:05:15.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是信用卡產品的常態現金回饋特性，非限時活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Meet the new Krak Credit Card: up to 4% cashback on all purchases¹",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kraken-blog-20261129-3",
@@ -3497,7 +3033,52 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-29T18:06:02.821Z",
     "lastVerified": "2026-11-29",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T00:05:15.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "活動屬於節日季限時存款抽獎，提供高額獎金激勵，符合新戶獎勵或限時優惠範疇。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 4
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Win €500,000 this holiday season: every euro you deposit is an entry\nTL;DR This holiday season, one client wins €500,000. Every euro you deposit is an entry. Enroll, bring your assets to us, and your entries add up until January 7.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Every euro you deposit is an entry. Enroll, bring your assets to us",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "until January 7",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 16000000,
+      "basis": "explicit-amount",
+      "usd": 500000,
+      "quote": "€500,000",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261129-4",
@@ -3526,7 +3107,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-29T18:06:02.821Z",
     "lastVerified": "2026-11-29",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T00:05:15.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一項交易挑戰活動，用戶通過交易特定產品來爭取獎金池。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Trade ANTx on Kraken Pro, with $5,000 in prizes",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Trade ANTx on Kraken Pro, with $5,000 in prizes",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000,
+      "basis": "ai-estimate",
+      "usd": 5000,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面已提供明確的獎金金額。",
+      "confidence": "low"
+    }
   },
   {
     "id": "kraken-blog-20261129-5",
@@ -3556,7 +3169,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-29T18:06:02.821Z",
     "lastVerified": "2026-11-29",
     "risks": "獎勵以比特幣形式發放，價值隨市價波動。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T00:05:15.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動為限時推廣，要求存款並完成交易任務以獲得比特幣獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enroll, deposit $1,000 in fiat and trade your way through four stacked milestones, November 12 to December 1.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Enroll, deposit $1,000 in fiat and trade your way through four stacked milestones, November 12 to December 1.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "November 12 to December 1.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "up to $100 in BTC",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261129-6",
@@ -3585,7 +3236,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-29T18:06:02.821Z",
     "lastVerified": "2026-11-29",
     "risks": "涉及槓桿交易，高風險。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T00:05:15.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個針對特定交易挑戰的獎金池促銷活動，符合限時折扣或新戶獎勵的促銷定義。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The Anthropic Pre-IPO Challenge: compete for $20,000 in ANTHROPICX on Kraken Pro\nTrade Anthropic price exposure on Kraken Pro with up to 10x leverage, rank by volume, and claim your share of the prize pool",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Trade Anthropic price exposure on Kraken Pro with up to 10x leverage, rank by volume, and claim your share of the prize pool",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "explicit-amount",
+      "usd": 20000,
+      "quote": "$20,000 in ANTHROPICX",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261129-7",
@@ -3613,7 +3297,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-29T18:06:02.821Z",
     "lastVerified": "2026-11-29",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T00:05:15.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是針對特定資產類別（非加密貨幣）的常態手續費定價調整，而非限時促銷或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gold, silver, oil, and other commodities are now live on Kraken Prop at half the commission Silver, WTI oil, Brent oil, copper, and natural gas join gold, and commission on every non-crypto market drops to 2bps per side, including on accoun",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "commission on every non-crypto market drops to 2bps per side, including on accounts you already hold.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kraken-blog-20261129-8",
@@ -3642,7 +3353,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-11-29T18:06:02.821Z",
     "lastVerified": "2026-11-29",
     "risks": "獎勵以 USDG (Global Dollar) 形式發放。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T00:05:15.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動提供有期限的交易挑戰，並設定最高達 500 萬美元的獎勵池，屬於限時促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Trade gold, real-world assets, and crypto futures from October 12 to December 10, 2026, to help unlock a reward pool of up to $5,000,000 USDG.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "The $5,000,000 USDG Kraken Futures Challenge: one leaderboard, three multipliers",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "December 10, 2026",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000000,
+      "basis": "explicit-amount",
+      "usd": 5000000,
+      "quote": "The $5,000,000 USDG Kraken Futures Challenge",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "neon-pricing-20261129-1",
@@ -3670,7 +3419,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-11-29T18:06:42.351Z",
     "lastVerified": "2026-11-29",
     "risks": "若專案使用完每月 100 CU-hours 或 5 GB 網路傳輸，運算將暫停至下一個計費週期；若儲存空間超過 1 GB (單專案) 或 20 GB (總計)，增加儲存空間的操作將失敗。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T00:05:15.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供永久免費方案，無需信用卡即可註冊並使用資源額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$0\nBuild and learn free with no time limits and no credit card required.\nTry Neon\nLakebase Postgres\n100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\nSizes up to 2 CU (8 GB RAM)\nUnlimited team members",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "The Free plan is permanent, not a trial, and doesn't require a credit card.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20261129-2",
@@ -4009,6 +3783,327 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-11-29T20:57:42.121Z",
     "lastVerified": "2026-11-29",
     "risks": "",
+    "status": "pending"
+  },
+  {
+    "id": "cloudflare-plans-20261130-1",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare 免費方案（Free Plan）",
+    "category": "vps-cloud",
+    "summary": "提供 DNS、DDoS 防護、CDN、Universal SSL 等功能，費用為每月 $0。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "適用於個人或非關鍵業務項目。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "造訪 Cloudflare 官方網站",
+      "選擇 Free 方案並開始建置"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "cloudflare-plans-20261130-2",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Zero Trust 免費方案（Free Plan）",
+    "category": "vps-cloud",
+    "summary": "提供 Zero Trust 功能，適用於 50 人以下團隊或企業測試，費用為永久免費（$0）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "團隊人數需低於 50 人或用於企業概念驗證測試。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "造訪 Cloudflare 官方網站",
+      "選擇 Zero Trust 的 Free 方案"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "cloudflare-plans-20261130-3",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Workers 免費額度",
+    "category": "vps-cloud",
+    "summary": "每月包含 100,000 次請求與 10 ms/請求的 CPU 時間。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "註冊 Cloudflare 帳號並使用 Workers 服務。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Cloudflare 帳號",
+      "使用 Workers 服務進行開發"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "cloudflare-plans-20261130-4",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Containers 免費額度",
+    "category": "vps-cloud",
+    "summary": "每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間及 1 TB 網路輸出（北美/歐洲）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "註冊 Cloudflare 帳號並使用 Containers 服務。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Cloudflare 帳號",
+      "使用 Containers 服務執行應用"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "cloudflare-plans-20261130-5",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Durable Objects 免費額度",
+    "category": "vps-cloud",
+    "summary": "每天包含 100,000 次請求、13,000 GB-s 持續時間、50M 行讀取、100K 行寫入及 5 GB 儲存空間。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "註冊 Cloudflare 帳號並使用 Durable Objects 服務。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Cloudflare 帳號",
+      "使用 Durable Objects 進行狀態管理"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "cloudflare-plans-20261130-6",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare R2 免費額度",
+    "category": "vps-cloud",
+    "summary": "每月包含 10 GB 標準儲存空間、100 萬次 Class A 操作及 1000 萬次 Class B 操作，且無出站流量費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "註冊 Cloudflare 帳號並使用 R2 物件儲存服務。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Cloudflare 帳號",
+      "使用 R2 服務儲存物件"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "cloudflare-plans-20261130-7",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Workers KV 免費額度",
+    "category": "vps-cloud",
+    "summary": "每月包含 1 GB 儲存空間、100,000 次讀取請求及 1,000 次寫入/刪除/列出請求。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "註冊 Cloudflare 帳號並使用 Workers KV 服務。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Cloudflare 帳號",
+      "使用 Workers KV 儲存鍵值對"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "cloudflare-plans-20261130-8",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare D1 免費額度",
+    "category": "vps-cloud",
+    "summary": "每月包含 5 GB 儲存空間、500 萬行讀取及 10 萬行寫入。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "註冊 Cloudflare 帳號並使用 D1 服務。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Cloudflare 帳號",
+      "使用 D1 進行無伺服器 SQL 操作"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "cloudflare-plans-20261130-9",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Queues 免費額度",
+    "category": "vps-cloud",
+    "summary": "每天包含 10,000 次標準操作。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "註冊 Cloudflare 帳號並使用 Queues 服務。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Cloudflare 帳號",
+      "使用 Queues 進行訊息處理"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "cloudflare-plans-20261130-10",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Hyperdrive 免費額度",
+    "category": "vps-cloud",
+    "summary": "每天包含 100,000 次查詢，且查詢費用為免費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "註冊 Cloudflare 帳號並使用 Hyperdrive 服務。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Cloudflare 帳號",
+      "使用 Hyperdrive 連接資料庫"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
+    "lastVerified": "2026-11-30",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "aws-startups-credits-20261130-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Credits",
+    "category": "vps-cloud",
+    "summary": "提供最高 $200,000 USD 的促銷額度，根據新創公司的資金階段分為不同層級：自資新創（Activate Founders）提供最高 $5,000 USD（起始 $1,000 USD，部分參與者可能符合最高 $5,000 條件）；Pre-Series B 組合（Activate Portfolio）提供最高 $200,000 USD；AI 新創專屬額度（Invite only）可達 $200,000 USD 以上。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "資格須為 Pre-Series B 階段、成立於過去 10 年內、AWS 帳戶為付費方案、且為首次申請 Activate Credits 或申請額度高於之前獲得的金額。Activate Founders 層級需為自資或啟動資金；Activate Portfolio 層級需持有來自 Activate Provider（如加速器、天使投資人、風投機構）的組織 ID (Org ID)。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用專業電子郵件建立 AWS Builder ID 或登入現有帳戶並完成個人檔案驗證",
+      "選擇信用額度層級：自資者申請 Activate Founders，由 VC 或加速器支持者使用其 Org ID 申請 Activate Portfolio",
+      "提供新創產品、資金階段及公司檔案詳細資訊以確認資格",
+      "將 AWS 帳戶連結至 Builder ID 並提交申請，於 5-10 個工作天內收到回覆"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-30T00:06:53.673Z",
+    "lastVerified": "2026-11-30",
+    "risks": "所有 AWS Activate Credits 均為美元計價，並受 AWS 促銷額度條款與細則約束；額度依新創負載大小縮放，可能從數千美元到數百萬美元不等，需透過帳戶經理討論特定 AI 額度。",
     "status": "pending"
   }
 ]
