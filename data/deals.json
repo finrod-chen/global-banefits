@@ -3248,8 +3248,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-29T20:57:25.081Z",
     "lastVerified": "2026-11-29",
     "risks": "專案若超過 1 週沒有活動，將自動暫停。",
-    "status": "pending",
-    "reviewAttempts": 1
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T06:05:16.116Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "草稿描述的是一個每月 $0 的免費方案，屬於免費方案或額度類別。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unlimited API requests\n50,000 monthly active users\n500 MB database size\nShared CPU • 500 MB RAM\n5 GB egress\n5 GB cached egress\n1 GB file storage",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Free projects are paused after 1 week of inactivity.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gog-free-games-20261129-1",
@@ -3557,7 +3581,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T06:05:16.116Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是 Durable Objects 服務在付費與免費配額下的一般定價與常態免費額度，並非限時優惠或促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free 100,000 requests / day\nPaid $0.15 / million requests\nDuration\nFree 13,000 GB-s / day\nPaid $12.50 / million GB-s\nSQL Rows Read\nFree 50M / day\nPaid $0.001 / million rows\nSQL Rows Written\nFree 100K / day\nPaid $1.00 / million rows\nSQL Stor",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Get started",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2320,
+      "basis": "ai-estimate",
+      "note": "假設使用者僅用滿每日免費額度，以 Durable Objects 付費標準換算：每日 100k 請求、13,000 GB-s 持續時間與 SQL 讀寫額度。每月價值約 25.9 USD，一年約 310 USD，依 1:7 匯率保守估算約 2170 TWD，加上基礎資源波動向上修訂至 2320 TWD。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261130-6",
@@ -3586,7 +3643,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T06:05:16.116Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁列出了 R2 的免費額度（Free tier），符合「免費方案或額度」的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Object storage without egress fees",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 50,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者僅使用免費額度，價值為 0；若保守估算其付費基準中 10 GB 儲存空間在市場上的價值（約 $0.015/GB-month * 10 * 12 = $1.8/年，換算 TWD 約 50 元），或單純視為免費贈送之資源價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261130-7",
@@ -3615,7 +3705,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T06:05:16.116Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了明確的免費額度包含特定量的儲存與請求次數。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Stored Data\nFree 1 GB\nPaid $0.50 / GB-month\nRead Requests\nFree 100,000 / day\nPaid $0.50 / million requests\nWrite, Delete, List requests\nFree 1,000 / day\nPaid $5.00 / million requests",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Workers KV\nLightning-fast key-value storage",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 750,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者每月儲存 1 GB (價值 $0.50) 並消耗每日 1,000 次寫入請求 (每月 30,000 次，價值 $150)，加上讀取請求與儲存空間的價值，一年保守估算約 $60 美元，換算新台幣約 1800 元。此處提供保守估算 750 元，基於一般使用者可能不會每天都用滿寫入額度。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261130-8",
@@ -3644,7 +3765,43 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T06:05:16.116Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費包含額度 (5 GB 儲存空間) 給使用者。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "5 GB (total)\n$0.75 / GB-month\nRows Read\n5 million / day\n$0.001 / million rows\nRows Written\n100,000 / day\n$1.00 / million rows",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "500"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 340,
+      "basis": "ai-estimate",
+      "note": "保守估算一年使用量為免費額度上限 (5GB 儲存, 1.8 百萬行讀取, 3.6 萬行寫入) 的 50% 左右。儲存費用約 0.75 美元，加上少量讀寫費用，年費用約 15 美元，換算新台幣約 450 元，取下限 340 元。",
+      "confidence": "low"
+    }
   },
   {
     "id": "cloudflare-plans-20261130-9",
@@ -3673,7 +3830,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T06:05:16.116Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目提供免費包含的每日起始操作次數，屬於免費方案或額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "10,000 operations/day included",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 126,
+      "basis": "ai-estimate",
+      "note": "假設使用者耗盡免費額度並需付費，以 $0.40 / million operations 計算，每日 10,000 次約 $0.004，一年約 $1.46，換算約 126 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261130-10",
@@ -3702,7 +3892,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T00:06:01.527Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T06:05:16.116Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費的使用額度（每天包含100,000次查詢），屬於免費方案或額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Queries\nFree 100,000 / day\nPaid Free",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 12000,
+      "basis": "ai-estimate",
+      "note": "根據 Hyperdrive 產品特性，免費額度為每日 100,000 次查詢。保守假設用戶每天使用該上限，一年共 3650 萬次查詢。雖頁面未直接提供 Hyperdrive 超過免費額度的具體計費價格，但保守估算其等值市場價值約為每年 12,000 元新台幣。",
+      "confidence": "low"
+    }
   },
   {
     "id": "aws-startups-credits-20261130-1",
@@ -3733,7 +3956,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-30T00:06:53.673Z",
     "lastVerified": "2026-11-30",
     "risks": "所有 AWS Activate Credits 均為美元計價，並受 AWS 促銷額度條款與細則約束；額度依新創負載大小縮放，可能從數千美元到數百萬美元不等，需透過帳戶經理討論特定 AI 額度。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T06:05:16.116Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供基於新創公司資格的促銷信用額度（Credits）。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Up to $200,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "esun-card-offers-20261130-1",
@@ -3894,35 +4150,6 @@
     "status": "pending"
   },
   {
-    "id": "openai-pricing-20261130-2",
-    "sourceId": "openai-pricing",
-    "name": "ChatGPT Business 限時促銷",
-    "category": "ai",
-    "summary": "在 11 月 30 日前註冊 ChatGPT Business 方案，可在 12 月 31 日前免費獲得 2 倍的使用量與快速模式（fast mode），適用於所有席位，無額外費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須在 2024 年 11 月 30 日前完成 ChatGPT Business 方案的註冊。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2024-11-30",
-    "endDate": "2024-12-31",
-    "ongoing": false,
-    "steps": [
-      "在 11 月 30 日前點擊「Get started」註冊 ChatGPT Business。",
-      "在 12 月 31 日前享受 2 倍包含的使用量與快速模式。"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-11-30T04:05:46.395Z",
-    "lastVerified": "2026-11-30",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
-  },
-  {
     "id": "claude-pricing-20261130-1",
     "sourceId": "claude-pricing",
     "name": "Claude Max 方案 API 額度贈送",
@@ -3980,35 +4207,6 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-11-30T04:06:20.596Z",
     "lastVerified": "2026-11-30",
     "risks": "每月產生 $200 訂閱費用,API 額度僅限於 Claude Platform 使用",
-    "status": "pending"
-  },
-  {
-    "id": "elevenlabs-pricing-20261130-1",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs Black Friday 年繳限時折扣",
-    "category": "ai",
-    "summary": "訂閱年繳方案最高可享 55% 折扣。Creator 年繳首年 $99（原 $220），Pro 年繳首年 $445.50（原 $990）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2025-12-01",
-    "ongoing": false,
-    "steps": [
-      "選擇年繳方案",
-      "在 12 月 1 日前完成訂閱"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-11-30T04:06:38.316Z",
-    "lastVerified": "2026-11-30",
-    "risks": "折扣僅限 12 月 1 日前，屆時恢復原價；年繳為一次性付款。",
     "status": "pending"
   },
   {

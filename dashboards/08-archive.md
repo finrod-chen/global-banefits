@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T04:05:18.471Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T06:05:16.116Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -97,3 +97,5 @@
 | [RackNerd Black Friday 2026 VPS 特價](https://www.racknerd.com/specials/) | VPS/雲服務 | endDate passed | 2026-11-29T10:05:21.384Z |
 | [ChatGPT Business 限時用量加倍與快速模式](https://openai.com/chatgpt/pricing/) | AI 工具 | endDate passed | 2026-11-29T18:05:21.154Z |
 | [ElevenLabs Black Friday Sale](https://elevenlabs.io/pricing) | AI 工具 | endDate passed | 2026-11-29T18:05:21.154Z |
+| [ChatGPT Business 限時促銷](https://openai.com/chatgpt/pricing/) | AI 工具 | endDate passed | 2026-11-30T06:05:16.116Z |
+| [ElevenLabs Black Friday 年繳限時折扣](https://elevenlabs.io/pricing) | AI 工具 | endDate passed | 2026-11-30T06:05:16.116Z |
