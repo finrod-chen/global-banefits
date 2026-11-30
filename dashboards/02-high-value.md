@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T09:03:42.410Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T10:05:15.999Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,8 +45,6 @@
 | [ZA Bank PowerDraw Up to 11% Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 提供最高 11% 的消費回饋 (Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Them's Fightin' Herds，原價 289 TWD，活動期間免費。 | 約 TWD 289（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Model Builder: Complete Edition，原價 318 TWD，活動期間免費。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含：無限制 API 請求、50,000 個每月活躍用戶（MAU）、500 MB 資料庫大小、共享 CPU 與 500 MB R | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供免費遊戲供用戶下載遊玩 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案（Free Plan）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 DNS、DDoS 防護、CDN、Universal SSL 等功能，費用為每月 $0。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Zero Trust 免費方案（Free Plan）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 Zero Trust 功能，適用於 50 人以下團隊或企業測試，費用為永久免費（$0）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 100,000 次請求與 10 ms/請求的 CPU 時間。 | 約 TWD 1,270（AI 估） | 長期活動 | 待核實 |
@@ -66,7 +64,7 @@
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 免費使用 ChatGPT，包含無限制文字聊天（GPT-6）、有限次數的訊息上傳、圖片生成、語音聊天、深度研究、記憶與上下文、Codex 存取 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Claude Max 方案 API 額度贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Max 方案（$100/月）每月可獲得 $100 的 API 額度（API credits），用於在 Claude Pl | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Claude Ultra 方案 API 額度贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Ultra 方案（$200/月）每月可獲得 $200 的 API 額度（API credits），用於在 Claude  | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳方案兩個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳計費方案可獲得 2 個月免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案兩個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳計費方案可獲得 2 個月免費。 | 約 TWD 13,320（AI 估） | 長期活動 | 待核實 |
 | [v0 Plus 方案限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案原價 $90 降價至 $30/user/month，並包含每用戶每月 $30 額度及登入時每用戶每日 $2 免費額度 | 約 TWD 21,000（AI 估） | 長期活動 | AI 預審通過 |
 | [v0 每日登入免費額度](https://v0.app/pricing) | AI 工具 | Plus 與 Business 方案用戶每登入一次獲得 $2 免費額度 | 約 TWD 64（AI 估） | 長期活動 | 待核實 |
 | [GAIB 上線活動 2,600,000 GAIB 空投](https://www.kucoin.com/announcement) | Crypto | GAIB 上線活動，提供 2,600,000 GAIB 空投/贈送 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -78,9 +76,9 @@
 | [Gate Auto-Invest 冠軍賽](https://www.gate.com/announcements) | Crypto | 共享 20,000 USDT 獎勵池並赢取 5% APR 提升憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate CFD 黃金空投](https://www.gate.com/announcements) | Crypto | 進行交易以分享價值 850,000 USDx 的獎勵，並赢取最多 4,432 USDT 的 XAUT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate NVDA 期貨交易挑戰](https://www.gate.com/announcements) | Crypto | 首次交易獲得 3 USDT，並有高達 8,000 USDT 的獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Idle Earn 與 Simple Earn 限時活動 第 3 階段](https://www.gate.com/announcements) | Crypto | USDT 的 APR 最高可達 9%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Idle Earn 與 Simple Earn 限時活動 第 3 階段](https://www.gate.com/announcements) | Crypto | USDT 的 APR 最高可達 9%。 | 約 TWD 17,000（AI 估） | 長期活動 | 待核實 |
 | [Gate VIP 5 首次升級感恩回饋](https://www.gate.com/announcements) | Crypto | 首次升級至 VIP 5 即可解鎖新的 LV 滑雪裝備。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 期貨領頭交易者競賽](https://www.gate.com/announcements) | Crypto | 為領頭交易者提供 18 克金條，並擁有 5,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 期貨領頭交易者競賽](https://www.gate.com/announcements) | Crypto | 為領頭交易者提供 18 克金條，並擁有 5,000 USDT 的獎勵池。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 競爭最高 $100,000 獎金池。在 Kraken Pro 交易越多 xStocks，獎金池越大。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Pro ANTx 交易挑戰](https://blog.kraken.com/) | Crypto | 交易 ANTx（追蹤 Anthropic 股價）可獲得最高 $5,000 的獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken 黑色星期五存款與交易獎勵](https://blog.kraken.com/) | Crypto | 透過黑色星期五存款與交易獎勵獲得最多 $100 的比特幣。註冊、存入 1,000 美元的法定貨幣，並在 11 月 12 日至 12 月 1  | 免費（價值視使用而定） | 2026-12-01 | 待核實 |
@@ -98,7 +96,10 @@
 | [Google Cloud 每月額度回饋 (Google AI Ultra)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [YouTube Premium Lite 贈送優惠 (Google AI Pro)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案即可免費獲得 YouTube Premium Lite 個人方案，可享受較少廣告、離線播放與背景播放（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年繳方案額外折扣30% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 免費帳戶開立](https://wise.com/) | 海外銀行/卡 | Open a free account | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Free Tier Always Free 服務](https://aws.amazon.com/free/) | VPS/雲服務 | 30 種以上 AWS 服務在每月使用限制內永遠免費，適用於 Free 與 Paid 方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd Black Friday 2026 VPS 特價](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年度方案限時折扣：1 GB 方案 $15.98/年、2.5 GB 方案 $27.98/年、4 GB 方案 $47.98/年（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 主機控管面板，享有 30 天免費試用。AdminBolt 是現代化的 hosting 控管面板 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 提供 $0/月 免費方案，包含 2 個活躍專案、無限 API 請求、每月 50,000 名活躍使用者、500 MB 資料庫大小、共享 CPU | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算額度贈送](https://supabase.com/pricing) | VPS/雲服務 | Pro 及 Team 付費方案每月包含 $10 的計算額度 (compute credits)，足以覆蓋一個 Micro 實例或抵銷其他實例 | 免費（價值視使用而定） | 長期活動 | 待核實 |

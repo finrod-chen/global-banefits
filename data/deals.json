@@ -2074,110 +2074,6 @@
     }
   },
   {
-    "id": "supabase-pricing-20261129-1",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 $0。包含：無限制 API 請求、50,000 個每月活躍用戶（MAU）、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存空間、200 個並發峰值連線、每月 200 萬條訊息、每月 500,000 次 Edge Functions 調用。最多 2 個活躍專案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "專案在 1 週不活動後會被暫停。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊頁面中的 'Start for Free' 按鈕開始建立專案。"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-29T20:57:25.081Z",
-    "lastVerified": "2026-11-29",
-    "risks": "專案若超過 1 週沒有活動，將自動暫停。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-11-30T06:05:16.116Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "草稿描述的是一個每月 $0 的免費方案，屬於免費方案或額度類別。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Unlimited API requests\n50,000 monthly active users\n500 MB database size\nShared CPU • 500 MB RAM\n5 GB egress\n5 GB cached egress\n1 GB file storage",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Free projects are paused after 1 week of inactivity.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gog-free-games-20261129-1",
-    "sourceId": "gog-free-games",
-    "name": "GOG 免費遊戲",
-    "category": "software",
-    "summary": "提供免費遊戲供用戶下載遊玩",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "瀏覽 GOG 免費遊戲頁面"
-    ],
-    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-11-29T20:57:42.121Z",
-    "lastVerified": "2026-11-29",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-11-30T04:05:18.471Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面顯示價格為 $0 的免費項目，但未具體說明是免費遊戲的發放機制，屬於商店中標價為零的一般商品類別。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "cloudflare-plans-20261130-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare 免費方案（Free Plan）",
@@ -3316,7 +3212,34 @@
     "lastVerified": "2026-11-30",
     "risks": "年繳預付 12 個月費用，實際支付 10 個月費用。",
     "status": "pending",
-    "reviewAttempts": 1
+    "review": {
+      "at": "2026-11-30T10:05:15.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示年繳方案相較於月繳價格包含「2 months free」，屬於常態的年繳比月繳便宜之定價結構，而非限時新戶獎勵或空投。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Billed yearly, $60 a year regular price $6 , now $5 /mo\n2 months free",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 13320,
+      "basis": "ai-estimate",
+      "note": "以最低年繳方案 Starter 為例，年繳價格 $60 相當於 12 個月月費，扣除 2 個月免費即省下 2 個月月費（2 * $6 = $12），換算成新台幣約為 $12 * 111 = 1332 元。此處依保守原則取整數估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "v0-pricing-20261130-1",
@@ -3714,7 +3637,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-11-30T04:07:49.852Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T10:05:15.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面未提及BTC或ETH存證APR提升，找不到相關資訊以判定優惠類型。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "5.50"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261130-5",
@@ -3743,7 +3692,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-11-30T04:07:49.852Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T10:05:15.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面僅顯示「Auto-Invest」產品目錄，並未提及「冠軍賽」或任何特定的獎勵池、APR提升憑證活動。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "20000"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261130-6",
@@ -3772,7 +3747,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-11-30T04:07:49.852Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T10:05:15.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面文字中未出現任何關於 CFD 黃金空投、850,000 USDx 獎勵或 XAUT 的資訊，僅列出其他無關活動。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "850000",
+        "4432"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261130-7",
@@ -3801,7 +3808,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-11-30T04:07:49.852Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T10:05:15.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面文字中未包含任何關於 NVDA 期貨交易挑戰的說明，無法確認其為推廣或定價資訊。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "8000"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261130-8",
@@ -3829,7 +3867,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-11-30T04:07:49.852Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T10:05:15.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的財富管理產品計息方案，並非限時的行銷折扣或贈送活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "VIP Wealth Hub\nLimited-time 9% APR on USDT",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 17000,
+      "basis": "ai-estimate",
+      "note": "假設使用者投入 10,000 美元（約 30 萬台幣）進行 USDT 計息投資，按 9% APR 計算一年的收益。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20261130-9",
@@ -3857,7 +3923,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-11-30T04:07:49.852Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T10:05:15.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅列出 VIP 服務項目及常規活動，未提及「VIP 5 首次升級」或「滑雪裝備」相關的優惠或獎勵內容。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261130-10",
@@ -3886,7 +3980,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-11-30T04:07:49.852Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T10:05:15.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此項目是一個帶有特定獎勵（金條與獎金池）的競賽活動，屬於限時優惠或獎勵類別。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Top Futures Lead Trader Competition: 18g in Gold Bars for Lead Traders and a 5,000 USDT Prize Pool f...",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000,
+      "basis": "explicit-amount",
+      "usd": 5000,
+      "quote": "a 5,000 USDT Prize Pool",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261130-1",
@@ -4366,34 +4488,6 @@
     "status": "pending"
   },
   {
-    "id": "copilot-plans-20261130-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 限時折扣",
-    "category": "ai",
-    "summary": "Copilot Fusion 使用量享有 30% 折扣",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2024-12-31",
-    "ongoing": false,
-    "steps": [
-      "點選「Learn more」連結以了解詳細資訊並參與活動"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-11-30T09:04:51.689Z",
-    "lastVerified": "2026-11-30",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
-  },
-  {
     "id": "copilot-plans-20261130-2",
     "sourceId": "copilot-plans",
     "name": "GitHub Copilot 學生方案",
@@ -4476,6 +4570,121 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-11-30T09:05:59.975Z",
     "lastVerified": "2026-11-30",
     "risks": "若超出每月使用限制或啟用付費功能，將可能產生費用（額度內自動抵扣）。",
+    "status": "pending"
+  },
+  {
+    "id": "racknerd-specials-20261130-1",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd Black Friday 2026 VPS 特價",
+    "category": "vps-cloud",
+    "summary": "KVM VPS 年度方案限時折扣：1 GB 方案 $15.98/年、2.5 GB 方案 $27.98/年、4 GB 方案 $47.98/年（標示最受歡迎）、6 GB 方案 $74.98/年、8 GB 方案 $94.98/年。所有方案包含全 Root 存取權限、1 個 IPv4 位址、免費 Clientexec 授權、多位置部署選擇。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 KVM VPS 方案",
+      "完成訂購"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-11-30T10:05:58.358Z",
+    "lastVerified": "2026-11-30",
+    "risks": "需在下倒數計時結束前完成訂單,價格為年度方案，非月繳",
+    "status": "pending"
+  },
+  {
+    "id": "racknerd-specials-20261130-2",
+    "sourceId": "racknerd-specials",
+    "name": "AdminBolt 30 天免費試用",
+    "category": "vps-cloud",
+    "summary": "透過 ctrl 面板安裝 AdminBolt 主機控管面板，享有 30 天免費試用。AdminBolt 是現代化的 hosting 控管面板，整合網站、郵件、DNS、SSL、WordPress 及資料庫管理功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需安裝在 RackNerd VPS 上；系統需求至少 2+ vCPU、2+ GB RAM；需安裝在 AlmaLinux 9 上。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "購買 RackNerd VPS",
+      "在 ctrl 面板的 One-Click Apps 中安裝 AdminBolt",
+      "在 30 天內使用"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-11-30T10:05:58.358Z",
+    "lastVerified": "2026-11-30",
+    "risks": "30 天後若未轉為付費訂閱可能會中斷服務或產生費用",
+    "status": "pending"
+  },
+  {
+    "id": "supabase-pricing-20261130-1",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 免費方案",
+    "category": "vps-cloud",
+    "summary": "提供 $0/月 免費方案，包含 2 個活躍專案、無限 API 請求、每月 50,000 名活躍使用者、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、5 GB 出站流量、5 GB 快取出站流量、1 GB 檔案儲存空間，以及社群支援。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "專案在 1 週不活躍後會被暫停。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊 'Start for Free' 開始免費專案。"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-30T10:06:16.346Z",
+    "lastVerified": "2026-11-30",
+    "risks": "專案若在 1 週內不活躍會被自動暫停。",
+    "status": "pending"
+  },
+  {
+    "id": "supabase-pricing-20261130-2",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 付費方案計算額度贈送",
+    "category": "vps-cloud",
+    "summary": "Pro 及 Team 付費方案每月包含 $10 的計算額度 (compute credits)，足以覆蓋一個 Micro 實例或抵銷其他實例費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須訂閱 Pro 或 Team 付費方案。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Pro 或 Team 方案。"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-11-30T10:06:16.346Z",
+    "lastVerified": "2026-11-30",
+    "risks": "付費方案包含自動續約與扣款風險。",
     "status": "pending"
   }
 ]
