@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T02:05:20.920Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T04:05:18.471Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,12 +13,12 @@
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，無需信用卡，可建立最多 100 個專案，每個專案每月 100 CU-hours 運算時數，每專案 1 GB 儲存空間，最多 2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 針對早期階段新創企業，提供最高 100,000 美元 (up to $100k) 的代幣 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS 短期免費試用方案](https://aws.amazon.com/free/) | VPS/雲服務 | 特定付費方案的服務提供限時免費試用，試用在啟用服務時開始，符合資格的信用額度會自動應用在超出試用限制的用量上。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS 永久免費服務額度](https://aws.amazon.com/free/) | VPS/雲服務 | 超過 30 個 AWS 服務在免費與付費方案中均提供永久免費的每月用量額度。若超過這些限制或存取付費功能，信用額度將自動應用以支付費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS 短期免費試用方案](https://aws.amazon.com/free/) | VPS/雲服務 | 特定付費方案的服務提供限時免費試用，試用在啟用服務時開始，符合資格的信用額度會自動應用在超出試用限制的用量上。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [AWS 永久免費服務額度](https://aws.amazon.com/free/) | VPS/雲服務 | 超過 30 個 AWS 服務在免費與付費方案中均提供永久免費的每月用量額度。若超過這些限制或存取付費功能，信用額度將自動應用以支付費用。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含：無限制 API 請求、50,000 個每月活躍用戶（MAU）、500 MB 資料庫大小、共享 CPU 與 500 MB R | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案（Free Plan）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 DNS、DDoS 防護、CDN、Universal SSL 等功能，費用為每月 $0。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Zero Trust 免費方案（Free Plan）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 Zero Trust 功能，適用於 50 人以下團隊或企業測試，費用為永久免費（$0）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 100,000 次請求與 10 ms/請求的 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Zero Trust 免費方案（Free Plan）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 Zero Trust 功能，適用於 50 人以下團隊或企業測試，費用為永久免費（$0）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 100,000 次請求與 10 ms/請求的 CPU 時間。 | 約 TWD 1,270（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間及 1 TB 網路輸出（北美/歐洲） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天包含 100,000 次請求、13,000 GB-s 持續時間、50M 行讀取、100K 行寫入及 5 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB 標準儲存空間、100 萬次 Class A 操作及 1000 萬次 Class B 操作，且無出站流量費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
