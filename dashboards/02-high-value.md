@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T14:05:18.592Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T16:05:20.572Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -50,24 +50,6 @@
 | [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域免費安全防護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS 隱私保護、SSL 憑證、URL 轉發、API 及 MCP 存取 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域首年促銷價格](https://porkbun.com/products/domains) | VPS/雲服務 | 特定網域后缀（如 .xyz, .lol, .now 等）提供首年銷售價格（1st Yr Sale!），例：.xyz 首年 $1.29（原價  | 約 TWD 50（AI 估） | 長期活動 | AI 預審通過 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 免費使用 ChatGPT，包含無限制文字聊天（GPT-6）、有限次數的訊息上傳、圖片生成、語音聊天、深度研究、記憶與上下文、Codex 存取 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Claude Max 方案 API 額度贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Max 方案（$100/月）每月可獲得 $100 的 API 額度（API credits），用於在 Claude Pl | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Claude Ultra 方案 API 額度贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Ultra 方案（$200/月）每月可獲得 $200 的 API 額度（API credits），用於在 Claude  | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳方案兩個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳計費方案可獲得 2 個月免費。 | 約 TWD 13,320（AI 估） | 長期活動 | 待核實 |
-| [v0 Plus 方案限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案原價 $90 降價至 $30/user/month，並包含每用戶每月 $30 額度及登入時每用戶每日 $2 免費額度 | 約 TWD 21,000（AI 估） | 長期活動 | AI 預審通過 |
-| [v0 每日登入免費額度](https://v0.app/pricing) | AI 工具 | Plus 與 Business 方案用戶每登入一次獲得 $2 免費額度 | 約 TWD 64（AI 估） | 長期活動 | 待核實 |
-| [GAIB 上線活動 2,600,000 GAIB 空投](https://www.kucoin.com/announcement) | Crypto | GAIB 上線活動，提供 2,600,000 GAIB 空投/贈送 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kinetiq 上線活動 328,400 KNTQ 空投](https://www.kucoin.com/announcement) | Crypto | Kinetiq 上線活動，提供 328,400 KNTQ 空投/贈送 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate 註冊領取 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Launchpool 專案 #388: XAUT 存證空投](https://www.gate.com/announcements) | Crypto | 存證 USDT、GT 或 XAUT 以領取 XAUT 空投。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate 2026 週年盛典獎勵活動](https://www.gate.com/announcements) | Crypto | 支持年度明星並參與抽獎以赢取驚喜獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate BTC 和 ETH 存證 APR 提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 的存證 APR 提升至最高 5.50%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest 冠軍賽](https://www.gate.com/announcements) | Crypto | 共享 20,000 USDT 獎勵池並赢取 5% APR 提升憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD 黃金空投](https://www.gate.com/announcements) | Crypto | 進行交易以分享價值 850,000 USDx 的獎勵，並赢取最多 4,432 USDT 的 XAUT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate NVDA 期貨交易挑戰](https://www.gate.com/announcements) | Crypto | 首次交易獲得 3 USDT，並有高達 8,000 USDT 的獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Idle Earn 與 Simple Earn 限時活動 第 3 階段](https://www.gate.com/announcements) | Crypto | USDT 的 APR 最高可達 9%。 | 約 TWD 17,000（AI 估） | 長期活動 | 待核實 |
-| [Gate VIP 5 首次升級感恩回饋](https://www.gate.com/announcements) | Crypto | 首次升級至 VIP 5 即可解鎖新的 LV 滑雪裝備。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 期貨領頭交易者競賽](https://www.gate.com/announcements) | Crypto | 為領頭交易者提供 18 克金條，並擁有 5,000 USDT 的獎勵池。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 競爭最高 $100,000 獎金池。在 Kraken Pro 交易越多 xStocks，獎金池越大。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Pro ANTx 交易挑戰](https://blog.kraken.com/) | Crypto | 交易 ANTx（追蹤 Anthropic 股價）可獲得最高 $5,000 的獎金。 | 約 TWD 156,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken 黑色星期五存款與交易獎勵](https://blog.kraken.com/) | Crypto | 透過黑色星期五存款與交易獎勵獲得最多 $100 的比特幣。註冊、存入 1,000 美元的法定貨幣，並在 11 月 12 日至 12 月 1  | 約 TWD 3,200（AI 估） | 2026-12-01 | AI 預審通過 |
@@ -84,14 +66,14 @@
 | [Google Cloud 每月額度回饋 (Google AI Pro)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $10 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Google Cloud 每月額度回饋 (Google AI Ultra)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 1,280（AI 估） | 長期活動 | AI 預審通過 |
 | [YouTube Premium Lite 贈送優惠 (Google AI Pro)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案即可免費獲得 YouTube Premium Lite 個人方案，可享受較少廣告、離線播放與背景播放（ | 約 TWD 4,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年繳方案額外折扣30% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年繳方案額外折扣30% | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 免費帳戶開立](https://wise.com/) | 海外銀行/卡 | Open a free account | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Free Tier Always Free 服務](https://aws.amazon.com/free/) | VPS/雲服務 | 30 種以上 AWS 服務在每月使用限制內永遠免費，適用於 Free 與 Paid 方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd Black Friday 2026 VPS 特價](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年度方案限時折扣：1 GB 方案 $15.98/年、2.5 GB 方案 $27.98/年、4 GB 方案 $47.98/年（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 主機控管面板，享有 30 天免費試用。AdminBolt 是現代化的 hosting 控管面板 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 提供 $0/月 免費方案，包含 2 個活躍專案、無限 API 請求、每月 50,000 名活躍使用者、500 MB 資料庫大小、共享 CPU | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算額度贈送](https://supabase.com/pricing) | VPS/雲服務 | Pro 及 Team 付費方案每月包含 $10 的計算額度 (compute credits)，足以覆蓋一個 Micro 實例或抵銷其他實例 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier Always Free 服務](https://aws.amazon.com/free/) | VPS/雲服務 | 30 種以上 AWS 服務在每月使用限制內永遠免費，適用於 Free 與 Paid 方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd Black Friday 2026 VPS 特價](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年度方案限時折扣：1 GB 方案 $15.98/年、2.5 GB 方案 $27.98/年、4 GB 方案 $47.98/年（ | 約 TWD 550（AI 估） | 長期活動 | 待核實 |
+| [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 主機控管面板，享有 30 天免費試用。AdminBolt 是現代化的 hosting 控管面板 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 提供 $0/月 免費方案，包含 2 個活躍專案、無限 API 請求、每月 50,000 名活躍使用者、500 MB 資料庫大小、共享 CPU | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算額度贈送](https://supabase.com/pricing) | VPS/雲服務 | Pro 及 Team 付費方案每月包含 $10 的計算額度 (compute credits)，足以覆蓋一個 Micro 實例或抵銷其他實例 | 約 TWD 4,800（AI 估） | 長期活動 | 待核實 |
 | [Microsoft Azure 免費額度與點數](https://education.github.com/pack) | 軟體/數位服務 | 提供 25 項以上 Microsoft Azure 雲端服務之免費存取權限，以及 100 美元 Azure 點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間可免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Microsoft 365 學生免費或優惠方案](https://education.github.com/pack) | 軟體/數位服務 | 提供內建 AI 的生產力應用、1TB 雲端儲存空間及進階資料與裝置安全性的免費或優惠存取權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -117,3 +99,14 @@
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存空間、每日 100,000 次讀取請求、每日 1,000 次寫入/刪除/列表請求免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 5 GB 總儲存空間、每日 500 萬行讀取、每日 10 萬行寫入免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10,000 次標準操作免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [OpenAI ChatGPT Business 限時加倍用量促銷](https://openai.com/chatgpt/pricing/) | AI 工具 | 2024年11月30日前註冊ChatGPT Business，所有席位在12月31日前可免費獲得2倍包含用量與快訊模式。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [ElevenLabs 黑色星期五年度方案折扣](https://elevenlabs.io/pricing) | AI 工具 | 選擇年度方案最高可享 55% 折扣，活動持續至 12 月 1 日。Creator 年度首年費用 $99，Pro 年度首年費用 $445.50 | 免費（價值視使用而定） | 2025-12-01 | 待核實 |
+| [ElevenLabs 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇 Starter、Scale 或 Business 的年度計費方案時，可獲得 2 個月免費服務（例如 Starter 年繳 $60 相當 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin GAIB (GAIB) 上幣活動 — 2,600,000 GAIB 贈送](https://www.kucoin.com/announcement) | Crypto | 上幣活動期間贈送 2,600,000 GAIB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Kinetiq (KNTQ) 上幣活動 — 328,400 KNTQ 贈送](https://www.kucoin.com/announcement) | Crypto | 上幣活動期間贈送 328,400 KNTQ。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Sign up rewards](https://www.gate.com/announcements) | Crypto | Sign up to claim 10,000+ USDT rewards | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate NVDA Futures Trading Challenge](https://www.gate.com/announcements) | Crypto | 3 USDT on Your First Trade, Up to 8,000 USDT in Rewards | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate U.S. Stocks & Options Trading Rewards](https://www.gate.com/announcements) | Crypto | Get 20 USDT in Stock Trial Funds | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate SOXL, SOXS & QQQ Futures Airdrop](https://www.gate.com/announcements) | Crypto | Register to Claim 5 USDT, Up to 240 USDT Per Person | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Convert Lucky Draw](https://www.gate.com/announcements) | Crypto | Unlock Mystery Boxes with $1, Win Up to 10 SOL | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Thanksgiving VIP Welcome Season](https://www.gate.com/announcements) | Crypto | Upgrade to VIP 5 for the First Time and Unlock New LV Ski Gear | 免費（價值視使用而定） | 長期活動 | 待核實 |
