@@ -3848,7 +3848,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-11-30T20:05:16.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供限時免費存取權限與會員資格。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Learn Backend Development, DevOps, and Data Analysis with 3 months of free access to Boot.dev’s complete interactive membership.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 33300,
+      "basis": "ai-estimate",
+      "note": "Boot.dev 標準會員月費約 9.99 美元，3 個月約 30 美元，依匯率 35 計算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261130-10",
@@ -3876,7 +3909,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T20:05:16.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供長達兩年的免費產品授權及開發者工具，屬於明確的免費方案/額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get 1Password free for 2 years, including 1Password Developer Tools",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "GitHub Student Developer Pack",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1600,
+      "basis": "ai-estimate",
+      "note": "以 1Password Personal 方案月費 4.99 美元計算，兩年（24 個月）約為 119.76 美元，換算為新台幣約 3800 元；考量可能僅部分功能免費或學生折扣率保守估計為半價，故估算約 1900 元，並取整數調整為保守估值 1600 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261130-11",
@@ -3904,7 +3968,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T20:05:16.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對學生身分提供付費版本的免費存取權，屬於學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free access to all Termius Pro and Termius Team features, while you're a student.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "while you're a student",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "以 Termius Pro 常見月費約 $10-12 USD 計算，保守估算一年約 $120 USD，匯率以 30 計算約 3600 元；考慮到學生可能非全年使用或版本差異，保守取整數 1500 元作為第一年價值估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261130-12",
@@ -3932,7 +4027,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-11-30T12:06:04.868Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T20:05:16.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面明確提供給特定年齡區間學生的免費雲端服務存取權限，屬於學生優惠與免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free access to Azure App Services, Azure Functions, Notification Hubs, MySQL database from MySQL in-app, Application Insights, Azure DevOps.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "For students age 13-17.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6000,
+      "basis": "ai-estimate",
+      "note": "保守假設該生每年使用基礎 Azure DevOps 服務約 50 小時，依照市場標準每小時 1 美元估算，換算成新台幣約 6000 元；此估算未包含其他未列出的 Azure 服務潛在價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "aws-startups-credits-20261130-1",
@@ -3964,7 +4090,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-30T12:06:46.803Z",
     "lastVerified": "2026-11-30",
     "risks": "額度為促銷性質，受 AWS Promotional Credit Terms & Conditions 約束,需滿足特定融資階段與帳戶類型條件，不符資格將無法申請,Activate Portfolio 需依賴第三方機構（VC/Accelerator）的 Org ID，若無支持機構則限 Founders 層級額度",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T20:05:16.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供針對符合條件新創公司的促銷額度（Credits）。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Apply for up to $200,000 in AWS Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "aws-startups-credits-20261130-2",
@@ -3992,7 +4151,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-11-30T12:06:46.803Z",
     "lastVerified": "2026-11-30",
     "risks": "僅限於沒有現有 Activate Credits 的符合資格新創",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T20:05:16.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供針對新創的促銷額度（Credits），並明確標示為 Kiro Startup Credits 與 Activate Credits 的進入點。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build faster with Kiro\nTurn prompts into working code, structured designs, and implementation tasks with an agentic development environment built on frontier models. Start with Kiro Startup Credits, then grow into Activate Credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "(Available to eligible startups without current Activate Credits)",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 30000,
+      "basis": "ai-estimate",
+      "note": "頁面未明確標示 Kiro Startup Credits 的金額，保守估算一般新創在初期開發階段（約 3 個月）使用 AI 輔助工具與基礎雲端資源的價值約為 30,000 新台幣。",
+      "confidence": "low"
+    }
   },
   {
     "id": "cloudflare-plans-20261130-1",
@@ -4021,7 +4211,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T14:05:44.539Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T20:05:16.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Free 方案每月 0 美元且包含部分基礎功能，屬於免費額度類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "For personal or hobby projects that aren&#x27;t business-critical.\n$0\n/month",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261130-2",
@@ -4050,7 +4260,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-11-30T14:05:44.539Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-11-30T20:05:16.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案標示為免費且額度永久有效，屬於免費方案類型。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\nTeams under 50 users or enterprise proof-of-concept tests.\n$0\nforever",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Teams under 50 users or enterprise proof-of-concept tests.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261130-3",
