@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T12:05:20.995Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T14:05:18.592Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,16 +45,6 @@
 | [ZA Bank PowerDraw Up to 11% Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 提供最高 11% 的消費回饋 (Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Them's Fightin' Herds，原價 289 TWD，活動期間免費。 | 約 TWD 289（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Model Builder: Complete Edition，原價 318 TWD，活動期間免費。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare 免費方案（Free Plan）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 DNS、DDoS 防護、CDN、Universal SSL 等功能，費用為每月 $0。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Zero Trust 免費方案（Free Plan）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 Zero Trust 功能，適用於 50 人以下團隊或企業測試，費用為永久免費（$0）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 100,000 次請求與 10 ms/請求的 CPU 時間。 | 約 TWD 1,270（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間及 1 TB 網路輸出（北美/歐洲） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天包含 100,000 次請求、13,000 GB-s 持續時間、50M 行讀取、100K 行寫入及 5 GB 儲存空間。 | 約 TWD 2,320（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB 標準儲存空間、100 萬次 Class A 操作及 1000 萬次 Class B 操作，且無出站流量費。 | 約 TWD 50（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 1 GB 儲存空間、100,000 次讀取請求及 1,000 次寫入/刪除/列出請求。 | 約 TWD 750（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 5 GB 儲存空間、500 萬行讀取及 10 萬行寫入。 | 約 TWD 340（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天包含 10,000 次標準操作。 | 約 TWD 126（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天包含 100,000 次查詢，且查詢費用為免費。 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
 | [玉山雙11購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享9,800元回饋 | 約 TWD 5,875（AI 估） | 2026-11-30 | 待核實 |
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -86,14 +76,14 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，包含 100 個專案，每個專案每月 100 CU-hrs、1 GB 儲存空間，以及 5 GB 物件儲存。無需信用卡。 | 約 TWD 7,344（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創公司計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創公司提供最高 10 萬美元的點數（credits）支持，以幫助更快啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Humble Choice 黑五網一優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 以 114.99 美元訂閱一年的 Humble Choice，每個月獲得精選 PC 遊戲，會員在商店購物最高可節省 20%，且訂閱費低於 1 | 免費（價值視使用而定） | 2026-11-30 | 待核實 |
-| [Humble Bundle 任意價格付費方案](https://www.humblebundle.com/) | 軟體/數位服務 | 多種遊戲與書籍捆綁包（如 AI 書籍、Azure 認證、Clip Studio Paint 等）提供「Pay What You Want」模 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [黑五遊戲商店折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，例如 STARFIELD 50% 折扣（25.00 美元）、FINAL FANTASY VII REBIRTH 85% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 任意價格付費方案](https://www.humblebundle.com/) | 軟體/數位服務 | 多種遊戲與書籍捆綁包（如 AI 書籍、Azure 認證、Clip Studio Paint 等）提供「Pay What You Want」模 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [黑五遊戲商店折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，例如 STARFIELD 50% 折扣（25.00 美元）、FINAL FANTASY VII REBIRTH 85% | 約 TWD 800（AI 估） | 長期活動 | 待核實 |
+| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用。 | 約 TWD 35（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每個席位每月 $0，提供有限儲存空間、10 位外部賓客限制、512 MB 檔案儲存空間、7 天頁面歷史記錄、1 個基本表單、1 個已發布頁面 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最高 20%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google Cloud 每月額度回饋 (Google AI Pro)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $10 的 Google Cloud 額度，來自 Google Developer Program。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google Cloud 每月額度回饋 (Google AI Ultra)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [YouTube Premium Lite 贈送優惠 (Google AI Pro)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案即可免費獲得 YouTube Premium Lite 個人方案，可享受較少廣告、離線播放與背景播放（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最高 20%。 | 約 TWD 2,280（AI 估） | 長期活動 | 待核實 |
+| [Google Cloud 每月額度回饋 (Google AI Pro)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $10 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Google Cloud 每月額度回饋 (Google AI Ultra)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 每月提供 $40 的 Google Cloud 額度，來自 Google Developer Program。 | 約 TWD 1,280（AI 估） | 長期活動 | AI 預審通過 |
+| [YouTube Premium Lite 贈送優惠 (Google AI Pro)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案即可免費獲得 YouTube Premium Lite 個人方案，可享受較少廣告、離線播放與背景播放（ | 約 TWD 4,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年繳方案額外折扣30% | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 免費帳戶開立](https://wise.com/) | 海外銀行/卡 | Open a free account | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -116,3 +106,14 @@
 | [Microsoft Azure (13-17歲) 免費存取](https://education.github.com/pack) | 軟體/數位服務 | 提供 Azure App Services、Azure Functions、Notification Hubs、MySQL 資料庫（來自應用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits 免費額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。分兩層：1. Activate Founders：最高 $5,000 USD，起始 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kiro Startup Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 新創額度，可用於將提示詞轉化為可運行的程式碼、結構化設計與實作任務（基於尖端模型）。此額度可作為進入 Activate Cr | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 0 美元，包含無限 DDoS 保護、CDN、Universal SSL 證書，適用於個人或閒置專案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare SASE / Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0 forever），支援 50 人以下團隊，包含社群論壇與 Discord 支援。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求免費，以及每請求 10 ms CPU 時間免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間以及 1 TB 網路出站流量（北美/歐洲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求、13,000 GB-s 持續時間、50M 行讀取、100K 行寫入、5 GB 儲存空間免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時數及 3 個並行瀏覽器免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、每調用 10 ms CPU 時間及 1 GB 儲存空間免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次 A 類操作、1000 萬次 B 類操作免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存空間、每日 100,000 次讀取請求、每日 1,000 次寫入/刪除/列表請求免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 5 GB 總儲存空間、每日 500 萬行讀取、每日 10 萬行寫入免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10,000 次標準操作免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
