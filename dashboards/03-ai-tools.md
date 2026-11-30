@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T16:05:20.572Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-11-30T18:05:18.455Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -28,6 +28,4 @@
 | [YouTube Premium Lite 贈送優惠 (Google AI Pro)](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案即可免費獲得 YouTube Premium Lite 個人方案，可享受較少廣告、離線播放與背景播放（ | 約 TWD 4,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年繳方案額外折扣30% | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [OpenAI ChatGPT Business 限時加倍用量促銷](https://openai.com/chatgpt/pricing/) | AI 工具 | 2024年11月30日前註冊ChatGPT Business，所有席位在12月31日前可免費獲得2倍包含用量與快訊模式。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
-| [ElevenLabs 黑色星期五年度方案折扣](https://elevenlabs.io/pricing) | AI 工具 | 選擇年度方案最高可享 55% 折扣，活動持續至 12 月 1 日。Creator 年度首年費用 $99，Pro 年度首年費用 $445.50 | 免費（價值視使用而定） | 2025-12-01 | 待核實 |
 | [ElevenLabs 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇 Starter、Scale 或 Business 的年度計費方案時，可獲得 2 個月免費服務（例如 Starter 年繳 $60 相當 | 免費（價值視使用而定） | 長期活動 | 待核實 |
