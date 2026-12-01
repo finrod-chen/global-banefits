@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T20:05:22.038Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T22:05:17.029Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [AWS Free Tier 6個月免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 新註冊帳戶可獲得最高 200 美元信用額度。立即獲得 100 美元，在探索主要服務時可再賺取 100 美元。這 200 美元可分 6 個月使 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
-| [RackNerd Black Friday 2026 VPS 特價](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 方案特價，起價 $15.98/年（含 1 vCPU, 20 GB SSD, 1 GB RAM, 3 TB 流量等）；其他規格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd Black Friday 2026 VPS 特價](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 方案特價，起價 $15.98/年（含 1 vCPU, 20 GB SSD, 1 GB RAM, 3 TB 流量等）；其他規格 | 約 TWD 1,552（AI 估） | 長期活動 | 待核實 |
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 安裝 AdminBolt  hosting 控制台可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 免費方案月費 $0，提供 500 MB 資料庫容量、50,000 每月活躍用戶（MAU）、5 GB 出站流量、1 GB 檔案儲存空間及無限  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase Pro 方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案（$25/月起）包含 $10/月的計算資源額度（compute credits），可覆蓋一個 Micro 執行個體或抵銷其他執行 | 免費（價值視使用而定） | 長期活動 | 待核實 |
