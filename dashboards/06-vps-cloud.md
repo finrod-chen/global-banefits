@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T03:13:50.125Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T04:05:17.854Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -17,7 +17,7 @@
 | [DigitalOcean VPC 免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立無限多個 VPC；數據中心內的 VPC 資料傳輸免費；Ingress 資料傳輸免費；VPC NAT Gateway 每個節點 $4 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Databases 免費備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | Managed Databases 方案包含免費每日備份與自動故障轉移。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案包含免費控制平面 (Free control plane) 與免費頻寬額度。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立和部署 3 個靜態網站。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立和部署 3 個靜態網站。 | 約 TWD 27,000（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 其他免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費的 Reserved IPs（指派給 Droplet 時）、免費 DNS 管理、免費 Cloud Firewalls、以及當基礎架構 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Free Tier Always Free Services](https://aws.amazon.com/free/) | VPS/雲服務 | 超過30項AWS服務在Free和Paid方案下均提供每月用量限制的永久免費使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Free Tier Short-Term Trial](https://aws.amazon.com/free/) | VPS/雲服務 | 可透過有限的免費試用體驗選定的 Paid plan 服務。試用從啟用服務時開始，超過試用限制的合格信用額度將自動應用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

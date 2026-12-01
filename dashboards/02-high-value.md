@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T03:13:50.125Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T04:05:17.854Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -66,14 +66,14 @@
 | [DigitalOcean VPC 免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立無限多個 VPC；數據中心內的 VPC 資料傳輸免費；Ingress 資料傳輸免費；VPC NAT Gateway 每個節點 $4 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Databases 免費備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | Managed Databases 方案包含免費每日備份與自動故障轉移。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案包含免費控制平面 (Free control plane) 與免費頻寬額度。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立和部署 3 個靜態網站。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立和部署 3 個靜態網站。 | 約 TWD 27,000（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 其他免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費的 Reserved IPs（指派給 Droplet 時）、免費 DNS 管理、免費 Cloud Firewalls、以及當基礎架構 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案，享有減少廣告觀看體驗。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，讓使用者及最多 5 名同住成員享受無廣告、離 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 每月 $10 雲端抵用金](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得每月 $10 的 Google Cloud 抵用金（來自 Google 開發者計劃）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Ultra 每月 $40 雲端抵用金](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得每月 $40 的 Google Cloud 抵用金（來自 Google 開發者計劃）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 每月 200 Colab 計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得擴大的 Google Colab 存取權限，包括每月 200 個計算單元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Ultra 每月 2,000 Colab 計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得擴大的 Google Colab 存取權限，包括每月 2,000 個計算單元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案，享有減少廣告觀看體驗。 | 約 TWD 3,600（AI 估） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，讓使用者及最多 5 名同住成員享受無廣告、離 | 約 TWD 50,400（AI 估） | 長期活動 | AI 預審通過 |
+| [Google AI Pro 每月 $10 雲端抵用金](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得每月 $10 的 Google Cloud 抵用金（來自 Google 開發者計劃）。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Google AI Ultra 每月 $40 雲端抵用金](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得每月 $40 的 Google Cloud 抵用金（來自 Google 開發者計劃）。 | 約 TWD 1,280（AI 估） | 長期活動 | 待核實 |
+| [Google AI Pro 每月 200 Colab 計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得擴大的 Google Colab 存取權限，包括每月 200 個計算單元。 | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
+| [Google AI Ultra 每月 2,000 Colab 計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得擴大的 Google Colab 存取權限，包括每月 2,000 個計算單元。 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
 | [Google AI Pro 免費獲得 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium，享受基於 Gemini 的健康教練服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Ultra 免費獲得 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium，享受基於 Gemini 的健康教練服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年繳方案享有額外 30% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |

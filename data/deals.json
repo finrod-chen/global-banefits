@@ -3243,7 +3243,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-11-30T18:06:24.280Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-01T04:05:17.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出常態性的免費額度（3 個靜態網站），屬於免費方案額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build and deploy 3 static sites for free",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 27000,
+      "basis": "ai-estimate",
+      "note": "保守假設 1 個靜態網站每月成本約 90 元（$3 USD x 30 天 x 3 個網站），一年 12 個月總計 27,000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20261130-8",
@@ -3269,7 +3295,30 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-11-30T18:06:24.280Z",
     "lastVerified": "2026-11-30",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-01T04:05:17.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該頁面列出的免費資源屬於基礎架構的常態定價與功能內含項目，而非特定期間的促銷、限時折扣或新用戶專屬獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Reserved IPs when assigned to a Droplet\nIndustry leading bandwidth pricing, Droplets include free outbound data transfer, starting at 500 GiB / mo\nFree DNS management\nFree cloud firewalls\nCollect metrics on visibility, monitor Droplet ",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gemini-plans-20261130-1",
@@ -3297,7 +3346,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-30T22:05:43.887Z",
     "lastVerified": "2026-11-30",
     "risks": "YouTube Premium Lite 可用性因國家而異；訂閱包含持續付費，可隨時取消。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-01T04:05:17.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "訂閱 Google AI Pro 方案包含 YouTube Premium Lite 個人方案，屬於搭配提供的附加權益。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "A Google AI Pro subscription comes with YouTube Premium Lite — see fewer ads on most videos, at no extra cost.",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Availability varies by country – see full list of countries where Google AI Pro and YouTube Premium are supported.",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3600,
+      "basis": "ai-estimate",
+      "note": "以 YouTube Premium Lite 個人方案在美國的單價約 $6.99/月估算，一年約 $83.88，換算成新台幣約 3600 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gemini-plans-20261130-2",
@@ -3325,7 +3407,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-30T22:05:43.887Z",
     "lastVerified": "2026-11-30",
     "risks": "YouTube Premium 家庭方案可用性因國家而異；訂閱包含持續付費，可隨時取消。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-01T04:05:17.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案將高價會員權益（YouTube Premium 家庭方案）作為訂閱 Google AI Ultra 方案的免費贈品提供。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "When you get a Google AI Ultra subscription, you’ll also get a YouTube Premium Family plan for no additional cost — enjoy ad-free YouTube and YouTube Music, offline and in the background for you and up to 5 household members. 11",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "YouTube Premium Family plan is available in over 100 countries – see full list of countries .",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 50400,
+      "basis": "ai-estimate",
+      "note": "以美國 YouTube Premium 家庭方案每月 $13.99 計算，一年價值約 $167.88，換算為新台幣約 $50,400。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gemini-plans-20261130-3",
@@ -3353,7 +3466,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-30T22:05:43.887Z",
     "lastVerified": "2026-11-30",
     "risks": "僅限符合資格的開發者或帳戶；訂閱包含持續付費，可隨時取消。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-01T04:05:17.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是 Google AI Pro 方案內建的一般付費方案權益，而非獨立的限時優惠或免費額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$10 in monthly Google Cloud credits from Google Developer Program.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "$10 in monthly Google Cloud credits from Google Developer Program.",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gemini-plans-20261130-4",
@@ -3381,7 +3524,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-30T22:05:43.887Z",
     "lastVerified": "2026-11-30",
     "risks": "僅限符合資格的開發者或帳戶；訂閱包含持續付費，可隨時取消。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-01T04:05:17.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該抵用金是常態付費方案（Google AI Ultra）內含的權益，非限時折扣或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$40 in monthly Google Cloud credits from Google Developer Program.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1280,
+      "basis": "explicit-amount",
+      "usd": 40,
+      "quote": "$40 in monthly Google Cloud credits from Google Developer Program.",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gemini-plans-20261130-5",
@@ -3409,7 +3582,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-30T22:05:43.887Z",
     "lastVerified": "2026-11-30",
     "risks": "訂閱包含持續付費，可隨時取消。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-01T04:05:17.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是訂閱 Google AI Pro 方案後的常態付費權益，並非限時優惠或免費試用。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get expanded access to powerful accelerators and longer runtimes in Google Colab with 200 compute units per month.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4000,
+      "basis": "ai-estimate",
+      "note": "200 compute units 相當於約 200 小時的 Colab 運算，依一般 A100 GPU 每小時 1 美元估算，價值約 200 美元，換算新台幣約 6,000 元，保守估算為 4,000 元。",
+      "confidence": "low"
+    }
   },
   {
     "id": "gemini-plans-20261130-6",
@@ -3437,7 +3638,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-11-30T22:05:43.887Z",
     "lastVerified": "2026-11-30",
     "risks": "訂閱包含持續付費，可隨時取消。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-01T04:05:17.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是 Google AI Ultra 方案內含的常態服務權益（計算資源額度），屬於一般付費方案的內容，而非獨立的免費贈送或限時折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get higher access to powerful accelerators and longer runtimes in Google Colab with 2,000 compute units per month.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2000,
+      "basis": "ai-estimate",
+      "note": "保守估算：假設 Google Colab 每月 2,000 個計算單元的價值約為 $1 到 $2 美元（依據一般 Colab 付費方案 $4.99-$13.34 月費的比例，2000 單元通常代表極低的資源使用量或僅作為基本額度）。一年 12 個月約 $12-$24 美元，換算約 400-800 新台幣。考慮到這是 Pro 與 Ultra 的常態功能，且 Pro 已有 200 單元，Ultra 提升至 2000 元，但具體市場價值難以精確量化，故取低估值 2,000 TWD 作為保守估计（實際價值可能遠高於此，因為它允許更高的使用上限）。*註：由於缺乏官方對計算單元的明確定價，此估值極低。*",
+      "confidence": "low"
+    }
   },
   {
     "id": "gemini-plans-20261130-7",
