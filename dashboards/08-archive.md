@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T06:05:17.850Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T08:05:18.684Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -105,3 +105,9 @@
 | [ElevenLabs 黑色星期五年度方案折扣](https://elevenlabs.io/pricing) | AI 工具 | endDate passed | 2026-11-30T18:05:18.455Z |
 | [Humble Choice 黑五網一優惠](https://www.humblebundle.com/) | 軟體/數位服務 | endDate passed | 2026-12-01T00:05:17.231Z |
 | [GitHub Copilot 30% 折扣優惠](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-01T00:05:17.231Z |
+| [ChatGPT Business 限時促銷](https://openai.com/chatgpt/pricing/) | AI 工具 | endDate passed | 2026-12-01T08:05:18.684Z |
+| [Gate Launchpool Project #388: XAUT 空投](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-01T08:05:18.684Z |
+| [Gate 2026 Annual Gala 年度盛典活動](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-01T08:05:18.684Z |
+| [Gate CFD Gold Airdrop 黃金空投](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-01T08:05:18.684Z |
+| [Gate NVDA Futures Trading Challenge 英偉達期貨挑戰賽](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-01T08:05:18.684Z |
+| [Gate Thanksgiving VIP Welcome Season 感恩節 VIP 迎新季](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-01T08:05:18.684Z |

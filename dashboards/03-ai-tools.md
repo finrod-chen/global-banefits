@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T06:05:17.850Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T08:05:18.684Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -33,7 +33,6 @@
 | [Google AI Ultra 免費獲得 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium，享受基於 Gemini 的健康教練服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年繳方案享有額外 30% 折扣 | 約 TWD 960（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
-| [ChatGPT Business 限時促銷](https://openai.com/chatgpt/pricing/) | AI 工具 | 於12月7日前註冊ChatGPT Business，即可在12月31日前為所有席位免費獲得2倍用量與快速模式。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
 | [Claude Pro 年繳方案折扣](https://claude.com/pricing) | AI 工具 | 年繳每月$17（需預先支付$200），相較於月繳$20享有折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs Black Friday 年繳折扣](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案最高享有 55% 折扣。Creator 首年年繳 $99，Pro 新用戶首年年繳 $445.50，Scale 年繳 $2,990，B | 免費（價值視使用而定） | 2026-12-01 | 待核實 |
 | [ElevenLabs 免費方案 (Free Tier)](https://elevenlabs.io/pricing) | AI 工具 | 每月 $0。包含每月 10k credits，3 個 Studio 專案，文字轉語音、語音轉文字、音效、聲音設計、音樂製作等功能。限制為 3 | 免費（價值視使用而定） | 長期活動 | 待核實 |
