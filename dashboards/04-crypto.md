@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T00:05:17.231Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T02:05:16.458Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -19,8 +19,8 @@
 | [Gate NVDA Futures Trading Challenge](https://www.gate.com/announcements) | Crypto | 3 USDT on Your First Trade, Up to 8,000 USDT in Rewards | 約 TWD 256,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate U.S. Stocks & Options Trading Rewards](https://www.gate.com/announcements) | Crypto | Get 20 USDT in Stock Trial Funds | 約 TWD 640（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate SOXL, SOXS & QQQ Futures Airdrop](https://www.gate.com/announcements) | Crypto | Register to Claim 5 USDT, Up to 240 USDT Per Person | 約 TWD 7,680（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Convert Lucky Draw](https://www.gate.com/announcements) | Crypto | Unlock Mystery Boxes with $1, Win Up to 10 SOL | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Thanksgiving VIP Welcome Season](https://www.gate.com/announcements) | Crypto | Upgrade to VIP 5 for the First Time and Unlock New LV Ski Gear | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Convert Lucky Draw](https://www.gate.com/announcements) | Crypto | Unlock Mystery Boxes with $1, Win Up to 10 SOL | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Thanksgiving VIP Welcome Season](https://www.gate.com/announcements) | Crypto | Upgrade to VIP 5 for the First Time and Unlock New LV Ski Gear | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken bStocks to xStocks 0.25% Monthly Bonus](https://blog.kraken.com/) | Crypto | 匯出 bStocks 換成 xStocks，每月獲得 0.25% 的推廣獎勵，以持有的 xStocks 支付，且無點差與手續費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 xStocks，競爭最高 100,000 美元的獎池，交易量越大獎池越大。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | Krak 信用卡提供最高 4% 的現金回饋，以美元或比特幣支付。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

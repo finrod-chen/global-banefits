@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T00:05:17.231Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T02:05:16.458Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,8 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [AWS Activate Credits 免費額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。分兩層：1. Activate Founders：最高 $5,000 USD，起始 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kiro Startup Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 新創額度，可用於將提示詞轉化為可運行的程式碼、結構化設計與實作任務（基於尖端模型）。此額度可作為進入 Activate Cr | 約 TWD 30,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 0 美元，包含無限 DDoS 保護、CDN、Universal SSL 證書，適用於個人或閒置專案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE / Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0 forever），支援 50 人以下團隊，包含社群論壇與 Discord 支援。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求免費，以及每請求 10 ms CPU 時間免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -41,3 +39,7 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、5 GB 物件儲存、100 個專案上限、無限制團隊成員、10 個分支。此方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最高 $100,000 的信用額度 (credits) 協助早期新創企業快速啟動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費體驗 Claimable Neon](https://neon.com/pricing) | VPS/雲服務 | 無需帳戶或信用卡即可立即獲得一個 Postgres 專案，限制為 100 MB 儲存空間和 1 GB 網路傳輸量。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits (Activate Founders)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 5,000 USD 的 AWS 促銷額度，初始提供 1,000 USD 額度，特定參與者有資格獲得額外額度直至 5,000 USD。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits (Activate Portfolio)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 200,000 USD 的 AWS 促銷額度，適用於 Pre-Series B 融資階段的投資組合新創。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 USD 以上的 AWS 額度，額度隨新創工作負載規模擴展，曾部署從數千到數百萬美元不等的額度投資。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發環境的啟動額度，讓新創公司利用前沿模型將提示轉為程式碼、結構化設計與實施任務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
