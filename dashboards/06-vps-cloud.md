@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T04:05:17.854Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T06:05:17.850Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -19,8 +19,8 @@
 | [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案包含免費控制平面 (Free control plane) 與免費頻寬額度。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立和部署 3 個靜態網站。 | 約 TWD 27,000（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 其他免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費的 Reserved IPs（指派給 Droplet 時）、免費 DNS 管理、免費 Cloud Firewalls、以及當基礎架構 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Free Tier Always Free Services](https://aws.amazon.com/free/) | VPS/雲服務 | 超過30項AWS服務在Free和Paid方案下均提供每月用量限制的永久免費使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Free Tier Short-Term Trial](https://aws.amazon.com/free/) | VPS/雲服務 | 可透過有限的免費試用體驗選定的 Paid plan 服務。試用從啟用服務時開始，超過試用限制的合格信用額度將自動應用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier Always Free Services](https://aws.amazon.com/free/) | VPS/雲服務 | 超過30項AWS服務在Free和Paid方案下均提供每月用量限制的永久免費使用。 | 約 TWD 300,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Free Tier Short-Term Trial](https://aws.amazon.com/free/) | VPS/雲服務 | 可透過有限的免費試用體驗選定的 Paid plan 服務。試用從啟用服務時開始，超過試用限制的合格信用額度將自動應用。 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd 黑色星期五 2026 特價 VPS](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年費特惠，1 GB RAM 方案 $15.98/年，2.5 GB RAM 方案 $27.98/年，4 GB RAM 方案 $ | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月度活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 流量、5 GB 快取流量、1 GB 檔案儲存 | 免費（價值視使用而定） | 長期活動 | 待核實 |
