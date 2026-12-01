@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T10:05:18.947Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T12:05:17.569Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -111,3 +111,4 @@
 | [Gate CFD Gold Airdrop 黃金空投](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-01T08:05:18.684Z |
 | [Gate NVDA Futures Trading Challenge 英偉達期貨挑戰賽](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-01T08:05:18.684Z |
 | [Gate Thanksgiving VIP Welcome Season 感恩節 VIP 迎新季](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-01T08:05:18.684Z |
+| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-01T12:05:17.569Z |
