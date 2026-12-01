@@ -4360,5 +4360,95 @@
     "status": "expired",
     "archivedAt": "2026-11-30T18:05:18.455Z",
     "archiveReason": "endDate passed"
+  },
+  {
+    "id": "humble-bundle-20261130-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Choice 黑五網一優惠",
+    "category": "software",
+    "summary": "以 114.99 美元訂閱一年的 Humble Choice，每個月獲得精選 PC 遊戲，會員在商店購物最高可節省 20%，且訂閱費低於 10 美元/月，隨時可跳過某個月。使用代碼 HOLIDAY26 可將一年訂閱作為禮物送給朋友或自己。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-11-30",
+    "ongoing": false,
+    "steps": [
+      "訪問 Humble Bundle 首頁或優惠頁面",
+      "點擊「Get the offer」",
+      "選擇訂閱方案",
+      "在結帳時輸入優惠代碼 HOLIDAY26（適用於送禮或自購）"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-11-30T08:06:58.210Z",
+    "lastVerified": "2026-11-30",
+    "risks": "訂閱可能涉及自動續約（頁面提及可隨時跳過，但未明確說明取消機制）,優惠代碼 HOLIDAY26 於 2026-11-30 過期",
+    "status": "expired",
+    "review": {
+      "at": "2026-11-30T12:05:20.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是限時折扣與贈品活動，提供年度訂閱折扣價格及透過代碼贈送訂閱的資格，而非一般定價或免費額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Score 1 year of Humble Choice for $114.99 USD this BFCM! Use code HOLIDAY26 at checkout to give a year of Choice to a friend or yourself!",
+          "found": false
+        },
+        {
+          "field": "endDate",
+          "quote": "C oupon expires on November 30, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "archivedAt": "2026-12-01T00:05:17.231Z",
+    "archiveReason": "endDate passed"
+  },
+  {
+    "id": "copilot-plans-20261130-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 30% 折扣優惠",
+    "category": "ai",
+    "summary": "12月31日前，Copilot Fusion 使用量享有 30% 折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "12月31日前使用 Copilot Fusion"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-11-30T22:06:18.535Z",
+    "lastVerified": "2026-11-30",
+    "risks": "折扣將於12月31日結束，之後價格可能恢復原價。",
+    "status": "expired",
+    "archivedAt": "2026-12-01T00:05:17.231Z",
+    "archiveReason": "endDate passed"
   }
 ]

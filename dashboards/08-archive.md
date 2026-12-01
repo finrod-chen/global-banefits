@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-11-30T22:05:16.505Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T00:05:17.231Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -103,3 +103,5 @@
 | [GitHub Copilot 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-11-30T10:05:15.999Z |
 | [OpenAI ChatGPT Business 限時加倍用量促銷](https://openai.com/chatgpt/pricing/) | AI 工具 | endDate passed | 2026-11-30T18:05:18.455Z |
 | [ElevenLabs 黑色星期五年度方案折扣](https://elevenlabs.io/pricing) | AI 工具 | endDate passed | 2026-11-30T18:05:18.455Z |
+| [Humble Choice 黑五網一優惠](https://www.humblebundle.com/) | 軟體/數位服務 | endDate passed | 2026-12-01T00:05:17.231Z |
+| [GitHub Copilot 30% 折扣優惠](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-01T00:05:17.231Z |
