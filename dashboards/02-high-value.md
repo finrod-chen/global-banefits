@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T14:05:20.908Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T16:05:23.285Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -41,28 +41,15 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Them's Fightin' Herds，原價 289 TWD，活動期間免費。 | 約 TWD 289（AI 估） | 長期活動 | 待核實 |
-| [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 限時免費領取遊戲 Model Builder: Complete Edition，原價 318 TWD，活動期間免費。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會中 HKD 1,000,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 最高 11% 回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank Shopping Offer](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每請求 10 毫秒 CPU 時間 | 約 TWD 150（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-小時記憶體、375 vCPU-分鐘 CPU、200 GB-小時磁碟空間、1 TB 網路出站流量（北美/歐洲） | 約 TWD 14,300（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求、每日 13,000 GB-秒持續時間、每日 5000 萬行 SQL 讀取、每日 10 萬行 SQL 寫入、5  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時間、3 個並發瀏覽器 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、每次調用 10 毫秒 CPU 時間、1 GB 儲存空間 | 約 TWD 351（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 10 GB-月標準儲存空間、100 萬次 Class A 操作、1000 萬次 Class B 操作 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存資料、每日 10 萬次讀取請求、每日 1,000 次寫入/刪除/列出請求 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 5 GB 總儲存空間、每日 500 萬行讀取、每日 10 萬行寫入 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10,000 次標準操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次查詢 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers Analytics Engine 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 個寫入資料點、每日 10,000 個讀取查詢 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Pro 年繳方案折扣](https://claude.com/pricing) | AI 工具 | 年繳每月$17（需預先支付$200），相較於月繳$20享有折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs Black Friday 年繳折扣](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案最高享有 55% 折扣。Creator 首年年繳 $99，Pro 新用戶首年年繳 $445.50，Scale 年繳 $2,990，B | 免費（價值視使用而定） | 2026-12-01 | 待核實 |
+| [Claude Pro 年繳方案折扣](https://claude.com/pricing) | AI 工具 | 年繳每月$17（需預先支付$200），相較於月繳$20享有折扣 | 約 TWD 25（AI 估） | 長期活動 | 待核實 |
+| [ElevenLabs Black Friday 年繳折扣](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案最高享有 55% 折扣。Creator 首年年繳 $99，Pro 新用戶首年年繳 $445.50，Scale 年繳 $2,990，B | 約 TWD 1,760（AI 估） | 2026-12-01 | AI 預審通過 |
 | [ElevenLabs 免費方案 (Free Tier)](https://elevenlabs.io/pricing) | AI 工具 | 每月 $0。包含每月 10k credits，3 個 Studio 專案，文字轉語音、語音轉文字、音效、聲音設計、音樂製作等功能。限制為 3 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Sign up 10,000+ USDT 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest Championship 自動投資錦標賽](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎池，並可獲得上浮 5% 的 APR 提升代金券。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Idle Earn × Simple Earn Limited-Time Event Phase 3 限時活動](https://www.gate.com/announcements) | Crypto | USDT 最高可賺取 9% APR。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Sign up 10,000+ USDT 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Auto-Invest Championship 自動投資錦標賽](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎池，並可獲得上浮 5% 的 APR 提升代金券。 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Idle Earn × Simple Earn Limited-Time Event Phase 3 限時活動](https://www.gate.com/announcements) | Crypto | USDT 最高可賺取 9% APR。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate Futures Points Airdrop #175 期貨積分空投](https://www.gate.com/announcements) | Crypto | 領取 0.014 MUG 及 100 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Prediction Markets × Event Contracts Challenge Week 預測市場挑戰週](https://www.gate.com/announcements) | Crypto | 邀請朋友分享 40,000 USDT 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Prediction Markets F1 Prediction Challenge F1 預測挑戰賽](https://www.gate.com/announcements) | Crypto | 首單獲得 20 USDT，分享 40,000 USDT 獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -109,3 +96,16 @@
 | [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，包含 1,000 或 2,000 AI credits，視選擇的方案而定。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp Membership 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可節省高達 40% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | $0 每位使用者/月，提供有限儲存空間、Notion AI 試用版功能（文件生成、資料庫自動填充）、基本表單、發布網頁、基礎日曆與資料庫功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供免費的 DNS、無限 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集、WAF 等功能，每月 $0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 面向 50 人以下團隊或企業概念驗證測試，永久免費，提供 50 用戶額度、社區論壇支持、長達 24 小時的標準日誌保留 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費提供 100,000 次請求和每請求 10ms CPU 時間 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含 25 GiB-hrs 內存、375 vCPU-min CPU、200 GB-hrs 磁盤和 1 TB 網絡出口流量（北美/歐洲） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 100,000 次請求、13,000 GB-s 持續時間、5000萬行 SQL 讀取、10萬行 SQL 寫入、5GB SQL  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費提供 10 GB-month 標準存儲、100 萬次 Class A 操作和 1000 萬次 Class B 操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費提供 1 GB 存儲數據、每日 100,000 次讀取請求和每日 1,000 次寫入/刪除/列舉請求 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費提供 5 GB 總存儲、每日 500 萬行讀取和每日 100,000 行寫入 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費包含 10,000 次標準操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費提供 100,000 次查詢 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Them's Fightin' Herds》標示為免費遊戲（freegames），原價 289 TWD 目前以 0 TWD 提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Model Builder: Complete Edition》標示為免費遊戲（freegames），原價 318 TWD 目前以 0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Epic 每週免費遊戲：火之石 – 英雄放置點擊RPG](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《火之石 – 英雄放置點擊RPG》標示為免費遊戲（freegames），原價 0 TWD，目前以 0 TWD 提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
