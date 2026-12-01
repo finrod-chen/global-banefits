@@ -1,40 +1,20 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T12:05:17.569Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T14:05:20.908Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會中 HKD 1,000,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 最高 11% 回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank Shopping Offer](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Choice 會員 Cyber Monday 專屬優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 可獲得每月精選 PC 遊戲組合；會員在商店購物可享最高 20% 折扣；5% 的會員費支持公益；可在任何時間 | 約 TWD 12,000（AI 估） | 2026-12-01 | AI 預審通過 |
-| [Humble Bundle Pay What You Want 免費/自訂價格組合](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍或軟體組合採用「自訂價格（Pay What You Want）」模式，意味著用戶可以以 0 美元（免費）獲得基礎內容，並有時間 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble 15th Anniversary 紀念活動](https://www.humblebundle.com/) | 軟體/數位服務 | 慶祝 Humble 成立 15 週年，推出「Survival of the Fittest」遊戲組合及其他內容，購買可支持公益。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）皆提供 7 天免費試用。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 0 美元，限儲存空間，提供 Notion AI 試用功能（如生成文件、自動填充資料庫）、基本表單、發布頁面至網頁及基本站點功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Microsoft Azure 學生優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Azure 雲端服務，並提供 100 美元 Azure 額度。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Heroku 學生信貸](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元信貸，持續 24 個月。 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限制程式碼補全、GitHub AI 信貸額度，以及有限的聊天與代理使用功能（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 時，享有 3 個月免費存取權。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生可享免費訂閱，需每年續約。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Boot.dev 免費會員](https://education.github.com/pack) | 軟體/數位服務 | Boot.dev 完整互動式會員資格 3 個月免費體驗。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 兩年，包含 1Password Developer Tools。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Termius 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用所有 Termius Pro 和 Termius Team 功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 低年齡段學生優惠](https://education.github.com/pack) | 軟體/數位服務 | 年滿 13-17 歲學生可免費存取 Azure App Services、Azure Functions、Notification Hubs | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Testmail 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 Essential 方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits (Activate Founders)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 5,000 USD 的 AWS 促銷額度，初始提供 1,000 USD 額度，特定參與者有資格獲得額外額度直至 5,000 USD。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits (Activate Portfolio)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 200,000 USD 的 AWS 促銷額度，適用於 Pre-Series B 融資階段的投資組合新創。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 USD 以上的 AWS 額度，額度隨新創工作負載規模擴展，曾部署從數千到數百萬美元不等的額度投資。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發環境的啟動額度，讓新創公司利用前沿模型將提示轉為程式碼、結構化設計與實施任務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每請求 10 毫秒 CPU 時間 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-小時記憶體、375 vCPU-分鐘 CPU、200 GB-小時磁碟空間、1 TB 網路出站流量（北美/歐洲） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每請求 10 毫秒 CPU 時間 | 約 TWD 150（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-小時記憶體、375 vCPU-分鐘 CPU、200 GB-小時磁碟空間、1 TB 網路出站流量（北美/歐洲） | 約 TWD 14,300（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求、每日 13,000 GB-秒持續時間、每日 5000 萬行 SQL 讀取、每日 10 萬行 SQL 寫入、5  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時間、3 個並發瀏覽器 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、每次調用 10 毫秒 CPU 時間、1 GB 儲存空間 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 10 GB-月標準儲存空間、100 萬次 Class A 操作、1000 萬次 Class B 操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、每次調用 10 毫秒 CPU 時間、1 GB 儲存空間 | 約 TWD 351（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 10 GB-月標準儲存空間、100 萬次 Class A 操作、1000 萬次 Class B 操作 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存資料、每日 10 萬次讀取請求、每日 1,000 次寫入/刪除/列出請求 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 5 GB 總儲存空間、每日 500 萬行讀取、每日 10 萬行寫入 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 5 GB 總儲存空間、每日 500 萬行讀取、每日 10 萬行寫入 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10,000 次標準操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次查詢 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers Analytics Engine 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 個寫入資料點、每日 10,000 個讀取查詢 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -68,7 +48,6 @@
 | [Kraken xStocks 月度促銷獎金](https://blog.kraken.com/) | Crypto | 將 bStocks 交換為 xStocks，持有 xStocks 每月可获得 0.25% 的促銷獎金，以 xStocks 支付。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Pro xStocks 交易挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 xStocks 以爭奪最高 100,000 美元獎金，交易越多獎金池越大。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Krak 信用卡現金回饋](https://blog.kraken.com/) | Crypto | Krak 信用卡提供最高 4% 的現金回饋，以美元或比特幣支付。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken 節日存款抽獎](https://blog.kraken.com/) | Crypto | 節日期間，每歐元存款作為抽獎機會，可抽贏 500,000 歐元。 | 免費（價值視使用而定） | 2026-01-07 | 待核實 |
 | [Kraken Pro ANTx 交易挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx 以爭奪 5,000 美元獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken 黑色星期五存款與交易獎金](https://blog.kraken.com/) | Crypto | 存入 1,000 美元法定貨幣並完成四個階段的交易里程碑，最高可獲得 100 美元 BTC 獎金。 | 免費（價值視使用而定） | 2026-12-01 | 待核實 |
 | [Kraken Pro Anthropic 預上市挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 Anthropic 價格敞口，按交易量排名，可分得 20,000 美元 ANTHROPICX 獎金池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -81,3 +60,13 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，無需信用卡。包含 100 個專案、每月每專案 100 CU-hrs 計算、每專案 1 GB 儲存空間、5 GB Object  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最高 $100k 的額度給早期新創公司。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 $0 的遊戲供玩家免費下載與游玩（DRM-free）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度 - Founders 自籌資金層級](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 5,000 美元 AWS 額度，起始為 1,000 美元，特定參與者有資格獲得額外額度直至 5,000 美元 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度 - Portfolio 前 B 輪融資層級](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 200,000 美元 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上 AWS 額度，投資規模隨 startup 工作負載大小而定，已部署的額度贈送範圍從數千到數百萬美元 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發環境額度，可從提示詞轉換為程式碼、結構化設計及實施任務 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle Black Friday 限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如：FINAL FANTASY VII REBIRTH 85折($7.50)、FINAL FANTASY VII R | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle Pay What You Want 自由定價活動](https://www.humblebundle.com/) | 軟體/數位服務 | 提供多款遊戲、書籍與軟體包（如 Unreal Engine 5 書籍、Clip Studio Paint 12個月授權等）採用「Pay Wh | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 會員限時優惠](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員在商店消費最高可節省 20%，並可獲得每月精選 PC 遊戲組合。5% 的會員費會用於慈善。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，包含 1,000 或 2,000 AI credits，視選擇的方案而定。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp Membership 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可節省高達 40% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | $0 每位使用者/月，提供有限儲存空間、Notion AI 試用版功能（文件生成、資料庫自動填充）、基本表單、發布網頁、基礎日曆與資料庫功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
