@@ -1,26 +1,12 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T08:05:18.684Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T10:05:18.947Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會中 HKD 1,000,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 最高 11% 回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank Shopping Offer](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案，享有減少廣告觀看體驗。 | 約 TWD 3,600（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，讓使用者及最多 5 名同住成員享受無廣告、離 | 約 TWD 50,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Pro 每月 $10 雲端抵用金](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得每月 $10 的 Google Cloud 抵用金（來自 Google 開發者計劃）。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 每月 $40 雲端抵用金](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得每月 $40 的 Google Cloud 抵用金（來自 Google 開發者計劃）。 | 約 TWD 1,280（AI 估） | 長期活動 | 待核實 |
-| [Google AI Pro 每月 200 Colab 計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得擴大的 Google Colab 存取權限，包括每月 200 個計算單元。 | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 每月 2,000 Colab 計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得擴大的 Google Colab 存取權限，包括每月 2,000 個計算單元。 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
-| [Google AI Pro 免費獲得 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium，享受基於 Gemini 的健康教練服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Ultra 免費獲得 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium，享受基於 Gemini 的健康教練服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年繳方案享有額外 30% 折扣 | 約 TWD 960（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值貨幣時，Wise 將對其費用進行折扣。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [Wise 免費開戶](https://wise.com/) | 海外銀行/卡 | 免費開啟 Wise 帳戶（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Free Tier Always Free Services](https://aws.amazon.com/free/) | VPS/雲服務 | 超過30項AWS服務在Free和Paid方案下均提供每月用量限制的永久免費使用。 | 約 TWD 300,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Free Tier Short-Term Trial](https://aws.amazon.com/free/) | VPS/雲服務 | 可透過有限的免費試用體驗選定的 Paid plan 服務。試用從啟用服務時開始，超過試用限制的合格信用額度將自動應用。 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken bStocks to xStocks 0.25% Monthly Bonus](https://blog.kraken.com/) | Crypto | 匯出 bStocks 換成 xStocks，每月獲得 0.25% 的推廣獎勵，以持有的 xStocks 支付，且無點差與手續費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 xStocks，競爭最高 100,000 美元的獎池，交易量越大獎池越大。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | Krak 信用卡提供最高 4% 的現金回饋，以美元或比特幣支付。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -29,14 +15,14 @@
 | [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑色星期五存款與交易獎勵：存款 1,000 美元法幣，完成四個階段的交易里程碑，最高可獲 100 美元 BTC。活動期間 11 月 12 日 | 約 TWD 3,200（AI 估） | 2026-12-01 | AI 預審通過 |
 | [Kraken Anthropic Pre-IPO Challenge](https://blog.kraken.com/) | Crypto | 交易 ANTHROPICX（Anthropic 股價曝險），最高 10 倍槓桿，依交易量排名分配最高 20,000 美元獎池。 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd 黑色星期五 2026 特價 VPS](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年費特惠，1 GB RAM 方案 $15.98/年，2.5 GB RAM 方案 $27.98/年，4 GB RAM 方案 $ | 約 TWD 480（AI 估） | 長期活動 | AI 預審通過 |
-| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月度活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 流量、5 GB 快取流量、1 GB 檔案儲存 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算資源額度 (Compute Credits)](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 等付費方案每月包含 $10 的計算資源額度 (compute credits)，足以涵蓋一個 Micro 實例的費用或 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、5 GB 物件儲存、100 個專案上限、無限制團隊成員、10 個分支。此方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月度活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 流量、5 GB 快取流量、1 GB 檔案儲存 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算資源額度 (Compute Credits)](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 等付費方案每月包含 $10 的計算資源額度 (compute credits)，足以涵蓋一個 Micro 實例的費用或 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、5 GB 物件儲存、100 個專案上限、無限制團隊成員、10 個分支。此方案 | 約 TWD 1,450（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最高 $100,000 的信用額度 (credits) 協助早期新創企業快速啟動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費體驗 Claimable Neon](https://neon.com/pricing) | VPS/雲服務 | 無需帳戶或信用卡即可立即獲得一個 Postgres 專案，限制為 100 MB 儲存空間和 1 GB 網路傳輸量。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費體驗 Claimable Neon](https://neon.com/pricing) | VPS/雲服務 | 無需帳戶或信用卡即可立即獲得一個 Postgres 專案，限制為 100 MB 儲存空間和 1 GB 網路傳輸量。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供免費遊戲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG 新戶歡迎優惠 (Welcome Offer)](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 針對新用戶提供限時特殊交易 (limited-time deals) 以開始建立遊戲收藏 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG 新戶歡迎優惠 (Welcome Offer)](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 針對新用戶提供限時特殊交易 (limited-time deals) 以開始建立遊戲收藏 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Humble Choice 會員 Cyber Monday 專屬優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 可獲得每月精選 PC 遊戲組合；會員在商店購物可享最高 20% 折扣；5% 的會員費支持公益；可在任何時間 | 免費（價值視使用而定） | 2026-12-01 | 待核實 |
 | [Humble Bundle Pay What You Want 免費/自訂價格組合](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍或軟體組合採用「自訂價格（Pay What You Want）」模式，意味著用戶可以以 0 美元（免費）獲得基礎內容，並有時間 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble 15th Anniversary 紀念活動](https://www.humblebundle.com/) | 軟體/數位服務 | 慶祝 Humble 成立 15 週年，推出「Survival of the Fittest」遊戲組合及其他內容，購買可支持公益。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -87,3 +73,12 @@
 | [Porkbun .ca 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .ca 網域註冊 $8.63 (原價 $11.12)、續約 $9.15 (原價 $11.64)、轉入 $8.98 (原價 $11.47)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun .bid 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .bid 網域註冊與轉入售價由 $21.09 降至 $4.61/$5.64，續約由 $21.09 降至 $4.61。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 首年促銷網域優惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域提供首年促銷價，例如 .xyz 首年 $1.29 (原價 $14.21)、.now 首年 $10.81 (原價 $31.41)、.o | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 每月 Google Cloud 優惠金](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可獲得每月 $10 的 Google Cloud 優惠金，來自 Google Developer Pr | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 每月 Google Cloud 優惠金](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可獲得每月 $40 的 Google Cloud 優惠金，來自 Google Developer  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案，包含較少廣告、離線及背景播放功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 Gemini 支援的健康指導（價值 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium，提供由 Gemini 支援的健康指導（價值未明 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Suno 黑五促銷](https://suno.com/pricing) | AI 工具 | 年度方案額外享有 30% 折扣，標榜為年度最大規模促銷。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用費用享有 30% 優惠。 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [Wise 大额汇款手续费折扣](https://wise.com/) | 海外銀行/卡 | 发送超过 20,000 GBP（或等值金额）时，将提供手续费折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier 6個月免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 新註冊帳戶可獲得最高 200 美元信用額度。立即獲得 100 美元，在探索主要服務時可再賺取 100 美元。這 200 美元可分 6 個月使 | 免費（價值視使用而定） | 長期活動 | 待核實 |
