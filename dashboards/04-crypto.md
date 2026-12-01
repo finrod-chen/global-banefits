@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T16:05:23.285Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T18:05:23.642Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,3 +26,6 @@
 | [Kraken 黑色星期五存款與交易獎金](https://blog.kraken.com/) | Crypto | 存入 1,000 美元法定貨幣並完成四個階段的交易里程碑，最高可獲得 100 美元 BTC 獎金。 | 免費（價值視使用而定） | 2026-12-01 | 待核實 |
 | [Kraken Pro Anthropic 預上市挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 Anthropic 價格敞口，按交易量排名，可分得 20,000 美元 ANTHROPICX 獎金池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Prop 商品交易半價手續費](https://blog.kraken.com/) | Crypto | 在 Kraken Prop 交易黃金、白銀、石油等商品，非加密貨幣市場的手續費降至每邊 2 基點（2bps）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Stablecoin Yield Boost 2.0](https://www.kucoin.com/announcement) | Crypto | 存款並持有穩定幣 15 天以解鎖最高 7% 年報酬率 (APR) | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Buy USDT with Pix Zero Fees](https://www.kucoin.com/announcement) | Crypto | 使用巴西當地支付方式 Pix 購買 USDT 享有零手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Content Mining Rewards](https://www.kucoin.com/announcement) | Crypto | KuCoin Feed 的內容挖掘獎勵已成功結算分發 | 免費（價值視使用而定） | 2026-11-29 | 待核實 |

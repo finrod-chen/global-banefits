@@ -2000,187 +2000,6 @@
     }
   },
   {
-    "id": "claude-pricing-20261201-1",
-    "sourceId": "claude-pricing",
-    "name": "Claude Pro 年繳方案折扣",
-    "category": "ai",
-    "summary": "年繳每月$17（需預先支付$200），相較於月繳$20享有折扣",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇 Pro 方案",
-      "選擇年繳計費"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-01T06:06:26.497Z",
-    "lastVerified": "2026-12-01",
-    "risks": "年繳需一次性支付$200，包含12個月費用",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-01T16:05:23.285Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是一般付費方案的常態定價，顯示年繳月費低於月繳月費的結構。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$17\nPer month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 25,
-      "basis": "ai-estimate",
-      "note": "年繳月費$17與月繳$20差價為$3/月，一年差價$36。以保守匯率30計算，約等於$1080台幣，但考慮到實際支付是預先支付$200年費，這裡估算的是「節省的金額」。年繳節省 $3 * 12 = $36 USD。換算成新台幣 (保守匯率 30) = 1080 TWD。等一下，估算應該是一般使用者第一年能得到的「價值」，通常指省下的錢。$36 USD * 30 = 1080 TWD。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "elevenlabs-pricing-20261201-1",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs Black Friday 年繳折扣",
-    "category": "ai",
-    "summary": "年繳方案最高享有 55% 折扣。Creator 首年年繳 $99，Pro 新用戶首年年繳 $445.50，Scale 年繳 $2,990，Business 年繳 $9,900。Creator 與 Pro 的 Black Friday 折扣持續至 12 月 1 日，其他方案的年繳折扣（含 2 個月免費）未標明截止日期的視為常態或依頁面顯示。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "選擇年繳方案。Pro 方案區分新用戶（55% off）與已有月繳用戶轉年繳（50% off）。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2026-12-01",
-    "ongoing": false,
-    "steps": [
-      "前往 ElevenLabs 定價頁面",
-      "選擇年繳 (Yearly billing)",
-      "訂閱 Starter, Creator, Pro, Scale 或 Business 方案"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-01T06:06:46.257Z",
-    "lastVerified": "2026-12-01",
-    "risks": "Creator 與 Pro 的高額折扣僅限 Black Friday 期間（12月1日前），之後恢復常態年繳價,年繳費用一次付清，取消後剩餘天數不退款（依一般訂閱條款，頁面未明示退款政策，但通常年繳不退）,Pro 已有月繳用戶轉年繳折扣較低（50%），非新用戶（55%）",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-01T16:05:23.285Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示 Black Friday 限時活動，並提供最高 55% 的年繳折扣與特定截止日。",
-      "passed": true,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Up to 55% off Ends December 1",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Pro newcomers also get the full 55% off, while people already paying monthly for Pro get 50% off if they move to annual billing.",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "Black Friday Until Dec 1",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1760,
-      "basis": "explicit-amount",
-      "usd": 55,
-      "quote": "Up to 55% off",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "elevenlabs-pricing-20261201-2",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs 免費方案 (Free Tier)",
-    "category": "ai",
-    "summary": "每月 $0。包含每月 10k credits，3 個 Studio 專案，文字轉語音、語音轉文字、音效、聲音設計、音樂製作等功能。限制為 3 個專案，無商業授權，Instant Voice Cloning 限制使用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "註冊帳號",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 ElevenLabs 帳號",
-      "直接使用 Free 方案功能"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-01T06:06:46.257Z",
-    "lastVerified": "2026-12-01",
-    "risks": "免費額度每月重置,無商業授權，生成內容不可用於商業目的,Studio 專案數量限制為 3 個",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-01T16:05:23.285Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是 ElevenLabs 方案中常態的免費等級，非限時優惠或新戶特定獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free $0 /mo Build for free Text to Speech Speech to Text Sound Effects Voice Design Music Productions Image 3 Projects in Studio 10k credits per month",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Log in Sign up",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "gate-announce-20261201-1",
     "sourceId": "gate-announce",
     "name": "Gate Sign up 10,000+ USDT 註冊獎勵",
@@ -2475,7 +2294,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-01T06:08:32.836Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-01T18:05:23.642Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面內容中未找到與「F1 Prediction Challenge」相關的任何公告、活動說明或獎勵細節，無法確認優惠類型。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "20",
+        "40000"
+      ]
+    }
   },
   {
     "id": "porkbun-domains-20261201-1",
@@ -2503,7 +2354,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-01T08:06:52.309Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-01T18:05:23.642Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面將「Free WHOIS Privacy」列為免費功能，屬於常態性的免費增值服務或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free WHOIS Privacy",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 200,
+      "basis": "ai-estimate",
+      "note": "依據一般市場行情，單獨購買 WHOIS 隱私保護服務約為每網域每年 10 至 20 美元，保守估算第一年的價值約為 200 新台幣（以 1 美元換算 10 新台幣，且假設僅保護 1 個網域）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20261201-2",
@@ -2531,7 +2408,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-01T08:06:52.309Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-01T18:05:23.642Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列表明確標示免費提供SSL憑證，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free SSL Certificates",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261201-3",
@@ -2559,7 +2456,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-01T08:06:52.309Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-01T18:05:23.642Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出「Free Email Forwarding」，屬於免費提供的功能，符合免費方案定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Email Forwarding",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261201-4",
@@ -2587,7 +2504,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-01T08:06:52.309Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-01T18:05:23.642Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面將 URL 轉發列為標準功能，標註為免費，屬於一般定價下的常態服務，而非限時優惠或特別方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free URL Forwarding",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261201-5",
@@ -2615,7 +2554,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-01T08:06:52.309Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-01T18:05:23.642Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案標示為免費提供 API 與 MCP 存取，屬於免費方案類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free API & MCP",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261201-6",
@@ -2643,7 +2602,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-01T08:06:52.309Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-01T18:05:23.642Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示 .au 網域有「Sale」標籤且價格低於一般售價，屬於促銷優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$12.67 Sale! $ 8.03\n$12.67 Sale! $ 8.03\n$ 0.00",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 257,
+      "basis": "explicit-amount",
+      "usd": 8.03,
+      "quote": "$12.67 Sale! $ 8.03",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "porkbun-domains-20261201-7",
@@ -2671,7 +2658,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-01T08:06:52.309Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-01T18:05:23.642Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示 .bh 網域註冊與轉入價格皆有 Sale! 折扣標示，屬於限時折扣促銷。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".bh\n$65.31 Sale! $ 39.78\n$65.31 Sale! $ 39.78\n$52.25 Sale! $ 26.71",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 780,
+      "basis": "ai-estimate",
+      "note": "註冊折扣 65.31-39.78=25.53 USD，換算成新臺幣約 780 元（1 USD ≈ 30.5 TWD）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20261201-8",
@@ -4069,6 +4082,266 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-01T16:06:45.780Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "openai-pricing-20261201-1",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT 免費方案",
+    "category": "ai",
+    "summary": "每月 0 美元，包含無限文字聊天（GPT-6）、有限量的上傳、圖片生成、語音聊天、深度研究、記憶與脈絡、Codex 存取權限，以及桌面版 ChatGPT Work 的有限存取。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "造訪 ChatGPT 定價頁面",
+      "點擊「Get Free」按鈕進行註冊"
+    ],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-01T18:05:49.731Z",
+    "lastVerified": "2026-12-01",
+    "risks": "部分功能（如上傳、圖片生成、語音聊天、深度研究）的使用量受到限制，且回應速度受限於頻寬與可用性。",
+    "status": "pending"
+  },
+  {
+    "id": "openai-pricing-20261201-2",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT Business 限時促銷",
+    "category": "ai",
+    "summary": "在 12 月 7 日前訂閱 ChatGPT Business，可免費獲得 2 倍包含的使用量與快速模式，適用期限至 12 月 31 日，對所有席位不額外交費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須在截止日期前訂閱 ChatGPT Business 方案。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "在 12 月 7 日前簽署訂閱 ChatGPT Business",
+      "於 12 月 31 日前使用該權益"
+    ],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-01T18:05:49.731Z",
+    "lastVerified": "2026-12-01",
+    "risks": "逾期無法再獲得此限時優惠；訂閱 Business 方案需付費。",
+    "status": "pending"
+  },
+  {
+    "id": "claude-pricing-20261201-1",
+    "sourceId": "claude-pricing",
+    "name": "Claude Pro 年繳優惠",
+    "category": "ai",
+    "summary": "Pro 方案年繳每月 $17（一次性支付 $200），比月繳 $20 便宜；月繳為 $20。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 Claude Pro 方案",
+      "選擇年繳支付方式"
+    ],
+    "officialUrl": "https://claude.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-01T18:06:44.685Z",
+    "lastVerified": "2026-12-01",
+    "risks": "一次性支付 $200,價格與方案可能因 Anthropic 的裁量而變更",
+    "status": "pending"
+  },
+  {
+    "id": "claude-pricing-20261201-2",
+    "sourceId": "claude-pricing",
+    "name": "Claude Max 方案 API 額度",
+    "category": "ai",
+    "summary": "Claude Max 方案（$100/月）包含每月 $100 的 API 額度，用於在 Claude 平台建構；Fable 模型使用額度為每週限制的 50%。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需訂閱 Claude Max 方案",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Claude Max 方案"
+    ],
+    "officialUrl": "https://claude.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-01T18:06:44.685Z",
+    "lastVerified": "2026-12-01",
+    "risks": "月費 $100,價格與方案可能因 Anthropic 的裁量而變更",
+    "status": "pending"
+  },
+  {
+    "id": "claude-pricing-20261201-3",
+    "sourceId": "claude-pricing",
+    "name": "Claude Ultra 方案 API 額度",
+    "category": "ai",
+    "summary": "Claude Ultra 方案（$200/月）包含每月 $200 的 API 額度，用於在 Claude 平台建構；無 5 小時限制（限經驗證帳號）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需訂閱 Claude Ultra 方案；需為經驗證帳號以解除 5 小時限制",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Claude Ultra 方案"
+    ],
+    "officialUrl": "https://claude.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-01T18:06:44.685Z",
+    "lastVerified": "2026-12-01",
+    "risks": "月費 $200,價格與方案可能因 Anthropic 的裁量而變更",
+    "status": "pending"
+  },
+  {
+    "id": "elevenlabs-pricing-20261201-2",
+    "sourceId": "elevenlabs-pricing",
+    "name": "ElevenLabs 黑色星期五促銷",
+    "category": "ai",
+    "summary": "選擇年繳方案最高可享 55% 折扣。Creator 年繳首年 $99（原價 $220/年），Pro 新用戶年繳 $445.50（原價 $990/年，55% off），Pro 既有月繳用戶轉年繳可享 50% 折扣（$495/年）。其他方案年繳亦含 2 個月免費（如 Starter $60/年，Scale $2,990/年等）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "Black Friday 折扣僅限 12 月 1 日前；Pro 55% 折扣僅限新用戶，既有月繳用戶轉年繳為 50% 折扣。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-01",
+    "ongoing": false,
+    "steps": [
+      "在 12 月 1 日前前往定價頁",
+      "選擇年繳方案並訂閱"
+    ],
+    "officialUrl": "https://elevenlabs.io/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-01T18:07:03.302Z",
+    "lastVerified": "2026-12-01",
+    "risks": "優惠期限截止 12 月 1 日；年繳價格為第一年的折扣價，次年恢復原價（如 Creator 次年為 $220/年）。",
+    "status": "pending"
+  },
+  {
+    "id": "kucoin-announce-20261201-1",
+    "sourceId": "kucoin-announce",
+    "name": "KuCoin Stablecoin Yield Boost 2.0",
+    "category": "crypto",
+    "summary": "存款並持有穩定幣 15 天以解鎖最高 7% 年報酬率 (APR)",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "存款並持有至少 15 天,限穩定幣",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "存入穩定幣",
+      "持有 15 天",
+      "解鎖最高 7% APR"
+    ],
+    "officialUrl": "https://www.kucoin.com/announcement",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-01T18:07:55.926Z",
+    "lastVerified": "2026-12-01",
+    "risks": "未持有滿 15 天可能無法解鎖最高收益",
+    "status": "pending"
+  },
+  {
+    "id": "kucoin-announce-20261201-2",
+    "sourceId": "kucoin-announce",
+    "name": "KuCoin Buy USDT with Pix Zero Fees",
+    "category": "crypto",
+    "summary": "使用巴西當地支付方式 Pix 購買 USDT 享有零手續費",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "須使用 Pix 支付方式,限巴西雷亞爾 (BRL) 用戶",
+    "regions": [
+      "巴西"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "掃描 Pix QR 碼或貼上支付碼",
+      "完成转账購買 USDT"
+    ],
+    "officialUrl": "https://www.kucoin.com/announcement",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-01T18:07:55.926Z",
+    "lastVerified": "2026-12-01",
+    "risks": "",
+    "status": "pending"
+  },
+  {
+    "id": "kucoin-announce-20261201-3",
+    "sourceId": "kucoin-announce",
+    "name": "KuCoin Content Mining Rewards",
+    "category": "crypto",
+    "summary": "KuCoin Feed 的內容挖掘獎勵已成功結算分發",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需在 KuCoin Feed 產生內容挖掘獎勵",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-29",
+    "ongoing": false,
+    "steps": [
+      "在 KuCoin Feed 參與內容挖掘活動",
+      "等待獎勵結算與分發"
+    ],
+    "officialUrl": "https://www.kucoin.com/announcement",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-01T18:07:55.926Z",
+    "lastVerified": "2026-12-01",
+    "risks": "",
     "status": "pending"
   }
 ]

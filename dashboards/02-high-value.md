@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T16:05:23.285Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T18:05:23.642Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -44,22 +44,19 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會中 HKD 1,000,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 最高 11% 回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank Shopping Offer](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Claude Pro 年繳方案折扣](https://claude.com/pricing) | AI 工具 | 年繳每月$17（需預先支付$200），相較於月繳$20享有折扣 | 約 TWD 25（AI 估） | 長期活動 | 待核實 |
-| [ElevenLabs Black Friday 年繳折扣](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案最高享有 55% 折扣。Creator 首年年繳 $99，Pro 新用戶首年年繳 $445.50，Scale 年繳 $2,990，B | 約 TWD 1,760（AI 估） | 2026-12-01 | AI 預審通過 |
-| [ElevenLabs 免費方案 (Free Tier)](https://elevenlabs.io/pricing) | AI 工具 | 每月 $0。包含每月 10k credits，3 個 Studio 專案，文字轉語音、語音轉文字、音效、聲音設計、音樂製作等功能。限制為 3 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Sign up 10,000+ USDT 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Auto-Invest Championship 自動投資錦標賽](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎池，並可獲得上浮 5% 的 APR 提升代金券。 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Idle Earn × Simple Earn Limited-Time Event Phase 3 限時活動](https://www.gate.com/announcements) | Crypto | USDT 最高可賺取 9% APR。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate Futures Points Airdrop #175 期貨積分空投](https://www.gate.com/announcements) | Crypto | 領取 0.014 MUG 及 100 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Prediction Markets × Event Contracts Challenge Week 預測市場挑戰週](https://www.gate.com/announcements) | Crypto | 邀請朋友分享 40,000 USDT 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Prediction Markets F1 Prediction Challenge F1 預測挑戰賽](https://www.gate.com/announcements) | Crypto | 首單獲得 20 USDT，分享 40,000 USDT 獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域免費 WHOIS 隱私](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 WHOIS 隱私保護功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域免費郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供郵件轉發功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域免費 WHOIS 隱私](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 WHOIS 隱私保護功能。 | 約 TWD 200（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域免費郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供郵件轉發功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 URL 轉發功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 與 MCP 存取。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .au 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域售價由 $12.67 降至 $7.98。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .bh 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .bh 網域註冊與續約售價由 $65.31 降至 $39.78，轉入由 $52.25 降至 $26.71。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 與 MCP 存取。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun .au 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域售價由 $12.67 降至 $7.98。 | 約 TWD 257（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun .bh 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .bh 網域註冊與續約售價由 $65.31 降至 $39.78，轉入由 $52.25 降至 $26.71。 | 約 TWD 780（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun .ca 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .ca 網域註冊 $8.63 (原價 $11.12)、續約 $9.15 (原價 $11.64)、轉入 $8.98 (原價 $11.47)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun .bid 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .bid 網域註冊與轉入售價由 $21.09 降至 $4.61/$5.64，續約由 $21.09 降至 $4.61。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 首年促銷網域優惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域提供首年促銷價，例如 .xyz 首年 $1.29 (原價 $14.21)、.now 首年 $10.81 (原價 $31.41)、.o | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -109,3 +106,12 @@
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Them's Fightin' Herds》標示為免費遊戲（freegames），原價 289 TWD 目前以 0 TWD 提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Model Builder: Complete Edition》標示為免費遊戲（freegames），原價 318 TWD 目前以 0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：火之石 – 英雄放置點擊RPG](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《火之石 – 英雄放置點擊RPG》標示為免費遊戲（freegames），原價 0 TWD，目前以 0 TWD 提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月 0 美元，包含無限文字聊天（GPT-6）、有限量的上傳、圖片生成、語音聊天、深度研究、記憶與脈絡、Codex 存取權限，以及桌面版 C | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Business 限時促銷](https://openai.com/chatgpt/pricing/) | AI 工具 | 在 12 月 7 日前訂閱 ChatGPT Business，可免費獲得 2 倍包含的使用量與快速模式，適用期限至 12 月 31 日，對所 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [Claude Pro 年繳優惠](https://claude.com/pricing) | AI 工具 | Pro 方案年繳每月 $17（一次性支付 $200），比月繳 $20 便宜；月繳為 $20。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | Claude Max 方案（$100/月）包含每月 $100 的 API 額度，用於在 Claude 平台建構；Fable 模型使用額度為每 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | Claude Ultra 方案（$200/月）包含每月 $200 的 API 額度，用於在 Claude 平台建構；無 5 小時限制（限經驗 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 黑色星期五促銷](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案最高可享 55% 折扣。Creator 年繳首年 $99（原價 $220/年），Pro 新用戶年繳 $445.50（原價 $99 | 免費（價值視使用而定） | 2024-12-01 | 待核實 |
+| [KuCoin Stablecoin Yield Boost 2.0](https://www.kucoin.com/announcement) | Crypto | 存款並持有穩定幣 15 天以解鎖最高 7% 年報酬率 (APR) | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Buy USDT with Pix Zero Fees](https://www.kucoin.com/announcement) | Crypto | 使用巴西當地支付方式 Pix 購買 USDT 享有零手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Content Mining Rewards](https://www.kucoin.com/announcement) | Crypto | KuCoin Feed 的內容挖掘獎勵已成功結算分發 | 免費（價值視使用而定） | 2026-11-29 | 待核實 |
