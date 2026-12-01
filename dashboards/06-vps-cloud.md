@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T18:05:23.642Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-01T20:05:22.038Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,17 +11,7 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [Porkbun 網域免費 WHOIS 隱私](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 WHOIS 隱私保護功能。 | 約 TWD 200（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域免費郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供郵件轉發功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 URL 轉發功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 與 MCP 存取。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun .au 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域售價由 $12.67 降至 $7.98。 | 約 TWD 257（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun .bh 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .bh 網域註冊與續約售價由 $65.31 降至 $39.78，轉入由 $52.25 降至 $26.71。 | 約 TWD 780（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun .ca 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .ca 網域註冊 $8.63 (原價 $11.12)、續約 $9.15 (原價 $11.64)、轉入 $8.98 (原價 $11.47)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .bid 網域促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | .bid 網域註冊與轉入售價由 $21.09 降至 $4.61/$5.64，續約由 $21.09 降至 $4.61。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 首年促銷網域優惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域提供首年促銷價，例如 .xyz 首年 $1.29 (原價 $14.21)、.now 首年 $10.81 (原價 $31.41)、.o | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Free Tier 6個月免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 新註冊帳戶可獲得最高 200 美元信用額度。立即獲得 100 美元，在探索主要服務時可再賺取 100 美元。這 200 美元可分 6 個月使 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier 6個月免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 新註冊帳戶可獲得最高 200 美元信用額度。立即獲得 100 美元，在探索主要服務時可再賺取 100 美元。這 200 美元可分 6 個月使 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd Black Friday 2026 VPS 特價](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 方案特價，起價 $15.98/年（含 1 vCPU, 20 GB SSD, 1 GB RAM, 3 TB 流量等）；其他規格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 安裝 AdminBolt  hosting 控制台可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 免費方案月費 $0，提供 500 MB 資料庫容量、50,000 每月活躍用戶（MAU）、5 GB 出站流量、1 GB 檔案儲存空間及無限  | 免費（價值視使用而定） | 長期活動 | 待核實 |
