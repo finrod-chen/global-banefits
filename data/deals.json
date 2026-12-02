@@ -2872,7 +2872,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-01T18:06:44.685Z",
     "lastVerified": "2026-12-01",
     "risks": "月費 $200,價格與方案可能因 Anthropic 的裁量而變更",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T06:05:20.522Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是標準訂閱方案（Ultra）中包含的固定 API 額度，屬於常態定價結構，而非限時促銷或特殊獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$200 a month in API credits, up from $100 on Max † New",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "No 5-hour limit ‡",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400,
+      "basis": "explicit-amount",
+      "usd": 200,
+      "quote": "$200 a month in API credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kucoin-announce-20261201-1",
@@ -2902,7 +2937,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-01T18:07:55.926Z",
     "lastVerified": "2026-12-01",
     "risks": "未持有滿 15 天可能無法解鎖最高收益",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T06:05:20.522Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "活動名稱標示為 Yield Boost 2.0，且提供高於一般常態的「up to 7%」限時或條件性報酬率，屬於促銷或限時獎勵活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Stablecoin Yield Boost 2.0: Deposit and hold for 15 days to unlock up to 7% APR",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Stablecoin Yield Boost 2.0: Deposit and hold for 15 days to unlock up to 7% APR",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kucoin-announce-20261201-2",
@@ -2931,7 +2991,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-01T18:07:55.926Z",
     "lastVerified": "2026-12-01",
     "risks": "",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T06:05:20.522Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供特定支付方式零手續費的優惠活動。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Buy USDT with Pix Now Available! Enjoy Zero Fees!",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "KuCoin now supports Pix, a popular local payment method in Brazil, allowing you to buy cryptocurrencies using Brazilian Real (BRL)!",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "a popular local payment method in Brazil",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261201-1",
@@ -2959,7 +3049,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-01T20:05:51.907Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T06:05:20.522Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供新用戶註冊後可領取的高額USDT獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sign up to claim 10,000+ USDT rewards",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320000,
+      "basis": "explicit-amount",
+      "usd": 10000,
+      "quote": "10,000+ USDT rewards",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261201-2",
@@ -2987,7 +3105,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-01T20:05:51.907Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T06:05:20.522Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "活動透過Staking機制提供代幣空投獎勵，符合空投積分或獎勵的定義",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Launchpool Project #388: XAUT (Tether Gold). Stake USDT, GT, or XAUT to Claim Airdrops",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Gate Launchpool Project #388: XAUT (Tether Gold). Stake USDT, GT, or XAUT to Claim Airdrops",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261201-3",
@@ -3015,7 +3158,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-01T20:05:51.907Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T06:05:20.522Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該內容屬於特定活動的獎勵金與折扣憑證，符合限時優惠或新戶/活動獎勵的範疇。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Auto-Invest Championship: Share 20,000 USDT and Win a 5% APR Boost Voucher",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "explicit-amount",
+      "usd": 20000,
+      "quote": "Auto-Invest Championship: Share 20,000 USDT and Win a 5% APR Boost Voucher",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261201-4",
@@ -3043,7 +3214,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-01T20:05:51.907Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T06:05:20.522Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動提供首次交易獎勵與總額上限，屬於新戶獎勵與限時活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "NVDA Futures Trading Challenge: 3 USDT on Your First Trade, Up to 8,000 USDT in Rewards",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "NVDA Futures Trading Challenge: 3 USDT on Your First Trade, Up to 8,000 USDT in Rewards",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 256000,
+      "basis": "explicit-amount",
+      "usd": 8000,
+      "quote": "Up to 8,000 USDT in Rewards",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261201-5",
@@ -3071,7 +3275,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-01T20:05:51.907Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T06:05:20.522Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題明確標示為「Limited-Time Event」（限時活動），提供高於常態的 APR 獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Idle Earn × Simple Earn Limited-Time Event Phase 3: Earn Up to 9% APR on USDT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Earn Up to 9% APR on USDT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 35000,
+      "basis": "ai-estimate",
+      "note": "假設一般新手用戶在活動期間存入 10,000 USD 等值的 USDT，按最高 9% 年化利率計算一年收益約 900 美元，換算成新台幣約 35,000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20261201-6",

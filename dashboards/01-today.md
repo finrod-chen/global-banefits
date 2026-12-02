@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T04:05:18.979Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T06:05:20.522Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -23,14 +23,14 @@
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月 0 美元，包含無限文字聊天（GPT-6）、有限量的上傳、圖片生成、語音聊天、深度研究、記憶與脈絡、Codex 存取權限，以及桌面版 C | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Claude Pro 年繳優惠](https://claude.com/pricing) | AI 工具 | Pro 方案年繳每月 $17（一次性支付 $200），比月繳 $20 便宜；月繳為 $20。 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
 | [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | Claude Max 方案（$100/月）包含每月 $100 的 API 額度，用於在 Claude 平台建構；Fable 模型使用額度為每 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | Claude Ultra 方案（$200/月）包含每月 $200 的 API 額度，用於在 Claude 平台建構；無 5 小時限制（限經驗 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin Stablecoin Yield Boost 2.0](https://www.kucoin.com/announcement) | Crypto | 存款並持有穩定幣 15 天以解鎖最高 7% 年報酬率 (APR) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin Buy USDT with Pix Zero Fees](https://www.kucoin.com/announcement) | Crypto | 使用巴西當地支付方式 Pix 購買 USDT 享有零手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 新戶註冊 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Launchpool XAUT 代幣空投活動](https://www.gate.com/announcements) | Crypto | Stake USDT、GT 或 XAUT 以領取空投代幣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest 冠軍賽 20,000 USDT 獎金池](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎金並可獲 5% APR 加成憑證 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate NVDA 期貨交易挑戰 3 USDT 獎勵](https://www.gate.com/announcements) | Crypto | 首次交易獲 3 USDT，總獎勵最高 8,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Idle Earn × Simple Earn 限時 9% APR 活動](https://www.gate.com/announcements) | Crypto | USDT 存款最高可享 9% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | Claude Ultra 方案（$200/月）包含每月 $200 的 API 額度，用於在 Claude 平台建構；無 5 小時限制（限經驗 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [KuCoin Stablecoin Yield Boost 2.0](https://www.kucoin.com/announcement) | Crypto | 存款並持有穩定幣 15 天以解鎖最高 7% 年報酬率 (APR) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [KuCoin Buy USDT with Pix Zero Fees](https://www.kucoin.com/announcement) | Crypto | 使用巴西當地支付方式 Pix 購買 USDT 享有零手續費 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate 新戶註冊 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Launchpool XAUT 代幣空投活動](https://www.gate.com/announcements) | Crypto | Stake USDT、GT 或 XAUT 以領取空投代幣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Auto-Invest 冠軍賽 20,000 USDT 獎金池](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎金並可獲 5% APR 加成憑證 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate NVDA 期貨交易挑戰 3 USDT 獎勵](https://www.gate.com/announcements) | Crypto | 首次交易獲 3 USDT，總獎勵最高 8,000 USDT | 約 TWD 256,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Idle Earn × Simple Earn 限時 9% APR 活動](https://www.gate.com/announcements) | Crypto | USDT 存款最高可享 9% APR | 約 TWD 35,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate VIP 5 首次升級滑雪裝備獎勵](https://www.gate.com/announcements) | Crypto | 首次升級為 VIP 5 可解鎖新 LV 滑雪裝備 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate CFD Gold 空投 720,000 USDx 獎勵](https://www.gate.com/announcements) | Crypto | 總獎勵價值 720,000 USDx，個人最高可獲 1,852 USDT 等值 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Perp Hot Tuesday 第 10 輪交易獎勵](https://www.gate.com/announcements) | Crypto | 交易熱門幣種最高可解鎖 100 USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
