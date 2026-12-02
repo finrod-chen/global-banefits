@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T10:05:17.474Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T12:05:17.723Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -55,14 +55,14 @@
 | [Google AI Pro 方案包含 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium，提供由 Gemini 驅動的個人化健康教練服務 | 約 TWD 28,000（AI 估） | 長期活動 | 待核實 |
 | [Google AI Ultra 方案包含 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 Gemini 驅動的個人化健康教練 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Google AI Pro 方案包含 200 個每月計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可获得 Google Colab 的擴展存取權限，每月包含 200 個計算單元，提供強大加速器與較長運 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Suno Black Friday 額外 30% 年繳折扣](https://suno.com/pricing) | AI 工具 | Black Friday 限時促銷，年繳方案額外享受 30% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Suno Black Friday 額外 30% 年繳折扣](https://suno.com/pricing) | AI 工具 | Black Friday 限時促銷，年繳方案額外享受 30% 折扣。 | 約 TWD 3,720（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 約 TWD 3,590（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Atlassian Williams F1 Team Car Replica Halo 活動](https://blog.kraken.com/) | Crypto | 在 2026 年 12 月 1 日至 26 日期間，於 Kraken 交易 1 美元或以上的加密貨幣，即可獲得贏取一輛由兩位於 Atlass | 免費（價值視使用而定） | 2026-12-26 | 待核實 |
-| [Kraken bStocks 換 xStocks 每月促銷紅利](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks，即可獲得 0.25% 的每月促銷紅利，以 xStocks 形式發放，且無點差、無費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken xStocks 交易挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參加 xStocks 交易挑戰賽，總獎池最高可達 100,000 美元。在 Kraken Pro 上交易的 xSt | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken bStocks 換 xStocks 每月促銷紅利](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks，即可獲得 0.25% 的每月促銷紅利，以 xStocks 形式發放，且無點差、無費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken xStocks 交易挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參加 xStocks 交易挑戰賽，總獎池最高可達 100,000 美元。在 Kraken Pro 上交易的 xSt | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken 假日存款抽獎活動（贏 50 萬歐元）](https://blog.kraken.com/) | Crypto | 假日季節，一位客戶將贏取 500,000 歐元。每存入 1 歐元即獲一個參加抽獎的名額。名額累積至 1 月 7 日止。無論是从其他平台轉入資 | 免費（價值視使用而定） | 2027-01-07 | 待核實 |
-| [Kraken ANTx 交易獎勵活動](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx（追蹤 Anthropic 股價），總獎品金額為 5,000 美元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含 2 個活躍專案、每月 50,000 名活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量、1 GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken ANTx 交易獎勵活動](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx（追蹤 Anthropic 股價），總獎品金額為 5,000 美元。 | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含 2 個活躍專案、每月 50,000 名活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量、1 GB  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 100 個專案，每個專案含 100 CU-hours 每月、1 GB 儲存空間、最多 2 CU (8 GB RAM)、無限團隊成員、5 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業方案](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 100,000 美元的使用額度（credits），以加速啟動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Azure Pay As You Go 方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 20+ 項熱門服務每月的免費額度持續 12 個月，以及 65+ 項服務為永遠免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

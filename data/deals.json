@@ -2675,7 +2675,36 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Suno 定價頁」，待人工核實，提取時間 2026-12-02T00:06:07.266Z",
     "lastVerified": "2026-12-02",
     "risks": "活動有時限，頁面顯示倒數計時為 1 天 10 小時",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T12:05:17.723Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面僅列出一般年繳較月繳便宜最多 20% 的常態方案，未提及 Black Friday 或 30% 折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3720,
+      "basis": "ai-estimate",
+      "note": "Pro 方案年繳價 $96/年（原文 $8 / month），換算新台幣約 3,720 元（按 1 美元 = 39 TWD 估算）。",
+      "confidence": "low"
+    }
   },
   {
     "id": "copilot-plans-20261202-2",
@@ -2704,7 +2733,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-02T00:06:24.875Z",
     "lastVerified": "2026-12-02",
     "risks": "需持續維持學生身分驗證狀態",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T12:05:17.723Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對特定群體（學生）的專屬優惠方案",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3590,
+      "basis": "ai-estimate",
+      "note": "假設學生方案對標 Pro 方案月費（$10），第一年價值為 $120 乘以匯率 30",
+      "confidence": "low"
+    }
   },
   {
     "id": "kraken-blog-20261202-1",
@@ -2733,7 +2793,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-02T02:06:29.524Z",
     "lastVerified": "2026-12-02",
     "risks": "未中獎者無補償,需符合特定交易門檻",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T12:05:17.723Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "此為抽獎活動，非固定額度、試用或標準折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Trade $1 or more in crypto on Kraken between December 1 and 26, 2026, for a chance to win an Atlassian Williams F1 Team car replica halo, signed by both Atlassian Williams F1 Team drivers.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Trade $1 or more in crypto on Kraken between December 1 and 26, 2026",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "December 1 and 26, 2026",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kraken-blog-20261202-2",
@@ -2762,7 +2854,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-02T02:06:29.524Z",
     "lastVerified": "2026-12-02",
     "risks": "投資風險,資產價值波動",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T12:05:17.723Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目明確標示為「promotional bonus」（促銷紅利），屬於限時或特定活動獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Exchange your bStocks for xStocks and get a 0.25% monthly promotional bonus, paid in xStocks",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Exchange your bStocks for xStocks",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kraken-blog-20261202-3",
@@ -2791,7 +2908,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-02T02:06:29.524Z",
     "lastVerified": "2026-12-02",
     "risks": "交易風險,需達到特定交易量才能獲得較高獎勵",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T12:05:17.723Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動提供總獎金最高 10 萬美元的激勵，屬於限時或特定條件下的交易獎勵方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Compete for up to $100,000 in the xStocks Trading Challenge on Kraken Pro",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Compete for up to $100,000 in the xStocks Trading Challenge on Kraken Pro",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200000,
+      "basis": "explicit-amount",
+      "usd": 100000,
+      "quote": "up to $100,000",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261202-4",
@@ -2821,7 +2971,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-02T02:06:29.524Z",
     "lastVerified": "2026-12-02",
     "risks": "僅一位獲勝者,存款資金仍面臨市場風險",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T12:05:17.723Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題明確標示為「Promotions」且內容為抽獎活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Win €500,000 this holiday season: every euro you deposit is an entry",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Win €500,000 this holiday season: every euro you deposit is an entry",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "7"
+      ]
+    }
   },
   {
     "id": "kraken-blog-20261202-5",
@@ -2850,7 +3035,44 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-02T02:06:29.524Z",
     "lastVerified": "2026-12-02",
     "risks": "交易風險,獎品分發依據可能涉及交易量排名",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T12:05:17.723Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅列出具體挑戰名稱與獎品，但未說明是否針對新戶或特定群體，也不明確屬於常態定價或特定推廣類別中的哪一項標準定義。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The Anthropic Pre-IPO Challenge: compete for $20,000 in ANTHROPICX on Kraken Pro",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "The Anthropic Pre-IPO Challenge: compete for $20,000 in ANTHROPICX on Kraken Pro",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "5000"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "ai-estimate",
+      "usd": 20000,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
+      "confidence": "low"
+    }
   },
   {
     "id": "supabase-pricing-20261202-1",
@@ -2878,7 +3100,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-02T02:07:23.632Z",
     "lastVerified": "2026-12-02",
     "risks": "免費專案在 1 週不活躍後會自動暫停；限制最多 2 個活躍專案。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T12:05:17.723Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了包含特定配額的免費方案，符合免費方案定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Perfect for passion projects & simple websites.\n$ 0\n/ month\nStart for Free Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.\nGet started with:\nUnlimited API requests\n50,000 monthly active users\n500 MB database",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20261202-1",
