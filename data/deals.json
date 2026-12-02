@@ -2442,7 +2442,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-01T16:05:50.496Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T04:05:18.979Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是Cloudflare Queues產品的標準計費方式，包含每日免費額度與超過後的付費標準。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Standard Operations 10,000 operations/day included $0.40 / million operations",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3000,
+      "basis": "ai-estimate",
+      "note": "假設用戶未超過免費額度，該價值為用戶避免支付的超額費用。若每天使用上限，每月超額費用約為 (10,000 * 30) / 1,000,000 * 0.4 = 0.12 美元，一年約 1.44 美元（約 46 元新台幣）。此估值極低，因為大部分用戶的免費額度可能足夠，實際價值取決於用戶是否付費或是否有更便宜的替代方案。考慮到這只是基礎服務，保守估算為小數值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261201-10",
@@ -2470,7 +2498,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-01T16:05:50.496Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-02T04:05:18.979Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目明確標示為免費額度（Free tier），且付費額度標註為 Free，屬於無限制的基礎免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Queries\n100,000 / day\nFree\nQueries\nFree 100,000 / day\nPaid Free",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "epic-free-games-20261201-1",
@@ -2496,7 +2544,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-01T16:06:45.780Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T04:05:18.979Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面將遊戲歸類於「freegames」，並顯示原價與折後價相同（非零），符合免費遊戲方案之形式，但實際金額並非0。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 28900,
+      "basis": "ai-estimate",
+      "note": "遊戲原價為28,900 TWD，若被標記為免費遊戲，其價值等同於原價。",
+      "confidence": "low"
+    }
   },
   {
     "id": "epic-free-games-20261201-2",
@@ -2522,7 +2598,30 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-01T16:06:45.780Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T04:05:18.979Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "遊戲被列於\"freegames\"類別中，但其價格欄位顯示原價與折後價均為 318 TWD，且折扣為 0，因此無法僅憑頁面文字確認該遊戲是否真的以 0 TWD 提供。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "epic-free-games-20261201-3",
@@ -2548,7 +2647,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-01T16:06:45.780Z",
     "lastVerified": "2026-12-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T04:05:18.979Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面資料顯示該遊戲原價為 0 TWD 且無折扣，分類包含 freegames，但缺少關於免費領取時限與條件的明確說明，無法確認是常態免費還是限時優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "火之石 – 英雄放置點擊RPG",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "openai-pricing-20261201-1",
@@ -2577,7 +2698,31 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-01T18:05:49.731Z",
     "lastVerified": "2026-12-01",
     "risks": "部分功能（如上傳、圖片生成、語音聊天、深度研究）的使用量受到限制，且回應速度受限於頻寬與可用性。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T04:05:18.979Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目為 ChatGPT 的免費方案，屬於提供基本服務額度與功能的常態性優惠，符合「免費方案」之定義。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unlimited text chats with GPT-6\nLimited messages with uploads\nLimited image creation\nLimited voice chats\nLimited deep research\nLimited memory and context\nLimited Codex access\nLimited ChatGPT Work access on desktop",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "0"
+      ]
+    }
   },
   {
     "id": "claude-pricing-20261201-1",
@@ -2606,7 +2751,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-01T18:06:44.685Z",
     "lastVerified": "2026-12-01",
     "risks": "一次性支付 $200,價格與方案可能因 Anthropic 的裁量而變更",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T04:05:18.979Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面展示的是 Pro 方案常態的年繳與月繳定價差異，並非限時或特定條件的優惠活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$17\nPer month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 300,
+      "basis": "ai-estimate",
+      "note": "年繳每月 $17 低於月繳 $20，每月節省 $3，一年 12 個月共節省 $36，以保守匯率 1:8.3 換算約為 300 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "claude-pricing-20261201-2",
@@ -2634,7 +2807,44 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-01T18:06:44.685Z",
     "lastVerified": "2026-12-01",
     "risks": "月費 $100,價格與方案可能因 Anthropic 的裁量而變更",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-02T04:05:18.979Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Max方案包含每月API額度額度及Fable模型使用額度，屬於訂閱方案內的價值額度。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$100 a month in API credits to build on the Claude Platform † New",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Max\nFor all-day work\n$100\nPer month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "50"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "$100 a month in API credits to build on the Claude Platform",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "claude-pricing-20261201-3",

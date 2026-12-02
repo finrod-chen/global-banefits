@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T03:38:50.164Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T04:05:18.979Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -52,14 +52,14 @@
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費提供 10 GB-month 標準存儲、100 萬次 Class A 操作和 1000 萬次 Class B 操作 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費提供 1 GB 存儲數據、每日 100,000 次讀取請求和每日 1,000 次寫入/刪除/列舉請求 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費提供 5 GB 總存儲、每日 500 萬行讀取和每日 100,000 行寫入 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費包含 10,000 次標準操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費提供 100,000 次查詢 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Them's Fightin' Herds》標示為免費遊戲（freegames），原價 289 TWD 目前以 0 TWD 提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費包含 10,000 次標準操作 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費提供 100,000 次查詢 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Them's Fightin' Herds》標示為免費遊戲（freegames），原價 289 TWD 目前以 0 TWD 提供 | 約 TWD 28,900（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Model Builder: Complete Edition》標示為免費遊戲（freegames），原價 318 TWD 目前以 0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：火之石 – 英雄放置點擊RPG](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《火之石 – 英雄放置點擊RPG》標示為免費遊戲（freegames），原價 0 TWD，目前以 0 TWD 提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月 0 美元，包含無限文字聊天（GPT-6）、有限量的上傳、圖片生成、語音聊天、深度研究、記憶與脈絡、Codex 存取權限，以及桌面版 C | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Pro 年繳優惠](https://claude.com/pricing) | AI 工具 | Pro 方案年繳每月 $17（一次性支付 $200），比月繳 $20 便宜；月繳為 $20。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | Claude Max 方案（$100/月）包含每月 $100 的 API 額度，用於在 Claude 平台建構；Fable 模型使用額度為每 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Pro 年繳優惠](https://claude.com/pricing) | AI 工具 | Pro 方案年繳每月 $17（一次性支付 $200），比月繳 $20 便宜；月繳為 $20。 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
+| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | Claude Max 方案（$100/月）包含每月 $100 的 API 額度，用於在 Claude 平台建構；Fable 模型使用額度為每 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | Claude Ultra 方案（$200/月）包含每月 $200 的 API 額度，用於在 Claude 平台建構；無 5 小時限制（限經驗 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [KuCoin Stablecoin Yield Boost 2.0](https://www.kucoin.com/announcement) | Crypto | 存款並持有穩定幣 15 天以解鎖最高 7% 年報酬率 (APR) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [KuCoin Buy USDT with Pix Zero Fees](https://www.kucoin.com/announcement) | Crypto | 使用巴西當地支付方式 Pix 購買 USDT 享有零手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |

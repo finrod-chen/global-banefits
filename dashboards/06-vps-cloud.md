@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T03:38:50.164Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T04:05:18.979Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -19,8 +19,8 @@
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費提供 10 GB-month 標準存儲、100 萬次 Class A 操作和 1000 萬次 Class B 操作 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費提供 1 GB 存儲數據、每日 100,000 次讀取請求和每日 1,000 次寫入/刪除/列舉請求 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費提供 5 GB 總存儲、每日 500 萬行讀取和每日 100,000 行寫入 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費包含 10,000 次標準操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費提供 100,000 次查詢 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Queues 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費包含 10,000 次標準操作 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Hyperdrive 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費提供 100,000 次查詢 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含 2 個活躍專案、每月 50,000 名活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量、1 GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 100 個專案，每個專案含 100 CU-hours 每月、1 GB 儲存空間、最多 2 CU (8 GB RAM)、無限團隊成員、5 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業方案](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 100,000 美元的使用額度（credits），以加速啟動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
