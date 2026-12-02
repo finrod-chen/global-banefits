@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T08:05:20.041Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T10:05:17.474Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,3 +26,4 @@
 | [Cloudflare R2 Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 10 GB 標準儲存，每月 100 萬次 Class A 操作，每月 1,000 萬次 Class B 操作。無出口流量費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers KV Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：1 GB 儲存資料，每日 100,000 次讀取請求，每日 1,000 次寫入、刪除或列表請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare D1 Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：總共 5 GB 儲存空間，每日 500 萬次行讀取，每日 10 萬次行寫入。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 新戶獎勵](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費試用額度 $200，可於 60 天內使用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
