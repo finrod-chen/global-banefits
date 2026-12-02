@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T14:05:18.999Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T16:05:24.121Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,9 +14,8 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含 2 個活躍專案、每月 50,000 名活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量、1 GB  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 100 個專案，每個專案含 100 CU-hours 每月、1 GB 儲存空間、最多 2 CU (8 GB RAM)、無限團隊成員、5 | 約 TWD 4,380（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業方案](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 100,000 美元的使用額度（credits），以加速啟動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Azure Pay As You Go 方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 20+ 項熱門服務每月的免費額度持續 12 個月，以及 65+ 項服務為永遠免費。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的 AWS 促銷額度。自資新創（Activate Founders）可獲最高 5,000 USD 額度，初 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Network & CDN Free Plan](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案，每月 $0。包含 Fast, Easy-to-use DNS、Unmetered DDoS Protection、CDN、Univ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的 AWS 促銷額度。自資新創（Activate Founders）可獲最高 5,000 USD 額度，初 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Network & CDN Free Plan](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案，每月 $0。包含 Fast, Easy-to-use DNS、Unmetered DDoS Protection、CDN、Univ | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Zero Trust Free Plan](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案，永久 $0。適用於 50 名使用者以下的團隊或企業試點測試。支援社群論壇與 Discord 支援。標準日誌留存最多 24 小時。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每日 100,000 次請求，每請求 10 ms CPU 時間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Containers Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：25 GiB-hrs 記憶體，375 vCPU-min CPU 時間，200 GB-hrs 磁碟空間，1 TB 網路出口流量 (N | 免費（價值視使用而定） | 長期活動 | 待核實 |
