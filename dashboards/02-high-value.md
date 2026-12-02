@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T20:05:17.762Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T22:05:17.776Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,30 +47,19 @@
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Them's Fightin' Herds》標示為免費遊戲（freegames），原價 289 TWD 目前以 0 TWD 提供 | 約 TWD 28,900（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Model Builder: Complete Edition》標示為免費遊戲（freegames），原價 318 TWD 目前以 0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：火之石 – 英雄放置點擊RPG](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《火之石 – 英雄放置點擊RPG》標示為免費遊戲（freegames），原價 0 TWD，目前以 0 TWD 提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月 0 美元，包含無限文字聊天（GPT-6，受濫用防護限制）、有限上傳訊息、有限圖片創建、有限語音聊天、有限深度研究、有限記憶與上下文、有 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Network & CDN Free Plan](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案，每月 $0。包含 Fast, Easy-to-use DNS、Unmetered DDoS Protection、CDN、Univ | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Zero Trust Free Plan](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案，永久 $0。適用於 50 名使用者以下的團隊或企業試點測試。支援社群論壇與 Discord 支援。標準日誌留存最多 24 小時。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每日 100,000 次請求，每請求 10 ms CPU 時間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：25 GiB-hrs 記憶體，375 vCPU-min CPU 時間，200 GB-hrs 磁碟空間，1 TB 網路出口流量 (N | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每日 100,000 次請求，每日 13,000 GB-s 持續時間，每日 50M SQL 讀取行數，每日 100K SQL 寫入 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Browser Rendering Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每日 10 分鐘瀏覽器運行時間，3 個並行瀏覽器。 | 約 TWD 331（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每日 100,000 次請求，每調用 10 ms CPU 時間，1 GB 儲存空間。 | 約 TWD 750（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare R2 Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 10 GB 標準儲存，每月 100 萬次 Class A 操作，每月 1,000 萬次 Class B 操作。無出口流量費。 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Workers KV Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：1 GB 儲存資料，每日 100,000 次讀取請求，每日 1,000 次寫入、刪除或列表請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare D1 Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：總共 5 GB 儲存空間，每日 500 萬次行讀取，每日 10 萬次行寫入。 | 約 TWD 50（AI 估） | 長期活動 | 待核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [KuCoin Pix 零手續費購幣活動](https://www.kucoin.com/announcement) | Crypto | 使用巴西 Pix 支付方式購買 USDT 享受零手續費 (Enjoy Zero Fees)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 6,017（AI 估） | 2026-12-31 | 待核實 |
 | [玉山信用卡海外實體消費e point回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
 | [玉山環球賞萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Trip.com玉山信用卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
+| [Trip.com玉山信用卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 新戶獎勵](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費試用額度 $200，可於 60 天內使用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 學生組合優惠](https://one.google.com/about/google-ai-plans/) | AI 工具 | 升級方案可享 Google AI Pro 與 YouTube Premium 組合，每月費用 $8.99（單獨購買價值 $35.98）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 每月雲信用額](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可每月獲得 $10 Google Cloud 信用額度，來自 Google Developer Progr | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Ultra 每月雲信用額](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可每月獲得 $40 Google Cloud 信用額度，來自 Google Developer Pro | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 每月計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可每月獲得 200 個計算單元，用於 Google Colab。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 學生組合優惠](https://one.google.com/about/google-ai-plans/) | AI 工具 | 升級方案可享 Google AI Pro 與 YouTube Premium 組合，每月費用 $8.99（單獨購買價值 $35.98）。 | 約 TWD 1,151（AI 估） | 長期活動 | AI 預審通過 |
+| [Google AI Pro 每月雲信用額](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可每月獲得 $10 Google Cloud 信用額度，來自 Google Developer Progr | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Google AI Ultra 每月雲信用額](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可每月獲得 $40 Google Cloud 信用額度，來自 Google Developer Pro | 約 TWD 1,280（AI 估） | 長期活動 | 待核實 |
+| [Google AI Pro 每月計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可每月獲得 200 個計算單元，用於 Google Colab。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
 | [Google AI Ultra 每月計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可每月獲得 2,000 個計算單元，用於 Google Colab。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可取得 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開啟免費帳戶 (Open a free account) | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -92,3 +81,15 @@
 | [Neon Claimable Neon 免註冊體驗](https://neon.com/pricing) | VPS/雲服務 | 讓使用者或AI代理在無帳號、無信用卡的情況下立即獲取 Postgres 專案。未在72小時內聲領的專案，其儲存空間限制為100 MB，網路傳 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Choice 年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | 選擇年繳方案每月費用低於 13 美元，且可隨時取消 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 會員方案 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，試用期間享有 1,000 或 2,000 AI credits，依選擇方案而定。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Business 限時促銷：雙倍用量與快速模式](https://openai.com/chatgpt/pricing/) | AI 工具 | 在12月7日前註冊 ChatGPT Business，所有席位在12月31日前可免費獲得 2 倍包含用量及快速模式（2x included  | 免費（價值視使用而定） | 2023-12-31 | 待核實 |
+| [Anthropic Claude Pro 年繳方案](https://www.anthropic.com/pricing) | AI 工具 | Pro 方案年繳每月 $17（總計 $200 先行扣除），比月繳 $20 便宜。包含更多使用量、Fable（需付費使用額度）、Claude  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的 Network & CDN 服務，包含無計量 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、WAF、無損圖 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare SASE Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0 永久的 SASE / Zero Trust 服務，限 50 名以下團隊或企業概念驗證測試，包含社群論壇與 Discord 支援、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 萬次請求及 10 毫秒/請求的 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hours 記憶體、375 vCPU-minutes CPU、200 GB-hours 磁碟及 1 TB 網路輸出流 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 100,000 次請求、13,000 GB-s 持續時間、50 百萬次 SQL 讀取、100,000 次 SQL 寫入、5 GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 萬次請求、10 毫秒/調用的 CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB 標準儲存、100 萬次 Class A 操作及 1,000 萬次 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 每月 $0 方案，包含有限的 AI 使用額度、有限的 Grok Chat 請求、有限的 Grok Build agent 請求，以及 X 平 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 訂閱年繳方案可獲得 2 個月免費（相當於 10 個月支付 12 個月的服務）。Starter $60/年、Creator $220/年、Pr | 免費（價值視使用而定） | 長期活動 | 待核實 |
