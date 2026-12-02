@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T12:05:17.723Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T14:05:18.999Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -9,11 +9,11 @@
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Them's Fightin' Herds》標示為免費遊戲（freegames），原價 289 TWD 目前以 0 TWD 提供 | 約 TWD 28,900（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Model Builder: Complete Edition》標示為免費遊戲（freegames），原價 318 TWD 目前以 0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：火之石 – 英雄放置點擊RPG](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《火之石 – 英雄放置點擊RPG》標示為免費遊戲（freegames），原價 0 TWD，目前以 0 TWD 提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲端服務，並提供 100 美元 Azure 點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Namecheap 免費網域與 SSL](https://education.github.com/pack) | 軟體/數位服務 | .me 網域註冊 1 年；1 張 SSL 憑證免費 1 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費 1 個標準 .TECH 網域，期限 1 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 教育版免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion Education 計畫的所有功能（包含 Plus 計畫功能、增強的共享協作功能及更長的頁面歷史記錄），並附加額外 AI | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲端服務，並提供 100 美元 Azure 點數。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Namecheap 免費網域與 SSL](https://education.github.com/pack) | 軟體/數位服務 | .me 網域註冊 1 年；1 張 SSL 憑證免費 1 年。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費 1 個標準 .TECH 網域，期限 1 年。 | 約 TWD 150（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 GitHub Pro。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Notion 教育版免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion Education 計畫的所有功能（包含 Plus 計畫功能、增強的共享協作功能及更長的頁面歷史記錄），並附加額外 AI | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Heroku 每月點數回饋](https://education.github.com/pack) | 軟體/數位服務 | 每月提供 13 美元點數，期限 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 包含無限次程式碼自動補全、GitHub AI 點數配額，以及有限的聊天與 Agent 使用額度（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱時，提供 3 個月的免費存取權。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
