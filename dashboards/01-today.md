@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T18:05:17.693Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T20:05:17.762Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -17,15 +17,15 @@
 | [Cloudflare Containers Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：25 GiB-hrs 記憶體，375 vCPU-min CPU 時間，200 GB-hrs 磁碟空間，1 TB 網路出口流量 (N | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Durable Objects Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每日 100,000 次請求，每日 13,000 GB-s 持續時間，每日 50M SQL 讀取行數，每日 100K SQL 寫入 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Browser Rendering Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每日 10 分鐘瀏覽器運行時間，3 個並行瀏覽器。 | 約 TWD 331（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每日 100,000 次請求，每調用 10 ms CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每日 100,000 次請求，每調用 10 ms CPU 時間，1 GB 儲存空間。 | 約 TWD 750（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 10 GB 標準儲存，每月 100 萬次 Class A 操作，每月 1,000 萬次 Class B 操作。無出口流量費。 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workers KV Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：1 GB 儲存資料，每日 100,000 次讀取請求，每日 1,000 次寫入、刪除或列表請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare D1 Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：總共 5 GB 儲存空間，每日 500 萬次行讀取，每日 10 萬次行寫入。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare D1 Free Tier](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：總共 5 GB 儲存空間，每日 500 萬次行讀取，每日 10 萬次行寫入。 | 約 TWD 50（AI 估） | 長期活動 | 待核實 |
+| [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [KuCoin Pix 零手續費購幣活動](https://www.kucoin.com/announcement) | Crypto | 使用巴西 Pix 支付方式購買 USDT 享受零手續費 (Enjoy Zero Fees)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
-| [玉山信用卡海外實體消費e point回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山環球賞萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 6,017（AI 估） | 2026-12-31 | 待核實 |
+| [玉山信用卡海外實體消費e point回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
+| [玉山環球賞萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com玉山信用卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
