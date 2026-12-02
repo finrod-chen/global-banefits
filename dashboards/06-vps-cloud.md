@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-01T22:05:17.029Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T00:05:18.670Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,15 +11,14 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [AWS Free Tier 6個月免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 新註冊帳戶可獲得最高 200 美元信用額度。立即獲得 100 美元，在探索主要服務時可再賺取 100 美元。這 200 美元可分 6 個月使 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd Black Friday 2026 VPS 特價](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 方案特價，起價 $15.98/年（含 1 vCPU, 20 GB SSD, 1 GB RAM, 3 TB 流量等）；其他規格 | 約 TWD 1,552（AI 估） | 長期活動 | 待核實 |
-| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 安裝 AdminBolt  hosting 控制台可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 安裝 AdminBolt  hosting 控制台可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 免費方案月費 $0，提供 500 MB 資料庫容量、50,000 每月活躍用戶（MAU）、5 GB 出站流量、1 GB 檔案儲存空間及無限  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase Pro 方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案（$25/月起）包含 $10/月的計算資源額度（compute credits），可覆蓋一個 Micro 執行個體或抵銷其他執行 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase Team 方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Team 方案（$599/月起）包含計算資源額度，第一台計算執行個體免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，無需信用卡。包含 100 個專案、每月每專案 100 CU-hrs 計算、每專案 1 GB 儲存空間、5 GB Object  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最高 $100k 的額度給早期新創公司。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate 新創額度 - Founders 自籌資金層級](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 5,000 美元 AWS 額度，起始為 1,000 美元，特定參與者有資格獲得額外額度直至 5,000 美元 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase Pro 方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案（$25/月起）包含 $10/月的計算資源額度（compute credits），可覆蓋一個 Micro 執行個體或抵銷其他執行 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Supabase Team 方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Team 方案（$599/月起）包含計算資源額度，第一台計算執行個體免費。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，無需信用卡。包含 100 個專案、每月每專案 100 CU-hrs 計算、每專案 1 GB 儲存空間、5 GB Object  | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最高 $100k 的額度給早期新創公司。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate 新創額度 - Founders 自籌資金層級](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 5,000 美元 AWS 額度，起始為 1,000 美元，特定參與者有資格獲得額外額度直至 5,000 美元 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度 - Portfolio 前 B 輪融資層級](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 200,000 美元 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上 AWS 額度，投資規模隨 startup 工作負載大小而定，已部署的額度贈送範圍從數千到數百萬美元 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發環境額度，可從提示詞轉換為程式碼、結構化設計及實施任務 | 免費（價值視使用而定） | 長期活動 | 待核實 |

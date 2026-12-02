@@ -4786,5 +4786,75 @@
     "status": "expired",
     "archivedAt": "2026-12-01T20:05:22.038Z",
     "archiveReason": "endDate passed"
+  },
+  {
+    "id": "kraken-blog-20261201-6",
+    "sourceId": "kraken-blog",
+    "name": "Kraken 黑色星期五存款與交易獎金",
+    "category": "crypto",
+    "summary": "存入 1,000 美元法定貨幣並完成四個階段的交易里程碑，最高可獲得 100 美元 BTC 獎金。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需存入 1,000 美元法定貨幣並完成交易里程碑。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-01",
+    "ongoing": false,
+    "steps": [
+      "登記參加活動",
+      "存入 1,000 美元法定貨幣",
+      "完成四個階段的交易里程碑"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-01T12:06:18.700Z",
+    "lastVerified": "2026-12-01",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "expired",
+    "review": {
+      "at": "2026-12-01T22:05:17.029Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該內容標示為促銷活動，提供限時的新戶存款與交易獎金獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get up to $100 in BTC with our Black Friday Deposit &#038; Trade Bonus\nEnroll, deposit $1,000 in fiat and trade your way through four stacked milestones, November 12 to December 1.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Enroll, deposit $1,000 in fiat and trade your way through four stacked milestones, November 12 to December 1.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "November 12 to December 1.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "Get up to $100 in BTC with our Black Friday Deposit &#038; Trade Bonus",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    },
+    "archivedAt": "2026-12-02T00:05:18.670Z",
+    "archiveReason": "endDate passed"
   }
 ]
