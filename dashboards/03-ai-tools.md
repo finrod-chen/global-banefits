@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T06:05:20.522Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-02T08:05:20.041Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -23,10 +23,6 @@
 | [Mistral 學生教育優惠](https://mistral.ai/pricing) | AI 工具 | 經驗證的學生可於獲得授權的高等教育機構中，以每月 5.99 美元（通常為 14.99 美元）使用 Mistral Pro 方案。 | 約 TWD 192 | 長期活動 | 已核實 |
 | [v0 免費方案](https://v0.app/pricing) | AI 工具 | 每月 $0，包含 v0 免費存取、部署應用程式到 Vercel、使用 Design Mode 視覺編輯、與 GitHub 同步，限制為每日  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月 0 美元，包含無限文字聊天（GPT-6）、有限量的上傳、圖片生成、語音聊天、深度研究、記憶與脈絡、Codex 存取權限，以及桌面版 C | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Pro 年繳優惠](https://claude.com/pricing) | AI 工具 | Pro 方案年繳每月 $17（一次性支付 $200），比月繳 $20 便宜；月繳為 $20。 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
-| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | Claude Max 方案（$100/月）包含每月 $100 的 API 額度，用於在 Claude 平台建構；Fable 模型使用額度為每 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | Claude Ultra 方案（$200/月）包含每月 $200 的 API 額度，用於在 Claude 平台建構；無 5 小時限制（限經驗 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [Google AI Pro 學生免費一年的 Google AI Pro 優惠](https://one.google.com/about/google-ai-plans/) | AI 工具 | 學生可免費獲得 Google AI Pro 方案 1 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Ultra 開發者方案每月 40 美元 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可每月獲得 40 美元的 Google Cloud 額度，來自 Google Developer  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Pro 開發者方案每月 10 美元 Google Cloud 額度](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可每月獲得 10 美元的 Google Cloud 額度，來自 Google Developer Pr | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -37,3 +33,7 @@
 | [Google AI Pro 方案包含 200 個每月計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可获得 Google Colab 的擴展存取權限，每月包含 200 個計算單元，提供強大加速器與較長運 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Suno Black Friday 額外 30% 年繳折扣](https://suno.com/pricing) | AI 工具 | Black Friday 限時促銷，年繳方案額外享受 30% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月 0 美元，包含無限文字聊天（GPT-6，受濫用防護限制）、有限上傳訊息、有限圖片創建、有限語音聊天、有限深度研究、有限記憶與上下文、有 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Business 限時促銷：2 倍用量與快速模式](https://openai.com/chatgpt/pricing/) | AI 工具 | 在 12 月 7 日前註冊 ChatGPT Business，可獲所有席位在 12 月 31 日前免費享有 2 倍包含用量及快速模式，無需額 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [ElevenLabs Black Friday Sale](https://elevenlabs.io/pricing) | AI 工具 | 訂閱年繳方案（Starter, Creator, Pro, Scale, Business）享2個月免費，相當於最高55%折扣；每月付費方案 | 免費（價值視使用而定） | 2025-12-15 | 待核實 |
+| [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 免費（價值視使用而定） | 長期活動 | 待核實 |
