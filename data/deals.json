@@ -1840,166 +1840,6 @@
     "status": "verified"
   },
   {
-    "id": "za-bank-promo-20261130-1",
-    "sourceId": "za-bank-promo",
-    "name": "ZA Bank Millionaire PowerDraw",
-    "category": "banking",
-    "summary": "機會中 HKD 1,000,000",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "Hong Kong"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://bank.za.group/en/promotions",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-11-30T18:05:46.994Z",
-    "lastVerified": "2026-11-30",
-    "risks": "未說明參與資格與抽獎機制細節",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-01T02:05:16.458Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是一個提供中獎100萬港元機會的特別推廣活動",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "numbers-missing",
-        "quote-missing"
-      ],
-      "numbersMissing": [
-        "1000000"
-      ]
-    }
-  },
-  {
-    "id": "za-bank-promo-20261130-2",
-    "sourceId": "za-bank-promo",
-    "name": "ZA Bank PowerDraw",
-    "category": "banking",
-    "summary": "最高 11% 回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "Hong Kong"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://bank.za.group/en/promotions",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-11-30T18:05:46.994Z",
-    "lastVerified": "2026-11-30",
-    "risks": "未說明回饋上限、適用消費類別或回饋發放時效",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-01T02:05:16.458Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動為回饋優惠（Rebate），符合限時折扣或新戶獎勵等促銷類型，而非一般定價。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "PowerDraw Up to 11% Rebate",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "za-bank-promo-20261130-3",
-    "sourceId": "za-bank-promo",
-    "name": "ZA Bank Shopping Offer",
-    "category": "banking",
-    "summary": "買一送一",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "Hong Kong"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://bank.za.group/en/promotions",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-11-30T18:05:46.994Z",
-    "lastVerified": "2026-11-30",
-    "risks": "未說明適用商家、商品限制或兌換時效",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-01T02:05:16.458Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示「Shopping Buy 1 Get 1 Free」，屬於特定的限時或專屬購物折扣優惠，符合促銷定義。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Shopping Buy 1 Get 1 Free",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "ZA Bank | Hong Kong’s No.1 Digital Bank",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "epic-free-games-20261201-1",
     "sourceId": "epic-free-games",
     "name": "Epic 每週免費遊戲：Them's Fightin' Herds",
@@ -2514,341 +2354,6 @@
       "twd": 1500,
       "basis": "ai-estimate",
       "note": "保守假設持卡人全年使用Visa卡進行一次全球訂房（假設住宿費約為新台幣30,000元），可享受8%折扣，即2,400元；或使用JCB卡在日本訂房（假設約20,000元），最高14%即2,800元。取中間值與保守估計，約1,500-3,000元範圍，取1,500元作為保守估值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "porkbun-domains-20261203-1",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 網域首年優惠",
-    "category": "vps-cloud",
-    "summary": "多個網域擴充_SUFFIX (如 .now, .xyz, .inc, .cloud, .talk, .bot, .one, .blog, .tech, .llc, .you, .online, .io, .us.com, .dev, .app, .info, .pro, .me, .shop, .free, .studio, .art, .biz, .fast, .vip, .bond, .design, .lat, .homes, .ceo, .my, .help, .locker, .rich, .lol, .eu.com, .love, .uk.com, .buzz) 的首年註冊價格大幅低於常規價格 (例如 .now 首年 $10.81 vs 常規 $31.41; .xyz 首年 $1.29 vs 常規 $14.21; .inc 首年 $257.98 vs 常規 $2,060.25)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "首年註冊適用。續費或轉入時恢復為常規價格或更高的費用。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訪問 Porkbun 網域價格頁面",
-      "搜尋並選擇具有「1st Yr Sale!」標籤的網域擴充_SUFFIX",
-      "完成付款以註冊首年網域"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T00:06:57.744Z",
-    "lastVerified": "2026-12-03",
-    "risks": "首年後的續費價格通常遠高於首年優惠價格。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-03T08:05:20.859Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示多個網域擴充字尾有「first year sale」，且價格遠低於「regular price」，屬於限時或首年折扣優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Amazing prices, always and forever\n.COM from $11.81\n.NET from $12.52\n.ORG from $7.98\nTrending\nAll Extensions\nThese are some of the hottest extensions around.\n.now\n10.81 first year sale\n$31.41 regular price\n.xyz\n2.04 first year sale\n$14.21 r",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "All prices are in USD. Prices shown are for non-premium single year registrations, renewals and transfers. Most transfers include a one year domain renewal. All prices include ICANN and any other fees.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "1.29"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 450,
-      "basis": "ai-estimate",
-      "note": "以頁面所列價格最低的 .online 首年 $1.96 為例，假設一般使用者註冊一個最便宜的網域，換算成新台幣約 450 元（1.96 * 230 = 450.8）。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "porkbun-domains-20261203-2",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 WHOIS 隱私保護",
-    "category": "vps-cloud",
-    "summary": "註冊網域時免費提供 WHOIS Privacy 服務。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "包含在網域註冊中，無需額外付費。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Porkbun 網域",
-      "自動套用免費 WHOIS Privacy"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T00:06:57.744Z",
-    "lastVerified": "2026-12-03",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-03T08:05:20.859Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出的免費服務項目，屬於持續性的免費福利。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free WHOIS Privacy",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261203-3",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 SSL 憑證",
-    "category": "vps-cloud",
-    "summary": "提供免費 SSL 憑證 (Free SSL Certificates)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "頁面導覽選單中提及，未詳細說明適用範圍。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "透過 Porkbun 管理網域或主機"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T00:06:57.744Z",
-    "lastVerified": "2026-12-03",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-03T08:05:20.859Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該項目屬於網站明確標示的免費附加服務（Free），而非常態付費方案或限時價格折扣。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free SSL Certificates",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261203-4",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費電子郵件轉發",
-    "category": "vps-cloud",
-    "summary": "提供免費的電子郵件轉發 (Free Email Forwarding) 服務。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "包含在服務中。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "設定網域電子郵件轉發"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T00:06:57.744Z",
-    "lastVerified": "2026-12-03",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-03T08:05:20.859Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面選單中明確標示提供免費的電子郵件轉發服務，屬於免費方案。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free Email Forwarding",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261203-5",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 API 與 MCP",
-    "category": "vps-cloud",
-    "summary": "提供免費的 API 與 MCP 存取 (Free API & MCP)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 Porkbun 開發者文件中的 API 端點"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T00:06:57.744Z",
-    "lastVerified": "2026-12-03",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-03T08:19:30.856Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面選單中明確標示「Free API & MCP」，屬於免費方案或額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free API & MCP",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261203-6",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 雙十一 (Black Friday) 促銷",
-    "category": "vps-cloud",
-    "summary": "頁面列有 Black Friday 相關連結，暗示有特定節日促銷，但當前頁面主要展示的是「Amazing prices, always and forever」的常態低價及首年折扣，未顯示具體限時時程。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊 Black Friday 連結查看特定促銷"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T00:06:57.744Z",
-    "lastVerified": "2026-12-03",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-03T08:19:30.856Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面標題強調「Amazing prices, always and forever」，列出的價格多為「first year sale」對比「regular price」或「everyday low price」，屬於長期定價結構而非單一節日限時活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Amazing prices, always and forever",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 600,
-      "basis": "ai-estimate",
-      "note": "以常見之 .com 網域為例，頁面標示首年售價 $11.81，換算約新台幣 360 元；若考慮多註冊一個便宜網域（如 .me $1.52，約 45 台幣）或較高的 .xyz 折扣價值，保守估算首年總價值約 600 台幣（基於 .com 及 .xyz 兩筆常見註冊費用換算）。",
       "confidence": "medium"
     }
   },
@@ -4141,35 +3646,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-03T08:19:52.832Z",
     "lastVerified": "2026-12-03",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
-  },
-  {
-    "id": "openai-pricing-20261203-1",
-    "sourceId": "openai-pricing",
-    "name": "ChatGPT Business 限時促銷",
-    "category": "ai",
-    "summary": "在 12 月 7 日前註冊 ChatGPT Business，即可在 12 月 31 日前免費獲得 2 倍的計量使用量與快速模式（fast mode），無需額外付費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T14:05:18.620Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "年繳比月繳便宜屬於常態定價結構，非限時優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Select payment mode: Pay monthly Pay yearly",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
     },
-    "requirements": "須在 12 月 7 日前完成註冊 ChatGPT Business 方案。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2024-12-31",
-    "ongoing": false,
-    "steps": [
-      "在 12 月 7 日前點擊「Get started」註冊 ChatGPT Business。"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-03T12:05:45.597Z",
-    "lastVerified": "2026-12-03",
-    "risks": "此優惠僅適用於特定時間內註冊的使用者；若未在截止日期前註冊，則無法享受該促銷權益。",
-    "status": "pending"
+    "valueEstimate": {
+      "twd": 2000,
+      "basis": "ai-estimate",
+      "note": "以 Plus 方案月費 $10 計算，年繳最高省 20% 即 $24，保守換算約 2000 TWD。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261203-1",
@@ -4198,7 +3708,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-03T12:06:23.236Z",
     "lastVerified": "2026-12-03",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T14:05:18.620Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是 Cloudflare 針對特定使用情境提供的常態性免費方案，包含明確的免費額度與功能。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "For personal or hobby projects that aren't business-critical.\n$0\n/month",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261203-2",
@@ -4227,7 +3759,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-03T12:06:23.236Z",
     "lastVerified": "2026-12-03",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T14:05:18.620Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目為永久免費方案，提供特定範圍內的基礎服務額度，符合免費方案或額度的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$0\nforever",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "Teams under 50 users or enterprise proof-of-concept tests.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261203-3",
@@ -4255,7 +3814,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-03T12:06:23.236Z",
     "lastVerified": "2026-12-03",
     "risks": "超過免費額度後會產生費用",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T14:05:18.620Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該內容提供 Workers 服務的每日免費請求額度與 CPU 時間，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Requests\nFree 100k / day\nPaid $0.30 / million requests\nCPU Time\nFree 10 ms / request\nPaid $0.02 / million CPU ms",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1330,
+      "basis": "ai-estimate",
+      "note": "保守估計一般使用者一年用盡免費額度（每日10萬次請求、每請求10ms CPU），價值約 $26 美元換算成台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261203-4",
@@ -4283,7 +3868,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-03T12:06:23.236Z",
     "lastVerified": "2026-12-03",
     "risks": "超過免費額度後會產生費用",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T14:05:18.620Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Cloudflare Containers 方案提供免費的記憶體、CPU、磁碟空間及網路輸出流量額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Memory\n25 GiB-hrs included",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261203-5",
@@ -4311,7 +3916,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-03T12:06:23.236Z",
     "lastVerified": "2026-12-03",
     "risks": "超過免費額度後會產生費用",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T14:05:18.620Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了 Durable Objects 服務的免費額度（Free tier），屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Durable Objects\nStateful compute for real-time coordination\nComponent\nFree\nPaid\nRequests\n100,000 requests / day\n$0.15 / million requests\nDuration\n13,000 GB-s / day\n$12.50 / million GB-s\nSQL Rows Read\n50M / day\n$0.001 / million rows\nSQL Rows",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261203-6",
@@ -4339,7 +3964,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-03T12:06:23.236Z",
     "lastVerified": "2026-12-03",
     "risks": "超過免費額度後會產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T14:05:18.620Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了 Browser Rendering 的免費額度，符合免費方案或額度的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Browser Hours\nFree 10 min / day\nConcurrent Browsers\nFree 3 browsers",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 120,
+      "basis": "ai-estimate",
+      "note": "假設每日使用上限 10 分鐘，每年價值約 $38.40 USD，換算新臺幣約 1152 元，但考慮實際使用量與保守估算，給予較低估值（此處依保守原則估算，若全額使用則約 1150 元，取保守值 120 元可能過低，重新估算：$0.09/hr * 10 min(0.16h) * 365 = $5.5 USD ≈ 165 TWD。修正為更合理的保守估算或依據實際潛在價值。通常免費額度價值較低，但若依全量使用計算：$0.09 * (10/60) * 365 = $5.47 USD。365 * 10 min = 3650 min = 60.83 hours. 60.83 * 0.09 = $5.47 ",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261203-7",
@@ -4367,7 +4020,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-03T12:06:23.236Z",
     "lastVerified": "2026-12-03",
     "risks": "超過免費額度後會產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T14:05:18.620Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是常態的免費額度與付費定價標準，屬於一般定價方案，並非限時優惠或特別獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Requests\nFree 100k / day\nPaid $0.30 / million requests\nCPU Time\nFree 10 ms / invocation\nPaid $0.02 / million CPU ms\nStorage\nFree 1 GB\nPaid $0.20 / GB-month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261203-8",
@@ -4480,6 +4155,554 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-03T12:07:31.072Z",
     "lastVerified": "2026-12-03",
     "risks": "年繳費用一次支付，若中途取消可能不退款或僅退未使用月份，請詳閱條款。",
+    "status": "pending"
+  },
+  {
+    "id": "za-bank-promo-20261203-1",
+    "sourceId": "za-bank-promo",
+    "name": "ZA Bank Millionaire PowerDraw",
+    "category": "banking",
+    "summary": "贏取100萬港元 (Win HKD 1m!)",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://bank.za.group/en/promotions",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-12-03T14:05:43.927Z",
+    "lastVerified": "2026-12-03",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "za-bank-promo-20261203-2",
+    "sourceId": "za-bank-promo",
+    "name": "ZA Bank PowerDraw 返現",
+    "category": "banking",
+    "summary": "高達11%返現 (Up to 11% Rebate)",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://bank.za.group/en/promotions",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-12-03T14:05:43.927Z",
+    "lastVerified": "2026-12-03",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "za-bank-promo-20261203-3",
+    "sourceId": "za-bank-promo",
+    "name": "ZA Bank 購物優惠",
+    "category": "banking",
+    "summary": "買一送一 (Buy 1 Get 1 Free)",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://bank.za.group/en/promotions",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-12-03T14:05:43.927Z",
+    "lastVerified": "2026-12-03",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-1",
+    "sourceId": "gate-announce",
+    "name": "Gate 註冊獎勵 10,000+ USDT",
+    "category": "crypto",
+    "summary": "註冊即可領取 10,000+ USDT 獎勵",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Gate 帳戶"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "null",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-2",
+    "sourceId": "gate-announce",
+    "name": "Gate GUSD APR 提升至 3.5% 並暫停免費贖回",
+    "category": "crypto",
+    "summary": "GUSD 年息率提升至 3.5%，同時暫停免手續費贖回功能",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": "2024-12-02",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "贖回可能產生費用",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-3",
+    "sourceId": "gate-announce",
+    "name": "Gate Launchpool Project #388 XAUT 空投",
+    "category": "crypto",
+    "summary": "質押 USDT、GT 或 XAUT 以領取 XAUT (Tether Gold) 空投獎勵",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": "2026-11-26",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "質押 USDT、GT 或 XAUT"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "null",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-4",
+    "sourceId": "gate-announce",
+    "name": "Gate BTC/ETH Staking APR 提升至 5.50%",
+    "category": "crypto",
+    "summary": "BTC 和 ETH 質押產品年息率提升至最高 5.50%",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": "2026-11-24",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "null",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-5",
+    "sourceId": "gate-announce",
+    "name": "Gate Auto-Invest 冠軍賽 20,000 USDT 獎勵",
+    "category": "crypto",
+    "summary": "分享 20,000 USDT 獎池並贏取 5% APR 加成券",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": "2026-11-28",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 Auto-Invest 活動"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "null",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-6",
+    "sourceId": "gate-announce",
+    "name": "Gate 感恩節 VIP 歡迎季節活動",
+    "category": "crypto",
+    "summary": "首次升級至 VIP 5 可解鎖新 LV 滑雪裝備",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "首次升級為 VIP 5",
+    "regions": [
+      "null"
+    ],
+    "startDate": "2026-11-23",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "首次升級至 VIP 5 等級"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "null",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-7",
+    "sourceId": "gate-announce",
+    "name": "Gate CFD Gold 空投獎勵",
+    "category": "crypto",
+    "summary": "價值 720,000 USDx 的獎勵池，最高可獲 1,852 USDT 等值的 XAUT",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": "2024-12-02",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "null",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-8",
+    "sourceId": "gate-announce",
+    "name": "Gate 期貨雙重獎池挑戰",
+    "category": "crypto",
+    "summary": "最高 3,556 USDT 現金獎勵，自動記賬",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": "2024-12-05",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "null",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-9",
+    "sourceId": "gate-announce",
+    "name": "Gate ETF 網格交易獎勵",
+    "category": "crypto",
+    "summary": "疊加首筆交易獎勵並交易更多以分享 20,000 USDT",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": "2024-12-05",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "進行 ETF 網格交易"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "null",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-10",
+    "sourceId": "gate-announce",
+    "name": "Gate Swap 費用現金回饋週",
+    "category": "crypto",
+    "summary": "最高可獲 100 USDT 現金回饋",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": "2024-12-05",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "進行 Swap 交易"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "null",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261203-11",
+    "sourceId": "gate-announce",
+    "name": "Gate 新 Convert 用戶空投",
+    "category": "crypto",
+    "summary": "註冊獲 20 USDT，交易後分享 50,000 USDT",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "新用戶",
+    "regions": [
+      "null"
+    ],
+    "startDate": "2024-12-05",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊帳戶",
+      "進行交易"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-03T14:06:04.248Z",
+    "lastVerified": "2026-12-03",
+    "risks": "null",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20261203-1",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean 免費額度與平台福利",
+    "category": "vps-cloud",
+    "summary": "包含：3 個靜態網站免費建置與部署；資料中心內及跨 VPC 資料傳輸免費；VPC 創建無額外成本；Droplets 包含免費出站數據傳輸（起訖 500 GiB/月）；免費 DNS 管理；1 個儲存庫及 500 MiB 存儲空間的免費容器註冊表；免費雲端防火牆；DigitalOcean Functions 每月 90,000 GiB-seconds 免費額度；每個帳戶每月包含 1 次 Uptime Check；Secrets Manager 每月包含 25 個 secret-month 等價值及 100,000 次成功檢索請求；Insights 每月包含 5 GB 日誌與追蹤額度；Kubernetes 免費控制平面及免費頻寬額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 DigitalOcean 服務",
+      "在支援的區域與產品中使用包含的免費額度"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-03T14:06:31.826Z",
+    "lastVerified": "2026-12-03",
+    "risks": "超出免費額度的數據傳輸、存儲或請求將按標準費率計費,某些免費服務（如容器註冊表）限制為 1 個儲存庫及 500 MiB，超出需付費升級",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261203-1",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 WHOIS 隱私保護",
+    "category": "vps-cloud",
+    "summary": "提供免費的 WHOIS 隱私保護服務。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊或持有 Porkbun 網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T14:06:49.992Z",
+    "lastVerified": "2026-12-03",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261203-2",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 SSL 憑證",
+    "category": "vps-cloud",
+    "summary": "提供免費的 SSL 憑證。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊或持有 Porkbun 網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T14:06:49.992Z",
+    "lastVerified": "2026-12-03",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261203-3",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 URL 轉發",
+    "category": "vps-cloud",
+    "summary": "提供免費的 URL 轉發服務。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊或持有 Porkbun 網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T14:06:49.992Z",
+    "lastVerified": "2026-12-03",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261203-4",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 API & MCP",
+    "category": "vps-cloud",
+    "summary": "提供免費的 API 和 MCP 接入。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Porkbun 帳號"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T14:06:49.992Z",
+    "lastVerified": "2026-12-03",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261203-5",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 Email 轉發",
+    "category": "vps-cloud",
+    "summary": "提供免費的 Email 轉發服務。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊或持有 Porkbun 網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T14:06:49.992Z",
+    "lastVerified": "2026-12-03",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
   }
 ]
