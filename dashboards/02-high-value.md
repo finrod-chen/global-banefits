@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T08:05:20.859Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T08:19:30.856Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -68,14 +68,14 @@
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS Privacy 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證 (Free SSL Certificates)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發 (Free Email Forwarding) 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 雙十一 (Black Friday) 促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 頁面列有 Black Friday 相關連結，暗示有特定節日促銷，但當前頁面主要展示的是「Amazing prices, always an | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 (Student plan)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 雙十一 (Black Friday) 促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 頁面列有 Black Friday 相關連結，暗示有特定節日促銷，但當前頁面主要展示的是「Amazing prices, always an | 約 TWD 600（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 (Student plan)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 大型金額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯送超過 20,000 GBP 或等值貨幣時，Wise 將提供費用折扣（頁面未明確列出折扣比例或金額，僅顯示 'We'll discount | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Always Free 永久免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 30項以上 AWS 服務在兩個方案中均享有每月固定用量限制內的永久免費使用權限。若使用量超過限制或存取付費功能，將自動應用信用額度以支付費用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS 短期免費試用 (Short-term trial)](https://aws.amazon.com/free/) | VPS/雲服務 | 付費方案中的特定服務提供限時免費試用。試用從服務啟用時開始，超過試用限制的使用量將自動應用信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Prop 節日抽獎活動](https://blog.kraken.com/) | Crypto | 總獎金 $50,000 現金，包含 100 個現金獎品。購買 Kraken Prop 評估帳戶的每筆訂單均可作為抽獎門票。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken bStocks 換 xStocks 促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks，可獲得 0.25% 的每月促銷獎勵，獎勵以 xStocks 支付。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Always Free 永久免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 30項以上 AWS 服務在兩個方案中均享有每月固定用量限制內的永久免費使用權限。若使用量超過限制或存取付費功能，將自動應用信用額度以支付費用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS 短期免費試用 (Short-term trial)](https://aws.amazon.com/free/) | VPS/雲服務 | 付費方案中的特定服務提供限時免費試用。試用從服務啟用時開始，超過試用限制的使用量將自動應用信用額度。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [Kraken Prop 節日抽獎活動](https://blog.kraken.com/) | Crypto | 總獎金 $50,000 現金，包含 100 個現金獎品。購買 Kraken Prop 評估帳戶的每筆訂單均可作為抽獎門票。 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
+| [Kraken bStocks 換 xStocks 促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks，可獲得 0.25% 的每月促銷獎勵，獎勵以 xStocks 支付。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken Pro xStocks 交易挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上參加 xStocks 交易挑戰賽，總獎金高達 $100,000。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Krak 信用卡回饋](https://blog.kraken.com/) | Crypto | 新的 Krak 信用卡提供最高 4% 的現金回饋（針對所有消費）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Pro ANTx 交易獎金](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx 貨幣，總獎金 $5,000。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -91,3 +91,5 @@
 | [Neon 免註冊體驗 (Claimable Neon)](https://neon.com/pricing) | VPS/雲服務 | 提供即時的 Postgres 專案體驗，無需註冊帳號或信用卡。未申領專案限 100 MB 儲存空間與 1 GB 網路傳輸量，需在 72 小時 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用期，並包含 1,000 或 2,000 點 AI 積分 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 年度訂閱折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年度訂閱可節省高達 40% 的費用（Save up to 40% yearly）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 0 美元，包含有限儲存空間、Notion AI 功能試用（如文件生成、資料庫自動填寫）、基本表單與網站發布、日曆連接及資料庫管理 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最高 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T08:05:20.859Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T08:19:30.856Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -23,10 +23,10 @@
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS Privacy 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證 (Free SSL Certificates)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發 (Free Email Forwarding) 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 雙十一 (Black Friday) 促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 頁面列有 Black Friday 相關連結，暗示有特定節日促銷，但當前頁面主要展示的是「Amazing prices, always an | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Always Free 永久免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 30項以上 AWS 服務在兩個方案中均享有每月固定用量限制內的永久免費使用權限。若使用量超過限制或存取付費功能，將自動應用信用額度以支付費用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS 短期免費試用 (Short-term trial)](https://aws.amazon.com/free/) | VPS/雲服務 | 付費方案中的特定服務提供限時免費試用。試用從服務啟用時開始，超過試用限制的使用量將自動應用信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 雙十一 (Black Friday) 促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 頁面列有 Black Friday 相關連結，暗示有特定節日促銷，但當前頁面主要展示的是「Amazing prices, always an | 約 TWD 600（AI 估） | 長期活動 | 待核實 |
+| [AWS Always Free 永久免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 30項以上 AWS 服務在兩個方案中均享有每月固定用量限制內的永久免費使用權限。若使用量超過限制或存取付費功能，將自動應用信用額度以支付費用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS 短期免費試用 (Short-term trial)](https://aws.amazon.com/free/) | VPS/雲服務 | 付費方案中的特定服務提供限時免費試用。試用從服務啟用時開始，超過試用限制的使用量將自動應用信用額度。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有獨立伺服器 (dedicated servers) 15% 永久折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的 AWS 促銷積分。自我資金（Activate Founders）最高可獲 5,000 USD 積分（起 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每個月 0 美元，包含無限 API 請求、50,000 每月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出站流量、5 GB 緩 | 免費（價值視使用而定） | 長期活動 | 待核實 |

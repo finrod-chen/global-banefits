@@ -3380,7 +3380,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T00:06:57.744Z",
     "lastVerified": "2026-12-03",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T08:19:30.856Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面選單中明確標示「Free API & MCP」，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free API & MCP",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261203-6",
@@ -3408,7 +3428,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T00:06:57.744Z",
     "lastVerified": "2026-12-03",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T08:19:30.856Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面標題強調「Amazing prices, always and forever」，列出的價格多為「first year sale」對比「regular price」或「everyday low price」，屬於長期定價結構而非單一節日限時活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Amazing prices, always and forever",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 600,
+      "basis": "ai-estimate",
+      "note": "以常見之 .com 網域為例，頁面標示首年售價 $11.81，換算約新台幣 360 元；若考慮多註冊一個便宜網域（如 .me $1.52，約 45 台幣）或較高的 .xyz 折扣價值，保守估算首年總價值約 600 台幣（基於 .com 及 .xyz 兩筆常見註冊費用換算）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "copilot-plans-20261203-2",
@@ -3436,7 +3484,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-03T02:06:42.420Z",
     "lastVerified": "2026-12-03",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T08:19:30.856Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠針對特定對象（經驗證的學生）提供特殊的存取權限，屬於學生優惠類別。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan. Learn more",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan. Learn more",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "wise-home-20261203-1",
@@ -3466,7 +3539,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-03T02:07:16.259Z",
     "lastVerified": "2026-12-03",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T08:19:30.856Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面提到大型匯款會折扣費用，但未說明折扣比例或具體優惠機制，屬於常態服務說明或不明確的優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-free-20261203-1",
@@ -3495,7 +3595,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-12-03T02:07:50.867Z",
     "lastVerified": "2026-12-03",
     "risks": "超過每月免費用量限制或存取付費功能時將產生費用，且會自動扣除信用額度。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T08:19:30.856Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出「Always free」分類，提供每月固定用量限制內的免費使用權限，屬於免費額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30+ AWS services are always free within monthly usage limits on both the Free and Paid plans. If you go beyond these limits or access paid features, credits are automatically applied to cover the costs.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-free-20261203-2",
@@ -3525,7 +3645,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-12-03T02:07:50.867Z",
     "lastVerified": "2026-12-03",
     "risks": "超過試用限制後會自動轉為付費或使用信用額度。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T08:19:30.856Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提及針對付費方案特定服務的短期免費試用 (Short-term trial) 機制",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Try selected Paid plan services through limited free trials. Your trial begins when you activate the service, and any eligible credits automatically apply to usage beyond the trial limits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Paid plan",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400,
+      "basis": "explicit-amount",
+      "usd": 200,
+      "quote": "up to $200 in credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261203-1",
@@ -3554,7 +3709,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-03T06:06:52.751Z",
     "lastVerified": "2026-12-03",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T08:19:30.856Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "這是一個付費評估帳戶的抽獎活動（Sweepstakes），屬於行銷獎勵機制，不完全符合列表中的「免費方案、折扣、新戶獎勵」等特定分類，且非直接給與獎勵，故歸類為不明確。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unwrap $50,000 in cash with the Kraken Prop holiday sweepstakes\n100 cash gifts are up for grabs this holiday season, and every Kraken Prop evaluation you buy after enrolling is a ticket to the draw.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "every Kraken Prop evaluation you buy after enrolling is a ticket to the draw.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1600000,
+      "basis": "explicit-amount",
+      "usd": 50000,
+      "quote": "Unwrap $50,000 in cash with the Kraken Prop holiday sweepstakes",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261203-2",
@@ -3582,7 +3772,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-03T06:06:52.751Z",
     "lastVerified": "2026-12-03",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T08:19:30.856Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供兌換特定資產時每月 0.25% 的促銷獎勵，屬於限時促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Exchange your bStocks for xStocks and get a 0.25% monthly promotional bonus, paid in xStocks",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Exchange your bStocks for xStocks",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kraken-blog-20261203-3",
@@ -4013,6 +4228,63 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-03T08:07:52.547Z",
     "lastVerified": "2026-12-03",
     "risks": "年度訂閱通常需一次性支付全額費用,退費政策需參考官方條款",
+    "status": "pending"
+  },
+  {
+    "id": "notion-pricing-20261203-1",
+    "sourceId": "notion-pricing",
+    "name": "Notion 免費方案",
+    "category": "software",
+    "summary": "每席位每月 0 美元，包含有限儲存空間、Notion AI 功能試用（如文件生成、資料庫自動填寫）、基本表單與網站發布、日曆連接及資料庫管理。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Sign up」註冊並選擇 Free 方案"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-03T08:19:52.832Z",
+    "lastVerified": "2026-12-03",
+    "risks": "文件上傳大小限制為 5 MB,總檔案儲存空間限制為 512 MB,頁面歷史記錄僅保留 7 天,外部訪客數量限制為 10 人,AI 信用額度為 Limited Trial",
+    "status": "pending"
+  },
+  {
+    "id": "notion-pricing-20261203-2",
+    "sourceId": "notion-pricing",
+    "name": "Notion 年繳折扣優惠",
+    "category": "software",
+    "summary": "選擇年繳付款方式可節省最高 20% 的費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需選擇年繳（Pay yearly）付款方式",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在定價頁選擇「Pay yearly」選項",
+      "訂閱 Plus、Business 或 Enterprise 方案"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-03T08:19:52.832Z",
+    "lastVerified": "2026-12-03",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
   }
 ]
