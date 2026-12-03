@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T00:05:20.949Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T02:05:19.187Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,12 +24,8 @@
 | [v0 免費方案](https://v0.app/pricing) | AI 工具 | 每月 $0，包含 v0 免費存取、部署應用程式到 Vercel、使用 Design Mode 視覺編輯、與 GitHub 同步，限制為每日  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Pro 學生組合優惠](https://one.google.com/about/google-ai-plans/) | AI 工具 | 升級方案可享 Google AI Pro 與 YouTube Premium 組合，每月費用 $8.99（單獨購買價值 $35.98）。 | 約 TWD 1,151（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Pro 每月雲信用額](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可每月獲得 $10 Google Cloud 信用額度，來自 Google Developer Progr | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 每月雲信用額](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可每月獲得 $40 Google Cloud 信用額度，來自 Google Developer Pro | 約 TWD 1,280（AI 估） | 長期活動 | 待核實 |
-| [Google AI Pro 每月計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可每月獲得 200 個計算單元，用於 Google Colab。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 每月計算單元](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可每月獲得 2,000 個計算單元，用於 Google Colab。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可取得 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Anthropic Claude Pro 年繳方案](https://www.anthropic.com/pricing) | AI 工具 | Pro 方案年繳每月 $17（總計 $200 先行扣除），比月繳 $20 便宜。包含更多使用量、Fable（需付費使用額度）、Claude  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 每月 $0 方案，包含有限的 AI 使用額度、有限的 Grok Chat 請求、有限的 Grok Build agent 請求，以及 X 平 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 訂閱年繳方案可獲得 2 個月免費（相當於 10 個月支付 12 個月的服務）。Starter $60/年、Creator $220/年、Pr | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 30% off Copilot Fusion](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣，至 12 月 31 日為止。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 (Student plan)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
