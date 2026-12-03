@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-02T22:05:17.776Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T00:05:20.949Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [DigitalOcean 新戶獎勵](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費試用額度 $200，可於 60 天內使用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元的優惠額度。自我資金啟動（Self-funded）最高可獲 5,000 美元（起始 1,000 美元）；Pre | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | $0/月。包含：無限 API 請求、50,000 MAU、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、5 GB egr | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase Pro 方案贈送 Compute Credits](https://supabase.com/pricing) | VPS/雲服務 | Pro 付費方案（$25/月起）內含 $10/月 的 compute credits，可涵蓋 1 個 Micro 執行個體（$10/月）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -28,3 +27,9 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 萬次請求、10 毫秒/調用的 CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB 標準儲存、100 萬次 Class A 操作及 1,000 萬次 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年優惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域擴充_SUFFIX (如 .now, .xyz, .inc, .cloud, .talk, .bot, .one, .blog, . | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS Privacy 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證 (Free SSL Certificates)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發 (Free Email Forwarding) 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 雙十一 (Black Friday) 促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 頁面列有 Black Friday 相關連結，暗示有特定節日促銷，但當前頁面主要展示的是「Amazing prices, always an | 免費（價值視使用而定） | 長期活動 | 待核實 |
