@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T04:05:19.471Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T06:05:17.232Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -22,11 +22,11 @@
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的 Network & CDN 服務，包含無計量 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、WAF、無損圖 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0 永久的 SASE / Zero Trust 服務，限 50 名以下團隊或企業概念驗證測試，包含社群論壇與 Discord 支援、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 萬次請求及 10 毫秒/請求的 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hours 記憶體、375 vCPU-minutes CPU、200 GB-hours 磁碟及 1 TB 網路輸出流 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hours 記憶體、375 vCPU-minutes CPU、200 GB-hours 磁碟及 1 TB 網路輸出流 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 100,000 次請求、13,000 GB-s 持續時間、50 百萬次 SQL 讀取、100,000 次 SQL 寫入、5 GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 萬次請求、10 毫秒/調用的 CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB 標準儲存、100 萬次 Class A 操作及 1,000 萬次 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 萬次請求、10 毫秒/調用的 CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB 標準儲存、100 萬次 Class A 操作及 1,000 萬次 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域首年優惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域擴充_SUFFIX (如 .now, .xyz, .inc, .cloud, .talk, .bot, .one, .blog, . | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS Privacy 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證 (Free SSL Certificates)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -35,3 +35,4 @@
 | [Porkbun 雙十一 (Black Friday) 促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 頁面列有 Black Friday 相關連結，暗示有特定節日促銷，但當前頁面主要展示的是「Amazing prices, always an | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Always Free 永久免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 30項以上 AWS 服務在兩個方案中均享有每月固定用量限制內的永久免費使用權限。若使用量超過限制或存取付費功能，將自動應用信用額度以支付費用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS 短期免費試用 (Short-term trial)](https://aws.amazon.com/free/) | VPS/雲服務 | 付費方案中的特定服務提供限時免費試用。試用從服務啟用時開始，超過試用限制的使用量將自動應用信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有獨立伺服器 (dedicated servers) 15% 永久折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
