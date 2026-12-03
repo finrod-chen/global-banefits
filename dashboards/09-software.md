@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T02:05:19.187Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T04:05:19.471Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -9,5 +9,5 @@
 | [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Them's Fightin' Herds》標示為免費遊戲（freegames），原價 289 TWD 目前以 0 TWD 提供 | 約 TWD 28,900（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Model Builder: Complete Edition》標示為免費遊戲（freegames），原價 318 TWD 目前以 0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲：火之石 – 英雄放置點擊RPG](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《火之石 – 英雄放置點擊RPG》標示為免費遊戲（freegames），原價 0 TWD，目前以 0 TWD 提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice 年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | 選擇年繳方案每月費用低於 13 美元，且可隨時取消 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 會員方案 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，試用期間享有 1,000 或 2,000 AI credits，依選擇方案而定。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | 選擇年繳方案每月費用低於 13 美元，且可隨時取消 | 約 TWD 416（AI 估） | 長期活動 | 待核實 |
+| [Setapp 會員方案 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，試用期間享有 1,000 或 2,000 AI credits，依選擇方案而定。 | 約 TWD 350（AI 估） | 長期活動 | AI 預審通過 |

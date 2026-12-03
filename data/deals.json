@@ -3002,7 +3002,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-02T18:06:25.852Z",
     "lastVerified": "2026-12-02",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T04:05:19.471Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對特定社群（開源維護者）提供的贊助項目，屬於非標準定價的特別優惠方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open Source Program Open source projects Sponsorship for the open source you maintain.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Open Source Program Open source projects",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20261202-4",
@@ -3031,7 +3056,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-02T18:06:25.852Z",
     "lastVerified": "2026-12-02",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T04:05:19.471Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該功能允許使用者無需註冊或信用卡即可體驗特定資源額度，屬於免費額度或試用性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Yes. Claimable Neon gives you, or an AI agent working for you, an instant Postgres project with no account and no credit card. Claim it to a Neon account within 72 hours to keep it. Unclaimed projects are capped at 100 MB of storage and 1 G",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Claim it to a Neon account within 72 hours to keep it.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261202-1",
@@ -3060,7 +3110,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-02T18:07:00.513Z",
     "lastVerified": "2026-12-02",
     "risks": "訂閱服務可能會自動續約,需主動執行隨時取消的操作以停止扣款",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T04:05:19.471Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的訂閱定價與年繳優惠，非限時促銷或特殊用戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Pay less than $13 USD per month with an annual plan and skip anytime",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Get great games every month with Humble Choice for only   $14.99",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 416,
+      "basis": "explicit-amount",
+      "usd": 13,
+      "quote": "Pay less than $13 USD per month with an annual plan",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "setapp-pricing-20261202-1",
@@ -3089,7 +3174,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-02T18:07:17.773Z",
     "lastVerified": "2026-12-02",
     "risks": "試用期後將自動轉為付費訂閱,每月計費，稅費另計",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T04:05:19.471Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供新方案 7 天免費試用及 AI 額度，屬於試用與額度促銷。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 350,
+      "basis": "ai-estimate",
+      "note": "以最低月費方案 14.99 USD 換算，估算 7 天試用品價值約 3.5 USD (約 105 TWD)，加上 AI 額度與軟體價值，保守估計整體權益價值約 350 TWD。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "anthropic-pricing-20261202-1",
@@ -3119,7 +3230,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Anthropic Claude 定價頁」，待人工核實，提取時間 2026-12-02T22:06:19.158Z",
     "lastVerified": "2026-12-02",
     "risks": "年繳需一次性支付 $200，若提前取消可能無法全額退款（具體條款頁面未詳述）。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T04:05:19.471Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的訂閱服務年繳定價機制，並非限時折扣、試用或新戶獎勵活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "$200 billed up front",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 345200,
+      "basis": "ai-estimate",
+      "note": "保守估算價值為年繳總額 $200（月繳 $20 的 10 個月費用 $200 等值）換算成新台幣，匯率約 1 USD = 17.26 TWD。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261202-1",
@@ -3147,7 +3291,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-02T22:06:41.346Z",
     "lastVerified": "2026-12-02",
     "risks": "無自動升級至付費方案風險，除非主動選擇付費階層",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T04:05:19.471Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供每月 $0 的 Network & CDN 免費方案，包含多項付費版才有的功能。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unmetered DDoS Protection",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "For personal or hobby projects that aren&#x27;t business-critical.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5000,
+      "basis": "ai-estimate",
+      "note": "保守估算，若一般使用者將免費方案提供的 DDoS 防護、CDN 及 WAF 等服務折算為市場付費價值，第一年約可節省新台幣 5000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261202-2",
@@ -3175,7 +3350,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-02T22:06:41.346Z",
     "lastVerified": "2026-12-02",
     "risks": "若團隊超過 50 人需轉為 Pay-as-you-go 或 Contract 方案",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-03T04:05:19.471Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面的 SASE / Zero Trust 區塊提供了一個 $0 且永久有效的免費方案給特定使用者。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Teams under 50 users or enterprise proof-of-concept tests.\n$0\nforever\nGet started",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Teams under 50 users or enterprise proof-of-concept tests.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261202-3",
@@ -3203,7 +3403,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-02T22:06:41.346Z",
     "lastVerified": "2026-12-02",
     "risks": "超出免費額度後將按 $0.30/百萬請求及 $0.02/百萬 CPU 毫秒計費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-03T04:05:19.471Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供 Workers 服務的免費額度，包含每日請求數與 CPU 時間。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "100k / day",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261202-4",
@@ -3713,34 +3940,6 @@
     ],
     "officialUrl": "https://porkbun.com/products/domains",
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-03T00:06:57.744Z",
-    "lastVerified": "2026-12-03",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
-  },
-  {
-    "id": "copilot-plans-20261203-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 30% off Copilot Fusion",
-    "category": "ai",
-    "summary": "Copilot Fusion 使用量享 30% 折扣，至 12 月 31 日為止。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2024-12-31",
-    "ongoing": false,
-    "steps": [
-      "至頁面了解更多資訊 (Learn more)"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-03T02:06:42.420Z",
     "lastVerified": "2026-12-03",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
