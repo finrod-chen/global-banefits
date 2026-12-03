@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T18:05:16.804Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T20:05:16.443Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -10,14 +10,6 @@
 | [玉山信用卡繳學費 0 利率分期](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率分期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享 3% 全點回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山 JCB/Visa 卡 Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣無上限。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Prop 節日抽獎活動](https://blog.kraken.com/) | Crypto | 總獎金 $50,000 現金，包含 100 個現金獎品。購買 Kraken Prop 評估帳戶的每筆訂單均可作為抽獎門票。 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
-| [Kraken bStocks 換 xStocks 促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks，可獲得 0.25% 的每月促銷獎勵，獎勵以 xStocks 支付。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken Pro xStocks 交易挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上參加 xStocks 交易挑戰賽，總獎金高達 $100,000。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Krak 信用卡回饋](https://blog.kraken.com/) | Crypto | 新的 Krak 信用卡提供最高 4% 的現金回饋（針對所有消費）。 | 約 TWD 125,000（AI 估） | 長期活動 | 待核實 |
-| [Kraken Pro ANTx 交易獎金](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx 貨幣，總獎金 $5,000。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken 黑色星期五存款與交易獎金](https://blog.kraken.com/) | Crypto | 黑色星期五期間，存款與交易最高可獲得 $100 的比特幣（BTC）獎勵。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Pro Anthropic 預 IPO 挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參加 Anthropic 預 IPO 挑戰賽，競爭總額 $20,000 的 ANTHROPICX 獎勵。 | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
-| [RackNerd 伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有獨立伺服器 (dedicated servers) 15% 永久折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的 AWS 促銷積分。自我資金（Activate Founders）最高可獲 5,000 USD 積分（起 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每個月 0 美元，包含無限 API 請求、50,000 每月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出站流量、5 GB 緩 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案首個專案計費抵免](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro 或 Team) 訂閱費包含每月 10 美元的計算資源額度 (compute credits)，可涵蓋一個 Micro 實 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
@@ -52,14 +44,34 @@
 | [Gate CFD Gold 空投獎勵](https://www.gate.com/announcements) | Crypto | 價值 720,000 USDx 的獎勵池，最高可獲 1,852 USDT 等值的 XAUT | 約 TWD 23,040,000（AI 估） | 長期活動 | 待核實 |
 | [Gate 期貨雙重獎池挑戰](https://www.gate.com/announcements) | Crypto | 最高 3,556 USDT 現金獎勵，自動記賬 | 約 TWD 113,792（AI 估） | 長期活動 | 待核實 |
 | [Gate ETF 網格交易獎勵](https://www.gate.com/announcements) | Crypto | 疊加首筆交易獎勵並交易更多以分享 20,000 USDT | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
-| [Gate Swap 費用現金回饋週](https://www.gate.com/announcements) | Crypto | 最高可獲 100 USDT 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 新 Convert 用戶空投](https://www.gate.com/announcements) | Crypto | 註冊獲 20 USDT，交易後分享 50,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費額度與平台福利](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含：3 個靜態網站免費建置與部署；資料中心內及跨 VPC 資料傳輸免費；VPC 創建無額外成本；Droplets 包含免費出站數據傳輸（起 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Swap 費用現金回饋週](https://www.gate.com/announcements) | Crypto | 最高可獲 100 USDT 現金回饋 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Gate 新 Convert 用戶空投](https://www.gate.com/announcements) | Crypto | 註冊獲 20 USDT，交易後分享 50,000 USDT | 約 TWD 640（AI 估） | 長期活動 | 待核實 |
+| [DigitalOcean 免費額度與平台福利](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含：3 個靜態網站免費建置與部署；資料中心內及跨 VPC 資料傳輸免費；VPC 創建無額外成本；Droplets 包含免費出站數據傳輸（起 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 和 MCP 接入。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 和 MCP 接入。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise Assets 3.47% 定期存款方案](https://wise.com/) | 海外銀行/卡 | 在 GBP、EUR 和 USD 貨幣中賺取 3.47% 的可變利率，相較於傳統銀行 0% 的利率，資金可隨時存取（instant-acces | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Free Tier 永久免費服務額度](https://aws.amazon.com/free/) | VPS/雲服務 | 超過 30 項 AWS 服務在每月使用量限制內永久免費（Always Free），適用於 Free plan 與 Paid plan。若超出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Permacast (PWT) 上線活動 — 153,400 PWT 空投](https://www.kucoin.com/announcement) | Crypto | 參與 Permacast (PWT) 上線活動，可获得总计 153,400 PWT 代币的空投/赠送。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 學生雲服務贈送](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25+ Microsoft Azure 雲服務，並獲得 $100 Azure 代幣（credit）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 每月代幣贈送](https://education.github.com/pack) | 軟體/數位服務 | 每月獲得 $13 USD 的代幣（credit），持續 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次程式碼補全，包含 GitHub AI 額度，以及有限的對話與代理使用功能（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DataCamp 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 透過 GitHub 學生帳戶訂閱 DataCamp，可享受 3 個月免費存取。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年更新。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Boot.dev 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月免費存取 Boot.dev 的完整互動式會員資格，學習後端、DevOps 和資料分析。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 2 年，包含 1Password 開發人員工具。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Termius Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費存取所有 Termius Pro 和 Termius Team 功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Testmail Essential 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 Testmail Essential 方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [MongoDB Atlas 代幣與認證](https://education.github.com/pack) | 軟體/數位服務 | 獲得 $50 MongoDB Atlas 代幣，並可存取 MongoDB Compass 及 MongoDB University（包含價值 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 交易排行獎品包含新加坡VIP演唱會套間票、Kraken VIP邀請及總計$10,000 USDG獎金。 | 免費（價值視使用而定） | 2026-12-18 | 待核實 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節日抽獎活動，總計$50,000現金獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro平台上參與xStocks交易挑戰賽，最高可獲得$100,000獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | Krak信用卡在所有消費上最高可享4%現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken bStocks to xStocks Exchange Bonus](https://blog.kraken.com/) | Crypto | 將bStocks換成xStocks，可獲得以xStocks支付的每月0.25%促銷獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節季存款抽獎，每存款一歐元可獲得一次抽獎機會，總獎金€500,000。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken ANTx Trading Prize](https://blog.kraken.com/) | Crypto | 在Kraken Pro交易ANTx，總計$5,000獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑五存款與交易獎金，最高可獲得$100 BTC。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Airwallex 合作夥伴獎勵計劃](https://www.airwallex.com/) | 海外銀行/卡 | 提供來自合作夥伴的獨家獎勵（Exclusive rewards） | 免費（價值視使用而定） | 長期活動 | 待核實 |
