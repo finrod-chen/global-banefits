@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T16:05:29.357Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T18:05:16.804Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,10 +24,11 @@
 | [Gate GUSD APR 提升至 3.5% 並暫停免費贖回](https://www.gate.com/announcements) | Crypto | GUSD 年息率提升至 3.5%，同時暫停免手續費贖回功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Launchpool Project #388 XAUT 空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT (Tether Gold) 空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate BTC/ETH Staking APR 提升至 5.50%](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押產品年息率提升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest 冠軍賽 20,000 USDT 獎勵](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎池並贏取 5% APR 加成券 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Auto-Invest 冠軍賽 20,000 USDT 獎勵](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎池並贏取 5% APR 加成券 | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
 | [Gate 感恩節 VIP 歡迎季節活動](https://www.gate.com/announcements) | Crypto | 首次升級至 VIP 5 可解鎖新 LV 滑雪裝備 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD Gold 空投獎勵](https://www.gate.com/announcements) | Crypto | 價值 720,000 USDx 的獎勵池，最高可獲 1,852 USDT 等值的 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 期貨雙重獎池挑戰](https://www.gate.com/announcements) | Crypto | 最高 3,556 USDT 現金獎勵，自動記賬 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate ETF 網格交易獎勵](https://www.gate.com/announcements) | Crypto | 疊加首筆交易獎勵並交易更多以分享 20,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Gold 空投獎勵](https://www.gate.com/announcements) | Crypto | 價值 720,000 USDx 的獎勵池，最高可獲 1,852 USDT 等值的 XAUT | 約 TWD 23,040,000（AI 估） | 長期活動 | 待核實 |
+| [Gate 期貨雙重獎池挑戰](https://www.gate.com/announcements) | Crypto | 最高 3,556 USDT 現金獎勵，自動記賬 | 約 TWD 113,792（AI 估） | 長期活動 | 待核實 |
+| [Gate ETF 網格交易獎勵](https://www.gate.com/announcements) | Crypto | 疊加首筆交易獎勵並交易更多以分享 20,000 USDT | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
 | [Gate Swap 費用現金回饋週](https://www.gate.com/announcements) | Crypto | 最高可獲 100 USDT 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 新 Convert 用戶空投](https://www.gate.com/announcements) | Crypto | 註冊獲 20 USDT，交易後分享 50,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Permacast (PWT) 上線活動 — 153,400 PWT 空投](https://www.kucoin.com/announcement) | Crypto | 參與 Permacast (PWT) 上線活動，可获得总计 153,400 PWT 代币的空投/赠送。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

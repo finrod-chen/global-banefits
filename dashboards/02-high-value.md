@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T16:05:29.357Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T18:05:16.804Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -41,9 +41,6 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [Epic 每週免費遊戲：Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Them's Fightin' Herds》標示為免費遊戲（freegames），原價 289 TWD 目前以 0 TWD 提供 | 約 TWD 28,900（AI 估） | 長期活動 | 待核實 |
-| [Epic 每週免費遊戲：Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Model Builder: Complete Edition》標示為免費遊戲（freegames），原價 318 TWD 目前以 0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Epic 每週免費遊戲：火之石 – 英雄放置點擊RPG](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《火之石 – 英雄放置點擊RPG》標示為免費遊戲（freegames），原價 0 TWD，目前以 0 TWD 提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山雙12購物盛典回饋活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費，最高享 5,875 元回饋。 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
 | [玉山環球賞（指定萬事達卡啟用優惠）](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後消費，最高享 20% 現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -87,11 +84,11 @@
 | [Gate GUSD APR 提升至 3.5% 並暫停免費贖回](https://www.gate.com/announcements) | Crypto | GUSD 年息率提升至 3.5%，同時暫停免手續費贖回功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Launchpool Project #388 XAUT 空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT (Tether Gold) 空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate BTC/ETH Staking APR 提升至 5.50%](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押產品年息率提升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest 冠軍賽 20,000 USDT 獎勵](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎池並贏取 5% APR 加成券 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Auto-Invest 冠軍賽 20,000 USDT 獎勵](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 獎池並贏取 5% APR 加成券 | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
 | [Gate 感恩節 VIP 歡迎季節活動](https://www.gate.com/announcements) | Crypto | 首次升級至 VIP 5 可解鎖新 LV 滑雪裝備 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD Gold 空投獎勵](https://www.gate.com/announcements) | Crypto | 價值 720,000 USDx 的獎勵池，最高可獲 1,852 USDT 等值的 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 期貨雙重獎池挑戰](https://www.gate.com/announcements) | Crypto | 最高 3,556 USDT 現金獎勵，自動記賬 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate ETF 網格交易獎勵](https://www.gate.com/announcements) | Crypto | 疊加首筆交易獎勵並交易更多以分享 20,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Gold 空投獎勵](https://www.gate.com/announcements) | Crypto | 價值 720,000 USDx 的獎勵池，最高可獲 1,852 USDT 等值的 XAUT | 約 TWD 23,040,000（AI 估） | 長期活動 | 待核實 |
+| [Gate 期貨雙重獎池挑戰](https://www.gate.com/announcements) | Crypto | 最高 3,556 USDT 現金獎勵，自動記賬 | 約 TWD 113,792（AI 估） | 長期活動 | 待核實 |
+| [Gate ETF 網格交易獎勵](https://www.gate.com/announcements) | Crypto | 疊加首筆交易獎勵並交易更多以分享 20,000 USDT | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
 | [Gate Swap 費用現金回饋週](https://www.gate.com/announcements) | Crypto | 最高可獲 100 USDT 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 新 Convert 用戶空投](https://www.gate.com/announcements) | Crypto | 註冊獲 20 USDT，交易後分享 50,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費額度與平台福利](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含：3 個靜態網站免費建置與部署；資料中心內及跨 VPC 資料傳輸免費；VPC 創建無額外成本；Droplets 包含免費出站數據傳輸（起 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -100,6 +97,6 @@
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 和 MCP 接入。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣，有效期至 12 月 31 日。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
 | [Wise Assets 3.47% 定期存款方案](https://wise.com/) | 海外銀行/卡 | 在 GBP、EUR 和 USD 貨幣中賺取 3.47% 的可變利率，相較於傳統銀行 0% 的利率，資金可隨時存取（instant-acces | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Free Tier 永久免費服務額度](https://aws.amazon.com/free/) | VPS/雲服務 | 超過 30 項 AWS 服務在每月使用量限制內永久免費（Always Free），適用於 Free plan 與 Paid plan。若超出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Permacast (PWT) 上線活動 — 153,400 PWT 空投](https://www.kucoin.com/announcement) | Crypto | 參與 Permacast (PWT) 上線活動，可获得总计 153,400 PWT 代币的空投/赠送。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
