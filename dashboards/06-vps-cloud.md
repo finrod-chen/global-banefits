@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T20:05:16.443Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T22:05:17.314Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,13 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的 AWS 促銷積分。自我資金（Activate Founders）最高可獲 5,000 USD 積分（起 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每個月 0 美元，包含無限 API 請求、50,000 每月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出站流量、5 GB 緩 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案首個專案計費抵免](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro 或 Team) 訂閱費包含每月 10 美元的計算資源額度 (compute credits)，可涵蓋一個 Micro 實 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，無需信用卡。包含 100 個專案，每個專案每月 100 CU-hours 運算額度、1 GB 儲存空間、5 GB 物件儲存空間 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供早期階段新創企業最高 $100,000 的信用的 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為所維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 免註冊體驗 (Claimable Neon)](https://neon.com/pricing) | VPS/雲服務 | 提供即時的 Postgres 專案體驗，無需註冊帳號或信用卡。未申領專案限 100 MB 儲存空間與 1 GB 網路傳輸量，需在 72 小時 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含快且易用的 DNS、無量 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集、Web 應用防火牆 (W | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費 ($0 forever)，適用於 50 人以下團隊或企業概念驗證測試。包含社群論壇與 Discord 支援、標準日誌保留最長 24 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每請求 10ms CPU 時間。超過部分按用量計費（$0.30 / 百萬請求，$0.02 / 百萬 CPU m | 約 TWD 1,330（AI 估） | 長期活動 | AI 預審通過 |
@@ -34,4 +27,8 @@
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 和 MCP 接入。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Free Tier 永久免費服務額度](https://aws.amazon.com/free/) | VPS/雲服務 | 超過 30 項 AWS 服務在每月使用量限制內永久免費（Always Free），適用於 Free plan 與 Paid plan。若超出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier 永久免費服務額度](https://aws.amazon.com/free/) | VPS/雲服務 | 超過 30 項 AWS 服務在每月使用量限制內永久免費（Always Free），適用於 Free plan 與 Paid plan。若超出 | 約 TWD 30,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的促銷額度。分級如下：1. Activate Founders（自籌資金）：最高 5,000 USD，起始 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個專案，每個專案每月 100 CU-小時，1 GB 儲存空間，以及最多 2 CU (8 GB RAM) 的規模限制。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業專案](https://neon.com/pricing) | VPS/雲服務 | 早期階段的新創企業可獲得最高 100,000 美元的額度（credits）以加快上線。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源專案贊助](https://neon.com/pricing) | VPS/雲服務 | 為所維護的開源專案提供贊助支持。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

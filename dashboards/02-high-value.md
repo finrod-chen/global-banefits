@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T20:05:16.443Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T22:05:17.314Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,13 +47,6 @@
 | [玉山信用卡繳學費 0 利率分期](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率分期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享 3% 全點回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山 JCB/Visa 卡 Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣無上限。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的 AWS 促銷積分。自我資金（Activate Founders）最高可獲 5,000 USD 積分（起 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每個月 0 美元，包含無限 API 請求、50,000 每月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出站流量、5 GB 緩 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案首個專案計費抵免](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro 或 Team) 訂閱費包含每月 10 美元的計算資源額度 (compute credits)，可涵蓋一個 Micro 實 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，無需信用卡。包含 100 個專案，每個專案每月 100 CU-hours 運算額度、1 GB 儲存空間、5 GB 物件儲存空間 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供早期階段新創企業最高 $100,000 的信用的 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為所維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 免註冊體驗 (Claimable Neon)](https://neon.com/pricing) | VPS/雲服務 | 提供即時的 Postgres 專案體驗，無需註冊帳號或信用卡。未申領專案限 100 MB 儲存空間與 1 GB 網路傳輸量，需在 72 小時 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用期，並包含 1,000 或 2,000 點 AI 積分 | 約 TWD 350（AI 估） | 長期活動 | 待核實 |
 | [Setapp 年度訂閱折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年度訂閱可節省高達 40% 的費用（Save up to 40% yearly）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 0 美元，包含有限儲存空間、Notion AI 功能試用（如文件生成、資料庫自動填寫）、基本表單與網站發布、日曆連接及資料庫管理 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -90,13 +83,13 @@
 | [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 和 MCP 接入。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise Assets 3.47% 定期存款方案](https://wise.com/) | 海外銀行/卡 | 在 GBP、EUR 和 USD 貨幣中賺取 3.47% 的可變利率，相較於傳統銀行 0% 的利率，資金可隨時存取（instant-acces | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Free Tier 永久免費服務額度](https://aws.amazon.com/free/) | VPS/雲服務 | 超過 30 項 AWS 服務在每月使用量限制內永久免費（Always Free），適用於 Free plan 與 Paid plan。若超出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Permacast (PWT) 上線活動 — 153,400 PWT 空投](https://www.kucoin.com/announcement) | Crypto | 參與 Permacast (PWT) 上線活動，可获得总计 153,400 PWT 代币的空投/赠送。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 學生雲服務贈送](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25+ Microsoft Azure 雲服務，並獲得 $100 Azure 代幣（credit）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 每月代幣贈送](https://education.github.com/pack) | 軟體/數位服務 | 每月獲得 $13 USD 的代幣（credit），持續 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次程式碼補全，包含 GitHub AI 額度，以及有限的對話與代理使用功能（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DataCamp 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 透過 GitHub 學生帳戶訂閱 DataCamp，可享受 3 個月免費存取。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier 永久免費服務額度](https://aws.amazon.com/free/) | VPS/雲服務 | 超過 30 項 AWS 服務在每月使用量限制內永久免費（Always Free），適用於 Free plan 與 Paid plan。若超出 | 約 TWD 30,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Permacast (PWT) 上線活動 — 153,400 PWT 空投](https://www.kucoin.com/announcement) | Crypto | 參與 Permacast (PWT) 上線活動，可获得总计 153,400 PWT 代币的空投/赠送。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Microsoft Azure 學生雲服務贈送](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25+ Microsoft Azure 雲服務，並獲得 $100 Azure 代幣（credit）。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Heroku 每月代幣贈送](https://education.github.com/pack) | 軟體/數位服務 | 每月獲得 $13 USD 的代幣（credit），持續 24 個月。 | 約 TWD 416（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 GitHub Pro。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次程式碼補全，包含 GitHub AI 額度，以及有限的對話與代理使用功能（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DataCamp 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 透過 GitHub 學生帳戶訂閱 DataCamp，可享受 3 個月免費存取。 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年更新。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Boot.dev 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月免費存取 Boot.dev 的完整互動式會員資格，學習後端、DevOps 和資料分析。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 2 年，包含 1Password 開發人員工具。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -112,3 +105,10 @@
 | [Kraken ANTx Trading Prize](https://blog.kraken.com/) | Crypto | 在Kraken Pro交易ANTx，總計$5,000獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑五存款與交易獎金，最高可獲得$100 BTC。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Airwallex 合作夥伴獎勵計劃](https://www.airwallex.com/) | 海外銀行/卡 | 提供來自合作夥伴的獨家獎勵（Exclusive rewards） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的促銷額度。分級如下：1. Activate Founders（自籌資金）：最高 5,000 USD，起始 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個專案，每個專案每月 100 CU-小時，1 GB 儲存空間，以及最多 2 CU (8 GB RAM) 的規模限制。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業專案](https://neon.com/pricing) | VPS/雲服務 | 早期階段的新創企業可獲得最高 100,000 美元的額度（credits）以加快上線。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源專案贊助](https://neon.com/pricing) | VPS/雲服務 | 為所維護的開源專案提供贊助支持。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 頁面上標註價格為 $0 的遊戲，可免費領取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 免費額度與慈善捐款](https://www.humblebundle.com/) | 軟體/數位服務 | 所有 Bundle 均標示 'Pay What You Want'（你想付多少），最低可為 $0。購買支持慈善的項目時，5% 的 Humbl | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員在商店中可節省最多 20% 的費用，包括熱門新發布作品。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

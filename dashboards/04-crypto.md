@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T20:05:16.443Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T22:05:17.314Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@
 | [Gate ETF 網格交易獎勵](https://www.gate.com/announcements) | Crypto | 疊加首筆交易獎勵並交易更多以分享 20,000 USDT | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
 | [Gate Swap 費用現金回饋週](https://www.gate.com/announcements) | Crypto | 最高可獲 100 USDT 現金回饋 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Gate 新 Convert 用戶空投](https://www.gate.com/announcements) | Crypto | 註冊獲 20 USDT，交易後分享 50,000 USDT | 約 TWD 640（AI 估） | 長期活動 | 待核實 |
-| [Permacast (PWT) 上線活動 — 153,400 PWT 空投](https://www.kucoin.com/announcement) | Crypto | 參與 Permacast (PWT) 上線活動，可获得总计 153,400 PWT 代币的空投/赠送。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Permacast (PWT) 上線活動 — 153,400 PWT 空投](https://www.kucoin.com/announcement) | Crypto | 參與 Permacast (PWT) 上線活動，可获得总计 153,400 PWT 代币的空投/赠送。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 交易排行獎品包含新加坡VIP演唱會套間票、Kraken VIP邀請及總計$10,000 USDG獎金。 | 免費（價值視使用而定） | 2026-12-18 | 待核實 |
 | [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節日抽獎活動，總計$50,000現金獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro平台上參與xStocks交易挑戰賽，最高可獲得$100,000獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
