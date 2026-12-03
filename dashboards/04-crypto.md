@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T14:05:18.620Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T16:05:29.357Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | [Kraken Pro ANTx 交易獎金](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx 貨幣，總獎金 $5,000。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken 黑色星期五存款與交易獎金](https://blog.kraken.com/) | Crypto | 黑色星期五期間，存款與交易最高可獲得 $100 的比特幣（BTC）獎勵。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Pro Anthropic 預 IPO 挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參加 Anthropic 預 IPO 挑戰賽，競爭總額 $20,000 的 ANTHROPICX 獎勵。 | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
-| [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
 | [Gate GUSD APR 提升至 3.5% 並暫停免費贖回](https://www.gate.com/announcements) | Crypto | GUSD 年息率提升至 3.5%，同時暫停免手續費贖回功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Launchpool Project #388 XAUT 空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT (Tether Gold) 空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate BTC/ETH Staking APR 提升至 5.50%](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押產品年息率提升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |

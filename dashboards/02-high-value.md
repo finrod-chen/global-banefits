@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T14:05:18.620Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-03T16:05:29.357Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -50,10 +50,6 @@
 | [玉山信用卡繳學費 0 利率分期](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率分期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享 3% 全點回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山 JCB/Visa 卡 Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣無上限。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 (Student plan)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 大型金額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯送超過 20,000 GBP 或等值貨幣時，Wise 將提供費用折扣（頁面未明確列出折扣比例或金額，僅顯示 'We'll discount | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Always Free 永久免費額度](https://aws.amazon.com/free/) | VPS/雲服務 | 30項以上 AWS 服務在兩個方案中均享有每月固定用量限制內的永久免費使用權限。若使用量超過限制或存取付費功能，將自動應用信用額度以支付費用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS 短期免費試用 (Short-term trial)](https://aws.amazon.com/free/) | VPS/雲服務 | 付費方案中的特定服務提供限時免費試用。試用從服務啟用時開始，超過試用限制的使用量將自動應用信用額度。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [Kraken Prop 節日抽獎活動](https://blog.kraken.com/) | Crypto | 總獎金 $50,000 現金，包含 100 個現金獎品。購買 Kraken Prop 評估帳戶的每筆訂單均可作為抽獎門票。 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
 | [Kraken bStocks 換 xStocks 促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks，可獲得 0.25% 的每月促銷獎勵，獎勵以 xStocks 支付。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken Pro xStocks 交易挑戰賽](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上參加 xStocks 交易挑戰賽，總獎金高達 $100,000。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -80,14 +76,14 @@
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每日 13,000 GB-s 持續時間；每日 50M SQL 讀取行數；每日 100K SQL 寫入行數；5  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時數；3 個並行瀏覽器。 | 約 TWD 120（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每次調用 10ms CPU 時間；1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間；每月 100 萬次 Class A 操作；每月 1000 萬次 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存資料；每日 100,000 次讀取請求；每日 1,000 次寫入、刪除、列表請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間；每月 100 萬次 Class A 操作；每月 1000 萬次 Class B 操作。 | 約 TWD 1,355（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存資料；每日 100,000 次讀取請求；每日 1,000 次寫入、刪除、列表請求。 | 約 TWD 2,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 5 GB 總儲存空間；每日 500 萬次讀取行數；每日 10 萬次寫入行數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案提供 2 個月免費。Starter 年繳 $60（原月繳 $6，現約 $5/月），Creator 年繳 $220（原月繳 $22，現 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案提供 2 個月免費。Starter 年繳 $60（原月繳 $6，現約 $5/月），Creator 年繳 $220（原月繳 $22，現 | 約 TWD 7,000（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
+| [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
 | [Gate GUSD APR 提升至 3.5% 並暫停免費贖回](https://www.gate.com/announcements) | Crypto | GUSD 年息率提升至 3.5%，同時暫停免手續費贖回功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Launchpool Project #388 XAUT 空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT (Tether Gold) 空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate BTC/ETH Staking APR 提升至 5.50%](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押產品年息率提升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -104,3 +100,6 @@
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 和 MCP 接入。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣，有效期至 12 月 31 日。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [Wise Assets 3.47% 定期存款方案](https://wise.com/) | 海外銀行/卡 | 在 GBP、EUR 和 USD 貨幣中賺取 3.47% 的可變利率，相較於傳統銀行 0% 的利率，資金可隨時存取（instant-acces | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Free Tier 永久免費服務額度](https://aws.amazon.com/free/) | VPS/雲服務 | 超過 30 項 AWS 服務在每月使用量限制內永久免費（Always Free），適用於 Free plan 與 Paid plan。若超出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
