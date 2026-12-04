@@ -2045,121 +2045,6 @@
     }
   },
   {
-    "id": "copilot-plans-20261204-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生優惠",
-    "category": "ai",
-    "summary": "經認證的學生可獲得 GitHub Copilot 學生方案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是經認證的學生 (Verified students)。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "驗證學生身份"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-04T06:06:15.711Z",
-    "lastVerified": "2026-12-04",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T08:11:23.125Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提及針對經認證學生提供的特定優惠方案。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "aws-free-20261204-1",
-    "sourceId": "aws-free",
-    "name": "AWS Free Tier 免費方案服務使用權限",
-    "category": "vps-cloud",
-    "summary": "可免費使用 30+ AWS 服務，在每月使用額度內不收費；若超出額度或啟用付費功能，信用額度會自動抵扣成本。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "同時適用於 Free 與 Paid 方案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 AWS 帳號",
-      "使用 30 種以上 Always Free 服務"
-    ],
-    "officialUrl": "https://aws.amazon.com/free/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Free Tier」，待人工核實，提取時間 2026-12-04T06:07:23.022Z",
-    "lastVerified": "2026-12-04",
-    "risks": "超出每月使用額度或啟用付費功能時，會自動扣除信用額度，額度用盡後可能產生費用",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T08:11:23.125Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供超過30項服務的免費額度，屬於免費試用或新戶權益。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "30+ AWS services are always free within monthly usage limits on both the Free and Paid plans. If you go beyond these limits or access paid features, credits are automatically applied to cover the costs.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "30+ AWS services are always free within monthly usage limits on both the Free and Paid plans.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400,
-      "basis": "explicit-amount",
-      "usd": 200,
-      "quote": "Get up to $200 in credits for new customers",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "kucoin-announce-20261204-1",
     "sourceId": "kucoin-announce",
     "name": "Permacast (PWT) Listing Campaign — 153,400 PWT Giveaway",
@@ -3878,7 +3763,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
     "lastVerified": "2026-12-04",
     "risks": "贖回時可能產生費用,利率可能再次調整",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-04T18:05:20.407Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面資訊主要為一般利率調整與功能暫停公告，缺乏明確的優惠活動屬性。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Announcement on GUSD APR Increase to 3.5% and Suspension of Fee-Free Redemption",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261204-4",
@@ -3907,7 +3820,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
     "lastVerified": "2026-12-04",
     "risks": "代幣價格波動風險,利率可能調整",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-04T18:05:20.407Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該項目屬於常態的資產管理產品（Staking/Earn）利率調整，非限時優惠或免費額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Raises BTC and ETH Staking APRs: Up to 5.50%",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261204-5",
@@ -3937,7 +3878,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
     "lastVerified": "2026-12-04",
     "risks": "投資策略可能虧損,獎勵分配規則不透明",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-04T18:05:20.407Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個透過分享活動連結來贏取獎勵的空投/比賽優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Auto-Invest Championship: Share 20,000 USDT and Win a 5% APR Boost Voucher",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "explicit-amount",
+      "usd": 20000,
+      "quote": "20,000 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261204-6",
@@ -3967,7 +3943,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
     "lastVerified": "2026-12-04",
     "risks": "VIP 等級可能調整,獎勵數量有限",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-04T18:05:20.407Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動針對特定等級的用戶提供獎勵（LV 滑雪裝備），屬於限時或條件式的新戶/升級獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Thanksgiving VIP Welcome Season: Upgrade to VIP 5 for the First Time and Unlock New LV Ski Gear",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Upgrade to VIP 5 for the First Time",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 20000,
+      "basis": "ai-estimate",
+      "note": "根據「LV 滑雪裝備」的市場價值保守估算，單件或套裝高檔運動品牌的價值約在新台幣 2 萬至 3 萬元之間。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20261204-7",
@@ -3997,7 +4004,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
     "lastVerified": "2026-12-04",
     "risks": "交易可能虧損,空投分配規則複雜",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-04T18:05:20.407Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題明確標示為「Airdrop」（空投），屬於用戶可領取獎勵的活動類型。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "CFD Gold Airdrop: Rewards Worth 720,000 USDx, Up to 1,852 USDT Worth of XAUT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "CFD Gold Airdrop: Rewards Worth 720,000 USDx, Up to 1,852 USDT Worth of XAUT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 59264,
+      "basis": "explicit-amount",
+      "usd": 1852,
+      "quote": "Up to 1,852 USDT Worth of XAUT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261204-8",
@@ -4027,7 +4067,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
     "lastVerified": "2026-12-04",
     "risks": "交易可能虧損,獎勵有效期限制",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-04T18:05:20.407Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動提供註冊贈禮與交易額外獎勵，屬於限時活動獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Weekend Power Station: Register to Claim 0.15 TSLAG, Trade to Earn Another 0.3 TSLAG",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Weekend Power Station: Register to Claim 0.15 TSLAG, Trade to Earn Another 0.3 TSLAG",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261204-9",
@@ -4057,7 +4122,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
     "lastVerified": "2026-12-04",
     "risks": "網格策略可能虧損,機器人數量限制",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-04T18:05:20.407Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示為一項針對回歸用戶的專屬獎勵活動，並提供免費網格機器人額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Claim Free Popular Grid Bots 15, Exclusive Rewards for Returning Users",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Claim Free Popular Grid Bots 15, Exclusive Rewards for Returning Users",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261204-1",
@@ -4086,7 +4176,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-04T16:07:57.420Z",
     "lastVerified": "2026-12-04",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-04T18:05:20.407Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的「Free Email Forwarding」是常態性的免費產品功能，並非限時優惠、試用活動或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Email Forwarding",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261204-2",
@@ -4229,6 +4341,91 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-04T16:07:57.420Z",
     "lastVerified": "2026-12-04",
     "risks": "部分網域第二年恢復原價，轉入通常包含一年更新費。",
+    "status": "pending"
+  },
+  {
+    "id": "adobe-offers-20261204-1",
+    "sourceId": "adobe-offers",
+    "name": "Adobe Black Friday & Cyber Monday Deals",
+    "category": "software",
+    "summary": "最高享有 55% 折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訪問官方特別優惠頁面"
+    ],
+    "officialUrl": "https://www.adobe.com/products/special-offers.html",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Adobe 特別優惠」，待人工核實，提取時間 2026-12-04T18:05:41.746Z",
+    "lastVerified": "2026-12-04",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261204-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 限時折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用費 30% 折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "使用 GitHub Copilot 服務並計費 Copilot Fusion 使用量"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-04T18:06:32.911Z",
+    "lastVerified": "2026-12-04",
+    "risks": "折扣到期後恢復原價",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261204-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生專屬方案",
+    "category": "ai",
+    "summary": "驗證學生可取得 GitHub Copilot Student 方案（通常為免費或特優價格，頁面僅提及可訪問）",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須為經驗證的學生（Verified students）",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證",
+      "註冊或切換至 GitHub Copilot Student 方案"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-04T18:06:32.911Z",
+    "lastVerified": "2026-12-04",
+    "risks": "學生身分驗證失效後可能無法繼續使用該特定方案",
     "status": "pending"
   }
 ]

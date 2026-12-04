@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T16:05:27.958Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T18:05:20.407Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,8 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經認證的學生可獲得 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Free Tier 免費方案服務使用權限](https://aws.amazon.com/free/) | VPS/雲服務 | 可免費使用 30+ AWS 服務，在每月使用額度內不收費；若超出額度或啟用付費功能，信用額度會自動抵扣成本。 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Permacast (PWT) Listing Campaign — 153,400 PWT Giveaway](https://www.kucoin.com/announcement) | Crypto | 提供 153,400 PWT 贈送活動 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易排名挑戰，總獎池包含新加坡VIP演唱會套票、Kraken VIP 邀請以及總計 $10,000 USDG 分配。 | 約 TWD 320,000（AI 估） | 2026-12-18 | AI 預審通過 |
 | [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 透過節慶抽獎活動贏取 $50,000 現金總獎池。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -78,14 +76,17 @@
 | [Gate Launchpool 空投活動](https://www.gate.com/announcements) | Crypto | 儲值 USDT、GT 或 XAUT 以獲得新幣空投機會。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate GUSD 利率調整活動](https://www.gate.com/announcements) | Crypto | GUSD 年化收益率調整至 3.5%，並暫停免費贖回。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate BTC/ETH 儲值利率提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 儲值年化收益率提升至最高 5.50%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 自動投資錦標賽](https://www.gate.com/announcements) | Crypto | 分享活動可瓜分 20,000 USDT，並獲得 5% 年化收益率提升券。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate VIP 感恩節活動](https://www.gate.com/announcements) | Crypto | 首次升級為 VIP 5 可解鎖新款 LV 滑雪裝備。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD 黃金空投活動](https://www.gate.com/announcements) | Crypto | 參與 CFD 黃金交易可獲得總價值 720,000 USDx 的獎勵，最高可得 1,852 USDT 等值的 XAUT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 週末電源站活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 0.15 TSLAG，交易再賺取 0.3 TSLAG。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 回歸用戶網格機器人生成活動](https://www.gate.com/announcements) | Crypto | 領取 15 個免費熱門網格機器人，回歸用戶有專屬獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 自動投資錦標賽](https://www.gate.com/announcements) | Crypto | 分享活動可瓜分 20,000 USDT，並獲得 5% 年化收益率提升券。 | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
+| [Gate VIP 感恩節活動](https://www.gate.com/announcements) | Crypto | 首次升級為 VIP 5 可解鎖新款 LV 滑雪裝備。 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD 黃金空投活動](https://www.gate.com/announcements) | Crypto | 參與 CFD 黃金交易可獲得總價值 720,000 USDx 的獎勵，最高可得 1,852 USDT 等值的 XAUT。 | 約 TWD 59,264（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 週末電源站活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 0.15 TSLAG，交易再賺取 0.3 TSLAG。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate 回歸用戶網格機器人生成活動](https://www.gate.com/announcements) | Crypto | 領取 15 個免費熱門網格機器人，回歸用戶有專屬獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發服務 (Free Email Forwarding)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護 (Free WHOIS Privacy)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證 (Free SSL Certificates)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費網址轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的網址轉發 (Free URL Forwarding)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域第一年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域擴充字尾提供第一年優惠價格 (1st Yr Sale)，例如 .inc 從 $257.98 降至 $2,060.25 (註：頁面顯示 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Adobe Black Friday & Cyber Monday Deals](https://www.adobe.com/products/special-offers.html) | 軟體/數位服務 | 最高享有 55% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用費 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 驗證學生可取得 GitHub Copilot Student 方案（通常為免費或特優價格，頁面僅提及可訪問） | 免費（價值視使用而定） | 長期活動 | 待核實 |
