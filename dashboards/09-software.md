@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T02:05:18.349Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T04:05:16.836Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -18,7 +18,7 @@
 | [Testmail Essential 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 Testmail Essential 方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [MongoDB Atlas 代幣與認證](https://education.github.com/pack) | 軟體/數位服務 | 獲得 $50 MongoDB Atlas 代幣，並可存取 MongoDB Compass 及 MongoDB University（包含價值 | 約 TWD 1,600（AI 估） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 頁面上標註價格為 $0 的遊戲，可免費領取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle 免費額度與慈善捐款](https://www.humblebundle.com/) | 軟體/數位服務 | 所有 Bundle 均標示 'Pay What You Want'（你想付多少），最低可為 $0。購買支持慈善的項目時，5% 的 Humbl | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員在商店中可節省最多 20% 的費用，包括熱門新發布作品。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 7天免費試用，適用於Mac、Mac + iOS、Power User方案。Mac方案試用後含1,000個AI點數，Mac + iOS方案試用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限度的儲存空間（512 MB）、頁面歷史（7 天）、檔案上傳限制（單檔 5 MB）及 10 位外部訪客限制，並包含  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 免費額度與慈善捐款](https://www.humblebundle.com/) | 軟體/數位服務 | 所有 Bundle 均標示 'Pay What You Want'（你想付多少），最低可為 $0。購買支持慈善的項目時，5% 的 Humbl | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員在商店中可節省最多 20% 的費用，包括熱門新發布作品。 | 約 TWD 600（AI 估） | 長期活動 | 待核實 |
+| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 7天免費試用，適用於Mac、Mac + iOS、Power User方案。Mac方案試用後含1,000個AI點數，Mac + iOS方案試用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限度的儲存空間（512 MB）、頁面歷史（7 天）、檔案上傳限制（單檔 5 MB）及 10 位外部訪客限制，並包含  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
