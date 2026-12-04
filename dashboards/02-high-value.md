@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T10:05:19.396Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T12:05:17.352Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -79,8 +79,8 @@
 | [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶期間存款抽獎，贏取最高 €500,000 獎品，每存入 1 歐元即獲得一次抽獎機會。 | 約 TWD 16,000,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken ANTx Trading Prize](https://blog.kraken.com/) | Crypto | 交易 ANTx 貨幣可贏取總計 $5,000 的獎金。 | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
 | [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑五促銷：存款並交易最高可獲得 $100 的比特幣 (BTC) 獎勵。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS 促進性額度（Promotional Credits）。分為三個層級：Activate Founde | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS 促進性額度（Promotional Credits）。分為三個層級：Activate Founde | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 月費 $0，包含 50,000 每月活躍用戶（MAU）、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間、500,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源點數（compute credits），足以抵銷一個 Micro 實例的成本或抵消 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，包含每月每個專案 100 CU-hours 資料庫運算額度、1 GB 儲存空間、最多 100 個專案、最多 2 CU 計算機組 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源點數（compute credits），足以抵銷一個 Micro 實例的成本或抵消 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，包含每月每個專案 100 CU-hours 資料庫運算額度、1 GB 儲存空間、最多 100 個專案、最多 2 CU 計算機組 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [Neon 新創公司專案](https://neon.com/pricing) | VPS/雲服務 | 為初期新創公司提供最高 100,000 美元的金額額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

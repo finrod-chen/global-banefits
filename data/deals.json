@@ -3921,7 +3921,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-04T10:05:44.542Z",
     "lastVerified": "2026-12-04",
     "risks": "額度為促銷性信貸，受 AWS Promotional Credit 條款與條件約束。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-04T12:05:17.352Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠提供可變現的雲服務額度（Credits）給合資格的初創企業，屬於促銷與補貼方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Apply for up to $200,000 in AWS Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "supabase-pricing-20261204-1",
@@ -3950,7 +3983,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-04T10:06:02.607Z",
     "lastVerified": "2026-12-04",
     "risks": "免費專案在 1 週無活動後會暫停；免費方案僅限 2 個活躍專案。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-04T12:05:17.352Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了月費為0美元的免費方案及各項包含的使用額度，符合免費額度定義。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "50,000 monthly active users\n500 MB database size\n5 GB egress\n1 GB file storage\n500,000 included",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "supabase-pricing-20261204-2",
@@ -3978,7 +4033,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-04T10:06:02.607Z",
     "lastVerified": "2026-12-04",
     "risks": "此為付費方案的附帶福利，需持續付費訂閱方案。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-04T12:05:17.352Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是付費訂閱方案中標準包含的額度，非限時或特定對象的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Paid plans include $10/mo in compute credits, enough to cover one Micro instance.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pro Team\nPro\n$ 25 /month\nEverything in the Free Plan, plus:",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "Paid plans include $10/mo in compute credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "neon-pricing-20261204-1",
@@ -4006,7 +4096,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-04T10:06:20.528Z",
     "lastVerified": "2026-12-04",
     "risks": "若專案使用完當月 100 CU-hours 或 5 GB 網路傳輸，運算將暫停至下一個帳單週期；若儲存空間超過 1 GB/專案或 20 GB 總計，增加儲存空間的操作會失敗",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-04T12:05:17.352Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供永久免費方案，包含特定的免費資源額度。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "On the Free plan, each project gets 100 CU-hours of database compute per month... You can create up to 100 projects... Sizes up to 2 CU (8 GB RAM)",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "依據頁面標示的 Launch 方案典型月費 $15/mo，保守估算第一年價值約 $180，換算成新台幣約 5,400 元。但考慮到免費方案限制較多（如 2 CU 上限、1GB 儲存），實際可使用的價值低於付費方案，故保守估算為 $50/mo x 12 = $600 的價值，約 18,000 TWD？不，草稿說的是免費方案本身。通常免費方案的價值很難量化為固定金額，但如果用替代成本算，100 CU-hrs * $0.106 = $10.6, 1GB storage * $0.35 = $0.35. 每月約 $11. 一年 $132. 換算 TWD 約 4,000-5,000。這裡我填一個保守的估",
+      "confidence": "medium"
+    }
   },
   {
     "id": "neon-pricing-20261204-2",
@@ -4034,6 +4152,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-04T10:06:20.528Z",
     "lastVerified": "2026-12-04",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-04T12:05:17.352Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠提供新創公司最高 10 萬美元的額度，屬於針對特定族群的行銷優惠與獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "100000"
+      ]
+    }
   }
 ]
