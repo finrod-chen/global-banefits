@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T06:05:16.289Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T08:05:17.498Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,20 +13,19 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [Permacast (PWT) 上線活動 — 153,400 PWT 空投](https://www.kucoin.com/announcement) | Crypto | 參與 Permacast (PWT) 上線活動，可获得总计 153,400 PWT 代币的空投/赠送。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 交易排行獎品包含新加坡VIP演唱會套間票、Kraken VIP邀請及總計$10,000 USDG獎金。 | 約 TWD 320,000（AI 估） | 2026-12-18 | AI 預審通過 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節日抽獎活動，總計$50,000現金獎金。 | 約 TWD 1,650,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro平台上參與xStocks交易挑戰賽，最高可獲得$100,000獎金。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | Krak信用卡在所有消費上最高可享4%現金回饋。 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
-| [Kraken bStocks to xStocks Exchange Bonus](https://blog.kraken.com/) | Crypto | 將bStocks換成xStocks，可獲得以xStocks支付的每月0.25%促銷獎金。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節季存款抽獎，每存款一歐元可獲得一次抽獎機會，總獎金€500,000。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken ANTx Trading Prize](https://blog.kraken.com/) | Crypto | 在Kraken Pro交易ANTx，總計$5,000獎金。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑五存款與交易獎金，最高可獲得$100 BTC。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 註冊領取 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000 以上 USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD Gold 空投活動](https://www.gate.com/announcements) | Crypto | 參與 CFD Gold 相關活動，總價值 720,000 USDx 的獎勵，最高可獲 1,852 USDT 等值的 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Futures Dual Prize Pool 挑戰](https://www.gate.com/announcements) | Crypto | 參與期貨雙獎池挑戰，最高 3,556 USDT 現金獎勵，自動發放到帳戶 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 註冊領取 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000 以上 USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD Gold 空投活動](https://www.gate.com/announcements) | Crypto | 參與 CFD Gold 相關活動，總價值 720,000 USDx 的獎勵，最高可獲 1,852 USDT 等值的 XAUT | 約 TWD 23,040,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Futures Dual Prize Pool 挑戰](https://www.gate.com/announcements) | Crypto | 參與期貨雙獎池挑戰，最高 3,556 USDT 現金獎勵，自動發放到帳戶 | 約 TWD 113,792（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate ETF Grid Trading 獎勵](https://www.gate.com/announcements) | Crypto | 疊加首筆交易獎勵，並通過更多交易分享 20,000 USDT 獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Swap Fee Cashback Week 2](https://www.gate.com/announcements) | Crypto | Swap 手續費返現週活動第二週，最高可獲 100 USDT 返現 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Convert 新用戶空投](https://www.gate.com/announcements) | Crypto | 新用戶註冊獲 20 USDT，通過交易分享 50,000 USDT 獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate GUSD APR 提升](https://www.gate.com/announcements) | Crypto | GUSD 年利率（APR）提升至 3.5% | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate GUSD APR 提升](https://www.gate.com/announcements) | Crypto | GUSD 年利率（APR）提升至 3.5% | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate BTC and ETH Staking APR 提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年利率（APR）提升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Permacast (PWT) Listing Campaign — 153,400 PWT Giveaway](https://www.kucoin.com/announcement) | Crypto | 提供 153,400 PWT 贈送活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易排名挑戰，總獎池包含新加坡VIP演唱會套票、Kraken VIP 邀請以及總計 $10,000 USDG 分配。 | 免費（價值視使用而定） | 2026-12-18 | 待核實 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 透過節慶抽獎活動贏取 $50,000 現金總獎池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken bStocks to xStocks Exchange Bonus](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks，可獲得 0.25% 每月促銷獎金，獎金以 xStocks 形式支付。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 參與 xStocks 交易挑戰，總獎金最高達 $100,000。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶期間存款抽獎，贏取最高 €500,000 獎品，每存入 1 歐元即獲得一次抽獎機會。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken ANTx Trading Prize](https://blog.kraken.com/) | Crypto | 交易 ANTx 貨幣可贏取總計 $5,000 的獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑五促銷：存款並交易最高可獲得 $100 的比特幣 (BTC) 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
