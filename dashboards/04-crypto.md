@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T04:05:16.836Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T06:05:16.289Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -29,6 +29,4 @@
 | [Gate Swap Fee Cashback Week 2](https://www.gate.com/announcements) | Crypto | Swap 手續費返現週活動第二週，最高可獲 100 USDT 返現 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Convert 新用戶空投](https://www.gate.com/announcements) | Crypto | 新用戶註冊獲 20 USDT，通過交易分享 50,000 USDT 獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate GUSD APR 提升](https://www.gate.com/announcements) | Crypto | GUSD 年利率（APR）提升至 3.5% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Launchpool Project #388: XAUT](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT 空投 | 免費（價值視使用而定） | 2026-11-26 | 待核實 |
 | [Gate BTC and ETH Staking APR 提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年利率（APR）提升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest Championship](https://www.gate.com/announcements) | Crypto | 自動投資冠軍賽，分享 20,000 USDT 並贏取 5% APR 提升券 | 免費（價值視使用而定） | 2026-11-28 | 待核實 |
