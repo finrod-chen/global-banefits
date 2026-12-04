@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T00:05:17.546Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T02:05:18.349Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,17 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含快且易用的 DNS、無量 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集、Web 應用防火牆 (W | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費 ($0 forever)，適用於 50 人以下團隊或企業概念驗證測試。包含社群論壇與 Discord 支援、標準日誌保留最長 24 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每請求 10ms CPU 時間。超過部分按用量計費（$0.30 / 百萬請求，$0.02 / 百萬 CPU m | 約 TWD 1,330（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路輸出流量。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每日 13,000 GB-s 持續時間；每日 50M SQL 讀取行數；每日 100K SQL 寫入行數；5  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時數；3 個並行瀏覽器。 | 約 TWD 120（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每次調用 10ms CPU 時間；1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間；每月 100 萬次 Class A 操作；每月 1000 萬次 Class B 操作。 | 約 TWD 1,355（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存資料；每日 100,000 次讀取請求；每日 1,000 次寫入、刪除、列表請求。 | 約 TWD 2,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare D1 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 5 GB 總儲存空間；每日 500 萬次讀取行數；每日 10 萬次寫入行數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案提供 2 個月免費。Starter 年繳 $60（原月繳 $6，現約 $5/月），Creator 年繳 $220（原月繳 $22，現 | 約 TWD 7,000（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -89,14 +78,14 @@
 | [MongoDB Atlas 代幣與認證](https://education.github.com/pack) | 軟體/數位服務 | 獲得 $50 MongoDB Atlas 代幣，並可存取 MongoDB Compass 及 MongoDB University（包含價值 | 約 TWD 1,600（AI 估） | 長期活動 | 待核實 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 交易排行獎品包含新加坡VIP演唱會套間票、Kraken VIP邀請及總計$10,000 USDG獎金。 | 約 TWD 320,000（AI 估） | 2026-12-18 | AI 預審通過 |
 | [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節日抽獎活動，總計$50,000現金獎金。 | 約 TWD 1,650,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro平台上參與xStocks交易挑戰賽，最高可獲得$100,000獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | Krak信用卡在所有消費上最高可享4%現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken bStocks to xStocks Exchange Bonus](https://blog.kraken.com/) | Crypto | 將bStocks換成xStocks，可獲得以xStocks支付的每月0.25%促銷獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節季存款抽獎，每存款一歐元可獲得一次抽獎機會，總獎金€500,000。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken ANTx Trading Prize](https://blog.kraken.com/) | Crypto | 在Kraken Pro交易ANTx，總計$5,000獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑五存款與交易獎金，最高可獲得$100 BTC。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro平台上參與xStocks交易挑戰賽，最高可獲得$100,000獎金。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | Krak信用卡在所有消費上最高可享4%現金回饋。 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
+| [Kraken bStocks to xStocks Exchange Bonus](https://blog.kraken.com/) | Crypto | 將bStocks換成xStocks，可獲得以xStocks支付的每月0.25%促銷獎金。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節季存款抽獎，每存款一歐元可獲得一次抽獎機會，總獎金€500,000。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken ANTx Trading Prize](https://blog.kraken.com/) | Crypto | 在Kraken Pro交易ANTx，總計$5,000獎金。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑五存款與交易獎金，最高可獲得$100 BTC。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Airwallex 合作夥伴獎勵計劃](https://www.airwallex.com/) | 海外銀行/卡 | 提供來自合作夥伴的獨家獎勵（Exclusive rewards） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的促銷額度。分級如下：1. Activate Founders（自籌資金）：最高 5,000 USD，起始 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的促銷額度。分級如下：1. Activate Founders（自籌資金）：最高 5,000 USD，起始 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個專案，每個專案每月 100 CU-小時，1 GB 儲存空間，以及最多 2 CU (8 GB RAM) 的規模限制。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業專案](https://neon.com/pricing) | VPS/雲服務 | 早期階段的新創企業可獲得最高 100,000 美元的額度（credits）以加快上線。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源專案贊助](https://neon.com/pricing) | VPS/雲服務 | 為所維護的開源專案提供贊助支持。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -113,3 +102,5 @@
 | [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山JCB卡日本訂房](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山Visa卡Trip.com訂房](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Business 限時雙倍用量與快速模式活動](https://openai.com/chatgpt/pricing/) | AI 工具 | 2024年12月7日前註冊 ChatGPT Business，即可在2024年12月31日前享受2倍的包含用量（included usage | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [ElevenLabs 年繳方案免費兩個月優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳付費方案（Starter 至 Business）可享 2 個月免費，相對於月繳價格有折扣（例如 Starter 年繳為 $5/月，C | 免費（價值視使用而定） | 長期活動 | 待核實 |
