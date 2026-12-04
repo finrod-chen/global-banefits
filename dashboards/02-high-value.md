@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T08:11:23.125Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T10:05:19.396Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,13 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 USD 的促銷額度。分級如下：1. Activate Founders（自籌資金）：最高 5,000 USD，起始 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個專案，每個專案每月 100 CU-小時，1 GB 儲存空間，以及最多 2 CU (8 GB RAM) 的規模限制。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業專案](https://neon.com/pricing) | VPS/雲服務 | 早期階段的新創企業可獲得最高 100,000 美元的額度（credits）以加快上線。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源專案贊助](https://neon.com/pricing) | VPS/雲服務 | 為所維護的開源專案提供贊助支持。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 頁面上標註價格為 $0 的遊戲，可免費領取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle 免費額度與慈善捐款](https://www.humblebundle.com/) | 軟體/數位服務 | 所有 Bundle 均標示 'Pay What You Want'（你想付多少），最低可為 $0。購買支持慈善的項目時，5% 的 Humbl | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Bundle Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員在商店中可節省最多 20% 的費用，包括熱門新發布作品。 | 約 TWD 600（AI 估） | 長期活動 | 待核實 |
 | [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 7天免費試用，適用於Mac、Mac + iOS、Power User方案。Mac方案試用後含1,000個AI點數，Mac + iOS方案試用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限度的儲存空間（512 MB）、頁面歷史（7 天）、檔案上傳限制（單檔 5 MB）及 10 位外部訪客限制，並包含  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,877（AI 估） | 2026-12-31 | 待核實 |
@@ -78,11 +71,16 @@
 | [DigitalOcean Virtual Private Cloud 免費特性](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建立無限多個 VPC；Ingress 資料傳輸至 VPC 免費；資料中心內 VPC 對等連接（peering）免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經認證的學生可獲得 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Free Tier 免費方案服務使用權限](https://aws.amazon.com/free/) | VPS/雲服務 | 可免費使用 30+ AWS 服務，在每月使用額度內不收費；若超出額度或啟用付費功能，信用額度會自動抵扣成本。 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Permacast (PWT) Listing Campaign — 153,400 PWT Giveaway](https://www.kucoin.com/announcement) | Crypto | 提供 153,400 PWT 贈送活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易排名挑戰，總獎池包含新加坡VIP演唱會套票、Kraken VIP 邀請以及總計 $10,000 USDG 分配。 | 免費（價值視使用而定） | 2026-12-18 | 待核實 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 透過節慶抽獎活動贏取 $50,000 現金總獎池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken bStocks to xStocks Exchange Bonus](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks，可獲得 0.25% 每月促銷獎金，獎金以 xStocks 形式支付。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 參與 xStocks 交易挑戰，總獎金最高達 $100,000。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶期間存款抽獎，贏取最高 €500,000 獎品，每存入 1 歐元即獲得一次抽獎機會。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken ANTx Trading Prize](https://blog.kraken.com/) | Crypto | 交易 ANTx 貨幣可贏取總計 $5,000 的獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑五促銷：存款並交易最高可獲得 $100 的比特幣 (BTC) 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Permacast (PWT) Listing Campaign — 153,400 PWT Giveaway](https://www.kucoin.com/announcement) | Crypto | 提供 153,400 PWT 贈送活動 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易排名挑戰，總獎池包含新加坡VIP演唱會套票、Kraken VIP 邀請以及總計 $10,000 USDG 分配。 | 約 TWD 320,000（AI 估） | 2026-12-18 | AI 預審通過 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 透過節慶抽獎活動贏取 $50,000 現金總獎池。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken bStocks to xStocks Exchange Bonus](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks，可獲得 0.25% 每月促銷獎金，獎金以 xStocks 形式支付。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 參與 xStocks 交易挑戰，總獎金最高達 $100,000。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶期間存款抽獎，贏取最高 €500,000 獎品，每存入 1 歐元即獲得一次抽獎機會。 | 約 TWD 16,000,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken ANTx Trading Prize](https://blog.kraken.com/) | Crypto | 交易 ANTx 貨幣可贏取總計 $5,000 的獎金。 | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
+| [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑五促銷：存款並交易最高可獲得 $100 的比特幣 (BTC) 獎勵。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS 促進性額度（Promotional Credits）。分為三個層級：Activate Founde | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 月費 $0，包含 50,000 每月活躍用戶（MAU）、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間、500,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源點數（compute credits），足以抵銷一個 Micro 實例的成本或抵消 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費方案，包含每月每個專案 100 CU-hours 資料庫運算額度、1 GB 儲存空間、最多 100 個專案、最多 2 CU 計算機組 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創公司專案](https://neon.com/pricing) | VPS/雲服務 | 為初期新創公司提供最高 100,000 美元的金額額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
