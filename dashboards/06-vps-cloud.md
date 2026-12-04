@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T14:05:20.456Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T16:05:27.958Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,11 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可使用 90,000 GiB-seconds 免費額度，函式調用次數無額外費用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 平台免費資源（靜態網站與帶寬）](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建置和部署 3 個靜態網站；資料中心內及跨 VPC 的資料傳輸免費；Ingress 資料傳輸免費；Droplets 包含免費外傳資料傳輸 | 約 TWD 714（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean 免費網路檔案與儲存](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費 DNS 管理；免費容器登錄（1 個儲存庫與 500 MiB 儲存空間）；免費雲端防火牆 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案包含免費的控制平面（free control plane）與免費帶寬額度（free bandwidth allow | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Virtual Private Cloud 免費特性](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建立無限多個 VPC；Ingress 資料傳輸至 VPC 免費；資料中心內 VPC 對等連接（peering）免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Free Tier 免費方案服務使用權限](https://aws.amazon.com/free/) | VPS/雲服務 | 可免費使用 30+ AWS 服務，在每月使用額度內不收費；若超出額度或啟用付費功能，信用額度會自動抵扣成本。 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS 促進性額度（Promotional Credits）。分為三個層級：Activate Founde | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 月費 $0，包含 50,000 每月活躍用戶（MAU）、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間、500,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -30,3 +25,9 @@
 | [Cloudflare Compute & Storage 免費額度 (Browser Rendering)](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 每月免費額度：10 分鐘/天，3 個並列瀏覽器。超出部分依用量計費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Compute & Storage 免費額度 (Workflows)](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 每月免費額度：10 萬次請求/天，10ms CPU 時間/調用，1 GB 儲存空間。超出部分依用量計費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Compute & Storage 免費額度 (R2)](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存每月免費額度：10 GB 標準儲存空間，100 萬次 Class A 操作，1000 萬次 Class B 操作。超出部分依用 | 約 TWD 400（AI 估） | 長期活動 | 待核實 |
+| [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發服務 (Free Email Forwarding)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護 (Free WHOIS Privacy)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證 (Free SSL Certificates)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費網址轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的網址轉發 (Free URL Forwarding)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域第一年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域擴充字尾提供第一年優惠價格 (1st Yr Sale)，例如 .inc 從 $257.98 降至 $2,060.25 (註：頁面顯示 | 免費（價值視使用而定） | 長期活動 | 待核實 |
