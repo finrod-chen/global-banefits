@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T18:05:20.407Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T20:05:15.585Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -25,8 +25,8 @@
 | [Cloudflare Compute & Storage 免費額度 (Workflows)](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 每月免費額度：10 萬次請求/天，10ms CPU 時間/調用，1 GB 儲存空間。超出部分依用量計費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Compute & Storage 免費額度 (R2)](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存每月免費額度：10 GB 標準儲存空間，100 萬次 Class A 操作，1000 萬次 Class B 操作。超出部分依用 | 約 TWD 400（AI 估） | 長期活動 | 待核實 |
 | [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發服務 (Free Email Forwarding)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護 (Free WHOIS Privacy)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護 (Free WHOIS Privacy)。 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證 (Free SSL Certificates)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費網址轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的網址轉發 (Free URL Forwarding)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域第一年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域擴充字尾提供第一年優惠價格 (1st Yr Sale)，例如 .inc 從 $257.98 降至 $2,060.25 (註：頁面顯示 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費網址轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的網址轉發 (Free URL Forwarding)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域第一年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域擴充字尾提供第一年優惠價格 (1st Yr Sale)，例如 .inc 從 $257.98 降至 $2,060.25 (註：頁面顯示 | 約 TWD 8,255（AI 估） | 長期活動 | AI 預審通過 |

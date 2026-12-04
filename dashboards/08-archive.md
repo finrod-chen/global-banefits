@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T18:05:20.407Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T20:05:15.585Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -130,3 +130,4 @@
 | [Gate Launchpool Project #388: XAUT](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-04T06:05:16.289Z |
 | [Gate Auto-Invest Championship](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-04T06:05:16.289Z |
 | [GitHub Copilot 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-04T08:05:17.498Z |
+| [GitHub Copilot 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-04T20:05:15.585Z |

@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T18:05:20.407Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T20:05:15.585Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -82,11 +82,13 @@
 | [Gate 週末電源站活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 0.15 TSLAG，交易再賺取 0.3 TSLAG。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate 回歸用戶網格機器人生成活動](https://www.gate.com/announcements) | Crypto | 領取 15 個免費熱門網格機器人，回歸用戶有專屬獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發服務 (Free Email Forwarding)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護 (Free WHOIS Privacy)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護 (Free WHOIS Privacy)。 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證 (Free SSL Certificates)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費網址轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的網址轉發 (Free URL Forwarding)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域第一年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域擴充字尾提供第一年優惠價格 (1st Yr Sale)，例如 .inc 從 $257.98 降至 $2,060.25 (註：頁面顯示 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Adobe Black Friday & Cyber Monday Deals](https://www.adobe.com/products/special-offers.html) | 軟體/數位服務 | 最高享有 55% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用費 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
-| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 驗證學生可取得 GitHub Copilot Student 方案（通常為免費或特優價格，頁面僅提及可訪問） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費網址轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的網址轉發 (Free URL Forwarding)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 (Free API & MCP)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域第一年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域擴充字尾提供第一年優惠價格 (1st Yr Sale)，例如 .inc 從 $257.98 降至 $2,060.25 (註：頁面顯示 | 約 TWD 8,255（AI 估） | 長期活動 | AI 預審通過 |
+| [Adobe Black Friday & Cyber Monday Deals](https://www.adobe.com/products/special-offers.html) | 軟體/數位服務 | 最高享有 55% 折扣 | 約 TWD 33,960（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 驗證學生可取得 GitHub Copilot Student 方案（通常為免費或特優價格，頁面僅提及可訪問） | 約 TWD 16,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開啟免費帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 3.47% 變動利率回饋](https://wise.com/) | 海外銀行/卡 | 透過選取 Wise Assets，可為日常餘額賺取 3.47% 的變動利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等額貨幣時，將對費用進行折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
