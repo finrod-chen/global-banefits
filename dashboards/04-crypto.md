@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T08:05:17.498Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T08:11:23.125Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | [Gate Swap Fee Cashback Week 2](https://www.gate.com/announcements) | Crypto | Swap 手續費返現週活動第二週，最高可獲 100 USDT 返現 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Convert 新用戶空投](https://www.gate.com/announcements) | Crypto | 新用戶註冊獲 20 USDT，通過交易分享 50,000 USDT 獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate GUSD APR 提升](https://www.gate.com/announcements) | Crypto | GUSD 年利率（APR）提升至 3.5% | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate BTC and ETH Staking APR 提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年利率（APR）提升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate BTC and ETH Staking APR 提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年利率（APR）提升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Permacast (PWT) Listing Campaign — 153,400 PWT Giveaway](https://www.kucoin.com/announcement) | Crypto | 提供 153,400 PWT 贈送活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易排名挑戰，總獎池包含新加坡VIP演唱會套票、Kraken VIP 邀請以及總計 $10,000 USDG 分配。 | 免費（價值視使用而定） | 2026-12-18 | 待核實 |
 | [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 透過節慶抽獎活動贏取 $50,000 現金總獎池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
