@@ -1,19 +1,10 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-03T22:05:17.314Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T00:05:17.546Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [玉山雙12購物盛典回饋活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費，最高享 5,875 元回饋。 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
-| [玉山環球賞（指定萬事達卡啟用優惠）](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後消費，最高享 20% 現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡繳學費 0 利率分期](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率分期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享 3% 全點回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山 JCB/Visa 卡 Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣無上限。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用期，並包含 1,000 或 2,000 點 AI 積分 | 約 TWD 350（AI 估） | 長期活動 | 待核實 |
-| [Setapp 年度訂閱折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年度訂閱可節省高達 40% 的費用（Save up to 40% yearly）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 0 美元，包含有限儲存空間、Notion AI 功能試用（如文件生成、資料庫自動填寫）、基本表單與網站發布、日曆連接及資料庫管理 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳折扣優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最高 20% 的費用。 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含快且易用的 DNS、無量 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集、Web 應用防火牆 (W | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費 ($0 forever)，適用於 50 人以下團隊或企業概念驗證測試。包含社群論壇與 Discord 支援、標準日誌保留最長 24 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每請求 10ms CPU 時間。超過部分按用量計費（$0.30 / 百萬請求，$0.02 / 百萬 CPU m | 約 TWD 1,330（AI 估） | 長期活動 | AI 預審通過 |
@@ -53,14 +44,14 @@
 | [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 GitHub Pro。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次程式碼補全，包含 GitHub AI 額度，以及有限的對話與代理使用功能（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DataCamp 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 透過 GitHub 學生帳戶訂閱 DataCamp，可享受 3 個月免費存取。 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年更新。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Boot.dev 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月免費存取 Boot.dev 的完整互動式會員資格，學習後端、DevOps 和資料分析。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 2 年，包含 1Password 開發人員工具。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Termius Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費存取所有 Termius Pro 和 Termius Team 功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Testmail Essential 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 Testmail Essential 方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [MongoDB Atlas 代幣與認證](https://education.github.com/pack) | 軟體/數位服務 | 獲得 $50 MongoDB Atlas 代幣，並可存取 MongoDB Compass 及 MongoDB University（包含價值 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 交易排行獎品包含新加坡VIP演唱會套間票、Kraken VIP邀請及總計$10,000 USDG獎金。 | 免費（價值視使用而定） | 2026-12-18 | 待核實 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節日抽獎活動，總計$50,000現金獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年更新。 | 約 TWD 45,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Boot.dev 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月免費存取 Boot.dev 的完整互動式會員資格，學習後端、DevOps 和資料分析。 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
+| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 2 年，包含 1Password 開發人員工具。 | 約 TWD 4,500（AI 估） | 長期活動 | 待核實 |
+| [Termius Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費存取所有 Termius Pro 和 Termius Team 功能。 | 約 TWD 960（AI 估） | 長期活動 | AI 預審通過 |
+| [Testmail Essential 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 Testmail Essential 方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [MongoDB Atlas 代幣與認證](https://education.github.com/pack) | 軟體/數位服務 | 獲得 $50 MongoDB Atlas 代幣，並可存取 MongoDB Compass 及 MongoDB University（包含價值 | 約 TWD 1,600（AI 估） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 交易排行獎品包含新加坡VIP演唱會套間票、Kraken VIP邀請及總計$10,000 USDG獎金。 | 約 TWD 320,000（AI 估） | 2026-12-18 | AI 預審通過 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節日抽獎活動，總計$50,000現金獎金。 | 約 TWD 1,650,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro平台上參與xStocks交易挑戰賽，最高可獲得$100,000獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | Krak信用卡在所有消費上最高可享4%現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken bStocks to xStocks Exchange Bonus](https://blog.kraken.com/) | Crypto | 將bStocks換成xStocks，可獲得以xStocks支付的每月0.25%促銷獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -75,3 +66,13 @@
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 頁面上標註價格為 $0 的遊戲，可免費領取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Bundle 免費額度與慈善捐款](https://www.humblebundle.com/) | 軟體/數位服務 | 所有 Bundle 均標示 'Pay What You Want'（你想付多少），最低可為 $0。購買支持慈善的項目時，5% 的 Humbl | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Bundle Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員在商店中可節省最多 20% 的費用，包括熱門新發布作品。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 7天免費試用，適用於Mac、Mac + iOS、Power User方案。Mac方案試用後含1,000個AI點數，Mac + iOS方案試用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限度的儲存空間（512 MB）、頁面歷史（7 天）、檔案上傳限制（單檔 5 MB）及 10 位外部訪客限制，並包含  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
+| [玉山信用卡年末犒賞計畫](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 年末消費回饋活動，具體金額或比例頁面未顯示 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡繳學費](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山JCB卡日本訂房](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山Visa卡Trip.com訂房](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
