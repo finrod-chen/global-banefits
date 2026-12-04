@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-04T20:05:15.585Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-04T21:13:30.163Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -8,14 +8,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Permacast (PWT) Listing Campaign — 153,400 PWT Giveaway](https://www.kucoin.com/announcement) | Crypto | 提供 153,400 PWT 贈送活動 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易排名挑戰，總獎池包含新加坡VIP演唱會套票、Kraken VIP 邀請以及總計 $10,000 USDG 分配。 | 約 TWD 320,000（AI 估） | 2026-12-18 | AI 預審通過 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 透過節慶抽獎活動贏取 $50,000 現金總獎池。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken bStocks to xStocks Exchange Bonus](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks，可獲得 0.25% 每月促銷獎金，獎金以 xStocks 形式支付。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 參與 xStocks 交易挑戰，總獎金最高達 $100,000。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶期間存款抽獎，贏取最高 €500,000 獎品，每存入 1 歐元即獲得一次抽獎機會。 | 約 TWD 16,000,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken ANTx Trading Prize](https://blog.kraken.com/) | Crypto | 交易 ANTx 貨幣可贏取總計 $5,000 的獎金。 | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
-| [Kraken Black Friday Deposit & Trade Bonus](https://blog.kraken.com/) | Crypto | 黑五促銷：存款並交易最高可獲得 $100 的比特幣 (BTC) 獎勵。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS 促進性額度（Promotional Credits）。分為三個層級：Activate Founde | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 月費 $0，包含 50,000 每月活躍用戶（MAU）、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間、500,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源點數（compute credits），足以抵銷一個 Micro 實例的成本或抵消 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
@@ -54,4 +46,10 @@
 | [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 驗證學生可取得 GitHub Copilot Student 方案（通常為免費或特優價格，頁面僅提及可訪問） | 約 TWD 16,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開啟免費帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 3.47% 變動利率回饋](https://wise.com/) | 海外銀行/卡 | 透過選取 Wise Assets，可為日常餘額賺取 3.47% 的變動利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等額貨幣時，將對費用進行折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等額貨幣時，將對費用進行折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken 股票永續契約免手續費推廣](https://blog.kraken.com/) | Crypto | 在Kraken Pro交易股票永續契約，90天內免收手續費 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | APAC交易挑戰賽，獎金池包括新加坡VIP演唱會套裝門票、Kraken VIP邀請以及總額10,000美元USDG | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Prop 節慶抽獎](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金50,000美元現金 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken xStocks 交易挑戰賽](https://blog.kraken.com/) | Crypto | 在Kraken Pro的xStocks交易挑戰賽中，最高可競爭100,000美元獎金 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken 節慶存款抽獎](https://blog.kraken.com/) | Crypto | 節慶期間存款抽獎，最高可贏500,000歐元，每存款1歐元即可獲得一個抽獎資格 | 約 TWD 16,000,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Pro ANTx 交易活動](https://blog.kraken.com/) | Crypto | 在Kraken Pro交易ANTx，可贏取總額5,000美元的獎品 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
