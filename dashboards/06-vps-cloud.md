@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T08:29:39.064Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T10:05:16.695Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,3 +26,4 @@
 | [DigitalOcean Uptime Monitoring 免費檢查](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次免費的 Uptime Check（端點監控）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Action Gateway 工具搜尋免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | Action Gateway 服務起價 $0.10/1,000 次調用，其中工具搜尋功能（Tool search）完全免費，不收取費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域第一年度優惠](https://porkbun.com/products/domains) | VPS/雲服務 | 特定網域 extension（如 .inc, .now, .xyz 等）提供第一年度註冊促銷價，遠低於常態價格。例如 .inc 首年 $25 | 約 TWD 8,190（AI 估） | 長期活動 | 待核實 |
+| [RackNerd 专用伺服器優惠碼](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
