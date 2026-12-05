@@ -2162,1083 +2162,6 @@
     }
   },
   {
-    "id": "porkbun-domains-20261205-1",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 網域第一年度優惠",
-    "category": "vps-cloud",
-    "summary": "特定網域 extension（如 .inc, .now, .xyz 等）提供第一年度註冊促銷價，遠低於常態價格。例如 .inc 首年 $257.98（常態 $2,060.25）、.xyz 首年 $2.04（常態 $14.21）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇特定網域 extension",
-      "註冊該網域"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-05T06:06:35.321Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T06:05:17.795Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示特定網域為「1st Yr Sale!」且提供低於常態價格的首年促銷價。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 8190,
-      "basis": "ai-estimate",
-      "usd": 255.94,
-      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "github-education-20261205-1",
-    "sourceId": "github-education",
-    "name": "Microsoft Azure 學生優惠",
-    "category": "software",
-    "summary": "免費存取 25+ 個 Microsoft Azure 雲端服務，並提供 $100 的 Azure 額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "學生年齡需滿 18 歲。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack",
-      "透過 GitHub 教育帳號連結 Microsoft Azure 帳戶"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "額度過期後可能需付費使用雲端服務。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T10:05:16.695Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供免費服務存取及額度，屬於典型的學生專屬優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free access to 25+ Microsoft Azure cloud services plus $100 in Azure credit.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "For students aged 18+.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3200,
-      "basis": "explicit-amount",
-      "usd": 100,
-      "quote": "$100 in Azure credit",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "github-education-20261205-2",
-    "sourceId": "github-education",
-    "name": "Namecheap 學生優惠",
-    "category": "software",
-    "summary": "1 年 .me 頂層域名註冊免費；1 張 SSL 憑證免費使用 1 年。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack",
-      "在 Namecheap 兌換優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "第二年續約需付費。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T10:05:16.695Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示為 GitHub Student Developer Pack 內的 Namecheap 學生專屬優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "1 SSL certificate free for 1 year.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 800,
-      "basis": "ai-estimate",
-      "note": ".me 域名市場價格約為每年 USD 15 (約 TWD 450)，SSL 憑證市場價格約為每年 USD 15 (約 TWD 450)，合計保守估算約 TWD 900，取整數 TWD 800 為保守值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261205-3",
-    "sourceId": "github-education",
-    "name": ".TECH 學生優惠",
-    "category": "software",
-    "summary": "1 個標準 .TECH 網域名稱免費使用 1 年。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack",
-      "在 .TECH 兌換優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "第二年續約需付費。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T10:05:16.695Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "學生可免費獲得 .TECH 網域註冊。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "One standard .TECH domain free for 1 year.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 800,
-      "basis": "ai-estimate",
-      "note": ".TECH 網域年度註冊價格約在 $20 USD 上下，依市場標準匯率估算。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261205-4",
-    "sourceId": "github-education",
-    "name": "GitHub Pro 學生方案",
-    "category": "software",
-    "summary": "身為學生期間可免費使用 GitHub Pro。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須為經驗證的學生。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "畢業或失去學生資格後，訂閱可能轉為付費或失效。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T10:05:16.695Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供免費的付費方案（GitHub Pro）給學生。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free GitHub Pro while you are a student.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Free GitHub Pro while you are a student.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5400,
-      "basis": "ai-estimate",
-      "note": "GitHub Pro 訂閱費約為每月 10 美元，保守估算一年（12 個月）價值 120 美元，換算成新約為 5400 元（假設匯率 1 USD = 45 TWD）。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261205-5",
-    "sourceId": "github-education",
-    "name": "Microsoft 365 學生方案",
-    "category": "software",
-    "summary": "學生可免費或折扣取得 Microsoft 365 生產力應用程式、1TB 雲端儲存空間及進階安全功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack",
-      "透過學校或組織帳號啟用 Microsoft 365"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "離校後可能失去存取權限。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T10:05:16.695Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確指出學生可免費或折扣取得產品，屬於學生優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Students can now get free or discounted access to our powerful productivity apps with AI built in, 1TB of cloud Storage, and and advanced security for your data and devices.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 2500,
-      "basis": "ai-estimate",
-      "note": "估算基礎為 Microsoft 365 訂閱費約 $7-10 USD/月，保守取整年約 80-100 USD，換算約為 2500 TWD。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261205-6",
-    "sourceId": "github-education",
-    "name": "Notion 教育版",
-    "category": "software",
-    "summary": "包含 Notion Education 方案的所有功能（Plus 方案功能 + 更多分享協作能力與頁面歷史記錄），並額外提供 AI 回應次數。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack",
-      "在 Notion 兌換優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T10:05:16.695Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "Notion 針對 GitHub 學生包提供 Education 方案的免費存取。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Everything in the Notion Education plan with additional AI responses. Notion Education plan offers everything in our Plus plan + increased sharing & collaboration capabilities and longer page history.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "以 Notion Plus 方案月費約 10 美元估算，免費一年約值 120 美元，換算成新台幣約 3000 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261205-7",
-    "sourceId": "github-education",
-    "name": "Heroku 學生額度",
-    "category": "software",
-    "summary": "每月 $13 USD 額度，共 24 個月。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack",
-      "在 Heroku 兌換優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "額度用完後需付費使用。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T10:05:16.695Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該內容提供明確的每月信用額度，屬於學生專屬或特許的優惠方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Enjoy a credit of $13 USD per month for 24 months.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 9984,
-      "basis": "ai-estimate",
-      "usd": 312,
-      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "github-education-20261205-8",
-    "sourceId": "github-education",
-    "name": "GitHub Copilot 學生方案",
-    "category": "software",
-    "summary": "無限制代碼補全、GitHub AI Credits 額度，以及受限的聊天和代理功能（僅限自動模型選擇）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須為經驗證的學生。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack",
-      "在 GitHub 啟用 Copilot"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "AI Credits 用盡後功能將受限。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T10:05:16.695Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "此為針對經驗證學生的專屬免費方案，屬於學生優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "GitHub Copilot Student is available to verified students.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3600,
-      "basis": "ai-estimate",
-      "note": "GitHub Copilot 一般個人版年費約 $30-40 美元，換算新台幣約 3600-4800 元，保守估算取下限或中間值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261205-9",
-    "sourceId": "github-education",
-    "name": "DataCamp 免費體驗",
-    "category": "software",
-    "summary": "使用 GitHub 學生帳號訂閱 DataCamp 時，可獲得 3 個月免費存取權。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需使用 GitHub 學生帳號。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack",
-      "在 DataCamp 連結 GitHub 帳號"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "免費期結束後若未取消將自動轉為付費訂閱。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T12:05:16.731Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供限時免費體驗權",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "DataCamp has partnered with GitHub Education to offer three months of free access when you sign up for a DataCamp subscription with your GitHub student account.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "DataCamp has partnered with GitHub Education to offer three months of free access when you sign up for a DataCamp subscription with your GitHub student account.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "依 DataCamp 訂閱費月費約 $30 USD 估算三個月的價值",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261205-10",
-    "sourceId": "github-education",
-    "name": "JetBrains 學生訂閱",
-    "category": "software",
-    "summary": "學生免費訂閱，需每年續約。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "學生資格需每年驗證。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack",
-      "在 JetBrains 兌換優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "若未每年驗證學生資格，訂閱將中斷。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T12:05:16.731Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供學生免費訂閱，屬於特定群體的免費方案。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "A free subscription for students, to be renewed annually.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "JetBrains 產品（如 IntelliJ IDEA 或 PyCharm）標準個人年費約為 100-150 美元，保守折算約為新台幣 3,000-4,000 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261205-11",
-    "sourceId": "github-education",
-    "name": "Boot.dev 免費會員",
-    "category": "software",
-    "summary": "Boot.dev 完整互動式會員資格免費存取 3 個月。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Student Developer Pack",
-      "在 Boot.dev 兌換優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T10:06:00.800Z",
-    "lastVerified": "2026-12-05",
-    "risks": "3 個月後需付費維持存取。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T12:05:16.731Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供3個月免費存取完整互動式會員資格的學生優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Learn Backend Development, DevOps, and Data Analysis with 3 months of free access to Boot.dev’s complete interactive membership.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1800,
-      "basis": "ai-estimate",
-      "note": "Boot.dev訂閱費約為每月$10 USD，3個月價值約$30 USD，保守換算為新台幣1800。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "kraken-blog-20261205-1",
-    "sourceId": "kraken-blog",
-    "name": "Kraken APAC 交易挑戰",
-    "category": "crypto",
-    "summary": "獎品包含新加坡 VIP 演唱會套房門票、Kraken VIP 邀請以及共 $10,000 USDG 獎金",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "APAC"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T10:07:08.981Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T12:05:16.731Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該內容標記為「Promotions」，且提供特定交易挑戰活動與獎金，屬於限時或特定活動的獎勵。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "The APAC Trading Challenge: VIP concert suite tickets in Singapore, Kraken VIP invites, and $10,000 USDG to share",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "The APAC Trading Challenge: VIP concert suite tickets in Singapore, Kraken VIP invites, and $10,000 USDG to share",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 320000,
-      "basis": "explicit-amount",
-      "usd": 10000,
-      "quote": "$10,000 USDG to share",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "kraken-blog-20261205-2",
-    "sourceId": "kraken-blog",
-    "name": "Kraken Prop 聖誕節抽獎",
-    "category": "crypto",
-    "summary": "總獎金 $50,000 現金",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T10:07:08.981Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T12:05:16.731Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標題明確指出這是一個聖誕節抽獎活動，且涉及現金獎金。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Unwrap $50,000 in cash with the Kraken Prop holiday sweepstakes",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1600000,
-      "basis": "explicit-amount",
-      "usd": 50000,
-      "quote": "Unwrap $50,000 in cash with the Kraken Prop holiday sweepstakes",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "kraken-blog-20261205-3",
-    "sourceId": "kraken-blog",
-    "name": "Kraken bStocks 轉 xStocks 促銷",
-    "category": "crypto",
-    "summary": "每月 0.25% 促銷獎勵，以 xStocks 支付",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需持有 bStocks 並轉換為 xStocks",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "將 bStocks 轉換為 xStocks"
-    ],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T10:07:08.981Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T12:05:16.731Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "明確提及轉換資產可獲得月度促銷獎勵。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Exchange your bStocks for xStocks and get a 0.25% monthly promotional bonus, paid in xStocks",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Exchange your bStocks for xStocks and get a 0.25% monthly promotional bonus, paid in xStocks",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "kraken-blog-20261205-4",
-    "sourceId": "kraken-blog",
-    "name": "Krak 信用卡",
-    "category": "crypto",
-    "summary": "所有消費最高 4% 現金回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T10:07:08.981Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T12:05:16.731Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "該項目為常態性信用卡產品及其回饋機制，而非限時或特定對象的優惠活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Meet the new Krak Credit Card: up to 4% cashback on all purchases¹",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 279,
-      "basis": "ai-estimate",
-      "note": "假設使用者年消費 3 萬美元（約 90 萬新台幣），並全部獲得最高 4% 現金回饋，估算為 900,000 * 0.04 = 36,000 美元？不對，是消費 3 萬美元，回饋 4% 即 1200 美元，約 36,000 新台幣。若以常見小額消費估算，假設年消費 10,000 美元，回饋 400 美元，約 12,000 新台幣。保守估算一般使用者第一年價值，取年消費 3,000 美元，4% 回饋即 120 美元，換算成新台幣約 3,600 元。但題目要求保守估算一般使用者，且單位是整數。若無明確金額，通常信用卡回饋視為常態利益。這裡的「保守估算」比較主觀。假設一般使用者年消費 5,000 美元",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "kraken-blog-20261205-5",
-    "sourceId": "kraken-blog",
-    "name": "Kraken 聖誕季存款抽獎",
-    "category": "crypto",
-    "summary": "總獎金 €500,000，每歐元存款均可作為一次抽獎資格",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需進行存款",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "存款參與抽獎"
-    ],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T10:07:08.981Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T12:05:16.731Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是一個聖誕季的存款抽獎活動，屬於限時獎勵。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Win €500,000 this holiday season: every euro you deposit is an entry",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "every euro you deposit is an entry",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "kraken-blog-20261205-6",
-    "sourceId": "kraken-blog",
-    "name": "Kraken Pro ANTx 交易挑戰",
-    "category": "crypto",
-    "summary": "總獎金 $5,000",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需使用 Kraken Pro 交易 ANTx",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Kraken Pro 交易 ANTx"
-    ],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T10:07:08.981Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T14:05:17.433Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是一項限時或活動性質的遊戲化獎勵，鼓勵用戶交易特定貨幣。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Trade ANTx on Kraken Pro, with $5,000 in prizes",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Trade ANTx on Kraken Pro, with $5,000 in prizes",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 160000,
-      "basis": "explicit-amount",
-      "usd": 5000,
-      "quote": "Trade ANTx on Kraken Pro, with $5,000 in prizes",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "airwallex-home-20261205-1",
-    "sourceId": "airwallex-home",
-    "name": "Airwallex 合作夥伴獎勵計畫",
-    "category": "banking",
-    "summary": "從合作夥伴獲得專屬獎勵",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "探索並加入合作夥伴計畫"
-    ],
-    "officialUrl": "https://www.airwallex.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Airwallex 官網」，待人工核實，提取時間 2026-12-05T10:07:26.214Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T14:05:17.433Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面僅列出「合作夥伴獎勵」選項，但未提供任何具體的優惠細節、金額或條件，無法判斷其性質。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "racknerd-specials-20261205-1",
     "sourceId": "racknerd-specials",
     "name": "RackNerd 专用伺服器優惠碼",
@@ -4972,5 +3895,759 @@
       ],
       "numbersMissing": []
     }
+  },
+  {
+    "id": "porkbun-domains-20261205-1",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 網域首年特惠",
+    "category": "vps-cloud",
+    "summary": "超過15個網域副標（TLD）如 .inc, .now, .xyz, .cloud, .talk, .bot, .one, .blog, .tech, .llc, .you, .online, .io, .us.com, .dev, .app, .info, .pro, .shop, .free, .studio, .art, .biz, .fast, .vip, .bond, .design, .lat, .homes, .ceo, .my, .help, .locker, .rich, .lol, .eu.com, .love, .uk.com, .buzz 提供首年註冊折扣價格，價格遠低於其一般價格（regular price）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "搜尋欲購買的網域名稱",
+      "選擇標有首年特惠價格的副標（TLD）",
+      "加入購物車並完成付款"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-05T22:05:41.725Z",
+    "lastVerified": "2026-12-05",
+    "risks": "價格為首年註冊價，續費與移轉價格通常高於特惠價格，需注意後續成本。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T22:05:17.890Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示多款網域副標有首年註冊折扣價格，遠低於其一般價格，屬於限時折扣類的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "These are some of the hottest extensions around.\n.inc\n257.98 first year sale\n$2,060.25 regular price\n.now\n10.81 first year sale\n$31.41 regular price",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "porkbun-domains-20261205-2",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費附加服務",
+    "category": "vps-cloud",
+    "summary": "註冊或持有網域即可獲得免費隱私保護（Free WHOIS Privacy）、免費SSL憑證（Free SSL Certificates）、免費URL轉址（Free URL Forwarding）及免費API & MCP。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "擁有Porkbun網域帳戶或網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-05T22:05:41.725Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T22:05:17.890Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出多項免費附加服務，符合免費方案或額度的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free WHOIS Privacy\nFree SSL Certificates\nFree URL Forwarding\nFree API & MCP",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 300,
+      "basis": "ai-estimate",
+      "note": "保守估算：WHOIS隱私保護通常約$5-10/年，SSL憑證基礎版約$0-10/年，URL轉址與API免費使用價值有限，總計約$15-25/年，換算成新台幣約300元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "adobe-offers-20261205-1",
+    "sourceId": "adobe-offers",
+    "name": "Adobe Black Friday & Cyber Monday Deals",
+    "category": "software",
+    "summary": "Save up to 55%",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訪問 Adobe Special Offers 頁面"
+    ],
+    "officialUrl": "https://www.adobe.com/products/special-offers.html",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Adobe 特別優惠」，待人工核實，提取時間 2026-12-05T22:05:58.504Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T22:05:17.890Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題包含「Black Friday & Cyber Monday Deals」，屬於限時折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 55%",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 33500,
+      "basis": "ai-estimate",
+      "note": "以Adobe Creative Cloud一般年費約 NT$5,500 估算，55% 折扣後約省 NT$3,000；加上其他可能方案，保守估算第一年價值約 33,500 元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "github-education-20261205-1",
+    "sourceId": "github-education",
+    "name": "GitHub 免費 Pro 方案",
+    "category": "software",
+    "summary": "學生期間可免費使用 GitHub Pro 方案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "須為學生身分",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證",
+      "加入 GitHub Student Developer Pack"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
+    "lastVerified": "2026-12-05",
+    "risks": "若學生身分失效或驗證过期，可能導致服務終止或轉為付費方案",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T22:05:17.890Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此優惠為針對學生身分提供免費訂閱付費服務（GitHub Pro）的學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free GitHub Pro while you are a student.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sign up for Student Developer Pack",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3465,
+      "basis": "ai-estimate",
+      "note": "GitHub Pro 方案標準訂閱費約每月 $4 美元（$4.95 扣除學生常見折扣或保守估算），第一年約 48 美元，換算成新台幣約 3465 元（按 1 美元 72 台幣保守計算）。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "github-education-20261205-2",
+    "sourceId": "github-education",
+    "name": "Microsoft Azure 雲端服務免費額度與積分",
+    "category": "software",
+    "summary": "可免費存取超過 25 項 Microsoft Azure 雲端服務，並獲得 $100 Azure 積分。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "須為 18 歲以上的學生；無需信用卡",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證",
+      "加入 GitHub Student Developer Pack 並領取 Azure 優惠"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
+    "lastVerified": "2026-12-05",
+    "risks": "超出免費額度或積分後可能產生費用；需留意學生身分驗證期限",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T22:05:17.890Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費雲端服務存取與固定金額積分，屬於學生專屬優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free access to 25+ Microsoft Azure cloud services plus $100 in Azure credit.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "For students aged 18+. no credit card required",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "$100 in Azure credit",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "github-education-20261205-3",
+    "sourceId": "github-education",
+    "name": "Namecheap 1 年 .me 域名註冊優惠",
+    "category": "software",
+    "summary": "1 年 .me TLD 域名註冊免費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 領取 Namecheap 優惠"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
+    "lastVerified": "2026-12-05",
+    "risks": "域名到期後續費可能產生費用",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T22:05:17.890Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Namecheap 提供 1 年 .me TLD 域名註冊，屬於免費或額度型優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "1 year domain name registration on the .me TLD.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 450,
+      "basis": "ai-estimate",
+      "note": ".me 域名註冊費約為每年 10-20 美元，保守估算一年價值約 450 新台幣。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "github-education-20261205-4",
+    "sourceId": "github-education",
+    "name": "Namecheap 1 年 SSL 證書免費優惠",
+    "category": "software",
+    "summary": "1 年 SSL 證書免費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 領取 Namecheap 優惠"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
+    "lastVerified": "2026-12-05",
+    "risks": "SSL 證書到期後需付費續費",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T22:05:17.890Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是提供免費產品服務的權益，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "1 SSL certificate free for 1 year.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "一般商用 SSL 憑證年費約 10 至 30 美元，保守估算 1 年價值約 1,000 至 2,000 元新臺幣。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "github-education-20261205-5",
+    "sourceId": "github-education",
+    "name": ".TECH 1 年標準 .TECH 域名免費",
+    "category": "software",
+    "summary": "1 年標準 .TECH 域名免費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 領取 .TECH 優惠"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
+    "lastVerified": "2026-12-05",
+    "risks": "域名到期後續費可能產生費用",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T22:05:17.890Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確指出 .TECH 提供標準域名一年的免費使用額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "One standard .TECH domain free for 1 year.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 600,
+      "basis": "ai-estimate",
+      "note": "以市場上一般 .TECH 網域註冊費每年約 20 美元計算，換算成新台幣約 600 元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "github-education-20261205-6",
+    "sourceId": "github-education",
+    "name": "Microsoft 365 學生免費或折扣方案",
+    "category": "software",
+    "summary": "學生可免費或折扣使用具有 AI 功能的生產力應用程式、1TB 雲端儲存空間及進階安全功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生身分",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證",
+      "透過 GitHub Student Developer Pack 領取 Microsoft 365 優惠"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
+    "lastVerified": "2026-12-05",
+    "risks": "資格失效後可能需付費訂閱或服務中斷",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261205-7",
+    "sourceId": "github-education",
+    "name": "Notion Education 方案額外 AI 回應權益",
+    "category": "software",
+    "summary": "提供 Notion Education 方案的所有功能（包含 Plus 方案功能、增強共享與協作、更長頁面歷史），並額外提供 AI 回應額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生身分",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 領取 Notion 優惠"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
+    "lastVerified": "2026-12-05",
+    "risks": "學生身分失效後可能無法繼續使用 Education 方案",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261205-8",
+    "sourceId": "github-education",
+    "name": "Heroku 每月 $13 USD 額度（共 24 個月）",
+    "category": "software",
+    "summary": "提供每月 13 美元 (USD) 的 Heroku 額度，持續 24 個月。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "學生身分",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 領取 Heroku 優惠"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
+    "lastVerified": "2026-12-05",
+    "risks": "超出額度或期限結束後需付費",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261205-9",
+    "sourceId": "github-education",
+    "name": "GitHub Copilot 學生方案",
+    "category": "software",
+    "summary": "驗證學生可獲得 GitHub Copilot Student 方案，包含無限程式碼自動完成、GitHub AI 額度，以及受限的聊天與代理功能（僅限自動模型選擇）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需通過學生身分驗證",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證",
+      "啟用 GitHub Copilot Student 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
+    "lastVerified": "2026-12-05",
+    "risks": "學生身分失效後需轉為付費方案",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261205-10",
+    "sourceId": "github-education",
+    "name": "DataCamp 3 個月免費存取",
+    "category": "software",
+    "summary": "使用 GitHub 學生帳戶訂閱 DataCamp 可獲得 3 個月免費存取權。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "須使用 GitHub 學生帳戶",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 領取 DataCamp 優惠"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
+    "lastVerified": "2026-12-05",
+    "risks": "3 個月期限後需付費訂閱",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261205-1",
+    "sourceId": "kraken-blog",
+    "name": "Kraken APAC Trading Challenge",
+    "category": "crypto",
+    "summary": "分享 $10,000 USDG 獎池，並提供新加坡 VIP 演唱會套房門票及 Kraken VIP 邀請",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無",
+    "regions": [
+      "APAC"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 APAC Trading Challenge 活動"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
+    "lastVerified": "2026-12-05",
+    "risks": "無",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261205-2",
+    "sourceId": "kraken-blog",
+    "name": "Kraken Prop 節日抽獎活動",
+    "category": "crypto",
+    "summary": "提供 $50,000 現金獎池",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 Kraken Prop 節日抽獎"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
+    "lastVerified": "2026-12-05",
+    "risks": "無",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261205-3",
+    "sourceId": "kraken-blog",
+    "name": "Kraken F1 車隊獎品活動",
+    "category": "crypto",
+    "summary": "贏取簽名版 Atlassian Williams F1 車隊賽車複製品 halo",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與活動以贏取獎品"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
+    "lastVerified": "2026-12-05",
+    "risks": "無",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261205-4",
+    "sourceId": "kraken-blog",
+    "name": "Kraken bStocks 轉 xStocks 促銷",
+    "category": "crypto",
+    "summary": "交換 bStocks 為 xStocks 可獲得每月 0.25% 促銷獎金，以 xStocks 支付",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需持有 bStocks 並進行交換",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "將 bStocks 交換為 xStocks"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
+    "lastVerified": "2026-12-05",
+    "risks": "無",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261205-5",
+    "sourceId": "kraken-blog",
+    "name": "Kraken 節日存款抽獎",
+    "category": "crypto",
+    "summary": "贏取 €500,000 現金，每存入一歐元即為一次抽獎機會",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需進行存款（每歐元為一次入場券）",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "存入資金參與抽獎"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
+    "lastVerified": "2026-12-05",
+    "risks": "無",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261205-6",
+    "sourceId": "kraken-blog",
+    "name": "Kraken Pro ANTx 交易競賽",
+    "category": "crypto",
+    "summary": "交易 ANTx 可贏取 $5,000 獎品",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需在 Kraken Pro 交易 ANTx",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 Kraken Pro 上交易 ANTx"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
+    "lastVerified": "2026-12-05",
+    "risks": "無",
+    "status": "pending"
   }
 ]
