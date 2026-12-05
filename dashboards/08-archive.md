@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T04:05:18.064Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T06:05:17.795Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -131,3 +131,5 @@
 | [Gate Auto-Invest Championship](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-04T06:05:16.289Z |
 | [GitHub Copilot 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-04T08:05:17.498Z |
 | [GitHub Copilot 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-04T20:05:15.585Z |
+| [ChatGPT Business 2x 使用量與快速模式優惠](https://openai.com/chatgpt/pricing/) | AI 工具 | endDate passed | 2026-12-05T06:05:17.795Z |
+| [ElevenLabs First month for $1 (Starter)](https://elevenlabs.io/pricing) | AI 工具 | endDate passed | 2026-12-05T06:05:17.795Z |

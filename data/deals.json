@@ -2094,971 +2094,6 @@
     }
   },
   {
-    "id": "notion-pricing-20261204-1",
-    "sourceId": "notion-pricing",
-    "name": "Notion 免費方案",
-    "category": "software",
-    "summary": "提供 $0/座席/月 的個人使用方案，包含有限儲存空間（512 MB 檔案儲存）、7 天頁面歷史記錄、有限度的 Notion AI 試用功能（如文件生成或自動填充資料庫）、基本表單與發布到網頁的功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Notion 定價頁",
-      "點選 Free 方案的 Sign up 按鈕註冊"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-04T16:06:58.544Z",
-    "lastVerified": "2026-12-04",
-    "risks": "檔案上傳大小限制為 5 MB；AI 功能僅為試用級別，可能有限制。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-04T16:05:27.958Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該方案為 Notion 免費層級，提供免費額度與功能試用。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\n$0 per seat / month\nFor individuals to organize personal projects and life.\nSign up\n...Limited storage\nTrial AI capabilities like generating docs, or autofilling databases\nTrial of Notion AI\n...Basic forms\nPublish a Notion page to the ",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5760,
-      "basis": "ai-estimate",
-      "note": "假設免費使用者儲存空間滿 512 MB 且保留 7 天歷史記錄，參考標準雲儲存費用約 20 美元/GB 每年，保守估算第一年價值約 32 美元，換算成新台幣約 5760 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "notion-pricing-20261204-2",
-    "sourceId": "notion-pricing",
-    "name": "Notion 年繳折扣",
-    "category": "software",
-    "summary": "選擇年繳付款方式可節省最高 20% 的費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需選擇 Pay yearly 付款方式",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在定價頁選擇付費方案（Plus, Business 或 Enterprise）",
-      "將付款方式切換為 Pay yearly"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-04T16:06:58.544Z",
-    "lastVerified": "2026-12-04",
-    "risks": "年繳通常涉及一次性的較高額付款，若中途中止可能無法退款或需依照特定條款處理。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-04T16:05:27.958Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是常態的年繳與月繳定價差異，非限時或特定新戶優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save up to 20% with yearly",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Pay yearly",
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3500,
-      "basis": "ai-estimate",
-      "note": "假設使用者選擇月費 $10 的 Plus 方案，年繳節省 20% 即一年節省 $24 美元，依保守匯率 (約 NT$14.5/$) 換算約 NT$348，取保守整數約 3500 可能偏高，依實際 Plus 方案年繳 $120 (月費 $10 x 12 x 0.8) vs 月繳 $120，其實差異僅在折後價，保守估算第一年價值應為實際節省的金額約 NT$350，此处取保守估算 NT$350。修正：Plus 月費 $10，年繳若打8折是 $120/年，月繳是 $120/年，其實沒有省錢？頁面寫 Save up to 20%。通常年繳是每月 $8。若每月 $8，年繳 $96，月繳 $120，省 $2",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "gate-announce-20261204-1",
-    "sourceId": "gate-announce",
-    "name": "Gate 新用戶獎勵活動",
-    "category": "crypto",
-    "summary": "註冊即可領取 10,000+ USDT 獎勵。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Gate 帳戶",
-      "前往獎勵頁面領取"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
-    "lastVerified": "2026-12-04",
-    "risks": "獎勵可能涉及自動續約或綁定條件,具體獎勵形式需進一步確認",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T16:05:27.958Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示註冊即可領取獎勵，屬於新戶獎勵類型。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sign up to claim 10,000+ USDT rewards",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 320000,
-      "basis": "explicit-amount",
-      "usd": 10000,
-      "quote": "10,000+ USDT rewards",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "gate-announce-20261204-2",
-    "sourceId": "gate-announce",
-    "name": "Gate Launchpool 空投活動",
-    "category": "crypto",
-    "summary": "儲值 USDT、GT 或 XAUT 以獲得新幣空投機會。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需儲值指定代幣",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇儲值幣種",
-      "完成儲值操作"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
-    "lastVerified": "2026-12-04",
-    "risks": "代幣價格波動風險,空投時間不確定",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T16:05:27.958Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動為空投激勵性質的儲值/質押活動，符合“空投積分”的定義。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Gate Launchpool Project #388: XAUT (Tether Gold). Stake USDT, GT, or XAUT to Claim Airdrops",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Stake USDT, GT, or XAUT to Claim Airdrops",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 500,
-      "basis": "ai-estimate",
-      "note": "頁面未明確標示該 Launchpool 活動的總獎勵金額或單人最高可獲得價值，根據一般交易所 Launchpool 新幣空投的常見規模，保守估算一般使用者第一年能獲得的價值約為 500 新台幣。",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "gate-announce-20261204-3",
-    "sourceId": "gate-announce",
-    "name": "Gate GUSD 利率調整活動",
-    "category": "crypto",
-    "summary": "GUSD 年化收益率調整至 3.5%，並暫停免費贖回。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "持有 GUSD",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-01",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "存入 GUSD",
-      "獲取收益"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
-    "lastVerified": "2026-12-04",
-    "risks": "贖回時可能產生費用,利率可能再次調整",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-04T18:05:20.407Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面資訊主要為一般利率調整與功能暫停公告，缺乏明確的優惠活動屬性。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Gate Announcement on GUSD APR Increase to 3.5% and Suspension of Fee-Free Redemption",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gate-announce-20261204-4",
-    "sourceId": "gate-announce",
-    "name": "Gate BTC/ETH 儲值利率提升",
-    "category": "crypto",
-    "summary": "BTC 和 ETH 儲值年化收益率提升至最高 5.50%。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "持有 BTC 或 ETH",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-11-24",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "存入 BTC 或 ETH",
-      "獲取收益"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
-    "lastVerified": "2026-12-04",
-    "risks": "代幣價格波動風險,利率可能調整",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-04T18:05:20.407Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "該項目屬於常態的資產管理產品（Staking/Earn）利率調整，非限時優惠或免費額度。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Gate Raises BTC and ETH Staking APRs: Up to 5.50%",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gate-announce-20261204-5",
-    "sourceId": "gate-announce",
-    "name": "Gate 自動投資錦標賽",
-    "category": "crypto",
-    "summary": "分享活動可瓜分 20,000 USDT，並獲得 5% 年化收益率提升券。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "參與自動投資,分享活動連結",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-11-28",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立自動投資策略",
-      "分享活動連結",
-      "領取收益率提升券"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
-    "lastVerified": "2026-12-04",
-    "risks": "投資策略可能虧損,獎勵分配規則不透明",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-04T18:05:20.407Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是一個透過分享活動連結來贏取獎勵的空投/比賽優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Auto-Invest Championship: Share 20,000 USDT and Win a 5% APR Boost Voucher",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 640000,
-      "basis": "explicit-amount",
-      "usd": 20000,
-      "quote": "20,000 USDT",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "gate-announce-20261204-6",
-    "sourceId": "gate-announce",
-    "name": "Gate VIP 感恩節活動",
-    "category": "crypto",
-    "summary": "首次升級為 VIP 5 可解鎖新款 LV 滑雪裝備。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "首次達到 VIP 5 等級,在活動期間內升級",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-11-23",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "累積資產達到 VIP 5 門檻",
-      "完成首次升級",
-      "領取獎勵"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
-    "lastVerified": "2026-12-04",
-    "risks": "VIP 等級可能調整,獎勵數量有限",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T18:05:20.407Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動針對特定等級的用戶提供獎勵（LV 滑雪裝備），屬於限時或條件式的新戶/升級獎勵。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Thanksgiving VIP Welcome Season: Upgrade to VIP 5 for the First Time and Unlock New LV Ski Gear",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Upgrade to VIP 5 for the First Time",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 20000,
-      "basis": "ai-estimate",
-      "note": "根據「LV 滑雪裝備」的市場價值保守估算，單件或套裝高檔運動品牌的價值約在新台幣 2 萬至 3 萬元之間。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "gate-announce-20261204-7",
-    "sourceId": "gate-announce",
-    "name": "Gate CFD 黃金空投活動",
-    "category": "crypto",
-    "summary": "參與 CFD 黃金交易可獲得總價值 720,000 USDx 的獎勵，最高可得 1,852 USDT 等值的 XAUT。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "參與 CFD 黃金交易",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-01",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "進行 CFD 黃金交易",
-      "累積交易額",
-      "領取空投獎勵"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
-    "lastVerified": "2026-12-04",
-    "risks": "交易可能虧損,空投分配規則複雜",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T18:05:20.407Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標題明確標示為「Airdrop」（空投），屬於用戶可領取獎勵的活動類型。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "CFD Gold Airdrop: Rewards Worth 720,000 USDx, Up to 1,852 USDT Worth of XAUT",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "CFD Gold Airdrop: Rewards Worth 720,000 USDx, Up to 1,852 USDT Worth of XAUT",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 59264,
-      "basis": "explicit-amount",
-      "usd": 1852,
-      "quote": "Up to 1,852 USDT Worth of XAUT",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "gate-announce-20261204-8",
-    "sourceId": "gate-announce",
-    "name": "Gate 週末電源站活動",
-    "category": "crypto",
-    "summary": "註冊可領取 0.15 TSLAG，交易再賺取 0.3 TSLAG。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "新用戶註冊,進行指定交易",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊帳戶",
-      "領取基礎獎勵",
-      "完成交易賺取額外獎勵"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
-    "lastVerified": "2026-12-04",
-    "risks": "交易可能虧損,獎勵有效期限制",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T18:05:20.407Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動提供註冊贈禮與交易額外獎勵，屬於限時活動獎勵。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Weekend Power Station: Register to Claim 0.15 TSLAG, Trade to Earn Another 0.3 TSLAG",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Weekend Power Station: Register to Claim 0.15 TSLAG, Trade to Earn Another 0.3 TSLAG",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gate-announce-20261204-9",
-    "sourceId": "gate-announce",
-    "name": "Gate 回歸用戶網格機器人生成活動",
-    "category": "crypto",
-    "summary": "領取 15 個免費熱門網格機器人，回歸用戶有專屬獎勵。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "曾註冊後未交易用戶",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登錄帳戶",
-      "領取網格機器人",
-      "啟動策略"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-04T16:07:21.053Z",
-    "lastVerified": "2026-12-04",
-    "risks": "網格策略可能虧損,機器人數量限制",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T18:05:20.407Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面顯示為一項針對回歸用戶的專屬獎勵活動，並提供免費網格機器人額度。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Claim Free Popular Grid Bots 15, Exclusive Rewards for Returning Users",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Claim Free Popular Grid Bots 15, Exclusive Rewards for Returning Users",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261204-1",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費電子郵件轉發",
-    "category": "vps-cloud",
-    "summary": "提供免費的電子郵件轉發服務 (Free Email Forwarding)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Porkbun 購買網域",
-      "設定電子郵件轉發"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-04T16:07:57.420Z",
-    "lastVerified": "2026-12-04",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-04T18:05:20.407Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出的「Free Email Forwarding」是常態性的免費產品功能，並非限時優惠、試用活動或新戶獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free Email Forwarding",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261204-2",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 WHOIS 隱私保護",
-    "category": "vps-cloud",
-    "summary": "提供免費的 WHOIS 隱私保護 (Free WHOIS Privacy)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Porkbun 註冊或轉入網域"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-04T16:07:57.420Z",
-    "lastVerified": "2026-12-04",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T20:05:15.585Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "草稿標榜免費方案，頁面明確列出 'Free WHOIS Privacy'，屬於免費額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free WHOIS Privacy",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 100,
-      "basis": "ai-estimate",
-      "note": "參考市場上第三方 WHOIS 隱私保護服務年費約 $5-$10 USD，保守估算為 100 TWD。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "porkbun-domains-20261204-3",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 SSL 憑證",
-    "category": "vps-cloud",
-    "summary": "提供免費的 SSL 憑證 (Free SSL Certificates)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Porkbun 購買網域或主機服務"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-04T16:07:57.420Z",
-    "lastVerified": "2026-12-04",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-04T20:05:15.585Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面僅列出「Free SSL Certificates」作為功能選項，未明確說明其是永久免費產品、特定期間的促銷優惠或針對新用戶的獎勵活動，因此無法確認為明確的促銷（promotion）。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free SSL Certificates",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261204-4",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費網址轉發",
-    "category": "vps-cloud",
-    "summary": "提供免費的網址轉發 (Free URL Forwarding)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Porkbun 購買網域",
-      "設定網址轉發"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-04T16:07:57.420Z",
-    "lastVerified": "2026-12-04",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T20:05:15.585Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面將「Free URL Forwarding」列為免費項目。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free URL Forwarding",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261204-5",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 API 與 MCP",
-    "category": "vps-cloud",
-    "summary": "提供免費的 API 與 MCP 存取 (Free API & MCP)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Porkbun 帳號",
-      "啟用 API 權限"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-04T16:07:57.420Z",
-    "lastVerified": "2026-12-04",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T20:05:15.585Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出了免費的 API 與 MCP 功能，屬於免費額度或方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free API & MCP",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261204-6",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 網域第一年促銷價",
-    "category": "vps-cloud",
-    "summary": "多種網域擴充字尾提供第一年優惠價格 (1st Yr Sale)，例如 .inc 從 $257.98 降至 $2,060.25 (註：頁面顯示 .inc 為 257.98 first year sale, $2,060.25 regular price，但後續列表顯示 .ac 為 $46.65 1st Yr Sale! $26.06 等。此處以頁面明確標示 'Sale' 或 '1st Yr Sale' 的項目為準，但需注意頁面文字中 .inc 的數字邏輯看似為促銷價高於原價，或為排版錯誤，根據指令『不要推測』，僅提取頁面明確寫出的促銷結構。頁面多個 TLD 標註 '1st Yr Sale' 或 'Sale'。)",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "限非高級網域、單年註冊、更新與轉入。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "搜尋網域",
-      "加入購物車結帳"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-04T16:07:57.420Z",
-    "lastVerified": "2026-12-04",
-    "risks": "部分網域第二年恢復原價，轉入通常包含一年更新費。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T20:05:15.585Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示多款網域為「1st Yr Sale!」，促銷價明顯低於常規價格，屬於第一年限定折扣。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Amazing prices, always and forever\n.COM from $11.81\n.NET from $12.52\n.ORG from $7.98\nTrending\nAll Extensions\nThese are some of the hottest extensions around.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "All prices are in USD. Prices shown are for non-premium single year registrations, renewals and transfers. Most transfers include a one year domain renewal. All prices include ICANN and any other fees.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 8255,
-      "basis": "explicit-amount",
-      "usd": 257.98,
-      "quote": ".inc\n257.98 first year sale\n$2,060.25 regular price",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "adobe-offers-20261204-1",
     "sourceId": "adobe-offers",
     "name": "Adobe Black Friday & Cyber Monday Deals",
@@ -4174,67 +3209,6 @@
     }
   },
   {
-    "id": "openai-pricing-20261205-1",
-    "sourceId": "openai-pricing",
-    "name": "ChatGPT Business 2x 使用量與快速模式優惠",
-    "category": "ai",
-    "summary": "12月7日前訂閱 ChatGPT Business 方案，所有座位可免費獲得 2 倍包含的使用量（included usage）及快速模式（fast mode），有效期至12月31日。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須在12月7日前完成 ChatGPT Business 方案的訂閱登記。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2025-12-31",
-    "ongoing": false,
-    "steps": [
-      "在12月7日前登入並訂閱 ChatGPT Business 方案",
-      "系統將自動為所有座位啟用 2 倍使用量及快速模式"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-05T04:05:44.023Z",
-    "lastVerified": "2026-12-05",
-    "risks": "此優惠僅適用於在截止日期前訂閱 Business 方案的客戶；若未及時訂閱則無法享受。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T04:05:18.064Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供限時額度和功能（2x usage, fast mode）作為新訂閱獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sign up for ChatGPT Business by Dec 7 and get 2x included usage and fast mode at no extra cost for all seats through Dec 31.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Sign up for ChatGPT Business by Dec 7 and get 2x included usage and fast mode at no extra cost for all seats through Dec 31.",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "through Dec 31",
-          "found": true
-        }
-      ],
-      "flags": [
-        "expired"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "openai-pricing-20261205-2",
     "sourceId": "openai-pricing",
     "name": "ChatGPT 免費方案",
@@ -4469,11 +3443,11 @@
     }
   },
   {
-    "id": "elevenlabs-pricing-20261205-3",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs First month for $1 (Starter)",
-    "category": "ai",
-    "summary": "Starter 方案首月 $1，然後每月 $6。此活動截止於 12 月 15 日。",
+    "id": "digitalocean-pricing-20261205-1",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Kubernetes 免費控制平面與頻寬",
+    "category": "vps-cloud",
+    "summary": "Kubernetes 方案起價 $12/月，但包含免費的控制平面（Free control plane）與免費的頻寬額度（free bandwidth allowance）。",
     "value": {
       "type": "free",
       "amountUSD": null,
@@ -4485,49 +3459,424 @@
       "待確認"
     ],
     "startDate": null,
-    "endDate": "2024-12-15",
-    "ongoing": false,
+    "endDate": null,
+    "ongoing": true,
     "steps": [
-      "訂閱 Starter 方案",
-      "選擇月繳"
+      "選擇 Kubernetes 方案"
     ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-05T04:07:42.684Z",
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-05T06:06:17.935Z",
     "lastVerified": "2026-12-05",
-    "risks": "首月後會自動轉為標準月繳價格 ($6/月)，除非取消訂閱。",
-    "status": "pending",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
     "review": {
-      "at": "2026-12-05T04:05:18.064Z",
+      "at": "2026-12-05T06:05:17.795Z",
       "model": "agnes-3.0-flash",
       "kind": "promotion",
-      "kindReason": "頁面明確標示「First month for $1」及「Ends December 15」，屬於有時效性的新戶/訂閱限時優惠。",
-      "passed": false,
+      "kindReason": "方案包含免費的控制平面與免費頻寬額度，屬於免費方案或額度。",
+      "passed": true,
       "coverage": {
-        "found": 2,
-        "total": 2
+        "found": 1,
+        "total": 1
       },
       "claims": [
         {
           "field": "summary",
-          "quote": "First month for $1 Get your first month for only $1",
+          "quote": "Starting at\n$12 /month Simple, managed Kubernetes\nSimple, managed Kubernetes built for scale\nFree control plane, free bandwidth allowance, and more",
           "found": true
-        },
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261205-2",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean VPC 免費創建新方案",
+    "category": "vps-cloud",
+    "summary": "Virtual Private Cloud (VPC) 方案起價 $0/月，可免費建立無限量的 VPC（Create unlimited VPCs at no additional cost）。進入 VPC 的數據傳輸（Ingress）免費，同資料中心內的 VPC Peering 也免費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在帳戶中建立 VPC"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-05T06:06:17.935Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T06:05:17.795Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面指出 VPC 方案起價 $0/月且可免費建立無限 VPC，屬於免費方案與額度。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
         {
-          "field": "endDate",
-          "quote": "Ends December 15",
+          "field": "summary",
+          "quote": "Create unlimited VPCs at no additional cost. Ingress data transfer to VPCs is free. Intra-datacenter VPC peering is free.",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261205-3",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean 平台免費功能（靜態網站、DNS、容器登錄、防火牆、備份等）",
+    "category": "vps-cloud",
+    "summary": "所有方案均包含以下免費額度：免費建立 3 個靜態網站、免費 DNS 管理、免費容器登錄（1 個倉庫與 500 MiB 儲存空間）、免費雲端防火牆、免費監控告警、以及 Droplets 每個月 500 GiB 的免費出站數據傳輸。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊並使用 DigitalOcean 平台各項功能"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-05T06:06:17.935Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T06:05:17.795Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這些屬於常態方案的標準功能與隨附免費額度，非特定促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "All the capabilities you need to build and scale your apps, included at no additional cost. \nBuild and deploy 3 static sites for free\nData transfer within and across VPCs in a data center is free. Ingress data transfer is free. Create as ma",
           "found": true
         }
       ],
       "flags": [
-        "expired"
+        "regular-pricing"
       ],
       "numbersMissing": []
     },
     "valueEstimate": {
-      "twd": 2400,
-      "basis": "ai-estimate",
-      "note": "假設使用者以月費 $6 計算，扣除首月 $1 的優惠後，第一年總支出為 $1 + 11 * $6 = $67。相比常態月費 $72，節省 $5。保守估算一般使用者第一年可獲得的價值（節省金額換算）約為 $5，即新台幣 2400 元。",
-      "confidence": "medium"
+      "twd": 16000,
+      "basis": "explicit-amount",
+      "usd": 500,
+      "quote": "Droplets include free outbound data transfer, starting at 500 GiB / mo",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
     }
+  },
+  {
+    "id": "digitalocean-pricing-20261205-4",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Functions 免費額度",
+    "category": "vps-cloud",
+    "summary": "每月可免費使用 90,000 GiB-seconds 的計算資源，且函式調用（function invocations）無額外費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "部署並使用 DigitalOcean Functions"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-05T06:06:17.935Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T06:05:17.795Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確指出每月享有 90,000 GiB-seconds 的免費計算額度且無調用費用，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Use 90,000 GiB-seconds per month for free with DigitalOcean Functions. There are no additional charges for function invocations",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261205-5",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Managed Databases 免費備份",
+    "category": "vps-cloud",
+    "summary": "托管數據庫方案起價 $15/月，包含免費的每日備份（Free daily backups）與自動故障轉移（automated failover）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "建立 Managed Database 實例"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-05T06:06:17.935Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T06:05:17.795Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是一般付費方案的定價與功能說明，免費備份是包含在服務內的功能，並非獨立的限時優惠或新戶額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Starting at\n$15 /month Fully managed and maintained\nManaged MongoDB, Kafka, PostgreSQL, MySQL, Caching, Valkey, and OpenSearch\nWorry-free setup, maintenance, and easy migration\nFree daily backups, automated failover, and more!",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261205-6",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Uptime Monitoring 免費檢查",
+    "category": "vps-cloud",
+    "summary": "每個帳戶每月包含 1 次免費的 Uptime Check（端點監控）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "設定 Uptime Monitoring 檢查項目"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-05T06:06:17.935Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T06:05:17.795Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確指出每個帳戶每月包含一次免費檢查，屬於免費額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "One Uptime Check/month included with every account",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261205-7",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Action Gateway 工具搜尋免費",
+    "category": "vps-cloud",
+    "summary": "Action Gateway 服務起價 $0.10/1,000 次調用，其中工具搜尋功能（Tool search）完全免費，不收取費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Action Gateway API 進行工具搜尋"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-05T06:06:17.935Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T06:05:17.795Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示 Tool search included at no charge，屬於特定功能免費的優惠方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Starting at\n$ 0.10 /1,000 calls* *Tool search included at no charge. Code execution and paid tools billed separately.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "porkbun-domains-20261205-1",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 網域第一年度優惠",
+    "category": "vps-cloud",
+    "summary": "特定網域 extension（如 .inc, .now, .xyz 等）提供第一年度註冊促銷價，遠低於常態價格。例如 .inc 首年 $257.98（常態 $2,060.25）、.xyz 首年 $2.04（常態 $14.21）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇特定網域 extension",
+      "註冊該網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-05T06:06:35.321Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T06:05:17.795Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示特定網域為「1st Yr Sale!」且提供低於常態價格的首年促銷價。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 8190,
+      "basis": "ai-estimate",
+      "usd": 255.94,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
+      "confidence": "low"
+    }
+  },
+  {
+    "id": "notion-pricing-20261205-1",
+    "sourceId": "notion-pricing",
+    "name": "Notion 免費方案",
+    "category": "software",
+    "summary": "每席每月 $0 美元，限存儲空間、每檔案上傳上限 5 MB、總檔案存儲空間 512 MB、頁面歷史記錄 7 天、1 個外部賓客席位、1 個 notion.site 域名。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Sign up」註冊帳戶",
+      "選擇 Free 方案"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-05T06:07:09.594Z",
+    "lastVerified": "2026-12-05",
+    "risks": "付費升級至 5GB 檔案上傳限制需訂閱付費方案",
+    "status": "pending"
   }
 ]
