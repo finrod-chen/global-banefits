@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T18:05:16.540Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T20:05:18.390Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,3 +26,4 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無時間限制。每個項目每月包含 100 CU-小時計算資源、1 GB 儲存空間、5 GB 物件儲存、1M 次函數呼叫。最多可建立 1 | 約 TWD 22,800（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 針對早期新創企業提供最高 $100,000 的代金券/額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源項目計劃](https://neon.com/pricing) | VPS/雲服務 | 為開源專案提供贊助（Sponsorship），支援您維護的開源專案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare 免費方案 (Network & CDN, SASE, Compute & Storage)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含無限 DDoS 防護、CDN、Universal SSL 等。在 SASE 類別下，提供永久免費方案給 50 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

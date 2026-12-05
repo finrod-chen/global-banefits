@@ -4721,5 +4721,284 @@
       "note": "Starter 年繳節省 2 個月月費（2 x $6 = $12），換算約 385 元；若以 Creator 計算（2 x $22 = $44），約 1430 元。此處取 Starter 保守估算 $12，但因草稿總結的是所有方案的「2個月免費」概念，取單方案最低折扣估算。",
       "confidence": "medium"
     }
+  },
+  {
+    "id": "cloudflare-plans-20261205-1",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare 免費方案 (Network & CDN, SASE, Compute & Storage)",
+    "category": "vps-cloud",
+    "summary": "提供每月 $0 的免費方案，包含無限 DDoS 防護、CDN、Universal SSL 等。在 SASE 類別下，提供永久免費方案給 50 人以下的團隊，並提供 10 個免費的 AI 信用額度 (10 free credits)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊 'Get started' 註冊免費方案"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-05T20:05:46.603Z",
+    "lastVerified": "2026-12-05",
+    "risks": "SASE 免費方案僅限 50 人以下團隊或企業測試",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T20:05:18.390Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該草稿著重於 Cloudflare 提供的 $0 免費方案與特定額度，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "For personal or hobby projects that aren&#x27;t business-critical.\n$0\n/month",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "copilot-plans-20261205-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 用量限時 3 折優惠",
+    "category": "ai",
+    "summary": "Copilot Fusion 用量享受 30% 折扣（30% off）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "前往 GitHub Copilot 方案頁面",
+      "選擇含 Copilot Fusion 的方案（如 Pro+ 或 Max）並訂閱",
+      "在 Copilot Fusion 使用界面中確認折扣生效"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-05T20:06:38.142Z",
+    "lastVerified": "2026-12-05",
+    "risks": "優惠期限至 12 月 31 日，過期後價格可能恢復原價,訂閱後可能產生每月費用，請注意自動續約設定",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T20:05:18.390Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面頂部明確標示針對 Copilot Fusion 用量有 30% 的限時折扣優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "30% off Copilot Fusion usage until Dec 31",
+          "found": true
+        }
+      ],
+      "flags": [
+        "expired"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "copilot-plans-20261205-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生方案",
+    "category": "ai",
+    "summary": "經驗證的學生可獲得 GitHub Copilot 學生方案（通常含免費或優惠權益，頁面明確提及學生可存取此方案）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須為經驗證的學生（Verified students）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證",
+      "前往 GitHub Copilot 方案頁面",
+      "選擇學生方案並開始使用"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-05T20:06:38.142Z",
+    "lastVerified": "2026-12-05",
+    "risks": "需維持學生身分驗證狀態，否則可能失去資格",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T20:05:18.390Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅提及學生可存取該方案，但未明確列出具體的優惠權益、價格或活動性質。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261205-1",
+    "sourceId": "wise-home",
+    "name": "Wise 開戶即免費活動",
+    "category": "banking",
+    "summary": "提供免費開戶（Open a free account），無開戶費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "UK"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訪問 Wise 官網",
+      "點擊「Open a free account」或「Sign up」",
+      "完成註冊"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-05T20:07:12.497Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T20:05:18.390Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面描述的是常態的免費開戶服務，未標示為限時優惠或特定新戶獎勵，屬於一般產品定價結構。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open a free account",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Wise: The international account | Money without borders | Wise United Kingdom",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261205-2",
+    "sourceId": "wise-home",
+    "name": "Wise 大额汇款折扣活动",
+    "category": "banking",
+    "summary": "发送超过 20,000 GBP 或等值的款项时，Wise 将提供手续费折扣（We'll discount our fee）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "发送金额需超过 20,000 GBP 或等值货币。",
+    "regions": [
+      "UK"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "登录 Wise 账户",
+      "发起金额超过 20,000 GBP 的汇款",
+      "系统自动应用折扣"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-05T20:07:12.497Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T20:05:18.390Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該內容針對發送特定高額度（超過 20,000 GBP）的用戶提供常規費用之外的折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Wise: The international account | Money without borders | Wise United Kingdom",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   }
 ]

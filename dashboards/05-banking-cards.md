@@ -1,6 +1,6 @@
 # E. 海外銀行與銀行卡優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T18:05:16.540Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T20:05:18.390Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -17,3 +17,5 @@
 | [玉山刷卡分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 提供3~24期分期，分期年利率6%~12% | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [百貨週年慶回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 刷玉山卡享好禮，開啟「本月推薦」解鎖專屬回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 開戶即免費活動](https://wise.com/) | 海外銀行/卡 | 提供免費開戶（Open a free account），無開戶費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 大额汇款折扣活动](https://wise.com/) | 海外銀行/卡 | 发送超过 20,000 GBP 或等值的款项时，Wise 将提供手续费折扣（We'll discount our fee）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

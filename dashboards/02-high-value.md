@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T18:05:16.540Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T20:05:18.390Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -92,3 +92,8 @@
 | [Anthropic Claude Max 方案含 API Credits](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Claude Max 方案（$100/月）可獲得每月 $100 的 API credits，用於在 Claude Platform 上 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Anthropic Claude Ultra 方案含 API Credits](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Claude Ultra 方案（$200/月）可獲得每月 $200 的 API credits，用於在 Claude Platform | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案促銷（2個月免費）](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案，可享 2 個月免費。Starter 年繳 $60（原價 $72），Creator 年繳 $220（原價 $264），Pro 年 | 約 TWD 770（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare 免費方案 (Network & CDN, SASE, Compute & Storage)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含無限 DDoS 防護、CDN、Universal SSL 等。在 SASE 類別下，提供永久免費方案給 50 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Fusion 用量限時 3 折優惠](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享受 30% 折扣（30% off）。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot 學生方案（通常含免費或優惠權益，頁面明確提及學生可存取此方案）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 開戶即免費活動](https://wise.com/) | 海外銀行/卡 | 提供免費開戶（Open a free account），無開戶費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 大额汇款折扣活动](https://wise.com/) | 海外銀行/卡 | 发送超过 20,000 GBP 或等值的款项时，Wise 将提供手续费折扣（We'll discount our fee）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
