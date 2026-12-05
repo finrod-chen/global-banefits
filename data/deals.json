@@ -2162,240 +2162,6 @@
     }
   },
   {
-    "id": "openai-pricing-20261205-2",
-    "sourceId": "openai-pricing",
-    "name": "ChatGPT 免費方案",
-    "category": "ai",
-    "summary": "提供 GPT-6 無限文字聊天、有限制的上傳訊息、圖片創建、語音聊天、深度研究、記憶與上下文、Codex 存取及桌面版 ChatGPT Work 存取。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊並選擇免費方案"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-05T04:05:44.023Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T04:05:18.064Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面描述的是 ChatGPT 的常態免費方案功能與定價結構，並非特定時間的促銷、新戶獎勵或折扣活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Unlimited text chats with GPT-6\nLimited messages with uploads\nLimited image creation\nLimited voice chats\nLimited deep research\nLimited memory and context\nLimited Codex access\nLimited ChatGPT Work access on desktop",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "openai-pricing-20261205-3",
-    "sourceId": "openai-pricing",
-    "name": "ChatGPT Pro 方案 API 額度贈送",
-    "category": "ai",
-    "summary": "Pro 方案用戶每月可獲得最高 200 美元的 API 額度（API credits），可用於建立自己的應用程式和代理程式。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Pro 方案。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 ChatGPT Pro 方案"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-05T04:05:44.023Z",
-    "lastVerified": "2026-12-05",
-    "risks": "頁面標註為 'Up to $200 in monthly API credits'，額度可能有上限或使用限制。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T04:05:18.064Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是 Pro 方案訂閱中包含的常態功能，並非限時促銷或特別獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": "Everything in Plus and: ... Expanded Codex usage ... Up to in monthly API credits to build your own apps and agents.****",
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "numbers-missing",
-        "quote-missing"
-      ],
-      "numbersMissing": [
-        "200"
-      ]
-    }
-  },
-  {
-    "id": "claude-pricing-20261205-1",
-    "sourceId": "claude-pricing",
-    "name": "Claude 年繳折扣 (Pro 方案)",
-    "category": "ai",
-    "summary": "Pro 方案年繳價格為 $17/月（共計 $200 先付），低於月繳價格 $20/月。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Pro 年繳方案並先付 $200。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇 Pro 年繳方案",
-      "支付 $200"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-05T04:07:24.115Z",
-    "lastVerified": "2026-12-05",
-    "risks": "需先付 $200；價格與方案可能隨時變更。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T04:05:18.064Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "Pro 方案的常態定價，年繳折扣是常態方案機制，非限時促銷。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "$200 billed up front",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1400,
-      "basis": "ai-estimate",
-      "note": "以年繳每月省 $3（$20-$17）計算，一年省 $36，依 1 USD≈39 TWD 估算約 1400 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "elevenlabs-pricing-20261205-2",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs 年繳方案優惠",
-    "category": "ai",
-    "summary": "選擇年繳可獲 2 個月免費。Starter 年繳 $60（原價每月 $6，折後每月 $5）；Creator 年繳 $220（原價每月 $22，折後每月 $18.33）；Pro 年繳 $990（原價每月 $99，折後每月 $82.50）；Scale 年繳 $2,990（原價每月 $299，折後每月 $249.17）；Business 年繳 $9,900（原價每月 $990，折後每月 $825）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇年繳選項並訂閱",
-      "選擇特定方案（Starter, Creator, Pro, Scale, Business）"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-05T04:07:42.684Z",
-    "lastVerified": "2026-12-05",
-    "risks": "年繳通常無法中途退款，需確認訂閱條款。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T04:05:18.064Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "此為常態的年繳計價方式，以較低的月費換取代換2個月免費，而非特定限時的推廣活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Billed yearly, $60 a year regular price $6 , now $5 /mo",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1414,
-      "basis": "ai-estimate",
-      "note": "以最低付費方案Starter年繳 $60 計算，折免2個月 $10 加上10%匯率，約等於 $140 美元，換算為新台幣 1,414 元。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "digitalocean-pricing-20261205-1",
     "sourceId": "digitalocean-pricing",
     "name": "DigitalOcean Kubernetes 免費控制平面與頻寬",
@@ -4709,6 +4475,251 @@
         "kind-unclear"
       ],
       "numbersMissing": []
+    }
+  },
+  {
+    "id": "anthropic-pricing-20261205-1",
+    "sourceId": "anthropic-pricing",
+    "name": "Anthropic Claude Pro 年繳折扣",
+    "category": "ai",
+    "summary": "訂閱 Claude Pro 選擇年繳可享折扣，每月折後價為 $17，需先繳 $200；若選擇月繳則為每月 $20。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Anthropic 定價頁面",
+      "選擇 Claude Pro 方案",
+      "選擇年繳 billing option 以享 $17/月 價格"
+    ],
+    "officialUrl": "https://www.anthropic.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Anthropic Claude 定價頁」，待人工核實，提取時間 2026-12-05T18:06:01.043Z",
+    "lastVerified": "2026-12-05",
+    "risks": "年繳需一次性預付 $200,價格不含稅，且條款與定價可能由 Anthropic 隨時變更",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T18:05:16.540Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的訂閱定價與年繳折扣資訊，屬於一般付費方案而非特定促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 96,
+      "basis": "ai-estimate",
+      "usd": 3,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
+      "confidence": "low"
+    }
+  },
+  {
+    "id": "anthropic-pricing-20261205-2",
+    "sourceId": "anthropic-pricing",
+    "name": "Anthropic Claude Max 方案含 API Credits",
+    "category": "ai",
+    "summary": "訂閱 Claude Max 方案（$100/月）可獲得每月 $100 的 API credits，用於在 Claude Platform 上進行開發。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Anthropic 定價頁面",
+      "選擇 Claude Max 方案",
+      "完成訂閱以獲得每月 $100 API credits"
+    ],
+    "officialUrl": "https://www.anthropic.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Anthropic Claude 定價頁」，待人工核實，提取時間 2026-12-05T18:06:01.043Z",
+    "lastVerified": "2026-12-05",
+    "risks": "API credits 為每月發放，非一次性獎勵",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T18:05:16.540Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態付費方案中包含的標準功能與額度，非限時優惠或折扣",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Max For all-day work $100 Per month ... Everything in Pro, plus: ... $100 a month in API credits to build on the Claude Platform † New",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "$100 a month in API credits to build on the Claude Platform",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "anthropic-pricing-20261205-3",
+    "sourceId": "anthropic-pricing",
+    "name": "Anthropic Claude Ultra 方案含 API Credits",
+    "category": "ai",
+    "summary": "訂閱 Claude Ultra 方案（$200/月）可獲得每月 $200 的 API credits，用於在 Claude Platform 上進行開發。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Anthropic 定價頁面",
+      "選擇 Claude Ultra 方案",
+      "完成訂閱以獲得每月 $200 API credits"
+    ],
+    "officialUrl": "https://www.anthropic.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Anthropic Claude 定價頁」，待人工核實，提取時間 2026-12-05T18:06:01.043Z",
+    "lastVerified": "2026-12-05",
+    "risks": "API credits 為每月發放，非一次性獎勵",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T18:05:16.540Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的付費訂閱方案定價，API credits 是該方案的標準包含項目，並非限時或特定對象的優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Everything in Max, plus:\nNo 5-hour limit ‡\n10x Pro usage every week*\n$200 a month in API credits, up from $100 on Max † New",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400,
+      "basis": "explicit-amount",
+      "usd": 200,
+      "quote": "$200 a month in API credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "elevenlabs-pricing-20261205-2",
+    "sourceId": "elevenlabs-pricing",
+    "name": "ElevenLabs 年繳方案促銷（2個月免費）",
+    "category": "ai",
+    "summary": "選擇年繳方案，可享 2 個月免費。Starter 年繳 $60（原價 $72），Creator 年繳 $220（原價 $264），Pro 年繳 $990（原價 $1188），Scale 年繳 $2,990（原價 $3588），Business 年繳 $9,900（原價 $11880）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 Starter、Creator、Pro、Scale 或 Business 方案",
+      "選擇 Yearly billing 選項",
+      "完成訂閱"
+    ],
+    "officialUrl": "https://elevenlabs.io/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-05T18:07:09.540Z",
+    "lastVerified": "2026-12-05",
+    "risks": "自動續約,未使用額度最多累積兩倍，最多保留兩個月，降級或取消後剩餘付費額度將失效",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T18:05:16.540Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的年繳比月繳便宜定價，而非限時促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Billed yearly, $60 a year regular price $6 , now $5 /mo 2 months free",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "72",
+        "264",
+        "1188",
+        "3588",
+        "11880"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 770,
+      "basis": "ai-estimate",
+      "note": "Starter 年繳節省 2 個月月費（2 x $6 = $12），換算約 385 元；若以 Creator 計算（2 x $22 = $44），約 1430 元。此處取 Starter 保守估算 $12，但因草稿總結的是所有方案的「2個月免費」概念，取單方案最低折扣估算。",
+      "confidence": "medium"
     }
   }
 ]

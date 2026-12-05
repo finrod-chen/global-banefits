@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T16:05:15.645Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T18:05:16.540Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,10 +47,6 @@
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供 GPT-6 無限文字聊天、有限制的上傳訊息、圖片創建、語音聊天、深度研究、記憶與上下文、Codex 存取及桌面版 ChatGPT Wo | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ChatGPT Pro 方案 API 額度贈送](https://openai.com/chatgpt/pricing/) | AI 工具 | Pro 方案用戶每月可獲得最高 200 美元的 API 額度（API credits），可用於建立自己的應用程式和代理程式。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude 年繳折扣 (Pro 方案)](https://claude.com/pricing) | AI 工具 | Pro 方案年繳價格為 $17/月（共計 $200 先付），低於月繳價格 $20/月。 | 約 TWD 1,400（AI 估） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳方案優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳可獲 2 個月免費。Starter 年繳 $60（原價每月 $6，折後每月 $5）；Creator 年繳 $220（原價每月 $22 | 約 TWD 1,414（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案起價 $12/月，但包含免費的控制平面（Free control plane）與免費的頻寬額度（free band | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean VPC 免費創建新方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Virtual Private Cloud (VPC) 方案起價 $0/月，可免費建立無限量的 VPC（Create unlimited V | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 平台免費功能（靜態網站、DNS、容器登錄、防火牆、備份等）](https://www.digitalocean.com/pricing) | VPS/雲服務 | 所有方案均包含以下免費額度：免費建立 3 個靜態網站、免費 DNS 管理、免費容器登錄（1 個倉庫與 500 MiB 儲存空間）、免費雲端防 | 約 TWD 16,000（AI 估） | 長期活動 | 待核實 |
@@ -92,3 +88,7 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無時間限制。每個項目每月包含 100 CU-小時計算資源、1 GB 儲存空間、5 GB 物件儲存、1M 次函數呼叫。最多可建立 1 | 約 TWD 22,800（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 針對早期新創企業提供最高 $100,000 的代金券/額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源項目計劃](https://neon.com/pricing) | VPS/雲服務 | 為開源專案提供贊助（Sponsorship），支援您維護的開源專案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Anthropic Claude Pro 年繳折扣](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Claude Pro 選擇年繳可享折扣，每月折後價為 $17，需先繳 $200；若選擇月繳則為每月 $20。 | 約 TWD 96（AI 估） | 長期活動 | 待核實 |
+| [Anthropic Claude Max 方案含 API Credits](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Claude Max 方案（$100/月）可獲得每月 $100 的 API credits，用於在 Claude Platform 上 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Anthropic Claude Ultra 方案含 API Credits](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Claude Ultra 方案（$200/月）可獲得每月 $200 的 API credits，用於在 Claude Platform | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案促銷（2個月免費）](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案，可享 2 個月免費。Starter 年繳 $60（原價 $72），Creator 年繳 $220（原價 $264），Pro 年 | 約 TWD 770（AI 估） | 長期活動 | 待核實 |
