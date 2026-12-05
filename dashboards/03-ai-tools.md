@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T02:05:17.604Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T04:05:18.064Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,7 +24,10 @@
 | [v0 免費方案](https://v0.app/pricing) | AI 工具 | 每月 $0，包含 v0 免費存取、部署應用程式到 Vercel、使用 Design Mode 視覺編輯、與 GitHub 同步，限制為每日  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Claude Pro 年繳方案](https://claude.com/pricing) | AI 工具 | Pro 方案年繳價格為 $17/月（預付 $200 元），較月繳 $20/月便宜 | 約 TWD 5,700（AI 估） | 長期活動 | 待核實 |
-| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | Max 方案 ($100/月) 包含每月 $100 的 API 額度 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | Ultra 方案 ($200/月) 包含每月 $200 的 API 額度 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 驗證學生可取得 GitHub Copilot Student 方案（通常為免費或特優價格，頁面僅提及可訪問） | 約 TWD 16,000（AI 估） | 長期活動 | AI 預審通過 |
+| [ChatGPT Business 2x 使用量與快速模式優惠](https://openai.com/chatgpt/pricing/) | AI 工具 | 12月7日前訂閱 ChatGPT Business 方案，所有座位可免費獲得 2 倍包含的使用量（included usage）及快速模式（ | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供 GPT-6 無限文字聊天、有限制的上傳訊息、圖片創建、語音聊天、深度研究、記憶與上下文、Codex 存取及桌面版 ChatGPT Wo | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Pro 方案 API 額度贈送](https://openai.com/chatgpt/pricing/) | AI 工具 | Pro 方案用戶每月可獲得最高 200 美元的 API 額度（API credits），可用於建立自己的應用程式和代理程式。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude 年繳折扣 (Pro 方案)](https://claude.com/pricing) | AI 工具 | Pro 方案年繳價格為 $17/月（共計 $200 先付），低於月繳價格 $20/月。 | 約 TWD 1,400（AI 估） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳可獲 2 個月免費。Starter 年繳 $60（原價每月 $6，折後每月 $5）；Creator 年繳 $220（原價每月 $22 | 約 TWD 1,414（AI 估） | 長期活動 | 待核實 |
+| [ElevenLabs First month for $1 (Starter)](https://elevenlabs.io/pricing) | AI 工具 | Starter 方案首月 $1，然後每月 $6。此活動截止於 12 月 15 日。 | 約 TWD 2,400（AI 估） | 2024-12-15 | 待核實 |

@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T02:05:17.604Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T04:05:18.064Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,17 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0。包含快速且易用的 DNS、不受限制的 DDoS 保護、CDN、通用 SSL 憑證、免費管理規則集、Web 應用防火牆 (WAF) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0 (永久)。適用於 50 人以下團隊或企業概念驗證測試。包含社群論壇與 Discord 支援，標準日誌保存時間最長 24 小時，無 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage 免費額度 (Workers)](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 伺服器less 函式每月免費額度：10 萬次請求/天，10ms CPU 時間/請求。超出部分依用量計費。 | 約 TWD 17（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage 免費額度 (Containers)](https://www.cloudflare.com/plans/) | VPS/雲服務 | Containers 每月免費額度：記憶體 25 GiB-hrs，CPU 375 vCPU-min，磁碟 200 GB-hrs，網路出站 ( | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage 免費額度 (Durable Objects)](https://www.cloudflare.com/plans/) | VPS/雲服務 | Durable Objects 每月免費額度：100,000 次請求/天，13,000 GB-s 持續時間/天，50M SQL 讀取列/天， | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage 免費額度 (Browser Rendering)](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 每月免費額度：10 分鐘/天，3 個並列瀏覽器。超出部分依用量計費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage 免費額度 (Workflows)](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 每月免費額度：10 萬次請求/天，10ms CPU 時間/調用，1 GB 儲存空間。超出部分依用量計費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage 免費額度 (R2)](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存每月免費額度：10 GB 標準儲存空間，100 萬次 Class A 操作，1000 萬次 Class B 操作。超出部分依用 | 約 TWD 400（AI 估） | 長期活動 | 待核實 |
-| [Claude Pro 年繳方案](https://claude.com/pricing) | AI 工具 | Pro 方案年繳價格為 $17/月（預付 $200 元），較月繳 $20/月便宜 | 約 TWD 5,700（AI 估） | 長期活動 | 待核實 |
-| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | Max 方案 ($100/月) 包含每月 $100 的 API 額度 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | Ultra 方案 ($200/月) 包含每月 $200 的 API 額度 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有會員方案均提供7天免費試用，並贈送1,000或2,000個AI積分（依方案而定）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供 $0/座席/月 的個人使用方案，包含有限儲存空間（512 MB 檔案儲存）、7 天頁面歷史記錄、有限度的 Notion AI 試用功能 | 約 TWD 5,760（AI 估） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最高 20% 的費用。 | 約 TWD 3,500（AI 估） | 長期活動 | 待核實 |
@@ -94,3 +83,9 @@
 | [Humble Bundle 黑五商店優惠](https://www.humblebundle.com/) | 軟體/數位服務 | Black Friday Store Deals 提供多款遊戲折扣，例如 The Elder Scrolls V: Skyrim Speci | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [ChatGPT Business 2x 使用量與快速模式優惠](https://openai.com/chatgpt/pricing/) | AI 工具 | 12月7日前訂閱 ChatGPT Business 方案，所有座位可免費獲得 2 倍包含的使用量（included usage）及快速模式（ | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供 GPT-6 無限文字聊天、有限制的上傳訊息、圖片創建、語音聊天、深度研究、記憶與上下文、Codex 存取及桌面版 ChatGPT Wo | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Pro 方案 API 額度贈送](https://openai.com/chatgpt/pricing/) | AI 工具 | Pro 方案用戶每月可獲得最高 200 美元的 API 額度（API credits），可用於建立自己的應用程式和代理程式。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude 年繳折扣 (Pro 方案)](https://claude.com/pricing) | AI 工具 | Pro 方案年繳價格為 $17/月（共計 $200 先付），低於月繳價格 $20/月。 | 約 TWD 1,400（AI 估） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳可獲 2 個月免費。Starter 年繳 $60（原價每月 $6，折後每月 $5）；Creator 年繳 $220（原價每月 $22 | 約 TWD 1,414（AI 估） | 長期活動 | 待核實 |
+| [ElevenLabs First month for $1 (Starter)](https://elevenlabs.io/pricing) | AI 工具 | Starter 方案首月 $1，然後每月 $6。此活動截止於 12 月 15 日。 | 約 TWD 2,400（AI 估） | 2024-12-15 | 待核實 |
