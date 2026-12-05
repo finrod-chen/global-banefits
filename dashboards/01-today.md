@@ -1,14 +1,12 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T00:05:18.265Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T02:05:17.604Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 月費 $0，包含 50,000 每月活躍用戶（MAU）、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間、500,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源點數（compute credits），足以抵銷一個 Micro 實例的成本或抵消 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0。包含快速且易用的 DNS、不受限制的 DDoS 保護、CDN、通用 SSL 憑證、免費管理規則集、Web 應用防火牆 (WAF) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0 (永久)。適用於 50 人以下團隊或企業概念驗證測試。包含社群論壇與 Discord 支援，標準日誌保存時間最長 24 小時，無 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Compute & Storage 免費額度 (Workers)](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 伺服器less 函式每月免費額度：10 萬次請求/天，10ms CPU 時間/請求。超出部分依用量計費。 | 約 TWD 17（AI 估） | 長期活動 | 待核實 |
@@ -56,3 +54,5 @@
 | [Neon Claimable 體驗活動](https://neon.com/pricing) | VPS/雲服務 | 無需帳戶和信用卡即可立即獲得一個 Postgres 專案。未聲稱的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Humble Bundle Pay What You Want 免費額度](https://www.humblebundle.com/) | 軟體/數位服務 | 提供多款 Bundle 採用「Pay What You Want」模式，使用者可決定支付金額。頁面顯示各 Bundle 的總價值，例如「Ul | 約 TWD 175,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Humble Bundle 黑五商店優惠](https://www.humblebundle.com/) | 軟體/數位服務 | Black Friday Store Deals 提供多款遊戲折扣，例如 The Elder Scrolls V: Skyrim Speci | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
