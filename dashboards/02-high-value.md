@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T06:05:17.795Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T08:05:16.685Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,12 +45,7 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有會員方案均提供7天免費試用，並贈送1,000或2,000個AI積分（依方案而定）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Adobe Black Friday & Cyber Monday Deals](https://www.adobe.com/products/special-offers.html) | 軟體/數位服務 | 最高享有 55% 折扣 | 約 TWD 33,960（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 驗證學生可取得 GitHub Copilot Student 方案（通常為免費或特優價格，頁面僅提及可訪問） | 約 TWD 16,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開啟免費帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 3.47% 變動利率回饋](https://wise.com/) | 海外銀行/卡 | 透過選取 Wise Assets，可為日常餘額賺取 3.47% 的變動利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等額貨幣時，將對費用進行折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken 股票永續契約免手續費推廣](https://blog.kraken.com/) | Crypto | 在Kraken Pro交易股票永續契約，90天內免收手續費 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | APAC交易挑戰賽，獎金池包括新加坡VIP演唱會套裝門票、Kraken VIP邀請以及總額10,000美元USDG | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Prop 節慶抽獎](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金50,000美元現金 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -79,3 +74,4 @@
 | [DigitalOcean Action Gateway 工具搜尋免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | Action Gateway 服務起價 $0.10/1,000 次調用，其中工具搜尋功能（Tool search）完全免費，不收取費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域第一年度優惠](https://porkbun.com/products/domains) | VPS/雲服務 | 特定網域 extension（如 .inc, .now, .xyz 等）提供第一年度註冊促銷價，遠低於常態價格。例如 .inc 首年 $25 | 約 TWD 8,190（AI 估） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席每月 $0 美元，限存儲空間、每檔案上傳上限 5 MB、總檔案存儲空間 512 MB、頁面歷史記錄 7 天、1 個外部賓客席位、1 個  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 30% 折扣活動](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享有 30% 折扣。 | 約 TWD 4,000（AI 估） | 2025-12-31 | 待核實 |
