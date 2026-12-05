@@ -2045,71 +2045,6 @@
     }
   },
   {
-    "id": "aws-startups-credits-20261204-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate Credits",
-    "category": "vps-cloud",
-    "summary": "提供最高 200,000 美元的 AWS 促進性額度（Promotional Credits）。分為三個層級：Activate Founders 最高 5,000 美元；Activate Portfolio 最高 200,000 美元；AI 新創額度（僅限邀請制）可達 200,000 美元以上，視工作負載規模而定。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須為 Pre-series B 階段、成立於過去 10 年內、擁有付費層級 AWS 帳戶。申請 Activate Portfolio 層級必須提供來自 Accelerator、天使投資人或 VC 等 Activate Provider 的組織 ID (Org ID)。AI 新創額度需透過客戶經理洽談並為邀請制。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 AWS Builder ID",
-      "選擇信貸層級（自助資金者選 Activate Founders，VC 投資背書者選 Activate Portfolio）",
-      "填寫新創產品、融資階段及公司檔案等詳細資訊",
-      "將 AWS 帳戶連結至 Builder ID 並提交申請",
-      "在 5-10 個工作天內收到回覆"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-04T10:05:44.542Z",
-    "lastVerified": "2026-12-04",
-    "risks": "額度為促銷性信貸，受 AWS Promotional Credit 條款與條件約束。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T12:05:17.352Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該優惠提供可變現的雲服務額度（Credits）給合資格的初創企業，屬於促銷與補貼方案。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400000,
-      "basis": "explicit-amount",
-      "usd": 200000,
-      "quote": "Apply for up to $200,000 in AWS Activate Credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "supabase-pricing-20261204-1",
     "sourceId": "supabase-pricing",
     "name": "Supabase 免費方案",
@@ -2221,119 +2156,6 @@
       "quote": "Paid plans include $10/mo in compute credits",
       "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
       "confidence": "high"
-    }
-  },
-  {
-    "id": "neon-pricing-20261204-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案",
-    "category": "vps-cloud",
-    "summary": "永久免費方案，包含每月每個專案 100 CU-hours 資料庫運算額度、1 GB 儲存空間、最多 100 個專案、最多 2 CU 計算機組大小。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Neon 官網建立免費方案"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-04T10:06:20.528Z",
-    "lastVerified": "2026-12-04",
-    "risks": "若專案使用完當月 100 CU-hours 或 5 GB 網路傳輸，運算將暫停至下一個帳單週期；若儲存空間超過 1 GB/專案或 20 GB 總計，增加儲存空間的操作會失敗",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-04T12:05:17.352Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供永久免費方案，包含特定的免費資源額度。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "On the Free plan, each project gets 100 CU-hours of database compute per month... You can create up to 100 projects... Sizes up to 2 CU (8 GB RAM)",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1500,
-      "basis": "ai-estimate",
-      "note": "依據頁面標示的 Launch 方案典型月費 $15/mo，保守估算第一年價值約 $180，換算成新台幣約 5,400 元。但考慮到免費方案限制較多（如 2 CU 上限、1GB 儲存），實際可使用的價值低於付費方案，故保守估算為 $50/mo x 12 = $600 的價值，約 18,000 TWD？不，草稿說的是免費方案本身。通常免費方案的價值很難量化為固定金額，但如果用替代成本算，100 CU-hrs * $0.106 = $10.6, 1GB storage * $0.35 = $0.35. 每月約 $11. 一年 $132. 換算 TWD 約 4,000-5,000。這裡我填一個保守的估",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261204-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon 新創公司專案",
-    "category": "vps-cloud",
-    "summary": "為初期新創公司提供最高 100,000 美元的金額額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "適用於初期新創公司",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "向 Neon 申請新創公司專案以獲取額度"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-04T10:06:20.528Z",
-    "lastVerified": "2026-12-04",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-04T12:05:17.352Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該優惠提供新創公司最高 10 萬美元的額度，屬於針對特定族群的行銷優惠與獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Launch faster with up to $100k in credits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Early-stage startups",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "100000"
-      ]
     }
   },
   {
@@ -4590,6 +4412,400 @@
       "usd": 5000,
       "note": "金額沒有在頁面原文逐字找到，僅供參考；",
       "confidence": "low"
+    }
+  },
+  {
+    "id": "aws-startups-credits-20261205-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Credits 新創額度",
+    "category": "vps-cloud",
+    "summary": "提供符合資格的新創公司最高 200,000 美元 AWS 促銷積分。自我資金來源（Self-funded）最高 5,000 美元；由 VC 或加速器支持的（Pre-Series B）最高 200,000 美元。AI 新創在獲得 Activate Portfolio 資格後，可透過邀請獲得 200,000 美元以上的額外積分。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "公司成立於過去 10 年內；處於 Pre-series B 階段；AWS 帳戶需為付費層級（Paid Tier Plan）；需為新申請 Activate Credits 或申請高於先前獲得額度的積分。自我資金來源者需直接申請；VC/加速器支持者需提供來自 Activate Provider 的組織 ID（Org ID）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "建立 AWS Builder ID（使用專業電子郵件）並完成個人檔案驗證",
+      "選擇積分層級：自我資金來源者申請 Activate Founders；VC/加速器支持者使用其 Org ID 申請 Activate Portfolio",
+      "提供新創公司細節（產品、融資階段、公司檔案）以確認資格",
+      "將 AWS 帳戶連結至 Builder ID 並提交申請",
+      "在 5-10 個工作天內等待通知"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-05T00:05:50.252Z",
+    "lastVerified": "2026-12-05",
+    "risks": "所有 AWS Activate Credits 皆以美元計價，並受 AWS 促銷積分條款與細則约束。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T00:05:18.265Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供的是面向符合資格新創公司的促銷積分額度（Promotional Credits），屬於額類型的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Up to $200,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "neon-pricing-20261205-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案",
+    "category": "vps-cloud",
+    "summary": "永久免費方案，每月每專案包含 100 CU-hrs 計算資源、1 GB 儲存空間、最大 2 CU (8 GB RAM) 大小、5 GB 物件儲存空間、100 個專案額度、無限團隊成員。適用於開發、演示或實驗，閒置時自動縮容至零。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無需信用卡，無需時限。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訪問 Neon 官網",
+      "註冊帳戶並選擇 Free 方案",
+      "建立專案使用免費額度"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-05T00:06:46.731Z",
+    "lastVerified": "2026-12-05",
+    "risks": "若專案使用完畢每月 100 CU-hrs 或 5 GB 網路傳輸量，該專案的計算資源將暫停直至下一個計費週期；若超出儲存空間限制（單專案 1GB 或總計 20GB），增加儲存空間的操作將失敗；若超出 10 個分支限制，建立新分支將失敗。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T00:05:18.265Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確列出永久免費方案的具體資源額度，符合免費方案定義。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\nSizes up to 2 CU (8 GB RAM)\nUnlimited team members... 5 GB of Object Storage",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "The Free plan is permanent, not a trial, and doesn't require a credit card.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "neon-pricing-20261205-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon 新創企業計劃",
+    "category": "vps-cloud",
+    "summary": "為早期新創企業提供最高 100,000 美元的 Credits（積分/額度）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為早期新創企業（Early-stage startups）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "填寫新創企業計劃表單或聯繫 Neon 團隊"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-05T00:06:46.731Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T00:05:18.265Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供給早期新創企業的 Credits 屬於特定的推廣或補貼方案，而非標準定價。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Startup Program Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "100000"
+      ]
+    }
+  },
+  {
+    "id": "neon-pricing-20261205-3",
+    "sourceId": "neon-pricing",
+    "name": "Neon 開源項目計劃",
+    "category": "vps-cloud",
+    "summary": "為維護開源項目的開發者提供贊助（Sponsorship）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需維護開源項目。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "聯繫 Neon 團隊申請開源計劃贊助"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-05T00:06:46.731Z",
+    "lastVerified": "2026-12-05",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-05T00:05:18.265Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅列出「Open Source Program」並說明為贊助性質，未提供具體的金額、折扣或限時的促銷條件，屬於常態計畫而非典型促銷。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sponsorship for the open source you maintain.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sponsorship for the open source you maintain.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "neon-pricing-20261205-4",
+    "sourceId": "neon-pricing",
+    "name": "Neon Claimable 體驗活動",
+    "category": "vps-cloud",
+    "summary": "無需帳戶和信用卡即可立即獲得一個 Postgres 專案。未聲稱的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需在 72 小時內將其聲稱到一個 Neon 帳戶中才能保留。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "通過 AI 代理或工具請求 Claimable Neon 專案",
+      "在 72 小時內註冊 Neon 帳戶並聲稱該專案"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-05T00:06:46.731Z",
+    "lastVerified": "2026-12-05",
+    "risks": "若未在 72 小時內聲稱到帳戶，專案將被保留但受限於較低的儲存和傳輸上限，或可能失去訪問權限（具體後果頁面未詳述，僅提示需在72小時內聲稱以保留）。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T00:05:18.265Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Claimable Neon 提供無需帳戶和信用卡的即時體驗額度，屬於新戶獎勵或試用性質的優惠活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Claimable Neon gives you, or an AI agent working for you, an instant Postgres project with no account and no credit card. Claim it to a Neon account within 72 hours to keep it. Unclaimed projects are capped at 100 MB of storage and 1 GB of ",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Claim it to a Neon account within 72 hours to keep it.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "humble-bundle-20261205-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle Pay What You Want 免費額度",
+    "category": "software",
+    "summary": "提供多款 Bundle 採用「Pay What You Want」模式，使用者可決定支付金額。頁面顯示各 Bundle 的總價值，例如「Ultimate AI Agents and Applications Bundle by Manning」價值 $1,688.65，「Holiday Encore 2026 Creature and Character Creation Bundle」價值 $1,224.00。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇欲購買的 Pay What You Want Bundle",
+      "決定支付金額（通常可設為 0 元或自訂金額）",
+      "完成結帳流程"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-05T00:07:22.182Z",
+    "lastVerified": "2026-12-05",
+    "risks": "部分 Bundle 可能在特定時間後不再提供免費（0元）選項，需留意活動期限,支付金額可能涉及稅費或處理費用（視地區與支付方式而定，頁面未明確說明）",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T00:05:18.265Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示多個 Bundle 採用「Pay What You Want」模式，讓使用者自行決定支付金額（可為零），符合免費額度或方案的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Pay What You Want\nGet Build a Large Language Model (From Scratch), and more!\n35 Books • $1,688.65 Value\nUltimate AI Agents and Applications Bundle by Manning\n00:00:00:00\nPay What You Want\nGet Faceit : Facial Expressions and Performance Capt",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 175000,
+      "basis": "ai-estimate",
+      "note": "假設使用者在「Ultimate AI Agents and Applications Bundle by Manning」中獲得最低門檻以上的全部權益，依據頁面標示的 $1,688.65 價值換算為新台幣約 175,000 元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "humble-bundle-20261205-2",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle 黑五商店優惠",
+    "category": "software",
+    "summary": "Black Friday Store Deals 提供多款遊戲折扣，例如 The Elder Scrolls V: Skyrim Special Edition 折後 $10.00（-75%），STARFIELD DIGITAL PREMIUM EDITION 折後 $41.99（-40%），The Elder Scrolls V: Skyrim Anniversary Upgrade 折後 $9.99（-50%）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Humble Bundle 商店頁面",
+      "選擇標有 Black Friday 折扣的遊戲",
+      "加入購物車並結帳"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-05T00:07:22.182Z",
+    "lastVerified": "2026-12-05",
+    "risks": "限時優惠，可能隨時結束或恢復原價",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-05T00:05:18.265Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題為 Black Friday Store Deals，且列有明確的百分比折扣（如 -75%），屬於限時折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Black Friday Store Deals\nEnshrouded\n$39.99\nOut Now\nWarhammer 40,000: Dawn of War IV\n$59.99\nProject Zomboid\n+ 2\n$24.99\nOut Now\nWarhammer 40,000: Dawn of War IV Commander Edition\n$89.99\nELDEN RING NIGHTREIGN\n$39.99\nProbably Stolen - Cyberpunk",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
     }
   }
 ]
