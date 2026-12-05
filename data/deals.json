@@ -2045,60 +2045,6 @@
     }
   },
   {
-    "id": "adobe-offers-20261204-1",
-    "sourceId": "adobe-offers",
-    "name": "Adobe Black Friday & Cyber Monday Deals",
-    "category": "software",
-    "summary": "最高享有 55% 折扣",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訪問官方特別優惠頁面"
-    ],
-    "officialUrl": "https://www.adobe.com/products/special-offers.html",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Adobe 特別優惠」，待人工核實，提取時間 2026-12-04T18:05:41.746Z",
-    "lastVerified": "2026-12-04",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-04T20:05:15.585Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標題明確提及 Black Friday & Cyber Monday 限時折扣。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save up to 55%",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 33960,
-      "basis": "ai-estimate",
-      "note": "假設一般使用者訂閱 Creative Cloud 全功能計畫，一年約 700 美元，依 55% 折扣估算約 385 美元，換算成新台幣約 33,960 元。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "kraken-blog-20261204-1",
     "sourceId": "kraken-blog",
     "name": "Kraken 股票永續契約免手續費推廣",
@@ -3607,68 +3553,26 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-05T06:07:09.594Z",
     "lastVerified": "2026-12-05",
     "risks": "付費升級至 5GB 檔案上傳限制需訂閱付費方案",
-    "status": "pending",
-    "reviewAttempts": 1
-  },
-  {
-    "id": "copilot-plans-20261205-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot Fusion 30% 折扣活動",
-    "category": "ai",
-    "summary": "Copilot Fusion 用量享有 30% 折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2025-12-31",
-    "ongoing": false,
-    "steps": [
-      "使用 GitHub Copilot Fusion 服務"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-05T08:06:33.163Z",
-    "lastVerified": "2026-12-05",
-    "risks": "優惠於截止日期後失效，恢復標準計費",
-    "status": "pending",
+    "status": "ai-reviewed",
     "review": {
-      "at": "2026-12-05T08:05:16.685Z",
+      "at": "2026-12-05T08:29:39.064Z",
       "model": "agnes-3.0-flash",
       "kind": "promotion",
-      "kindReason": "頁面頂部明確標示限時 30% 折扣優惠",
-      "passed": false,
+      "kindReason": "該內容描述的是 Notion 的免費方案，提供永久免費的功能與額度，屬於免費額度類型的優惠。",
+      "passed": true,
       "coverage": {
-        "found": 2,
-        "total": 2
+        "found": 1,
+        "total": 1
       },
       "claims": [
         {
           "field": "summary",
-          "quote": "30% off Copilot Fusion usage until Dec 31.",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "quote": "Free\n$0 per seat / month",
           "found": true
         }
       ],
-      "flags": [
-        "expired"
-      ],
+      "flags": [],
       "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 4000,
-      "basis": "ai-estimate",
-      "note": "假設一般使用者月均花費約 2000 台幣於 Copilot Fusion 用量，30% 折扣約可節省 600 元，但考慮到僅限特定時段及用量不確定，保守估算第一年價值約 4000 台幣 (依 Pro 方案溢用成本估算)",
-      "confidence": "medium"
     }
   }
 ]

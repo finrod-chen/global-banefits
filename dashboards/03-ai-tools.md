@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T08:05:16.685Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T08:29:39.064Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -28,4 +28,3 @@
 | [ChatGPT Pro 方案 API 額度贈送](https://openai.com/chatgpt/pricing/) | AI 工具 | Pro 方案用戶每月可獲得最高 200 美元的 API 額度（API credits），可用於建立自己的應用程式和代理程式。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Claude 年繳折扣 (Pro 方案)](https://claude.com/pricing) | AI 工具 | Pro 方案年繳價格為 $17/月（共計 $200 先付），低於月繳價格 $20/月。 | 約 TWD 1,400（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳可獲 2 個月免費。Starter 年繳 $60（原價每月 $6，折後每月 $5）；Creator 年繳 $220（原價每月 $22 | 約 TWD 1,414（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 30% 折扣活動](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享有 30% 折扣。 | 約 TWD 4,000（AI 估） | 2025-12-31 | 待核實 |
