@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T20:05:18.390Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T20:56:11.212Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,15 +47,7 @@
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean Kubernetes 免費控制平面與頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案起價 $12/月，但包含免費的控制平面（Free control plane）與免費的頻寬額度（free band | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean VPC 免費創建新方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Virtual Private Cloud (VPC) 方案起價 $0/月，可免費建立無限量的 VPC（Create unlimited V | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 平台免費功能（靜態網站、DNS、容器登錄、防火牆、備份等）](https://www.digitalocean.com/pricing) | VPS/雲服務 | 所有方案均包含以下免費額度：免費建立 3 個靜態網站、免費 DNS 管理、免費容器登錄（1 個倉庫與 500 MiB 儲存空間）、免費雲端防 | 約 TWD 16,000（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds 的計算資源，且函式調用（function invocations）無額外費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Managed Databases 免費備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | 托管數據庫方案起價 $15/月，包含免費的每日備份（Free daily backups）與自動故障轉移（automated failove | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Uptime Monitoring 免費檢查](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次免費的 Uptime Check（端點監控）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Action Gateway 工具搜尋免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | Action Gateway 服務起價 $0.10/1,000 次調用，其中工具搜尋功能（Tool search）完全免費，不收取費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域第一年度優惠](https://porkbun.com/products/domains) | VPS/雲服務 | 特定網域 extension（如 .inc, .now, .xyz 等）提供第一年度註冊促銷價，遠低於常態價格。例如 .inc 首年 $25 | 約 TWD 8,190（AI 估） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席每月 $0 美元，限存儲空間、每檔案上傳上限 5 MB、總檔案存儲空間 512 MB、頁面歷史記錄 7 天、1 個外部賓客席位、1 個  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Microsoft Azure 學生優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25+ 個 Microsoft Azure 雲端服務，並提供 $100 的 Azure 額度。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Namecheap 學生優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 頂層域名註冊免費；1 張 SSL 憑證免費使用 1 年。 | 約 TWD 800（AI 估） | 長期活動 | AI 預審通過 |
 | [.TECH 學生優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 個標準 .TECH 網域名稱免費使用 1 年。 | 約 TWD 800（AI 估） | 長期活動 | AI 預審通過 |
@@ -93,7 +85,13 @@
 | [Anthropic Claude Ultra 方案含 API Credits](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Claude Ultra 方案（$200/月）可獲得每月 $200 的 API credits，用於在 Claude Platform | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案促銷（2個月免費）](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案，可享 2 個月免費。Starter 年繳 $60（原價 $72），Creator 年繳 $220（原價 $264），Pro 年 | 約 TWD 770（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案 (Network & CDN, SASE, Compute & Storage)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含無限 DDoS 防護、CDN、Universal SSL 等。在 SASE 類別下，提供永久免費方案給 50 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot Fusion 用量限時 3 折優惠](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享受 30% 折扣（30% off）。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot 學生方案（通常含免費或優惠權益，頁面明確提及學生可存取此方案）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 開戶即免費活動](https://wise.com/) | 海外銀行/卡 | 提供免費開戶（Open a free account），無開戶費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 大额汇款折扣活动](https://wise.com/) | 海外銀行/卡 | 发送超过 20,000 GBP 或等值的款项时，Wise 将提供手续费折扣（We'll discount our fee）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate 新用戶註冊與市場波動優惠](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵池；市場波動緩解活動中，用戶可領取 100 USDT，新用戶額外再得 50 USDT 獎金。 | 約 TWD 4,800（AI 估） | 長期活動 | 待核實 |
+| [Gate 免費網格機器人的專屬獎勵](https://www.gate.com/announcements) | Crypto | 回購用戶可領取免費的熱門網格機器人（Grid Bots），共計 15 個，並獲得專屬獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate 7 日 Arena 兌換活動](https://www.gate.com/announcements) | Crypto | 參與 7 日 Arena 活動，總計分享 1,000 USDT (W7)。 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Trenches 7 日簽到衝刺活動](https://www.gate.com/announcements) | Crypto | 第 5 階段簽到衝刺活動，每日簽到可獲得獎勵，總計分享 20,000 USDT。 | 約 TWD 1,700,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用。 | 約 TWD 650（AI 估） | 長期活動 | 待核實 |
+| [Setapp 方案贈送 AI 積分](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac 或 Mac + iOS 方案可獲得 1,000 點 AI 積分；訂閱 Power User 方案可獲得 2,000 點 AI  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可節省 40% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

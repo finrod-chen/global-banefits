@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T20:05:18.390Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-05T20:56:11.212Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -19,3 +19,7 @@
 | [Krak 信用卡](https://blog.kraken.com/) | Crypto | 所有消費最高 4% 現金回饋 | 約 TWD 279（AI 估） | 長期活動 | 待核實 |
 | [Kraken 聖誕季存款抽獎](https://blog.kraken.com/) | Crypto | 總獎金 €500,000，每歐元存款均可作為一次抽獎資格 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken Pro ANTx 交易挑戰](https://blog.kraken.com/) | Crypto | 總獎金 $5,000 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 新用戶註冊與市場波動優惠](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵池；市場波動緩解活動中，用戶可領取 100 USDT，新用戶額外再得 50 USDT 獎金。 | 約 TWD 4,800（AI 估） | 長期活動 | 待核實 |
+| [Gate 免費網格機器人的專屬獎勵](https://www.gate.com/announcements) | Crypto | 回購用戶可領取免費的熱門網格機器人（Grid Bots），共計 15 個，並獲得專屬獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate 7 日 Arena 兌換活動](https://www.gate.com/announcements) | Crypto | 參與 7 日 Arena 活動，總計分享 1,000 USDT (W7)。 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Trenches 7 日簽到衝刺活動](https://www.gate.com/announcements) | Crypto | 第 5 階段簽到衝刺活動，每日簽到可獲得獎勵，總計分享 20,000 USDT。 | 約 TWD 1,700,000（AI 估） | 長期活動 | AI 預審通過 |
