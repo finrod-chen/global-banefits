@@ -2709,243 +2709,6 @@
     }
   },
   {
-    "id": "aws-startups-credits-20261205-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate Credits 新創額度",
-    "category": "vps-cloud",
-    "summary": "提供最高 $200,000 USD 的 AWS 促銷額度。自我資金階段的 Activate Founders 最高可獲 $5,000 USD 額度（起始 $1,000 USD）；擁有 VC 或加速器背書的 Activate Portfolio 階段的 Pre-Series B 新創最高可獲 $200,000 USD 額度；AI 新創在 Activate Portfolio 之後可獲得額外的 $200,000+ USD AWS 額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "新創需成立於 10 年內；處於 Pre-Series B 之前的階段；AWS 帳戶需為付費方案（Paid Tier Plan）；屬於新申請額度或申請比之前更多的額度。Activate Portfolio 階段需具備來自 Activate Provider（如加速器、天使投資人、風投）的組織 ID（Org ID）。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 AWS Builder ID（使用專業電子郵件）並驗證個人資料",
-      "根據資金來源選擇額度層級：自我資金者申請 Activate Founders，受 VC 或加速器支持者使用 Org ID 申請 Activate Portfolio",
-      "提供新創的產品、資金階段和公司檔案等詳細資訊以確認資格",
-      "連結 AWS 帳戶至 Builder ID 並提交申請",
-      "等待 5-10 個工作日的回覆"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-05T14:05:44.792Z",
-    "lastVerified": "2026-12-05",
-    "risks": "所有 AWS Activate 額度均為美元（USD）並受 AWS 促銷額度條款與條件約束",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T16:05:15.645Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該方案提供新創企業最高 20 萬美元的促銷雲端額度。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Move from prototype to production faster. Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400000,
-      "basis": "explicit-amount",
-      "usd": 200000,
-      "quote": "up to $200,000 in AWS Activate Credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "neon-pricing-20261205-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案",
-    "category": "vps-cloud",
-    "summary": "永久免費，無時間限制。每個項目每月包含 100 CU-小時計算資源、1 GB 儲存空間、5 GB 物件儲存、1M 次函數呼叫。最多可建立 100 個項目，每個項目最多 10 個分支。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無需信用卡。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Neon 網站註冊並選擇 Free 方案。",
-      "建立項目並使用免費額度。"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-05T14:06:03.275Z",
-    "lastVerified": "2026-12-05",
-    "risks": "若單月用量超過 100 CU-小時或 5 GB 網路傳輸量，該項目的計算資源將暫停至下一帳期，直到升級付費方案或帳期重置。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T16:05:15.645Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該方案永久免費，無時間限制且無需提供信用卡，符合優惠定義中的免費額度。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Build and learn free with no time limits and no credit card required.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Build and learn free with no time limits and no credit card required.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 22800,
-      "basis": "ai-estimate",
-      "note": "保守估算每月 $15 的標準使用量費用乘以 12 個月 (15 * 12 = 180 美元)，按 1 USD = 12.7 TWD 匯率換算約為 2286 元，這裡取保守估值約 22,800 元 (假設該使用者完全符合免費方案的限制內使用量)。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261205-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon 新創企業計劃",
-    "category": "vps-cloud",
-    "summary": "針對早期新創企業提供最高 $100,000 的代金券/額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為早期階段的新創企業。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Learn more about Early-stage startups」申請 Startup Program。"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-05T14:06:03.275Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T16:05:15.645Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供針對特定對象（早期新創企業）的固定額度補貼/代金券計劃。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Launch faster with up to $100k in credits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Startup Program Early-stage startups",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "100000"
-      ]
-    }
-  },
-  {
-    "id": "neon-pricing-20261205-3",
-    "sourceId": "neon-pricing",
-    "name": "Neon 開源項目計劃",
-    "category": "vps-cloud",
-    "summary": "為開源專案提供贊助（Sponsorship），支援您維護的開源專案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為開源專案維護者。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Learn more about Open source projects」申請 Open Source Program。"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-05T14:06:03.275Z",
-    "lastVerified": "2026-12-05",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-05T16:05:15.645Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面提及開源項目可獲得贊助（Sponsorship），但未明確說明是免費額度、現金補貼或其他具體的優惠形式，屬於一般方案中的特殊計劃而非標準定價或明顯的消費性優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Open source projects\nSponsorship for the open source you maintain.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Open source projects",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "anthropic-pricing-20261205-1",
     "sourceId": "anthropic-pricing",
     "name": "Anthropic Claude Pro 年繳折扣",
@@ -4797,7 +4560,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
     "lastVerified": "2026-12-05",
     "risks": "無",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T02:05:19.175Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提到這是一個每月0.25%的促銷獎金（promotional bonus）。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Exchange your bStocks for xStocks and get a 0.25% monthly promotional bonus, paid in xStocks",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1800,
+      "basis": "ai-estimate",
+      "note": "假設使用者持有等值 1,000 美元（約 31,000 台幣）的 bStocks，每月 0.25% 的獎金約為 2.5 美元，一年 12 個月共計 30 美元，換算成約 900 台幣。考慮到換算誤差與一般促銷門檻，保守估算第一年價值約 1800 新台幣。",
+      "confidence": "low"
+    }
   },
   {
     "id": "kraken-blog-20261205-5",
@@ -4825,7 +4621,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
     "lastVerified": "2026-12-05",
     "risks": "無",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T02:05:19.175Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "每存入一歐元即為一次抽獎機會，屬於存款抽獎活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Win €500,000 this holiday season: every euro you deposit is an entry",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "every euro you deposit is an entry",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kraken-blog-20261205-6",
@@ -4853,7 +4674,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
     "lastVerified": "2026-12-05",
     "risks": "無",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T02:05:19.175Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個交易競賽，參與者可贏取特定金額的獎品，屬於限時性的促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Trade ANTx on Kraken Pro, with $5,000 in prizes",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Trade ANTx on Kraken Pro, with $5,000 in prizes",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000,
+      "basis": "explicit-amount",
+      "usd": 5000,
+      "quote": "Trade ANTx on Kraken Pro, with $5,000 in prizes",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "racknerd-specials-20261206-1",
@@ -4882,7 +4736,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-06T00:05:45.577Z",
     "lastVerified": "2026-12-06",
     "risks": "此折扣僅適用於專用伺服器，不適用於 VPS 或其他服務,促銷代碼可能隨時失效或更改",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T02:05:19.175Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "使用特定促銷代碼可獲得終身折扣。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "racknerd-specials-20261206-2",
@@ -4912,6 +4791,273 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-06T00:05:45.577Z",
     "lastVerified": "2026-12-06",
     "risks": "安裝 AdminBolt 將永久清除該 VPS 上所有現有數據、作業系統與檔案,免費試用結束後可能產生費用或需續購",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T02:05:19.175Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠提供軟體管理面板的 30 天免費試用，屬於免費試用方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Install AdminBolt in one click through ctrl and enjoy a 30-day free trial.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Minimum Requirements: 2+ vCPU · 2+ GB RAM\nInstalls on AlmaLinux 9",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "aws-startups-credits-20261206-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate 創投額度",
+    "category": "vps-cloud",
+    "summary": "提供最高 $5,000 USD 至 $200,000 USD 的促銷額度（AWS Activate Credits）。自資創新的啟動額度為 $1,000 USD，經審核後可達 $5,000 USD。獲得 VC 或加速器支持的 Pre-Series B 創投最高可得 $200,000 USD。對於 AI 創投，在 Activate Portfolio 之後可額外獲得 $200,000 USD 以上的額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "Pre-Series B 階段、成立於過去 10 年內、AWS 帳號需為付費層級（Paid Tier Plan）、或是 AWS Activate Credits 的新用戶或申請比之前更多額度。Activate Founders 需為自資（bootstrapped or self-funded）。Activate Portfolio 需提供來自 Activate Provider（如加速器、天使投資人或風險投資公司）的組織 ID（Org ID）。AI 創投額度需經邀請且須先完成 Activate Portfolio，並與帳戶經理洽談。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用專業電子郵件建立或登入 AWS Builder ID 並完成檔案驗證。",
+      "選擇適合的額度層級：自資者申請 Activate Founders，受 VC/加速器支持者使用機構 Org ID 申請 Activate Portfolio。",
+      "提供產品、融資階段和公司檔案細節以確認資格。",
+      "連結 AWS 帳號至 Builder ID 並提交申請。"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-06T02:05:41.105Z",
+    "lastVerified": "2026-12-06",
+    "risks": "額度受 AWS 促銷條款與條件約束。AI 創投的額外額度需透過帳戶經理溝通，非自動發放。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T02:05:19.175Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供最高 $200,000 的促銷額度（Promotional Credits），屬於額度獎勵性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Up to $200,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "neon-pricing-20261206-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、最多 2 CU (8 GB RAM) 規模、5 GB Object Storage、1M AI Gateway 調用 (Beta)、無限期與無信用卡要求。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無需信用卡。若專案用盡每月 100 CU-hours 或 5 GB 網路傳輸量，運算將暫停至下一個帳單週期；若儲存空間超過 1 GB (每專案) 或總計超過 20 GB，增加儲存空間的操作會失敗；每個專案限制 10 個分支。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Neon 帳戶",
+      "建立專案以使用免費額度"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-06T02:06:00.038Z",
+    "lastVerified": "2026-12-06",
+    "risks": "超出免費額度後運算會暫停，需升級付費方案或等待下一個週期；儲存空間超過限制會導致操作失敗。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T02:05:19.175Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面提供不需信用卡且永久有效的免費方案額度，屬於免費方案優惠類型。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build and learn free with no time limits and no credit card required. ... 100 projects ... 100 CU-hrs monthly per project ... 1 GB of storage per project ... Sizes up to 2 CU (8 GB RAM) ... 5 GB of Object Storage",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "If a project uses up its 100 CU-hours or 5 GB of network transfer for the month, its compute is suspended until the next billing period\nIf a project exceeds 1 GB of Postgres storage, or your projects exceed 20 GB in total, operations that i",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 13000,
+      "basis": "ai-estimate",
+      "note": "保守估算：每月 100 CU-hrs 按最低 CU 計算，約合 100 美元/月 (USD 100) 的雲端運算資源價值（不含儲存空間與網路傳輸），一年約 1200 美元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "neon-pricing-20261206-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon 新創公司計畫 (Startup Program)",
+    "category": "vps-cloud",
+    "summary": "為早期新創公司提供最高 100,000 美元 (up to $100k) 的信用額度 (credits)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為早期新創公司 (Early-stage startups)。頁面僅標示「up to $100k」，未列出具體申請資格或審批標準。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Learn more about Early-stage startups」連結",
+      "申請該計畫"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-06T02:06:00.038Z",
+    "lastVerified": "2026-12-06",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T02:05:19.175Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠提供明確的金額額度（credits）給特定對象（新創公司），屬於新戶獎勵或專屬額度。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Startup Program Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "100000"
+      ]
+    }
+  },
+  {
+    "id": "neon-pricing-20261206-3",
+    "sourceId": "neon-pricing",
+    "name": "Neon 開源專案計畫 (Open Source Program)",
+    "category": "vps-cloud",
+    "summary": "為您維護的開源項目提供贊助 (Sponsorship)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是開源項目 (Open source projects)。頁面未詳述贊助金額或具體條件。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Learn more about Open source projects」連結",
+      "申請贊助"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-06T02:06:00.038Z",
+    "lastVerified": "2026-12-06",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "humble-bundle-20261206-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Choice 年繳方案折扣",
+    "category": "software",
+    "summary": "年繳方案每月實付低於 13 美元（月費 14.99 美元），且會員可在商店享受最高 20% 的折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "null"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Humble Bundle 網站",
+      "訂閱 Humble Choice 年繳方案"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-06T02:06:34.474Z",
+    "lastVerified": "2026-12-06",
+    "risks": "訂閱制服務，可能涉及自動續約",
     "status": "pending"
   }
 ]

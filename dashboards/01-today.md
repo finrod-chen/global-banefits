@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T00:05:17.092Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T02:05:19.175Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -15,10 +15,6 @@
 | [玉山刷卡分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 提供3~24期分期，分期年利率6%~12% | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [百貨週年慶回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 刷玉山卡享好禮，開啟「本月推薦」解鎖專屬回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。自我資金階段的 Activate Founders 最高可獲 $5,000 USD | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無時間限制。每個項目每月包含 100 CU-小時計算資源、1 GB 儲存空間、5 GB 物件儲存、1M 次函數呼叫。最多可建立 1 | 約 TWD 22,800（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 針對早期新創企業提供最高 $100,000 的代金券/額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源項目計劃](https://neon.com/pricing) | VPS/雲服務 | 為開源專案提供贊助（Sponsorship），支援您維護的開源專案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Anthropic Claude Pro 年繳折扣](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Claude Pro 選擇年繳可享折扣，每月折後價為 $17，需先繳 $200；若選擇月繳則為每月 $20。 | 約 TWD 96（AI 估） | 長期活動 | 待核實 |
 | [Anthropic Claude Max 方案含 API Credits](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Claude Max 方案（$100/月）可獲得每月 $100 的 API credits，用於在 Claude Platform 上 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Anthropic Claude Ultra 方案含 API Credits](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Claude Ultra 方案（$200/月）可獲得每月 $200 的 API credits，用於在 Claude Platform | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
@@ -50,8 +46,13 @@
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 分享 $10,000 USDG 獎池，並提供新加坡 VIP 演唱會套房門票及 Kraken VIP 邀請 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
 | [Kraken Prop 節日抽獎活動](https://blog.kraken.com/) | Crypto | 提供 $50,000 現金獎池 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
 | [Kraken F1 車隊獎品活動](https://blog.kraken.com/) | Crypto | 贏取簽名版 Atlassian Williams F1 車隊賽車複製品 halo | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken bStocks 轉 xStocks 促銷](https://blog.kraken.com/) | Crypto | 交換 bStocks 為 xStocks 可獲得每月 0.25% 促銷獎金，以 xStocks 支付 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken 節日存款抽獎](https://blog.kraken.com/) | Crypto | 贏取 €500,000 現金，每存入一歐元即為一次抽獎機會 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Pro ANTx 交易競賽](https://blog.kraken.com/) | Crypto | 交易 ANTx 可贏取 $5,000 獎品 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 主機管理面板，可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken bStocks 轉 xStocks 促銷](https://blog.kraken.com/) | Crypto | 交換 bStocks 為 xStocks 可獲得每月 0.25% 促銷獎金，以 xStocks 支付 | 約 TWD 1,800（AI 估） | 長期活動 | 待核實 |
+| [Kraken 節日存款抽獎](https://blog.kraken.com/) | Crypto | 贏取 €500,000 現金，每存入一歐元即為一次抽獎機會 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken Pro ANTx 交易競賽](https://blog.kraken.com/) | Crypto | 交易 ANTx 可贏取 $5,000 獎品 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 主機管理面板，可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate 創投額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $5,000 USD 至 $200,000 USD 的促銷額度（AWS Activate Credits）。自資創新的啟動額度為  | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、最多 2 CU (8 GB RAM) 規模、5 GB Object Stor | 約 TWD 13,000（AI 估） | 長期活動 | 待核實 |
+| [Neon 新創公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創公司提供最高 100,000 美元 (up to $100k) 的信用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 年繳方案折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 年繳方案每月實付低於 13 美元（月費 14.99 美元），且會員可在商店享受最高 20% 的折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
