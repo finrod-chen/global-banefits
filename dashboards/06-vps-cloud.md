@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T02:05:19.175Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T04:05:21.944Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,4 +21,4 @@
 | [AWS Activate 創投額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $5,000 USD 至 $200,000 USD 的促銷額度（AWS Activate Credits）。自資創新的啟動額度為  | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、最多 2 CU (8 GB RAM) 規模、5 GB Object Stor | 約 TWD 13,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 新創公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創公司提供最高 100,000 美元 (up to $100k) 的信用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T02:05:19.175Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T04:05:21.944Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -20,4 +20,4 @@
 | [Heroku 每月 $13 USD 額度（共 24 個月）](https://education.github.com/pack) | 軟體/數位服務 | 提供每月 13 美元 (USD) 的 Heroku 額度，持續 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 驗證學生可獲得 GitHub Copilot Student 方案，包含無限程式碼自動完成、GitHub AI 額度，以及受限的聊天與代理功 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 3 個月免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 可獲得 3 個月免費存取權。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Humble Choice 年繳方案折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 年繳方案每月實付低於 13 美元（月費 14.99 美元），且會員可在商店享受最高 20% 的折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 年繳方案折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 年繳方案每月實付低於 13 美元（月費 14.99 美元），且會員可在商店享受最高 20% 的折扣。 | 約 TWD 4,640（AI 估） | 長期活動 | 待核實 |
