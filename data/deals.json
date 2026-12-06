@@ -2162,70 +2162,6 @@
     }
   },
   {
-    "id": "aws-startups-credits-20261206-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate 創投額度",
-    "category": "vps-cloud",
-    "summary": "提供最高 $5,000 USD 至 $200,000 USD 的促銷額度（AWS Activate Credits）。自資創新的啟動額度為 $1,000 USD，經審核後可達 $5,000 USD。獲得 VC 或加速器支持的 Pre-Series B 創投最高可得 $200,000 USD。對於 AI 創投，在 Activate Portfolio 之後可額外獲得 $200,000 USD 以上的額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "Pre-Series B 階段、成立於過去 10 年內、AWS 帳號需為付費層級（Paid Tier Plan）、或是 AWS Activate Credits 的新用戶或申請比之前更多額度。Activate Founders 需為自資（bootstrapped or self-funded）。Activate Portfolio 需提供來自 Activate Provider（如加速器、天使投資人或風險投資公司）的組織 ID（Org ID）。AI 創投額度需經邀請且須先完成 Activate Portfolio，並與帳戶經理洽談。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用專業電子郵件建立或登入 AWS Builder ID 並完成檔案驗證。",
-      "選擇適合的額度層級：自資者申請 Activate Founders，受 VC/加速器支持者使用機構 Org ID 申請 Activate Portfolio。",
-      "提供產品、融資階段和公司檔案細節以確認資格。",
-      "連結 AWS 帳號至 Builder ID 並提交申請。"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-06T02:05:41.105Z",
-    "lastVerified": "2026-12-06",
-    "risks": "額度受 AWS 促銷條款與條件約束。AI 創投的額外額度需透過帳戶經理溝通，非自動發放。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-06T02:05:19.175Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供最高 $200,000 的促銷額度（Promotional Credits），屬於額度獎勵性質。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400000,
-      "basis": "explicit-amount",
-      "usd": 200000,
-      "quote": "Up to $200,000 USD in Activate Credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "neon-pricing-20261206-1",
     "sourceId": "neon-pricing",
     "name": "Neon 免費方案",
@@ -2397,74 +2333,6 @@
       ],
       "flags": [],
       "numbersMissing": []
-    }
-  },
-  {
-    "id": "humble-bundle-20261206-1",
-    "sourceId": "humble-bundle",
-    "name": "Humble Choice 年繳方案折扣",
-    "category": "software",
-    "summary": "年繳方案每月實付低於 13 美元（月費 14.99 美元），且會員可在商店享受最高 20% 的折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Humble Bundle 網站",
-      "訂閱 Humble Choice 年繳方案"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-06T02:06:34.474Z",
-    "lastVerified": "2026-12-06",
-    "risks": "訂閱制服務，可能涉及自動續約",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-06T04:05:21.944Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面內容描述常態的年繳方案定價結構與會員常態折扣，並非限時活動或新戶專用優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Pay less than $13 USD per month with an annual plan and skip anytime",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 4640,
-      "basis": "ai-estimate",
-      "note": "以會員可享商店最高20%折扣估算，假設用戶每月消費約$30（約900 TWD），一年總消費約$360（約10,800 TWD），20%折扣約節省$72（約2,160 TWD）；加上年繳月均低於$13（約$156/年）較月繳$14.99（約$179.88/年）所省之約$24（約720 TWD），保守總價值估算約2,880 TWD，取整數或依常態價值評估調整，此處估算為常態優惠價值。",
-      "confidence": "medium"
     }
   },
   {
@@ -4099,6 +3967,287 @@
         {
           "field": "summary",
           "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "aws-startups-credits-20261206-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Credits",
+    "category": "vps-cloud",
+    "summary": "提供給合格的新創公司最多 20 萬美元（$200,000 USD）的 AWS 促銷額度。自我資金（Self-funded）的新創可獲得最多 5,000 美元（$5,000 USD）的額度，其中前 1,000 美元（$1,000 USD）為初始額度，部分參與者可能符合資格獲得額外額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "適用於 Pre-series B 階段，成立時間在 10 年以內，AWS 帳戶需為付費層級（Paid Tier Plan），且需為新申請 Activate Credits 或申請額度超過之前獲得額度者。自我資金申請者需為 Bootstrapped 或 Self-funded；VC/加速器支援者需提供 Activate Provider 的 Organization ID (Org ID)。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "建立 AWS Builder ID（使用專業電子郵件註冊或登入現有帳戶並完成檔案驗證）。",
+      "選擇額度層級：自我資金申請 Activate Founders；由 VC 或加速器支援則使用提供商的 Org ID 申請 Activate Portfolio。",
+      "提供新創公司的詳細資訊（產品、資金階段、公司檔案）以確認資格。",
+      "連結 AWS 帳戶至 Builder ID 並提交申請。"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-06T16:05:48.136Z",
+    "lastVerified": "2026-12-06",
+    "risks": "所有 AWS Activate Credits 皆為美元（USD），並受 AWS 促銷額度條款與細則約束。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T16:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供給新創公司的促銷額度（Activate Credits）。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "20"
+      ]
+    }
+  },
+  {
+    "id": "aws-startups-credits-20261206-2",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Credits for AI Startups",
+    "category": "vps-cloud",
+    "summary": "針對 AI 新創公司提供 20 萬美元（$200,000 USD）以上的 AWS 額度。額度投資規模會隨新創公司工作負載大小而調整，曾向新創提供從數千到數百美元的額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "僅限邀請制（Invite only），且必須在 Activate Portfolio 之後。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "與客戶經理（Account Manager）聯繫以討論資格與額度。"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-06T16:05:48.136Z",
+    "lastVerified": "2026-12-06",
+    "risks": "所有 AWS Activate Credits 皆為美元（USD），並受 AWS 促銷額度條款與細則約束。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T16:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供給特定 AI 新創的行銷額度（Credits）。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Our investment scales with the size of the startup's workload. We have deployed credit offers to startups ranging from thousands into the millions.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Invite only, after Activate Portfolio",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "20"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "$200,000+ USD in AWS Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "gog-free-games-20261206-1",
+    "sourceId": "gog-free-games",
+    "name": "GOG 免費遊戲",
+    "category": "software",
+    "summary": "提供標示為「Free」的遊戲，用戶可以免費取得。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "瀏覽 GOG 遊戲頁面",
+      "篩選價格範圍為 0,0 (免費)"
+    ],
+    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-06T16:06:05.276Z",
+    "lastVerified": "2026-12-06",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T16:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面顯示的是商店的遊戲篩選介面與通用導覽，未明確標示任何特定遊戲為限時免費或持續性的免費領取活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Play for free",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "humble-bundle-20261206-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Choice 會員年繳方案",
+    "category": "software",
+    "summary": "月費 $14.99，年繳方案每月低於 $13 USD。會員在商店享最多 20% 折扣，5% 會員費支持慈善。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "加入 Humble Choice 會員"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-06T16:06:22.994Z",
+    "lastVerified": "2026-12-06",
+    "risks": "年繳方案有定期扣款。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T16:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的付費訂閱方案，列出了月費與年繳的價格差異，屬於一般定價而非限時促銷或免費試用。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get great games every month with Humble Choice for only   $14.99\nPay less than $13 USD per month with an annual plan and skip anytime\nMembers save up to 20% in our store, including hot new releases\n5% of your Humble Choice membership suppor",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2800,
+      "basis": "ai-estimate",
+      "note": "依據年繳方案每月低於 13 美元計算，12 個月總計低於 156 美元（約為 150 美元保守估算），換算成新台幣約為 4,800 元；但此處為付費成本而非獲得的淨利益價值。若依「月費 $14.99」標準價計算 12 個月約 179.88 美元（約 5,900 元）。考量「保守估算一般使用者第一年能得到的價值」通常指免付費利益，此處無明確免付費利益金額，故估算基礎較弱，取年繳總支出之保守區間換算。",
+      "confidence": "low"
+    }
+  },
+  {
+    "id": "humble-bundle-20261206-2",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle 商店限時折扣",
+    "category": "software",
+    "summary": "多款遊戲折扣，如 The Elder Scrolls V: Skyrim Special Edition -75%（$10.00），PRAGMATA Deluxe Edition -33%（$46.89）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 Humble 商店購買指定折扣遊戲"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-06T16:06:22.994Z",
+    "lastVerified": "2026-12-06",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T16:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出多款遊戲的折扣百分比與售價，屬於限時折扣或商店優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "PRAGMATA Deluxe Edition\n-33%\n$46.89",
           "found": true
         }
       ],

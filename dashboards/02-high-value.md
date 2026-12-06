@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T14:05:17.074Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T16:05:24.002Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,11 +47,9 @@
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate 創投額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $5,000 USD 至 $200,000 USD 的促銷額度（AWS Activate Credits）。自資創新的啟動額度為  | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、最多 2 CU (8 GB RAM) 規模、5 GB Object Stor | 約 TWD 13,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 新創公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創公司提供最高 100,000 美元 (up to $100k) 的信用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Choice 年繳方案折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 年繳方案每月實付低於 13 美元（月費 14.99 美元），且會員可在商店享受最高 20% 的折扣。 | 約 TWD 4,640（AI 估） | 長期活動 | 待核實 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,883（AI 估） | 2026-12-31 | 待核實 |
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 約 TWD 9,000（AI 估） | 長期活動 | 待核實 |
 | [玉山信用卡繳學費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -81,3 +79,8 @@
 | [Porkbun 網域免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 與 MCP 接入 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域首年銷售折扣](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域後綴（如 .xyz, .cloud, .app 等）提供首年優惠價，例如 .xyz 首年 $2.04（原價 $14.21），.clo | 約 TWD 800（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 專屬伺服器永久 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有專屬伺服器（dedicated servers）永久 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供給合格的新創公司最多 20 萬美元（$200,000 USD）的 AWS 促銷額度。自我資金（Self-funded）的新創可獲得最多  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 針對 AI 新創公司提供 20 萬美元（$200,000 USD）以上的 AWS 額度。額度投資規模會隨新創公司工作負載大小而調整，曾向新創 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供標示為「Free」的遊戲，用戶可以免費取得。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 會員年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | 月費 $14.99，年繳方案每月低於 $13 USD。會員在商店享最多 20% 折扣，5% 會員費支持慈善。 | 約 TWD 2,800（AI 估） | 長期活動 | 待核實 |
+| [Humble Bundle 商店限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲折扣，如 The Elder Scrolls V: Skyrim Special Edition -75%（$10.00），PRAG | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
