@@ -1,30 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T10:05:16.298Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T12:05:16.365Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Porkbun 網域首年特惠](https://porkbun.com/products/domains) | VPS/雲服務 | 超過15個網域副標（TLD）如 .inc, .now, .xyz, .cloud, .talk, .bot, .one, .blog, .t | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費附加服務](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊或持有網域即可獲得免費隱私保護（Free WHOIS Privacy）、免費SSL憑證（Free SSL Certificates）、免 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
-| [Adobe Black Friday & Cyber Monday Deals](https://www.adobe.com/products/special-offers.html) | 軟體/數位服務 | Save up to 55% | 約 TWD 33,500（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub 免費 Pro 方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間可免費使用 GitHub Pro 方案。 | 約 TWD 3,465（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft Azure 雲端服務免費額度與積分](https://education.github.com/pack) | 軟體/數位服務 | 可免費存取超過 25 項 Microsoft Azure 雲端服務，並獲得 $100 Azure 積分。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Namecheap 1 年 .me 域名註冊優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me TLD 域名註冊免費。 | 約 TWD 450（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap 1 年 SSL 證書免費優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 SSL 證書免費。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [.TECH 1 年標準 .TECH 域名免費](https://education.github.com/pack) | 軟體/數位服務 | 1 年標準 .TECH 域名免費。 | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft 365 學生免費或折扣方案](https://education.github.com/pack) | 軟體/數位服務 | 學生可免費或折扣使用具有 AI 功能的生產力應用程式、1TB 雲端儲存空間及進階安全功能。 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion Education 方案額外 AI 回應權益](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion Education 方案的所有功能（包含 Plus 方案功能、增強共享與協作、更長頁面歷史），並額外提供 AI 回應額度 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
-| [Heroku 每月 $13 USD 額度（共 24 個月）](https://education.github.com/pack) | 軟體/數位服務 | 提供每月 13 美元 (USD) 的 Heroku 額度，持續 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 驗證學生可獲得 GitHub Copilot Student 方案，包含無限程式碼自動完成、GitHub AI 額度，以及受限的聊天與代理功 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [DataCamp 3 個月免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 可獲得 3 個月免費存取權。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 分享 $10,000 USDG 獎池，並提供新加坡 VIP 演唱會套房門票及 Kraken VIP 邀請 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
-| [Kraken Prop 節日抽獎活動](https://blog.kraken.com/) | Crypto | 提供 $50,000 現金獎池 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
-| [Kraken F1 車隊獎品活動](https://blog.kraken.com/) | Crypto | 贏取簽名版 Atlassian Williams F1 車隊賽車複製品 halo | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken bStocks 轉 xStocks 促銷](https://blog.kraken.com/) | Crypto | 交換 bStocks 為 xStocks 可獲得每月 0.25% 促銷獎金，以 xStocks 支付 | 約 TWD 1,800（AI 估） | 長期活動 | 待核實 |
-| [Kraken 節日存款抽獎](https://blog.kraken.com/) | Crypto | 贏取 €500,000 現金，每存入一歐元即為一次抽獎機會 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken Pro ANTx 交易競賽](https://blog.kraken.com/) | Crypto | 交易 ANTx 可贏取 $5,000 獎品 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 主機管理面板，可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 創投額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $5,000 USD 至 $200,000 USD 的促銷額度（AWS Activate Credits）。自資創新的啟動額度為  | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -49,3 +30,14 @@
 | [Gate Trenches 7-Day Check-in Sprint Phase 5](https://www.gate.com/announcements) | Crypto | Trenches 7日簽到衝刺第5階段：每日簽到獲得獎勵，分享 20,000 USDT 獎勵池 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 免費額度與包含功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費建立 3 個靜態網站；資料中心內及跨資料中心的 VPC 資料傳輸免費；入站資料傳輸免費；分配給 Droplet 的保留 IP 免費； | 約 TWD 60,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 年繳 8 折](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式可享受最高 20% 的折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 贏得新加坡VIP演唱會套間門票、Kraken VIP邀請及總值10,000美元（USDG）的獎金池 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Prop 節慶抽獎](https://blog.kraken.com/) | Crypto | 透過節慶抽獎活動贏得總計 50,000 美元現金 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
+| [Kraken 威廉姆斯F1車隊紀念品抽獎](https://blog.kraken.com/) | Crypto | 贏得簽名的 Atlassian Williams F1 車隊汽車複製品光環（halo） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken bStocks 轉 xStocks 促銷獎勵](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks 可獲得每個月 0.25% 的促銷獎金，獎金以 xStocks 支付 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken 節慶存款抽獎](https://blog.kraken.com/) | Crypto | 節慶期間每存入一歐元即獲得一次抽獎機會，總獎金池為 500,000 歐元 | 約 TWD 16,000,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Pro ANTx 交易獎金](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 平台交易 ANTx 可參與獎金活動，總獎金為 5,000 美元 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域免費隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 WHOIS 隱私保護服務 | 約 TWD 150（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 SSL 憑證 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
+| [Porkbun 網域免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供電子郵件轉發功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 與 MCP 接入 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年銷售折扣](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域後綴（如 .xyz, .cloud, .app 等）提供首年優惠價，例如 .xyz 首年 $2.04（原價 $14.21），.clo | 免費（價值視使用而定） | 長期活動 | 待核實 |
