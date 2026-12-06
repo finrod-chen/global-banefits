@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T20:57:32.691Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T22:05:16.392Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -50,13 +50,6 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、最多 2 CU (8 GB RAM) 規模、5 GB Object Stor | 約 TWD 13,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 新創公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創公司提供最高 100,000 美元 (up to $100k) 的信用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Sign up 10,000+ USDT Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Free Popular Grid Bots 15 & Returning User Rewards](https://www.gate.com/announcements) | Crypto | 領取 15 個免費熱門網格機器人名額， Returning Users 可獲得專屬獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Market Volatility Relief](https://www.gate.com/announcements) | Crypto | 市場波動救濟：領取 100 USDT，新用戶額外獲得 50 USDT 獎勵，總池 5 Million USDT | 約 TWD 4,950（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Swap 7-day Arena](https://www.gate.com/announcements) | Crypto | Swap 7天競技場：分享 1,000 USDT (W7) 獎勵池 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Trenches 7-Day Check-in Sprint Phase 5](https://www.gate.com/announcements) | Crypto | Trenches 7日簽到衝刺第5階段：每日簽到獲得獎勵，分享 20,000 USDT 獎勵池 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 免費額度與包含功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費建立 3 個靜態網站；資料中心內及跨資料中心的 VPC 資料傳輸免費；入站資料傳輸免費；分配給 Droplet 的保留 IP 免費； | 約 TWD 60,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion 年繳 8 折](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式可享受最高 20% 的折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 贏得新加坡VIP演唱會套間門票、Kraken VIP邀請及總值10,000美元（USDG）的獎金池 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Prop 節慶抽獎](https://blog.kraken.com/) | Crypto | 透過節慶抽獎活動贏得總計 50,000 美元現金 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
 | [Kraken 威廉姆斯F1車隊紀念品抽獎](https://blog.kraken.com/) | Crypto | 贏得簽名的 Atlassian Williams F1 車隊汽車複製品光環（halo） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -87,7 +80,6 @@
 | [繳學費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 30% Copilot Fusion 用量折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 折扣 | 約 TWD 1,250（AI 估） | 2024-12-31 | 待核實 |
 | [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 高額匯款折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 GBP 或等值貨幣時，Wise 將對其手續費進行折扣（discount our fee）。 | 約 TWD 6,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Wise 免費帳戶開戶](https://wise.com/) | 海外銀行/卡 | 提供免費開立帳戶的服務（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -95,8 +87,27 @@
 | [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0 forever），適用於 50 人以下團隊或企業概念驗證測試，提供社群論壇和 Discord 支援，標準日誌保留最長 24  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 萬次請求，每次請求 10 毫秒 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Containers Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月包含 25 GiB-hours 記憶體、375 vCPU-minutes CPU、200 GB-hours 磁碟空間、1 TB | 約 TWD 1,561（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Durable Objects Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 100,000 次請求、每天 13,000 GB-s 持續時間、每天 50M SQL 讀取行數、每天 100K SQL 寫入 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 100,000 次請求、每天 13,000 GB-s 持續時間、每天 50M SQL 讀取行數、每天 100K SQL 寫入 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Browser Rendering Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 分鐘瀏覽器小時、3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workflows Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 萬次請求、每次調用 10 毫秒 CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 10 GB 標準儲存、每月 100 萬次 Class A 操作、每月 1000 萬次 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 萬次請求、每次調用 10 毫秒 CPU 時間、1 GB 儲存空間。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 10 GB 標準儲存、每月 100 萬次 Class A 操作、每月 1000 萬次 Class B 操作。 | 約 TWD 140（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers KV Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列出請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 新戶註冊 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 5 Million USDT 市場波動救濟活動](https://www.gate.com/announcements) | Crypto | 領取 100 USDT，新用戶可額外獲得 50 USDT 獎勵。 | 約 TWD 4,710（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate GUSD 利率與免費贖回暫停公告](https://www.gate.com/announcements) | Crypto | GUSD 利率提升至 3.5%，同時暫停免費贖回。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 免費網格機器人工具](https://www.gate.com/announcements) | Crypto | 領取 15 個免費熱門網格機器人，回頭客享有專屬獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 周末電力站 TSLAG 領取活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 0.15 TSLAG，交易可再賺 0.3 TSLAG。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Kubernetes 免費控制平面與頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案起價 $12/月，包含免費的控制平面（free control plane）以及免費的頻寬額度（free band | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 起價 $0/月。包含免費的容器註冊表，限制為 1 個 repository 和 500 MiB 的儲存 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Cloud Firewalls 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的雲端防火牆（Free cloud firewalls）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費 DNS 管理](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理服務（Free DNS management）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean VPC 免費建立與傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立無限量的 VPC 無額外費用（Create unlimited VPCs at no additional cost）。VPC 內的資料 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費保留 IP](https://www.digitalocean.com/pricing) | VPS/雲服務 | 分配給 Droplet 時，保留 IP（Reserved IPs）是免費的（Free Reserved IPs when assigned  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Droplets 免費外發頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的外發資料傳輸（free outbound data transfer），起始額度為 500 GiB/月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可使用 90,000 GiB-seconds 免費（Use 90,000 GiB-seconds per month for free） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳號每月包含 1 個免費的 Uptime Check（One Uptime Check/month included with ever | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的 Log 和 Trace 額度（included monthly allowance of 5 GB, s | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，並包含 1,000 至 2,000 個 AI 額度（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳最高 40% 折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可享有最高 40% 的折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限儲存空間、Notion AI 試用功能（如生成文件、自動填充資料庫）、基礎表單與網頁發布功能，以及 Notion  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳方案省 20%](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇「Pay yearly」年繳付款模式，最高可節省 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T20:57:32.691Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T22:05:16.392Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -30,5 +30,4 @@
 | [Claude Ultra 方案 API 點數贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案 ($200/月) 每月可獲得 $200 的 API 點數，較 Max 方案的 $100 點數有所提升。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案享有 2 個月免費，Starter 年繳 $60 (原 $72)、Creator 年繳 $220 (原 $264)、Pro 年繳 $ | 約 TWD 3,850（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 免費再製 (Regenerations)](https://elevenlabs.io/pricing) | AI 工具 | 在網站上使用時，若文字、聲音和模型保持不變，可在 2 小時內免費再製 2 次。 | 約 TWD 150（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 30% Copilot Fusion 用量折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 折扣 | 約 TWD 1,250（AI 估） | 2024-12-31 | 待核實 |
 | [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
