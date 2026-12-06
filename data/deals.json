@@ -2162,62 +2162,6 @@
     }
   },
   {
-    "id": "racknerd-specials-20261205-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd 专用伺服器優惠碼",
-    "category": "vps-cloud",
-    "summary": "使用優惠代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訪問 RackNerd 網站或購物車頁面",
-      "選擇專用伺服器方案",
-      "輸入優惠代碼 15OFFDEDI"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-05T10:07:43.778Z",
-    "lastVerified": "2026-12-05",
-    "risks": "該優惠僅適用於專用伺服器，不適用於 VPS,折扣為終身有效，但需確認是否綁定特定帳戶或服務條款",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-05T14:05:17.433Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提供優惠碼 15OFFDEDI 以獲得特定產品類別的永久折扣，屬於限時或特定條件下的促銷活動。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "專有伺服器基礎月費通常較高，假設一年節省的金額約為 100-150 美元（約 3000-4500 新台幣），取保守整數值。由於沒有明確標註專有伺服器的具體價格，此為根據常見伺服器成本的估算。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "esun-card-offers-20261205-1",
     "sourceId": "esun-card-offers",
     "name": "玉山信用卡年末犒賞計畫",
@@ -4367,7 +4311,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
     "lastVerified": "2026-12-05",
     "risks": "資格失效後可能需付費訂閱或服務中斷",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T00:05:17.092Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供學生免費或折扣的軟體與儲存空間權限。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Students can now get free or discounted access to our powerful productivity apps with AI built in, 1TB of cloud Storage, and and advanced security for your data and devices.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Students can now get free or discounted access to our powerful productivity apps with AI built in, 1TB of cloud Storage, and and advanced security for your data and devices. Sign up today to unlock all your benefits.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 15000,
+      "basis": "ai-estimate",
+      "note": "以 Microsoft 365 訂閱費（約 $70-80 美元/年）與 1TB 雲端儲存空間的市場價值保守估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261205-7",
@@ -4395,7 +4370,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
     "lastVerified": "2026-12-05",
     "risks": "學生身分失效後可能無法繼續使用 Education 方案",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T00:05:17.092Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面為 GitHub Student Developer Pack，提供學生專屬的免費或折扣權益，屬於學生優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Everything in the Notion Education plan with additional AI responses. Notion Education plan offers everything in our Plus plan + increased sharing & collaboration capabilities and longer page history.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2000,
+      "basis": "ai-estimate",
+      "note": "Notion 個人付費方案（Plus）定價約為每年 96 美元（約 2800 台幣），扣除教育版特權後的基礎價值保守估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261205-8",
@@ -4423,7 +4431,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
     "lastVerified": "2026-12-05",
     "risks": "超出額度或期限結束後需付費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T00:05:17.092Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個專屬於學生開發者包（Student Developer Pack）的限時或特定身分的優惠額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enjoy a credit of $13 USD per month for 24 months.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "GitHub Student Developer Pack - GitHub Education",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 9984,
+      "basis": "ai-estimate",
+      "usd": 312,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面明確寫出 24 個月內每月 $13 USD 的額度，總計為 $312 USD。",
+      "confidence": "low"
+    }
   },
   {
     "id": "github-education-20261205-9",
@@ -4452,7 +4492,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
     "lastVerified": "2026-12-05",
     "risks": "學生身分失效後需轉為付費方案",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T00:05:17.092Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示提供學生免費使用 GitHub Copilot Student 方案，屬於學生優惠與免費額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "GitHub Copilot Student is available to verified students. The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "GitHub Copilot Student is available to verified students.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "GitHub Copilot 一般訂閱費約每月 10 美元（一年 120 美元），學生方案免費；保守估算價值為 120 美元，換算新台幣約 3600 元，但考量 AI 額度限制與功能差異，保守估為 1500 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261205-10",
@@ -4480,7 +4551,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-05T22:06:19.501Z",
     "lastVerified": "2026-12-05",
     "risks": "3 個月期限後需付費訂閱",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T00:05:17.092Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示提供三個月的免費存取，屬於免費試用優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "DataCamp has partnered with GitHub Education to offer three months of free access when you sign up for a DataCamp subscription with your GitHub student account.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "when you sign up for a DataCamp subscription with your GitHub student account.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "假設 DataCamp 訂閱月費約為 15-20 美元，三個月總價值約 45-60 美元，換算成新台幣約 1500 元上下，取保守整數估計。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "kraken-blog-20261205-1",
@@ -4508,7 +4610,47 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
     "lastVerified": "2026-12-05",
     "risks": "無",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T00:05:17.092Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題明確標示為促銷活動（Promotions），並提供獎金、門票等獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The APAC Trading Challenge: VIP concert suite tickets in Singapore, Kraken VIP invites, and $10,000 USDG to share",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": "The APAC Trading Challenge: VIP concert suite tickets in Singapore, Kraken VIP invites, and $10,000 USDG to share",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320000,
+      "basis": "explicit-amount",
+      "usd": 10000,
+      "quote": "$10,000 USDG to share",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261205-2",
@@ -4536,7 +4678,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
     "lastVerified": "2026-12-05",
     "risks": "無",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T00:05:17.092Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示該項目屬於「Promotions」類別，且為節日抽獎活動，提供現金獎池。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unwrap $50,000 in cash with the Kraken Prop holiday sweepstakes",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1600000,
+      "basis": "explicit-amount",
+      "usd": 50000,
+      "quote": "$50,000 in cash",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261205-3",
@@ -4564,7 +4741,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
     "lastVerified": "2026-12-05",
     "risks": "無",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T00:05:17.092Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅列出具體獎品，未說明參與方式或是否為抽獎、活動等性質。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Win a signed Atlassian Williams F1 Team car replica halo",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "kraken-blog-20261205-4",
@@ -4648,6 +4853,65 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-05T22:07:29.921Z",
     "lastVerified": "2026-12-05",
     "risks": "無",
+    "status": "pending"
+  },
+  {
+    "id": "racknerd-specials-20261206-1",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd 專用伺服器 15% 終身折扣",
+    "category": "vps-cloud",
+    "summary": "使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須使用促銷代碼「15OFFDEDI」。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇專用伺服器方案",
+      "輸入促銷代碼 15OFFDEDI"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-06T00:05:45.577Z",
+    "lastVerified": "2026-12-06",
+    "risks": "此折扣僅適用於專用伺服器，不適用於 VPS 或其他服務,促銷代碼可能隨時失效或更改",
+    "status": "pending"
+  },
+  {
+    "id": "racknerd-specials-20261206-2",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd AdminBolt 30 天免費試用",
+    "category": "vps-cloud",
+    "summary": "透過 ctrl 面板一鍵安裝 AdminBolt 主機管理面板，可享有 30 天免費試用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需擁有符合最低硬體要求的 RackNerd VPS（至少 2 vCPU 及 2 GB RAM），且作業系統需為 AlmaLinux 9。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "購買符合資格的 RackNerd VPS",
+      "在 ctrl 面板中選擇一鍵安裝 AdminBolt",
+      "等待安裝完成並開始使用"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-06T00:05:45.577Z",
+    "lastVerified": "2026-12-06",
+    "risks": "安裝 AdminBolt 將永久清除該 VPS 上所有現有數據、作業系統與檔案,免費試用結束後可能產生費用或需續購",
     "status": "pending"
   }
 ]

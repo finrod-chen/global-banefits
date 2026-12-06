@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-05T22:05:17.890Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T00:05:17.092Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,7 +47,6 @@
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [RackNerd 专用伺服器優惠碼](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山信用卡年末犒賞計畫](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 提供年末消費回饋或折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 6,016（AI 估） | 2026-12-31 | 待核實 |
 | [玉山冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
@@ -84,14 +83,16 @@
 | [Namecheap 1 年 .me 域名註冊優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me TLD 域名註冊免費。 | 約 TWD 450（AI 估） | 長期活動 | AI 預審通過 |
 | [Namecheap 1 年 SSL 證書免費優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 SSL 證書免費。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [.TECH 1 年標準 .TECH 域名免費](https://education.github.com/pack) | 軟體/數位服務 | 1 年標準 .TECH 域名免費。 | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft 365 學生免費或折扣方案](https://education.github.com/pack) | 軟體/數位服務 | 學生可免費或折扣使用具有 AI 功能的生產力應用程式、1TB 雲端儲存空間及進階安全功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion Education 方案額外 AI 回應權益](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion Education 方案的所有功能（包含 Plus 方案功能、增強共享與協作、更長頁面歷史），並額外提供 AI 回應額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 每月 $13 USD 額度（共 24 個月）](https://education.github.com/pack) | 軟體/數位服務 | 提供每月 13 美元 (USD) 的 Heroku 額度，持續 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 驗證學生可獲得 GitHub Copilot Student 方案，包含無限程式碼自動完成、GitHub AI 額度，以及受限的聊天與代理功 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DataCamp 3 個月免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 可獲得 3 個月免費存取權。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 分享 $10,000 USDG 獎池，並提供新加坡 VIP 演唱會套房門票及 Kraken VIP 邀請 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Prop 節日抽獎活動](https://blog.kraken.com/) | Crypto | 提供 $50,000 現金獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft 365 學生免費或折扣方案](https://education.github.com/pack) | 軟體/數位服務 | 學生可免費或折扣使用具有 AI 功能的生產力應用程式、1TB 雲端儲存空間及進階安全功能。 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Notion Education 方案額外 AI 回應權益](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion Education 方案的所有功能（包含 Plus 方案功能、增強共享與協作、更長頁面歷史），並額外提供 AI 回應額度 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
+| [Heroku 每月 $13 USD 額度（共 24 個月）](https://education.github.com/pack) | 軟體/數位服務 | 提供每月 13 美元 (USD) 的 Heroku 額度，持續 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 驗證學生可獲得 GitHub Copilot Student 方案，包含無限程式碼自動完成、GitHub AI 額度，以及受限的聊天與代理功 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [DataCamp 3 個月免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 可獲得 3 個月免費存取權。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 分享 $10,000 USDG 獎池，並提供新加坡 VIP 演唱會套房門票及 Kraken VIP 邀請 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
+| [Kraken Prop 節日抽獎活動](https://blog.kraken.com/) | Crypto | 提供 $50,000 現金獎池 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
 | [Kraken F1 車隊獎品活動](https://blog.kraken.com/) | Crypto | 贏取簽名版 Atlassian Williams F1 車隊賽車複製品 halo | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken bStocks 轉 xStocks 促銷](https://blog.kraken.com/) | Crypto | 交換 bStocks 為 xStocks 可獲得每月 0.25% 促銷獎金，以 xStocks 支付 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken 節日存款抽獎](https://blog.kraken.com/) | Crypto | 贏取 €500,000 現金，每存入一歐元即為一次抽獎機會 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Pro ANTx 交易競賽](https://blog.kraken.com/) | Crypto | 交易 ANTx 可贏取 $5,000 獎品 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 主機管理面板，可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
