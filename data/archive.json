@@ -5659,5 +5659,74 @@
     },
     "archivedAt": "2026-12-06T10:05:16.298Z",
     "archiveReason": "endDate passed"
+  },
+  {
+    "id": "openai-pricing-20261206-1",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT Business 限時促銷",
+    "category": "ai",
+    "summary": "在12月7日前註冊ChatGPT Business，可獲得所有席位在12月31日前2倍包含使用量與快速模式，且不收額外費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需在指定日期前註冊ChatGPT Business。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "在12月7日前註冊ChatGPT Business",
+      "所有席位將自動享有2倍包含使用量與快速模式至12月31日"
+    ],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-06T18:05:42.432Z",
+    "lastVerified": "2026-12-06",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "expired",
+    "review": {
+      "at": "2026-12-06T18:05:18.399Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供限時註冊獎勵，包含雙倍使用量與快速模式。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sign up for ChatGPT Business by Dec 7 and get 2x included usage and fast mode at no extra cost for all seats through Dec 31.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sign up for ChatGPT Business by Dec 7",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "through Dec 31",
+          "found": true
+        }
+      ],
+      "flags": [
+        "expired"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6000,
+      "basis": "ai-estimate",
+      "note": "假設Business方案月費為25美元/人，額外提供的2倍使用量與快速模式價值約相當於一個月該席位成本，估算單人首年或活動期間的額外價值約6000台幣。",
+      "confidence": "medium"
+    },
+    "archivedAt": "2026-12-06T20:05:19.147Z",
+    "archiveReason": "endDate passed"
   }
 ]

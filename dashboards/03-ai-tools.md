@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T18:05:18.399Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T20:05:19.147Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -25,7 +25,6 @@
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可訪問 GitHub Copilot 學生方案 | 約 TWD 32,100（AI 估） | 長期活動 | AI 預審通過 |
-| [ChatGPT Business 限時促銷](https://openai.com/chatgpt/pricing/) | AI 工具 | 在12月7日前註冊ChatGPT Business，可獲得所有席位在12月31日前2倍包含使用量與快速模式，且不收額外費用。 | 約 TWD 6,000（AI 估） | 2024-12-31 | 待核實 |
 | [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 每月 $0，包含有限的 AI 使用量、有限的 Chat 請求、有限的 Grok Build agent 請求，以及 X 平台的貼文、回覆和追 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Claude 年繳折扣優惠](https://claude.com/pricing) | AI 工具 | Pro 方案年繳價格為 $17/月（總計 $200 預付），相較於月繳 $20/月享有折扣。 | 約 TWD 1,152（AI 估） | 長期活動 | 待核實 |
 | [Claude Max 方案 API 點數贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案 ($100/月) 每月可獲得 $100 的 API 點數，可用於在 Claude Platform 上開發。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |

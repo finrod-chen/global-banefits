@@ -3777,73 +3777,6 @@
     }
   },
   {
-    "id": "openai-pricing-20261206-1",
-    "sourceId": "openai-pricing",
-    "name": "ChatGPT Business 限時促銷",
-    "category": "ai",
-    "summary": "在12月7日前註冊ChatGPT Business，可獲得所有席位在12月31日前2倍包含使用量與快速模式，且不收額外費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需在指定日期前註冊ChatGPT Business。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2024-12-31",
-    "ongoing": false,
-    "steps": [
-      "在12月7日前註冊ChatGPT Business",
-      "所有席位將自動享有2倍包含使用量與快速模式至12月31日"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-06T18:05:42.432Z",
-    "lastVerified": "2026-12-06",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-06T18:05:18.399Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供限時註冊獎勵，包含雙倍使用量與快速模式。",
-      "passed": false,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sign up for ChatGPT Business by Dec 7 and get 2x included usage and fast mode at no extra cost for all seats through Dec 31.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Sign up for ChatGPT Business by Dec 7",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "through Dec 31",
-          "found": true
-        }
-      ],
-      "flags": [
-        "expired"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6000,
-      "basis": "ai-estimate",
-      "note": "假設Business方案月費為25美元/人，額外提供的2倍使用量與快速模式價值約相當於一個月該席位成本，估算單人首年或活動期間的額外價值約6000台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "cursor-pricing-20261206-1",
     "sourceId": "cursor-pricing",
     "name": "Grok 免費方案",
@@ -4261,7 +4194,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-06T18:07:10.736Z",
     "lastVerified": "2026-12-06",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T20:05:19.147Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠為限定活動期間內的購物回饋計畫，屬於限時促銷性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "最高享5,875元回饋",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "活動期間：2026/12/1~2026/12/31",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5875,
+      "basis": "ai-estimate",
+      "note": "頁面明確標示最高回饋金額為5,875元新台幣，依此保守估算使用者可能獲得的最高價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261206-3",
@@ -4287,7 +4251,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-06T18:07:10.736Z",
     "lastVerified": "2026-12-06",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T20:05:19.147Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個針對特定消費場景的現金回饋與積分獎勵活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "海外實體消費",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 8790,
+      "basis": "ai-estimate",
+      "note": "假設玉山e point 1點等於新臺幣0.879元（1萬點約等於10,000元，扣除稅金或按一般兌換率估算），10,000點約價值8,790元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261206-4",
@@ -4313,7 +4310,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-06T18:07:10.736Z",
     "lastVerified": "2026-12-06",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T20:05:19.147Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對特定卡片（萬事達卡）啟用後提供的現金回饋獎勵，屬於新戶獎勵或限時優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山指定萬事達卡啟用",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 10000,
+      "basis": "ai-estimate",
+      "note": "假設該卡片年度消費額與回贈上限為10,000點e point（頁面其他優惠最高至10,000點），換算約等於10,000元新台幣現金價值。",
+      "confidence": "low"
+    }
   },
   {
     "id": "esun-card-offers-20261206-5",
@@ -4339,7 +4367,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-06T18:07:10.736Z",
     "lastVerified": "2026-12-06",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T20:05:19.147Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供分期零利率優惠，屬於促銷方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "滿額登錄享最高6期0利率！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261206-6",
@@ -4365,7 +4420,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-06T18:07:10.736Z",
     "lastVerified": "2026-12-06",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-06T20:05:19.147Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供繳稅費3%全點回饋，屬於特定消費行為的獎勵活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "繳稅費享3%全點回饋",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山信用卡綁定全支付",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261206-7",
@@ -4391,6 +4473,31 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-06T18:07:10.736Z",
     "lastVerified": "2026-12-06",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-06T20:05:19.147Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供特定信用卡在Trip.com訂日本飯店的限時折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限！",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   }
 ]
