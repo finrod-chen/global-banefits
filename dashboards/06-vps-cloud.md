@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T08:15:07.306Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T10:05:16.298Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,3 +21,4 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、最多 2 CU (8 GB RAM) 規模、5 GB Object Stor | 約 TWD 13,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 新創公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創公司提供最高 100,000 美元 (up to $100k) 的信用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean 免費額度與包含功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費建立 3 個靜態網站；資料中心內及跨資料中心的 VPC 資料傳輸免費；入站資料傳輸免費；分配給 Droplet 的保留 IP 免費； | 約 TWD 60,000（AI 估） | 長期活動 | AI 預審通過 |
