@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T08:05:15.830Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T08:15:07.306Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,10 +47,6 @@
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare 免費方案 (Network & CDN, SASE, Compute & Storage)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含無限 DDoS 防護、CDN、Universal SSL 等。在 SASE 類別下，提供永久免費方案給 50 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot 學生方案（通常含免費或優惠權益，頁面明確提及學生可存取此方案）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 開戶即免費活動](https://wise.com/) | 海外銀行/卡 | 提供免費開戶（Open a free account），無開戶費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 大额汇款折扣活动](https://wise.com/) | 海外銀行/卡 | 发送超过 20,000 GBP 或等值的款项时，Wise 将提供手续费折扣（We'll discount our fee）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate 新用戶註冊與市場波動優惠](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵池；市場波動緩解活動中，用戶可領取 100 USDT，新用戶額外再得 50 USDT 獎金。 | 約 TWD 4,800（AI 估） | 長期活動 | 待核實 |
 | [Gate 免費網格機器人的專屬獎勵](https://www.gate.com/announcements) | Crypto | 回購用戶可領取免費的熱門網格機器人（Grid Bots），共計 15 個，並獲得專屬獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate 7 日 Arena 兌換活動](https://www.gate.com/announcements) | Crypto | 參與 7 日 Arena 活動，總計分享 1,000 USDT (W7)。 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -92,3 +88,6 @@
 | [Claude Max 方案 API 額度](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）每月贈送 $100 的 API 額度，可用於 Claude Platform。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Claude Ultra 方案 API 額度](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）每月贈送 $200 的 API 額度，可用於 Claude Platform。 | 約 TWD 85,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Claude Pro 年度訂閱促銷](https://claude.com/pricing) | AI 工具 | Pro 方案年度訂閱每月 $17，總計 $200 一次付清；若按月繳費則為每月 $20 | 約 TWD 544（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣 | 約 TWD 5,760（AI 估） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可訪問 GitHub Copilot 學生方案 | 約 TWD 32,100（AI 估） | 長期活動 | AI 預審通過 |
+| [OKX 2026 年底禮包活動](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面公告列表提及「2026 Year-End Gift Announcement」（2026年底禮包），但具體優惠內容、數字與條件未在頁面中 | 免費（價值視使用而定） | 長期活動 | 待核實 |
