@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T20:05:19.147Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T20:57:32.691Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [OKX 2026 年底禮包活動](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面公告列表提及「2026 Year-End Gift Announcement」（2026年底禮包），但具體優惠內容、數字與條件未在頁面中 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Sign up 10,000+ USDT Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Free Popular Grid Bots 15 & Returning User Rewards](https://www.gate.com/announcements) | Crypto | 領取 15 個免費熱門網格機器人名額， Returning Users 可獲得專屬獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate Market Volatility Relief](https://www.gate.com/announcements) | Crypto | 市場波動救濟：領取 100 USDT，新用戶額外獲得 50 USDT 獎勵，總池 5 Million USDT | 約 TWD 4,950（AI 估） | 長期活動 | AI 預審通過 |

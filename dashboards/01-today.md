@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-06T20:05:19.147Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-06T20:57:32.691Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -9,8 +9,6 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、最多 2 CU (8 GB RAM) 規模、5 GB Object Stor | 約 TWD 13,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 新創公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創公司提供最高 100,000 美元 (up to $100k) 的信用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可訪問 GitHub Copilot 學生方案 | 約 TWD 32,100（AI 估） | 長期活動 | AI 預審通過 |
-| [OKX 2026 年底禮包活動](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面公告列表提及「2026 Year-End Gift Announcement」（2026年底禮包），但具體優惠內容、數字與條件未在頁面中 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Sign up 10,000+ USDT Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Free Popular Grid Bots 15 & Returning User Rewards](https://www.gate.com/announcements) | Crypto | 領取 15 個免費熱門網格機器人名額， Returning Users 可獲得專屬獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate Market Volatility Relief](https://www.gate.com/announcements) | Crypto | 市場波動救濟：領取 100 USDT，新用戶額外獲得 50 USDT 獎勵，總池 5 Million USDT | 約 TWD 4,950（AI 估） | 長期活動 | AI 預審通過 |
@@ -48,3 +46,16 @@
 | [繳學費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot 30% Copilot Fusion 用量折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 折扣 | 約 TWD 1,250（AI 估） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 高額匯款折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 GBP 或等值貨幣時，Wise 將對其手續費進行折扣（discount our fee）。 | 約 TWD 6,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Wise 免費帳戶開戶](https://wise.com/) | 海外銀行/卡 | 提供免費開立帳戶的服務（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，提供 Fast, Easy-to-use DNS、Unmetered DDoS Protection、CDN、Universal | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0 forever），適用於 50 人以下團隊或企業概念驗證測試，提供社群論壇和 Discord 支援，標準日誌保留最長 24  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 萬次請求，每次請求 10 毫秒 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Containers Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月包含 25 GiB-hours 記憶體、375 vCPU-minutes CPU、200 GB-hours 磁碟空間、1 TB | 約 TWD 1,561（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Durable Objects Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 100,000 次請求、每天 13,000 GB-s 持續時間、每天 50M SQL 讀取行數、每天 100K SQL 寫入 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 分鐘瀏覽器小時、3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 萬次請求、每次調用 10 毫秒 CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 10 GB 標準儲存、每月 100 萬次 Class A 操作、每月 1000 萬次 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers KV Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列出請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
