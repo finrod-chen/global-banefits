@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T20:05:17.019Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T22:05:18.364Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -9,4 +9,4 @@
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供7天免費試用，試用期間包含1,000或2,000 AI積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 年繳9折優惠](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可享受最高40%的折扣（Save up to 40% yearly）。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的遊戲下載 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle 黑色星期五遊戲促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲折扣，包括 The Elder Scrolls V: Skyrim Special Edition (-75%, $10.00)、F | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 黑色星期五遊戲促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲折扣，包括 The Elder Scrolls V: Skyrim Special Edition (-75%, $10.00)、F | 約 TWD 3,150（AI 估） | 長期活動 | 待核實 |

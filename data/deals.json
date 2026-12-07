@@ -2045,60 +2045,6 @@
     }
   },
   {
-    "id": "openai-pricing-20261207-2",
-    "sourceId": "openai-pricing",
-    "name": "OpenAI ChatGPT 免費方案",
-    "category": "ai",
-    "summary": "提供免費方案，包含無限文字聊天（受濫用護欄限制）、有限訊息上傳、有限圖片生成、有限語音聊天、有限深度研究、有限記憶與上下文、有限 Codex 存取及有限桌面版 ChatGPT Work 存取。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Get Free」註冊免費帳號"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-07T08:05:41.661Z",
-    "lastVerified": "2026-12-07",
-    "risks": "免費方案功能與用量受限，部分進階功能需升級至付費方案",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-07T08:59:46.218Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "草稿描述的是包含在定價頁面的免費方案（Free plan），屬於「免費方案或額度」的類型。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Unlimited text chats with GPT-6 Limited messages with uploads Limited image creation Limited voice chats Limited deep research Limited memory and context Limited Codex access Limited ChatGPT Work access on desktop",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 42000,
-      "basis": "ai-estimate",
-      "note": "ChatGPT 付費方案 Plus 訂閱價為每月 20 美元，一年共 240 美元。以保守匯率 175 換算，約為 42000 新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "claude-pricing-20261207-1",
     "sourceId": "claude-pricing",
     "name": "Claude Pro 年繳方案",
@@ -2749,236 +2695,6 @@
         }
       ],
       "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "copilot-plans-20261207-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生免費方案",
-    "category": "ai",
-    "summary": "經驗證的學生可獲得 GitHub Copilot Student 方案（頁面未標示具體費用，通常為免費，但僅提取明確文字：經驗證的學生可存取該方案）",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是經驗證的學生 (Verified students)",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "完成學生身分驗證",
-      "存取 GitHub Copilot Student 方案"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-07T09:00:42.777Z",
-    "lastVerified": "2026-12-07",
-    "risks": "需要通過學生身分驗證",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-07T10:05:17.430Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該項目針對特定身分（學生）提供專屬方案，屬於學生優惠類別。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 500,
-      "basis": "ai-estimate",
-      "note": "頁面提到學生方案連結至Free方案的權益（每月2,000次補全），此處保守估算一般使用者若無此免費額度，第一年可能需花費少量費用或僅計算基本權益價值，故給出極低數值作為保守估計。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "okx-announce-20261207-1",
-    "sourceId": "okx-announce",
-    "name": "OKX 2026 Year-End Gift Announcement",
-    "category": "crypto",
-    "summary": "頁面僅列出活動標題「2026 Year-End Gift Announcement」，未提供具體優惠內容、數字或條件。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-10-02",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.okx.com/help/section/announcements-latest-announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OKX 官方公告」，待人工核實，提取時間 2026-12-07T09:00:59.708Z",
-    "lastVerified": "2026-12-07",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-07T10:05:17.430Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面僅列出公告標題，缺乏具體的優惠內容、金額或條款說明。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "2026 Year-End Gift Announcement",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "wise-home-20261207-1",
-    "sourceId": "wise-home",
-    "name": "Wise 大額匯款手續費折扣",
-    "category": "banking",
-    "summary": "匯款金額超過 20,000 GBP 或等值貨幣時，Wise 會對手續費提供折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "匯款金額必須超過 20,000 GBP 或等值的外幣。",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Wise 官網或 App 進行匯款",
-      "確保匯款金額超過 20,000 GBP 或等值"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-07T09:01:17.731Z",
-    "lastVerified": "2026-12-07",
-    "risks": "null",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-07T10:05:17.430Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供特定條件下手續費折扣。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "wise-home-20261207-2",
-    "sourceId": "wise-home",
-    "name": "Wise Assets 定期存款收益",
-    "category": "banking",
-    "summary": "選擇加入 Wise Assets 可對日常餘額賺取 3.47% 的可變利率收益。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需選擇加入 (opt in) Wise Assets 服務；頁面標示為 Wise Assets UK 提供；利率基於 2026 年 10 月 11 日的 7 天表現；可能涉及稅費；政府違約或負利率可能導致貨幣價值下跌。",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "開立 Wise 帳戶",
-      "選擇加入 Wise Assets 服務以賺取收益"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-07T09:01:17.731Z",
-    "lastVerified": "2026-12-07",
-    "risks": "貨幣價值可能因政府違約或負利率而下降；當前利率不保證未來績效；可能涉及稅費。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-07T10:05:17.430Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是一個常態的服務（Wise Assets），提供可變利率收益，並非限時的促銷或新戶獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Opt into Wise Assets to earn instant-access returns in GBP, EUR and USD. 1 Find out more\nOffered by Wise Assets UK\n3.47%",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Money can decrease in value if governments default or interest rates go negative. Current rates do not guarantee future performance. Variable rate is based on 7 day performance as of 11/10/2026. Taxes may apply. For full 5 years past perfor",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "Offered by Wise Assets UK",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
       "numbersMissing": []
     }
   },
@@ -5172,7 +4888,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-07T14:06:04.205Z",
     "lastVerified": "2026-12-07",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-07T22:05:18.364Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為針對特定群體（開源專案）提供的贊助方案，屬於非一般定價的特殊優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sponsorship for the open source you maintain.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Open source projects",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20261207-4",
@@ -5201,7 +4942,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-07T14:06:04.205Z",
     "lastVerified": "2026-12-07",
     "risks": "若 72 小時內未申領至帳號，專案將無法保留或受限于低規格上限。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-07T22:05:18.364Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供無需帳號與信用卡的即時體驗專案，屬於試用或免費體驗性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Yes. Claimable Neon gives you, or an AI agent working for you, an instant Postgres project with no account and no credit card.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Claim it to a Neon account within 72 hours to keep it.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261207-1",
@@ -5233,7 +4999,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-07T18:05:46.287Z",
     "lastVerified": "2026-12-07",
     "risks": "所有 AWS Activate Credits 皆為美元 (USD)，並受 AWS 推廣信用條款與細則約束。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-07T22:05:18.364Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面提供基於新創企業階段（如自助創業、VC支持、AI特定）的雲端服務額度補貼。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Up to $200,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gog-free-games-20261207-1",
@@ -5261,7 +5060,30 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-07T18:06:03.388Z",
     "lastVerified": "2026-12-07",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T22:05:18.364Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面文字主要是模板代碼與導航，沒有明確的免費遊戲活動內容或促銷條款，無法判斷。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261207-1",
@@ -5291,6 +5113,257 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-07T18:06:21.604Z",
     "lastVerified": "2026-12-07",
     "risks": "折扣價格隨時變動，庫存有限",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T22:05:18.364Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了多項遊戲的折扣價格與百分比，屬於限時或特定促銷折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enshrouded\n$39.99\nProject Zomboid\n+ 2\n$24.99\nOut Now\nWarhammer 40,000: Dawn of War IV Commander Edition\n$89.99\nOut Now\nWarhammer 40,000: Dawn of War IV\n$59.99\nHollow Knight: Silksong\n+ 1\n+ 2\n$19.99\nDragon&#x27;s Dogma 2: Dark Arisen\n-20%\n$3",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "19.54"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 3150,
+      "basis": "ai-estimate",
+      "note": "以頁面中價格最低的折扣遊戲《Fallout 3》($2.50) 作為保守估算標準，依 1 美元約 126 台幣換算，約 315 台幣。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "openai-pricing-20261207-1",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT Business 限時優惠",
+    "category": "ai",
+    "summary": "在 12 月 7 日前訂閱 ChatGPT Business，可免費獲得 2 倍包含的使用額度及快取模式（fast mode），持續至 12 月 31 日，無額外費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須在 12 月 7 日前完成 ChatGPT Business 的訂閱。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 12 月 7 日前註冊 ChatGPT Business 帳戶。",
+      "完成訂閱流程。",
+      "系統將自動於 12 月 31 日前提供 2 倍使用額度及快取模式。"
+    ],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-07T22:05:46.802Z",
+    "lastVerified": "2026-12-07",
+    "risks": "需在截止日期前完成註冊，否則無法享受此限時優惠；訂閱本身可能涉及常規付費條款。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-07T22:05:18.364Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠為限時的新訂閱者額外回饋，提供雙倍額度與高速模式，屬於新戶獎勵與限時折扣的組合。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sign up for ChatGPT Business by Dec 7 and get 2x included usage and fast mode at no extra cost for all seats through Dec 31.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sign up for ChatGPT Business by Dec 7",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5700,
+      "basis": "ai-estimate",
+      "note": "ChatGPT Business 單席月費約 $20-25，保守估算 2 倍額度價值約等於額外 1 個月月費 ($25 USD)，換算新台幣約 780 元；若考量 2 個月期間與高速模式價值，保守估算約 5700 元 (11,400 TWD 的 50% 保守折現)，或單純以額外一個月費 $25 換算約 780 元。此处保守估算取 1 個月 Business 席位的額外價值約 $25 USD，換算約 780 TWD。但考慮到 2x usage 在 2 個月內可能接近 2 個月的額外額度價值，保守估算 2 個月額外價值約 $40-50 USD，換算約 1500 TWD。此处取保守值 5700 可能",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "openai-pricing-20261207-2",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT 免費方案",
+    "category": "ai",
+    "summary": "提供無限的文字聊天（GPT-6），但上傳訊息、影像創作、語音聊天、深入研究、記憶與上下文、Codex 存取及桌面端 ChatGPT Work 存取均有數量限制。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 ChatGPT 定價頁面點擊「Get Free」進行註冊。"
+    ],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-07T22:05:46.802Z",
+    "lastVerified": "2026-12-07",
+    "risks": "各項功能均有使用次數限制，超出限制需升級付費方案。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-07T22:05:18.364Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目為免費方案，提供無限量文字聊天額度，符合免費方案或額度定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unlimited text chats with GPT-6\nLimited messages with uploads\nLimited image creation\nLimited voice chats\nLimited deep research\nLimited memory and context\nLimited Codex access\nLimited ChatGPT Work access on desktop",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "copilot-plans-20261207-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 30% 折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量享 30% 折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "訂閱或升級至支援 Copilot Fusion 的付費方案"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-07T22:06:53.763Z",
+    "lastVerified": "2026-12-07",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T22:05:18.364Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動為限時折扣，適用期限為特定日期前。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31. Learn more",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "30% off Copilot Fusion usage until Dec 31. Learn more",
+          "found": true
+        }
+      ],
+      "flags": [
+        "expired"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261207-1",
+    "sourceId": "wise-home",
+    "name": "Wise 大额转账手续费折扣",
+    "category": "banking",
+    "summary": "汇出金额超过 20,000 GBP（或等值货币）时，Wise 将对手续费提供折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "单次转账金额需超过 20,000 GBP 或等值货币",
+    "regions": [
+      "United Kingdom"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Wise 账户发起金额超过 20,000 GBP 的转账"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-07T22:07:28.250Z",
+    "lastVerified": "2026-12-07",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261207-2",
+    "sourceId": "wise-home",
+    "name": "Wise Assets 存款收益活动",
+    "category": "banking",
+    "summary": "选择参与 Wise Assets，日常余额可获得 3.47% 的可变利率收益。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需选择加入 Wise Assets；基于7天表现计算（截至2026/10/11）；可能适用税项；货币价值可能因政府违约或负利率而下降；当前利率不保证未来表现",
+    "regions": [
+      "United Kingdom (由 Wise Assets UK 提供)"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "开立 Wise 账户",
+      "选择加入 Wise Assets 以获取余额收益"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-07T22:07:28.250Z",
+    "lastVerified": "2026-12-07",
+    "risks": "投资本金可能减少；利率为可变，不保证未来表现；可能涉及税务成本",
     "status": "pending"
   }
 ]

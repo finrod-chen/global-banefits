@@ -1,10 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T20:05:17.019Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T22:05:18.364Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [OpenAI ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供免費方案，包含無限文字聊天（受濫用護欄限制）、有限訊息上傳、有限圖片生成、有限語音聊天、有限深度研究、有限記憶與上下文、有限 Codex | 約 TWD 42,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Claude Pro 年繳方案](https://claude.com/pricing) | AI 工具 | Pro 方案月費 $17（年繳總價 $200 一次付清），月繳為 $20 | 約 TWD 544（AI 估） | 長期活動 | 待核實 |
 | [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲得每月 $100 的 API 額度（API credits），用於在 Claude Platform  | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲得每月 $200 的 API 額度（API credits），高於 Max 方案的 $100 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
@@ -16,10 +15,6 @@
 | [玉山信用卡繳學費 0利率分期](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率分期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山信用卡綁定全支付支付稅費，享 3% 全點回饋。 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
 | [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 JCB 卡預訂日本飯店最高享 14% 折扣；使用玉山 Visa 卡訂房享 8% 折扣且無上限。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生免費方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot Student 方案（頁面未標示具體費用，通常為免費，但僅提取明確文字：經驗證的學生可存取 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [OKX 2026 Year-End Gift Announcement](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面僅列出活動標題「2026 Year-End Gift Announcement」，未提供具體優惠內容、數字或條件。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 大額匯款手續費折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 GBP 或等值貨幣時，Wise 會對手續費提供折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise Assets 定期存款收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 可對日常餘額賺取 3.47% 的可變利率收益。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，提供無限 DDoS 防護、CDN、通用 SSL 憑證、WAF 等核心功能，適合個人或業餘專案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Zero Trust 免費方案 (Teams under 50 users)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供最多 50 位使用者的團隊或企業概念驗證測試，永久 $0。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次請求 CPU 時間 10ms。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -58,8 +53,13 @@
 | [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 與 MCP 存取。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月提供 100 個專案，每個專案包含 100 CU-小時 計算額度、1 GB 儲存空間、5 GB 網路傳輸、5 GB Object Sto | 約 TWD 4,500（AI 估） | 長期活動 | 待核實 |
 | [Neon 創新的啟動專案信用額度 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期創新的企業可獲得最高 10 萬美元 (up to $100k) 的額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 開源專案贊助計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 無帳號體驗 (Claimable Neon)](https://neon.com/pricing) | VPS/雲服務 | 提供即時的 Postgres 專案，無需帳號與信用卡。未申領的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元之 AWS Activate Credits；自助創業者 (Self-funded) 提供最多 5,000 美 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源專案贊助計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 無帳號體驗 (Claimable Neon)](https://neon.com/pricing) | VPS/雲服務 | 提供即時的 Postgres 專案，無需帳號與信用卡。未申領的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元之 AWS Activate Credits；自助創業者 (Self-funded) 提供最多 5,000 美 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的遊戲下載 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle 黑色星期五遊戲促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲折扣，包括 The Elder Scrolls V: Skyrim Special Edition (-75%, $10.00)、F | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 黑色星期五遊戲促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲折扣，包括 The Elder Scrolls V: Skyrim Special Edition (-75%, $10.00)、F | 約 TWD 3,150（AI 估） | 長期活動 | 待核實 |
+| [ChatGPT Business 限時優惠](https://openai.com/chatgpt/pricing/) | AI 工具 | 在 12 月 7 日前訂閱 ChatGPT Business，可免費獲得 2 倍包含的使用額度及快取模式（fast mode），持續至 12 | 約 TWD 5,700（AI 估） | 長期活動 | AI 預審通過 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無限的文字聊天（GPT-6），但上傳訊息、影像創作、語音聊天、深入研究、記憶與上下文、Codex 存取及桌面端 ChatGPT Work | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [Wise 大额转账手续费折扣](https://wise.com/) | 海外銀行/卡 | 汇出金额超过 20,000 GBP（或等值货币）时，Wise 将对手续费提供折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise Assets 存款收益活动](https://wise.com/) | 海外銀行/卡 | 选择参与 Wise Assets，日常余额可获得 3.47% 的可变利率收益。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

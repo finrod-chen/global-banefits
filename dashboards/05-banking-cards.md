@@ -1,6 +1,6 @@
 # E. 海外銀行與銀行卡優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T20:05:17.019Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T22:05:18.364Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,5 +14,5 @@
 | [玉山信用卡繳學費 0利率分期](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率分期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山信用卡綁定全支付支付稅費，享 3% 全點回饋。 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
 | [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 JCB 卡預訂日本飯店最高享 14% 折扣；使用玉山 Visa 卡訂房享 8% 折扣且無上限。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 大額匯款手續費折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 GBP 或等值貨幣時，Wise 會對手續費提供折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise Assets 定期存款收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 可對日常餘額賺取 3.47% 的可變利率收益。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 大额转账手续费折扣](https://wise.com/) | 海外銀行/卡 | 汇出金额超过 20,000 GBP（或等值货币）时，Wise 将对手续费提供折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise Assets 存款收益活动](https://wise.com/) | 海外銀行/卡 | 选择参与 Wise Assets，日常余额可获得 3.47% 的可变利率收益。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
