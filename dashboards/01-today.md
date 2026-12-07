@@ -1,10 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T14:05:18.697Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T16:05:17.595Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [RackNerd 獨立伺服器終身 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享受所有獨立伺服器（dedicated servers）終身 15% 折扣。 | 約 TWD 45,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。自創型 (Self-funded) 新創最高可獲 5,000 美元（起始為 1,000 美 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | Start your game collection with special limited-time deals. (頁面未提供具體折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Choice 會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員每月可獲得精心挑選的 PC 遊戲；會員在商店消費可節省最高 20%；年繳方案每月低於 13 美元；每月 5% | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
@@ -42,10 +41,10 @@
 | [Gate 股票回撤返現計劃](https://www.gate.com/announcements) | Crypto | 提供股票交易的額外保護層（回撤返現機制） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate ETF 尋寶節第 13 期](https://www.gate.com/announcements) | Crypto | 每次抽獎最高可贏 88 USDT，交易總計最高可贏 900 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新用戶可獲得 200 美元額度，有效期 60 天，無需信用卡即可開始使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費平台功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建立 3 個靜態網站、無限 VPC、免費入站數據傳輸、免費保留 IP（綁定於 Droplet）、免費 DNS 管理、免費容器註冊表（1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費平台功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建立 3 個靜態網站、無限 VPC、免費入站數據傳輸、免費保留 IP（綁定於 Droplet）、免費 DNS 管理、免費容器註冊表（1  | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean 新用戶 200 美元 60 天額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新用戶可獲得 200 美元、期限為 60 天的免費額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、5 GB 快取出站流量、1 GB 檔案儲存空間。免 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算額度優惠](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro, Team, Enterprise）每月包含 $10 的計算額度（Compute Credits），足以覆蓋一個 Micr | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、5 GB 快取出站流量、1 GB 檔案儲存空間。免 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算額度優惠](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro, Team, Enterprise）每月包含 $10 的計算額度（Compute Credits），足以覆蓋一個 Micr | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供7天免費試用，試用期間包含1,000或2,000 AI積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 年繳9折優惠](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可享受最高40%的折扣（Save up to 40% yearly）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易挑戰，贏取新加坡VIP演唱會套票、Kraken VIP邀請以及總額10,000美元的USDG分賞 | 免費（價值視使用而定） | 長期活動 | 待核實 |

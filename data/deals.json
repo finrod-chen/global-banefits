@@ -2045,66 +2045,6 @@
     }
   },
   {
-    "id": "racknerd-specials-20261207-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd 獨立伺服器終身 15% 折扣",
-    "category": "vps-cloud",
-    "summary": "使用促銷代碼 15OFFDEDI 可享受所有獨立伺服器（dedicated servers）終身 15% 折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需輸入促銷代碼 15OFFDEDI。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 RackNerd 獨立伺服器購買頁面",
-      "輸入促銷代碼 15OFFDEDI"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-07T04:05:56.559Z",
-    "lastVerified": "2026-12-07",
-    "risks": "僅限獨立伺服器產品，不適用於 VPS 或其他服務",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-07T08:05:17.661Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "透過使用指定的促銷代碼獲得終身價格折扣。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 45000,
-      "basis": "ai-estimate",
-      "note": "假設使用者購買了一台市價約 USD $1000 的獨立伺服器並使用此代碼，則第一年可節省 15% 即 USD $150，保守估算約合新台幣 $45,000。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "aws-startups-credits-20261207-1",
     "sourceId": "aws-startups-credits",
     "name": "AWS Activate Credits 新創額度",
@@ -4146,7 +4086,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-07T10:06:38.260Z",
     "lastVerified": "2026-12-07",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T16:05:17.595Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該項目被列為股票交易功能或服務更新（Stock Product Updates），屬於常態化的產品機制而非限時行銷優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Stock Drawdown Rebate Plan :An Extra Layer of Protection for Stock Trading",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261207-11",
@@ -4174,7 +4147,44 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-07T10:06:38.260Z",
     "lastVerified": "2026-12-07",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T16:05:17.595Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面內容未提及「Gate ETF 尋寶節第 13 期」，無法確認優惠性質。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "null",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "null",
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": "null",
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "88",
+        "900"
+      ]
+    }
   },
   {
     "id": "digitalocean-pricing-20261207-1",
@@ -4204,7 +4214,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-07T10:06:57.299Z",
     "lastVerified": "2026-12-07",
     "risks": "額度用盡後若未綁定支付方式，服務將暫停,60 天後若未轉為付費客戶，帳戶可能停用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T16:05:17.595Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面內容包含多個明確標示為 $0 起或免費額度的服務方案（如 Free static sites, Free Reserved IPs, Free cloud firewalls, Free DNS management, Free container registry 等），屬於平台提供的免費方案與額度。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "200"
+      ]
+    }
   },
   {
     "id": "digitalocean-pricing-20261207-2",
@@ -4234,7 +4269,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-07T10:06:57.299Z",
     "lastVerified": "2026-12-07",
     "risks": "超出免費額度的出站數據傳輸將按 0.01 美元/GiB 計費,容器註冊表超出 500 MiB 或增加存儲庫數量後將產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T16:05:17.595Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出的是一系列免費包含的功能額度與限制，屬於免費方案或額度。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build and deploy 3 static sites for free\nData transfer within and across VPCs in a data center is free. Ingress data transfer is free. Create as many VPCs as you want for no additional cost\n...Free Reserved IPs when assigned to a Droplet\n..",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "以一般個人開發者保守估計，每月使用極少的Functions額度（遠低於90,000 GiB-seconds上限）及基礎監控告警，實際付費需求極低，因此每年價值約為新台幣1,500元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20261207-3",
@@ -4263,7 +4326,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-07T10:06:57.299Z",
     "lastVerified": "2026-12-07",
     "risks": "額度過期或用完後需綁定信用卡才能繼續使用服務",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T16:05:17.595Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面主要內容為各產品的標準定價與服務說明，未提及新用戶額度或試用方案。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "200"
+      ]
+    }
   },
   {
     "id": "supabase-pricing-20261207-1",
@@ -4292,7 +4381,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-07T10:07:15.364Z",
     "lastVerified": "2026-12-07",
     "risks": "免費專案在 1 週無活動後會暫停，需重新啟動；專案數量上限為 2 個。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-07T16:05:17.595Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出每月 $0 的免費方案，包含特定額度的資源與限制。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\nPerfect for passion projects & simple websites.\n$ 0\n/ month\nStart for Free Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.\nGet started with:\nUnlimited API requests\n50,000 monthly active users\n500 MB dat",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "supabase-pricing-20261207-2",
@@ -4320,7 +4434,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-07T10:07:15.364Z",
     "lastVerified": "2026-12-07",
     "risks": "超過額度將依使用量計費；付費方案通常需綁定支付方式。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T16:05:17.595Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是付費方案的標準訂閱費與隨附額度，屬於常態定價而非限時或專屬優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Paid plans include $10/mo in compute credits, enough to cover one Micro instance.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pro\n$ 25 /month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "$10/mo in compute credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "setapp-pricing-20261207-1",
@@ -4350,7 +4499,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-07T10:07:49.562Z",
     "lastVerified": "2026-12-07",
     "risks": "試用後將自動轉為付費訂閱，需及時取消以避免扣款。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T16:05:17.595Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出所有方案均可啟動7天免費試用，屬於試用優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "setapp-pricing-20261207-2",
