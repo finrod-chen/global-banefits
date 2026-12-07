@@ -1,12 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T02:05:16.372Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T04:05:16.099Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [RackNerd 專屬伺服器永久 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有專屬伺服器（dedicated servers）永久 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供給合格的新創公司最多 20 萬美元（$200,000 USD）的 AWS 促銷額度。自我資金（Self-funded）的新創可獲得最多  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 針對 AI 新創公司提供 20 萬美元（$200,000 USD）以上的 AWS 額度。額度投資規模會隨新創公司工作負載大小而調整，曾向新創 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供標示為「Free」的遊戲，用戶可以免費取得。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -56,14 +55,14 @@
 | [Setapp 年繳最高 40% 折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可享有最高 40% 的折扣。 | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限儲存空間、Notion AI 試用功能（如生成文件、自動填充資料庫）、基礎表單與網頁發布功能，以及 Notion  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳方案省 20%](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇「Pay yearly」年繳付款模式，最高可節省 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 免費額度與雲端服務](https://education.github.com/pack) | 軟體/數位服務 | 提供 25+ 項 Microsoft Azure 雲端服務免費存取權，以及 $100 Azure 點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 網域註冊；1 年免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 網域免費體驗](https://education.github.com/pack) | 軟體/數位服務 | 1 年免費標準 .TECH 網域。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft 365 教育版](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣價存取 Microsoft 365 應用程式（含 AI 功能）、1TB 雲端儲存空間及進階安全措施。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 教育版方案](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Notion Education 方案（包含 Plus 方案功能、增強共享與協作、更長頁面歷史），並增加 AI 回應額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 月度點數回饋](https://education.github.com/pack) | 軟體/數位服務 | 每月 $13 USD 點數，持續 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 無限代碼補全、GitHub AI 點數額度，以及有限的聊天與 Agent 使用（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 免費額度與雲端服務](https://education.github.com/pack) | 軟體/數位服務 | 提供 25+ 項 Microsoft Azure 雲端服務免費存取權，以及 $100 Azure 點數。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 網域註冊；1 年免費 SSL 憑證。 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
+| [.TECH 網域免費體驗](https://education.github.com/pack) | 軟體/數位服務 | 1 年免費標準 .TECH 網域。 | 約 TWD 400（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft 365 教育版](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣價存取 Microsoft 365 應用程式（含 AI 功能）、1TB 雲端儲存空間及進階安全措施。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Notion 教育版方案](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Notion Education 方案（包含 Plus 方案功能、增強共享與協作、更長頁面歷史），並增加 AI 回應額度。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Heroku 月度點數回饋](https://education.github.com/pack) | 軟體/數位服務 | 每月 $13 USD 點數，持續 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 無限代碼補全、GitHub AI 點數額度，以及有限的聊天與 Agent 使用（僅限自動模型選擇）。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 3 個月免費存取權。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [JetBrains 學生訂閱](https://education.github.com/pack) | 軟體/數位服務 | 免費學生訂閱，可每年續訂。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Boot.dev 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 3 個月免費存取 Boot.dev 完整互動式會員資格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -76,3 +75,4 @@
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 100,000 美元 (up to $100k) 的額度 (credits) 以加速啟動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案的贊助 (Sponsorship) 支援。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon Claimable 臨時專案](https://neon.com/pricing) | VPS/雲服務 | 無需帳戶或信用卡即可獲取臨時的 Postgres 專案。未聲稱至帳戶的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 獨立伺服器終身 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享受所有獨立伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
