@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T18:05:18.538Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T20:05:17.019Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -30,5 +30,5 @@
 | [Kraken Atlassian Williams F1 Promo](https://blog.kraken.com/) | Crypto | 贏取Atlassian Williams F1賽車複製品halo（含簽名） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken bStocks to xStocks Promo](https://blog.kraken.com/) | Crypto | 將bStocks兌換為xStocks，每月獲得0.25%的促銷獎金，獎金以xStocks支付 | 約 TWD 8（AI 估） | 長期活動 | AI 預審通過 |
 | [Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | 使用Krak信用卡消費最高可獲得4%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken Holiday Deposit Promo](https://blog.kraken.com/) | Crypto | 節慶季節存款抽獎，總額500,000歐元，每存入一歐元即視為一個抽獎單位 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Holiday Deposit Promo](https://blog.kraken.com/) | Crypto | 節慶季節存款抽獎，總額500,000歐元，每存入一歐元即視為一個抽獎單位 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken ANTx Trading Promo](https://blog.kraken.com/) | Crypto | 在Kraken Pro交易ANTx，總額5,000美元獎品 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
