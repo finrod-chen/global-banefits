@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T00:05:18.344Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T02:05:16.372Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -9,9 +9,9 @@
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供標示為「Free」的遊戲，用戶可以免費取得。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Choice 會員年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | 月費 $14.99，年繳方案每月低於 $13 USD。會員在商店享最多 20% 折扣，5% 會員費支持慈善。 | 約 TWD 2,800（AI 估） | 長期活動 | 待核實 |
 | [Humble Bundle 商店限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲折扣，如 The Elder Scrolls V: Skyrim Special Edition -75%（$10.00），PRAG | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，並包含 1,000 至 2,000 個 AI 額度（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 年繳最高 40% 折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可享有最高 40% 的折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限儲存空間、Notion AI 試用功能（如生成文件、自動填充資料庫）、基礎表單與網頁發布功能，以及 Notion  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，並包含 1,000 至 2,000 個 AI 額度（視方案而定）。 | 約 TWD 3,874（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 年繳最高 40% 折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可享有最高 40% 的折扣。 | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限儲存空間、Notion AI 試用功能（如生成文件、自動填充資料庫）、基礎表單與網頁發布功能，以及 Notion  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳方案省 20%](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇「Pay yearly」年繳付款模式，最高可節省 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Microsoft Azure 免費額度與雲端服務](https://education.github.com/pack) | 軟體/數位服務 | 提供 25+ 項 Microsoft Azure 雲端服務免費存取權，以及 $100 Azure 點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 網域註冊；1 年免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

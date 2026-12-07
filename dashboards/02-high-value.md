@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T00:05:18.344Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T02:05:16.372Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,9 +47,6 @@
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 運算額度、1 GB 儲存空間、最多 2 CU (8 GB RAM) 規模、5 GB Object Stor | 約 TWD 13,000（AI 估） | 長期活動 | 待核實 |
-| [Neon 新創公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期新創公司提供最高 100,000 美元 (up to $100k) 的信用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd 專屬伺服器永久 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有專屬伺服器（dedicated servers）永久 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供給合格的新創公司最多 20 萬美元（$200,000 USD）的 AWS 促銷額度。自我資金（Self-funded）的新創可獲得最多  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 針對 AI 新創公司提供 20 萬美元（$200,000 USD）以上的 AWS 額度。額度投資規模會隨新創公司工作負載大小而調整，曾向新創 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
@@ -93,12 +90,12 @@
 | [DigitalOcean VPC 免費建立與傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立無限量的 VPC 無額外費用（Create unlimited VPCs at no additional cost）。VPC 內的資料 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費保留 IP](https://www.digitalocean.com/pricing) | VPS/雲服務 | 分配給 Droplet 時，保留 IP（Reserved IPs）是免費的（Free Reserved IPs when assigned  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Droplets 免費外發頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的外發資料傳輸（free outbound data transfer），起始額度為 500 GiB/月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可使用 90,000 GiB-seconds 免費（Use 90,000 GiB-seconds per month for free） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可使用 90,000 GiB-seconds 免費（Use 90,000 GiB-seconds per month for free） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳號每月包含 1 個免費的 Uptime Check（One Uptime Check/month included with ever | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的 Log 和 Trace 額度（included monthly allowance of 5 GB, s | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，並包含 1,000 至 2,000 個 AI 額度（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 年繳最高 40% 折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可享有最高 40% 的折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限儲存空間、Notion AI 試用功能（如生成文件、自動填充資料庫）、基礎表單與網頁發布功能，以及 Notion  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的 Log 和 Trace 額度（included monthly allowance of 5 GB, s | 約 TWD 130（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，並包含 1,000 至 2,000 個 AI 額度（視方案而定）。 | 約 TWD 3,874（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 年繳最高 40% 折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可享有最高 40% 的折扣。 | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限儲存空間、Notion AI 試用功能（如生成文件、自動填充資料庫）、基礎表單與網頁發布功能，以及 Notion  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳方案省 20%](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇「Pay yearly」年繳付款模式，最高可節省 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Microsoft Azure 免費額度與雲端服務](https://education.github.com/pack) | 軟體/數位服務 | 提供 25+ 項 Microsoft Azure 雲端服務免費存取權，以及 $100 Azure 點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 網域註冊；1 年免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -116,3 +113,7 @@
 | [Kraken 節日儲值抽獎](https://blog.kraken.com/) | Crypto | 儲值歐元即可獲得抽獎資格，總獎金高達 500,000 歐元 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Pro ANTx 交易獎勵](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx 代幣，有機會贏取總計 5,000 美元的獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域首年銷售促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域擴充名（如 .xyz, .blog, .online, .dev, .app 等）提供首年特惠價，部分價格遠低於常態價（例如 .xy | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案，每個專案每月 100 CU-hours 計算資源、1 GB 儲存空間、最多 2 CU (8 GB | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 100,000 美元 (up to $100k) 的額度 (credits) 以加速啟動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案的贊助 (Sponsorship) 支援。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Claimable 臨時專案](https://neon.com/pricing) | VPS/雲服務 | 無需帳戶或信用卡即可獲取臨時的 Postgres 專案。未聲稱至帳戶的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
