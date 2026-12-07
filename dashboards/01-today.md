@@ -1,16 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T04:05:16.099Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T06:05:18.015Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供給合格的新創公司最多 20 萬美元（$200,000 USD）的 AWS 促銷額度。自我資金（Self-funded）的新創可獲得最多  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 針對 AI 新創公司提供 20 萬美元（$200,000 USD）以上的 AWS 額度。額度投資規模會隨新創公司工作負載大小而調整，曾向新創 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供標示為「Free」的遊戲，用戶可以免費取得。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice 會員年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | 月費 $14.99，年繳方案每月低於 $13 USD。會員在商店享最多 20% 折扣，5% 會員費支持慈善。 | 約 TWD 2,800（AI 估） | 長期活動 | 待核實 |
-| [Humble Bundle 商店限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲折扣，如 The Elder Scrolls V: Skyrim Special Edition -75%（$10.00），PRAG | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 每月 $0，包含有限的 AI 使用量、有限的 Chat 請求、有限的 Grok Build agent 請求，以及 X 平台的貼文、回覆和追 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Claude 年繳折扣優惠](https://claude.com/pricing) | AI 工具 | Pro 方案年繳價格為 $17/月（總計 $200 預付），相較於月繳 $20/月享有折扣。 | 約 TWD 1,152（AI 估） | 長期活動 | 待核實 |
 | [Claude Max 方案 API 點數贈送](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案 ($100/月) 每月可獲得 $100 的 API 點數，可用於在 Claude Platform 上開發。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
@@ -63,16 +58,19 @@
 | [Notion 教育版方案](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Notion Education 方案（包含 Plus 方案功能、增強共享與協作、更長頁面歷史），並增加 AI 回應額度。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Heroku 月度點數回饋](https://education.github.com/pack) | 軟體/數位服務 | 每月 $13 USD 點數，持續 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 無限代碼補全、GitHub AI 點數額度，以及有限的聊天與 Agent 使用（僅限自動模型選擇）。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
-| [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 3 個月免費存取權。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [JetBrains 學生訂閱](https://education.github.com/pack) | 軟體/數位服務 | 免費學生訂閱，可每年續訂。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Boot.dev 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 3 個月免費存取 Boot.dev 完整互動式會員資格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Prop 節日抽獎](https://blog.kraken.com/) | Crypto | 有機會獲得最高 50,000 美元現金獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [bStocks 換 xStocks 促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks 可獲得 0.25% 的每月促銷獎金，獎金以 xStocks 支付 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken 節日儲值抽獎](https://blog.kraken.com/) | Crypto | 儲值歐元即可獲得抽獎資格，總獎金高達 500,000 歐元 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Pro ANTx 交易獎勵](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx 代幣，有機會贏取總計 5,000 美元的獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域首年銷售促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域擴充名（如 .xyz, .blog, .online, .dev, .app 等）提供首年特惠價，部分價格遠低於常態價（例如 .xy | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 3 個月免費存取權。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [JetBrains 學生訂閱](https://education.github.com/pack) | 軟體/數位服務 | 免費學生訂閱，可每年續訂。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Boot.dev 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 3 個月免費存取 Boot.dev 完整互動式會員資格。 | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Prop 節日抽獎](https://blog.kraken.com/) | Crypto | 有機會獲得最高 50,000 美元現金獎勵 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [bStocks 換 xStocks 促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks 可獲得 0.25% 的每月促銷獎金，獎金以 xStocks 支付 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken 節日儲值抽獎](https://blog.kraken.com/) | Crypto | 儲值歐元即可獲得抽獎資格，總獎金高達 500,000 歐元 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken Pro ANTx 交易獎勵](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx 代幣，有機會贏取總計 5,000 美元的獎勵 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域首年銷售促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域擴充名（如 .xyz, .blog, .online, .dev, .app 等）提供首年特惠價，部分價格遠低於常態價（例如 .xy | 約 TWD 120（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案，每個專案每月 100 CU-hours 計算資源、1 GB 儲存空間、最多 2 CU (8 GB | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 100,000 美元 (up to $100k) 的額度 (credits) 以加速啟動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案的贊助 (Sponsorship) 支援。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon Claimable 臨時專案](https://neon.com/pricing) | VPS/雲服務 | 無需帳戶或信用卡即可獲取臨時的 Postgres 專案。未聲稱至帳戶的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 獨立伺服器終身 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享受所有獨立伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。自創型 (Self-funded) 新創最高可獲 5,000 美元（起始為 1,000 美 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | Start your game collection with special limited-time deals. (頁面未提供具體折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員每月可獲得精心挑選的 PC 遊戲；會員在商店消費可節省最高 20%；年繳方案每月低於 13 美元；每月 5% | 免費（價值視使用而定） | 長期活動 | 待核實 |
