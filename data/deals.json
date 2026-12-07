@@ -2045,282 +2045,6 @@
     }
   },
   {
-    "id": "porkbun-domains-20261207-1",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 網域首年銷售促銷",
-    "category": "vps-cloud",
-    "summary": "多款網域擴充名（如 .xyz, .blog, .online, .dev, .app 等）提供首年特惠價，部分價格遠低於常態價（例如 .xyz 首年 $2.04 vs 常態 $14.21，.online 首年 $1.96 vs 常態 $28.84）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "搜尋或選擇欲註冊的網域擴充名",
-      "確認顯示為 '1st Yr Sale!' 或 'first year sale' 的價格",
-      "將網域加入購物車並完成註冊付款"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-07T00:07:32.988Z",
-    "lastVerified": "2026-12-07",
-    "risks": "首年優惠結束後，續訂與轉入價格將恢復為較高的常態價格（Regular Price）；部分熱門擴充名（如 .inc, .rich, .game）仍維持高價或無顯著首年折扣。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-07T06:05:18.015Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示多款網域擴充名提供首年銷售價格（1st Yr Sale），且價格明顯低於常態價格。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": ".xyz\n2.04 first year sale\n$14.21 regular price\n... .online\n1.96 first year sale\n$28.84 regular price",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 120,
-      "basis": "ai-estimate",
-      "note": "以頁面標示的最低首年促銷價 .online $1.96 為例，換算約為新台幣 60 元；考慮到其他便宜擴充名如 .xyz $2.04，整體首年註冊成本極低，保守估算其價值約相當於節省註冊費差額，取整數約 120 元作為參考基準。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261207-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案",
-    "category": "vps-cloud",
-    "summary": "永久免費，無需信用卡。包含 100 個專案，每個專案每月 100 CU-hours 計算資源、1 GB 儲存空間、最多 2 CU (8 GB RAM) 規格、無限團隊成員、5 GB 物件儲存、Functions 100 個 active capacity-hours 及 400 個 waiting capacity-hours、每月 100 萬次 invocations。AI Gateway 在 Beta 期間免費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無需信用卡。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Neon 帳戶",
-      "使用 Free 方案開始建置"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-07T02:05:44.984Z",
-    "lastVerified": "2026-12-07",
-    "risks": "若專案超過每月 100 CU-hours 或 5 GB 網路傳輸，計算資源將暫停至下一個計費週期；若儲存空間超過限制，增加儲存空間的操作將失敗。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-07T08:05:17.661Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供包含特定資源額度（100 專案、CU-hours 等）的永久免費方案，且無需信用卡。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\n$0\nBuild and learn free with no time limits and no credit card required.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "no time limits and no credit card required.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "neon-pricing-20261207-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon 新創企業計畫 (Startup Program)",
-    "category": "vps-cloud",
-    "summary": "早期新創企業可獲得最高 100,000 美元 (up to $100k) 的額度 (credits) 以加速啟動。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是早期新創企業 (Early-stage startups)。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "申請 Startup Program"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-07T02:05:44.984Z",
-    "lastVerified": "2026-12-07",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-07T08:05:17.661Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供特定資格的企業最高10萬美元額度補貼。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Launch faster with up to $100k in credits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Early-stage startups",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "100000"
-      ]
-    }
-  },
-  {
-    "id": "neon-pricing-20261207-3",
-    "sourceId": "neon-pricing",
-    "name": "Neon 開源專案計畫 (Open Source Program)",
-    "category": "vps-cloud",
-    "summary": "提供給開源專案的贊助 (Sponsorship) 支援。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須維護開源專案 (Open source projects)。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "申請 Open Source Program"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-07T02:05:44.984Z",
-    "lastVerified": "2026-12-07",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-07T08:05:17.661Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該方案針對特定群體（開源專案維護者）提供贊助支持，屬於專利的激勵或補貼計畫，而非標準定價。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sponsorship for the open source you maintain.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Open source projects",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "neon-pricing-20261207-4",
-    "sourceId": "neon-pricing",
-    "name": "Neon Claimable 臨時專案",
-    "category": "vps-cloud",
-    "summary": "無需帳戶或信用卡即可獲取臨時的 Postgres 專案。未聲稱至帳戶的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需在 72 小時內聲稱至 Neon 帳戶以保留專案。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 Claimable Neon 功能生成專案",
-      "在 72 小時內將專案聲稱至 Neon 帳戶"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-07T02:05:44.984Z",
-    "lastVerified": "2026-12-07",
-    "risks": "若未能在 72 小時內聲稱專案，將無法保留。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-07T08:05:17.661Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供無帳戶、無信用卡即可運行的臨時 Postgres 專案與資源額度。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Claimable Neon gives you, or an AI agent working for you, an instant Postgres project with no account and no credit card. Claim it to a Neon account within 72 hours to keep it. Unclaimed projects are capped at 100 MB of storage and 1 GB of ",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Claim it to a Neon account within 72 hours to keep it.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "racknerd-specials-20261207-1",
     "sourceId": "racknerd-specials",
     "name": "RackNerd 獨立伺服器終身 15% 折扣",
@@ -3787,7 +3511,34 @@
     "lastVerified": "2026-12-07",
     "risks": "超出免費額度後將依付費標準收費。",
     "status": "pending",
-    "reviewAttempts": 1
+    "review": {
+      "at": "2026-12-07T14:05:18.697Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該內容明確列出Workers KV免費層次的儲存空間與請求數額度。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Stored Data 1 GB Read Requests 100,000 / day Write, Delete, List requests 1,000 / day",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 325,
+      "basis": "ai-estimate",
+      "note": "假設使用者每個月都完全用盡1GB儲存空間與免費請求額度，保守估算1GB空間成本約1美元，每年總價值約12美元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20261207-1",
@@ -3944,7 +3695,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-07T10:06:38.260Z",
     "lastVerified": "2026-12-07",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T14:05:18.697Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動要求使用者質押特定代幣以領取空投獎勵，屬於空投積分性質的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Launchpool Project #388: XAUT (Tether Gold). Stake USDT, GT, or XAUT to Claim Airdrops",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261207-4",
@@ -3972,7 +3755,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-07T10:06:38.260Z",
     "lastVerified": "2026-12-07",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T14:05:18.697Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示為「Top」且標題為利率上調至特定最高值，屬於激勵性質的金融優惠（類似限時折扣或獎勵利率）。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Raises BTC and ETH Staking APRs: Up to 5.50%",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261207-5",
@@ -4001,7 +3816,47 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-07T10:06:38.260Z",
     "lastVerified": "2026-12-07",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T14:05:18.697Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "活動提供特定獎勵（USDT與加碼券），屬於限時激勵/空投性質。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Auto-Invest Championship: Share 20,000 USDT and Win a 5% APR Boost Voucher",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "explicit-amount",
+      "usd": 20000,
+      "quote": "Share 20,000 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261207-6",
@@ -4030,7 +3885,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-07T10:06:38.260Z",
     "lastVerified": "2026-12-07",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T14:05:18.697Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "活動標註為限時（Limited-Time）且提供高於常態的利率優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Earn Limited-Time Rate-Up Fest: Meet the Net Deposit Threshold to Earn Up to 10% APR",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Meet the Net Deposit Threshold",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 150000,
+      "basis": "ai-estimate",
+      "note": "假設存款額為 5000 美元，按最高 10% 年化利率計算，一年收益約 500 美元，換算成新台幣約 15 萬。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20261207-7",
@@ -4058,7 +3951,47 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-07T10:06:38.260Z",
     "lastVerified": "2026-12-07",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T14:05:18.697Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動為特定產品的限時或特定事件空投獎勵（Airdrop），屬於推廣方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "CFD Gold Airdrop: Rewards Worth 720,000 USDx, Up to 1,852 USDT Worth of XAUT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 59264,
+      "basis": "explicit-amount",
+      "usd": 1852,
+      "quote": "1,852 USDT Worth of XAUT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261207-8",
@@ -4086,7 +4019,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-07T10:06:38.260Z",
     "lastVerified": "2026-12-07",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T14:05:18.697Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目為標註為“Lucky Draw”的限時活動，提供獎勵機會，屬於推廣性質而非常態定價。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Convert Lucky Draw: Unlock Multiple Rewards with $1, Win Up to 0.01 BTC",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Convert Lucky Draw: Unlock Multiple Rewards with $1, Win Up to 0.01 BTC",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261207-9",
@@ -4114,7 +4079,46 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-07T10:06:38.260Z",
     "lastVerified": "2026-12-07",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-07T14:05:18.697Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動提供首單交易神秘盒子及最高 1 個 XAUT 的現金回饋或獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "CFD Gold Cashback: First-Trade Mystery Boxes and Up to 1 XAUT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "CFD Gold Cashback: First-Trade Mystery Boxes and Up to 1 XAUT",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 96000,
+      "basis": "ai-estimate",
+      "usd": 3000,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；XAUT（Tether Gold）追蹤黃金價格，1 XAUT 價值約等於 1 盎司黃金，目前市場價格約 3,000 美元。",
+      "confidence": "low"
+    }
   },
   {
     "id": "gate-announce-20261207-10",
@@ -4570,6 +4574,262 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-07T12:07:25.454Z",
     "lastVerified": "2026-12-07",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261207-1",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 WHOIS 隱私保護",
+    "category": "vps-cloud",
+    "summary": "免費提供 WHOIS 隱私保護功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊或持有網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-07T14:05:45.036Z",
+    "lastVerified": "2026-12-07",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261207-2",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 SSL 憑證",
+    "category": "vps-cloud",
+    "summary": "免費提供 SSL 憑證。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 Porkbun 託管網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-07T14:05:45.036Z",
+    "lastVerified": "2026-12-07",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261207-3",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 Email 轉發",
+    "category": "vps-cloud",
+    "summary": "免費提供 Email 轉發服務。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "設定 Email 轉發規則"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-07T14:05:45.036Z",
+    "lastVerified": "2026-12-07",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261207-4",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 URL 轉發",
+    "category": "vps-cloud",
+    "summary": "免費提供 URL 轉發功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "設定 URL 轉發"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-07T14:05:45.036Z",
+    "lastVerified": "2026-12-07",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261207-5",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 API & MCP",
+    "category": "vps-cloud",
+    "summary": "免費提供 API 與 MCP 存取。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Porkbun API 文件"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-07T14:05:45.036Z",
+    "lastVerified": "2026-12-07",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261207-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月提供 100 個專案，每個專案包含 100 CU-小時 計算額度、1 GB 儲存空間、5 GB 網路傳輸、5 GB Object Storage 以及 1M 次 Functions 呼叫。方案永久有效，非試用期。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無需信用卡，無時間限制。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Get started」或「Sign up」註冊帳戶",
+      "建立專案並使用免費額度"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-07T14:06:04.205Z",
+    "lastVerified": "2026-12-07",
+    "risks": "超過 100 CU-小時或 5 GB 網路傳輸時，專案計算將暫停至下一個帳單週期；超過 1 GB 儲存空間或總計 20 GB 時，儲存操作會失敗；專案分支超過 10 個後無法建立新分支。",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261207-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon 創新的啟動專案信用額度 (Startup Program)",
+    "category": "vps-cloud",
+    "summary": "早期創新的企業可獲得最高 10 萬美元 (up to $100k) 的額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為早期創新的企業 (Early-stage startups)。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Learn more about Early-stage startups」",
+      "申請參與創新的啟動專案"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-07T14:06:04.205Z",
+    "lastVerified": "2026-12-07",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261207-3",
+    "sourceId": "neon-pricing",
+    "name": "Neon 開源專案贊助計畫 (Open Source Program)",
+    "category": "vps-cloud",
+    "summary": "為維護的開源專案提供贊助 (Sponsorship)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為開源專案 (Open source projects)。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Learn more about Open source projects」",
+      "申請開源贊助"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-07T14:06:04.205Z",
+    "lastVerified": "2026-12-07",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261207-4",
+    "sourceId": "neon-pricing",
+    "name": "Neon 無帳號體驗 (Claimable Neon)",
+    "category": "vps-cloud",
+    "summary": "提供即時的 Postgres 專案，無需帳號與信用卡。未申領的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需在 72 小時內申領至 Neon 帳號以保留專案。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Claimable Neon 功能建立專案",
+      "在 72 小時內申領至 Neon 帳號"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-07T14:06:04.205Z",
+    "lastVerified": "2026-12-07",
+    "risks": "若 72 小時內未申領至帳號，專案將無法保留或受限于低規格上限。",
     "status": "pending"
   }
 ]

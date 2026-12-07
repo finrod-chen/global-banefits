@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T12:05:18.774Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T14:05:18.697Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,11 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域首年銷售促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域擴充名（如 .xyz, .blog, .online, .dev, .app 等）提供首年特惠價，部分價格遠低於常態價（例如 .xy | 約 TWD 120（AI 估） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案，每個專案每月 100 CU-hours 計算資源、1 GB 儲存空間、最多 2 CU (8 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 100,000 美元 (up to $100k) 的額度 (credits) 以加速啟動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案的贊助 (Sponsorship) 支援。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon Claimable 臨時專案](https://neon.com/pricing) | VPS/雲服務 | 無需帳戶或信用卡即可獲取臨時的 Postgres 專案。未聲稱至帳戶的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd 獨立伺服器終身 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享受所有獨立伺服器（dedicated servers）終身 15% 折扣。 | 約 TWD 45,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。自創型 (Self-funded) 新創最高可獲 5,000 美元（起始為 1,000 美 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | Start your game collection with special limited-time deals. (頁面未提供具體折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -75,16 +70,16 @@
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次請求 CPU 時間 10ms。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hours 記憶體、375 vCPU-min CPU、200 GB-hours 磁碟空間以及 1 TB 網路輸出流量（北 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次標準 Class A 操作、1,000 萬次標準 Class B 操作。 | 約 TWD 54（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列表請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列表請求。 | 約 TWD 325（AI 估） | 長期活動 | 待核實 |
 | [Gate 新戶註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取總值超過 10,000 USDT 的獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
 | [Gate GUSD 利率上調與贖回限制](https://www.gate.com/announcements) | Crypto | GUSD 年化利率上調至 3.5%，同時暫停免費贖回功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Launchpool #388 XAUT 空投活動](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT 空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate BTC 與 ETH 質押利率上調](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 的質押年化利率上調至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 自動投資錦標賽](https://www.gate.com/announcements) | Crypto | 分享活動可贏取 5% APR 加碼券，總獎勵池 20,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Earn 限時利率上調節](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻即可賺取最高 10% 的年化收益率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD Gold 空投活動](https://www.gate.com/announcements) | Crypto | 總獎勵價值 720,000 USDx，最高可領 1,852 USDT 等值的 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 自動投資錦標賽](https://www.gate.com/announcements) | Crypto | 分享活動可贏取 5% APR 加碼券，總獎勵池 20,000 USDT | 約 TWD 640,000（AI 估） | 長期活動 | 待核實 |
+| [Gate Earn 限時利率上調節](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻即可賺取最高 10% 的年化收益率 | 約 TWD 150,000（AI 估） | 長期活動 | 待核實 |
+| [Gate CFD Gold 空投活動](https://www.gate.com/announcements) | Crypto | 總獎勵價值 720,000 USDx，最高可領 1,852 USDT 等值的 XAUT | 約 TWD 59,264（AI 估） | 長期活動 | 待核實 |
 | [Gate Convert 幸運抽獎活動](https://www.gate.com/announcements) | Crypto | 花費 1 美元即可解鎖多重獎勵，最高可贏 0.01 BTC | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD Gold 現金回饋活動](https://www.gate.com/announcements) | Crypto | 首單交易可獲得神秘盒子，最高可贏 1 個 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Gold 現金回饋活動](https://www.gate.com/announcements) | Crypto | 首單交易可獲得神秘盒子，最高可贏 1 個 XAUT | 約 TWD 96,000（AI 估） | 長期活動 | 待核實 |
 | [Gate 股票回撤返現計劃](https://www.gate.com/announcements) | Crypto | 提供股票交易的額外保護層（回撤返現機制） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate ETF 尋寶節第 13 期](https://www.gate.com/announcements) | Crypto | 每次抽獎最高可贏 88 USDT，交易總計最高可贏 900 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新用戶可獲得 200 美元額度，有效期 60 天，無需信用卡即可開始使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -101,3 +96,12 @@
 | [Krak Credit Card Cashback](https://blog.kraken.com/) | Crypto | 使用Krak信用卡消費最高可獲得4%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Holiday Deposit Promo](https://blog.kraken.com/) | Crypto | 節慶季節存款抽獎，總額500,000歐元，每存入一歐元即視為一個抽獎單位 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken ANTx Trading Promo](https://blog.kraken.com/) | Crypto | 在Kraken Pro交易ANTx，總額5,000美元獎品 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 WHOIS 隱私保護功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 URL 轉發功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 與 MCP 存取。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月提供 100 個專案，每個專案包含 100 CU-小時 計算額度、1 GB 儲存空間、5 GB 網路傳輸、5 GB Object Sto | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 創新的啟動專案信用額度 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期創新的企業可獲得最高 10 萬美元 (up to $100k) 的額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源專案贊助計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 無帳號體驗 (Claimable Neon)](https://neon.com/pricing) | VPS/雲服務 | 提供即時的 Postgres 專案，無需帳號與信用卡。未申領的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
