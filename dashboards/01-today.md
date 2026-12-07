@@ -1,23 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T08:05:17.661Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T08:59:46.218Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 高額匯款折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 GBP 或等值貨幣時，Wise 將對其手續費進行折扣（discount our fee）。 | 約 TWD 6,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Wise 免費帳戶開戶](https://wise.com/) | 海外銀行/卡 | 提供免費開立帳戶的服務（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，提供 Fast, Easy-to-use DNS、Unmetered DDoS Protection、CDN、Universal | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0 forever），適用於 50 人以下團隊或企業概念驗證測試，提供社群論壇和 Discord 支援，標準日誌保留最長 24  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 萬次請求，每次請求 10 毫秒 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月包含 25 GiB-hours 記憶體、375 vCPU-minutes CPU、200 GB-hours 磁碟空間、1 TB | 約 TWD 1,561（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Durable Objects Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 100,000 次請求、每天 13,000 GB-s 持續時間、每天 50M SQL 讀取行數、每天 100K SQL 寫入 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Browser Rendering Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 分鐘瀏覽器小時、3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workflows Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 萬次請求、每次調用 10 毫秒 CPU 時間、1 GB 儲存空間。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare R2 Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 10 GB 標準儲存、每月 100 萬次 Class A 操作、每月 1000 萬次 Class B 操作。 | 約 TWD 140（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers KV Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列出請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 新戶註冊 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 5 Million USDT 市場波動救濟活動](https://www.gate.com/announcements) | Crypto | 領取 100 USDT，新用戶可額外獲得 50 USDT 獎勵。 | 約 TWD 4,710（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate GUSD 利率與免費贖回暫停公告](https://www.gate.com/announcements) | Crypto | GUSD 利率提升至 3.5%，同時暫停免費贖回。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -61,16 +49,26 @@
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。自創型 (Self-funded) 新創最高可獲 5,000 美元（起始為 1,000 美 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | Start your game collection with special limited-time deals. (頁面未提供具體折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Choice 會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員每月可獲得精心挑選的 PC 遊戲；會員在商店消費可節省最高 20%；年繳方案每月低於 13 美元；每月 5% | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
-| [OpenAI ChatGPT Business 限時 2x 用量與快速模式優惠](https://openai.com/chatgpt/pricing/) | AI 工具 | 在 12 月 7 日之前註冊 ChatGPT Business，即可在 12 月 31 日前免費獲得所有座位 2 倍包含用量及快速模式，不收 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
-| [OpenAI ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供免費方案，包含無限文字聊天（受濫用護欄限制）、有限訊息上傳、有限圖片生成、有限語音聊天、有限深度研究、有限記憶與上下文、有限 Codex | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Pro 年繳方案](https://claude.com/pricing) | AI 工具 | Pro 方案月費 $17（年繳總價 $200 一次付清），月繳為 $20 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲得每月 $100 的 API 額度（API credits），用於在 Claude Platform  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲得每月 $200 的 API 額度（API credits），高於 Max 方案的 $100 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳方案免費兩個月](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可獲得 2 個月的免費服務（相對於月繳價格，實際支付 10 個月的費用）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [OpenAI ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供免費方案，包含無限文字聊天（受濫用護欄限制）、有限訊息上傳、有限圖片生成、有限語音聊天、有限深度研究、有限記憶與上下文、有限 Codex | 約 TWD 42,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Claude Pro 年繳方案](https://claude.com/pricing) | AI 工具 | Pro 方案月費 $17（年繳總價 $200 一次付清），月繳為 $20 | 約 TWD 544（AI 估） | 長期活動 | 待核實 |
+| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲得每月 $100 的 API 額度（API credits），用於在 Claude Platform  | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲得每月 $200 的 API 額度（API credits），高於 Max 方案的 $100 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案免費兩個月](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可獲得 2 個月的免費服務（相對於月繳價格，實際支付 10 個月的費用）。 | 約 TWD 384（AI 估） | 長期活動 | 待核實 |
 | [玉山信用卡年末犒賞計畫](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 年末促銷活動，具體優惠內容未詳列於此頁。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 消費最高可獲得 5,875 元回饋。 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
-| [玉山冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高可再獲得 10,000 點玉山 e point。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 消費最高可獲得 5,875 元回饋。 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
+| [玉山冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高可再獲得 10,000 點玉山 e point。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
 | [玉山環球賞 (啟用優惠)](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用指定的玉山萬事達卡可享最高 20% 現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡繳學費 0利率分期](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率分期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山信用卡綁定全支付支付稅費，享 3% 全點回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 JCB 卡預訂日本飯店最高享 14% 折扣；使用玉山 Visa 卡訂房享 8% 折扣且無上限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 30% off Copilot Fusion 限時優惠](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生免費方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot Student 方案（頁面未標示具體費用，通常為免費，但僅提取明確文字：經驗證的學生可存取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [OKX 2026 Year-End Gift Announcement](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面僅列出活動標題「2026 Year-End Gift Announcement」，未提供具體優惠內容、數字或條件。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 大額匯款手續費折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 GBP 或等值貨幣時，Wise 會對手續費提供折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise Assets 定期存款收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 可對日常餘額賺取 3.47% 的可變利率收益。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，提供無限 DDoS 防護、CDN、通用 SSL 憑證、WAF 等核心功能，適合個人或業餘專案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Zero Trust 免費方案 (Teams under 50 users)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供最多 50 位使用者的團隊或企業概念驗證測試，永久 $0。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次請求 CPU 時間 10ms。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hours 記憶體、375 vCPU-min CPU、200 GB-hours 磁碟空間以及 1 TB 網路輸出流量（北 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次標準 Class A 操作、1,000 萬次標準 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列表請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

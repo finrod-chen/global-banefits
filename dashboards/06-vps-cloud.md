@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T08:05:17.661Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T08:59:46.218Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,15 +13,6 @@
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，提供 Fast, Easy-to-use DNS、Unmetered DDoS Protection、CDN、Universal | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0 forever），適用於 50 人以下團隊或企業概念驗證測試，提供社群論壇和 Discord 支援，標準日誌保留最長 24  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 萬次請求，每次請求 10 毫秒 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月包含 25 GiB-hours 記憶體、375 vCPU-minutes CPU、200 GB-hours 磁碟空間、1 TB | 約 TWD 1,561（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Durable Objects Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 100,000 次請求、每天 13,000 GB-s 持續時間、每天 50M SQL 讀取行數、每天 100K SQL 寫入 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Browser Rendering Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 分鐘瀏覽器小時、3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workflows Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每天 10 萬次請求、每次調用 10 毫秒 CPU 時間、1 GB 儲存空間。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare R2 Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 10 GB 標準儲存、每月 100 萬次 Class A 操作、每月 1000 萬次 Class B 操作。 | 約 TWD 140（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers KV Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度：每月 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列出請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案起價 $12/月，包含免費的控制平面（free control plane）以及免費的頻寬額度（free band | 約 TWD 384（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 起價 $0/月。包含免費的容器註冊表，限制為 1 個 repository 和 500 MiB 的儲存 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Cloud Firewalls 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的雲端防火牆（Free cloud firewalls）。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
@@ -39,3 +30,9 @@
 | [Neon Claimable 臨時專案](https://neon.com/pricing) | VPS/雲服務 | 無需帳戶或信用卡即可獲取臨時的 Postgres 專案。未聲稱至帳戶的專案儲存空間上限為 100 MB，網路傳輸上限為 1 GB。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd 獨立伺服器終身 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享受所有獨立伺服器（dedicated servers）終身 15% 折扣。 | 約 TWD 45,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。自創型 (Self-funded) 新創最高可獲 5,000 美元（起始為 1,000 美 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，提供無限 DDoS 防護、CDN、通用 SSL 憑證、WAF 等核心功能，適合個人或業餘專案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Zero Trust 免費方案 (Teams under 50 users)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供最多 50 位使用者的團隊或企業概念驗證測試，永久 $0。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次請求 CPU 時間 10ms。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hours 記憶體、375 vCPU-min CPU、200 GB-hours 磁碟空間以及 1 TB 網路輸出流量（北 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次標準 Class A 操作、1,000 萬次標準 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列表請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T08:05:17.661Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T08:59:46.218Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -22,3 +22,4 @@
 | [bStocks 換 xStocks 促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks 可獲得 0.25% 的每月促銷獎金，獎金以 xStocks 支付 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken 節日儲值抽獎](https://blog.kraken.com/) | Crypto | 儲值歐元即可獲得抽獎資格，總獎金高達 500,000 歐元 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken Pro ANTx 交易獎勵](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx 代幣，有機會贏取總計 5,000 美元的獎勵 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [OKX 2026 Year-End Gift Announcement](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面僅列出活動標題「2026 Year-End Gift Announcement」，未提供具體優惠內容、數字或條件。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
