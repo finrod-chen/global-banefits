@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T08:59:46.218Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T10:05:17.430Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -29,5 +29,4 @@
 | [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲得每月 $100 的 API 額度（API credits），用於在 Claude Platform  | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲得每月 $200 的 API 額度（API credits），高於 Max 方案的 $100 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案免費兩個月](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可獲得 2 個月的免費服務（相對於月繳價格，實際支付 10 個月的費用）。 | 約 TWD 384（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 30% off Copilot Fusion 限時優惠](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
-| [GitHub Copilot 學生免費方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot Student 方案（頁面未標示具體費用，通常為免費，但僅提取明確文字：經驗證的學生可存取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生免費方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot Student 方案（頁面未標示具體費用，通常為免費，但僅提取明確文字：經驗證的學生可存取 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |

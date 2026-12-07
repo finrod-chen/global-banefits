@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-07T08:59:46.218Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-07T10:05:17.430Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,25 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存、無限制 API 請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 付費方案每月包含 $10 的計算資源額度（Compute Credits），足以覆蓋一個 Micro 實例。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Gate 新戶註冊 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 5 Million USDT 市場波動救濟活動](https://www.gate.com/announcements) | Crypto | 領取 100 USDT，新用戶可額外獲得 50 USDT 獎勵。 | 約 TWD 4,710（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate GUSD 利率與免費贖回暫停公告](https://www.gate.com/announcements) | Crypto | GUSD 利率提升至 3.5%，同時暫停免費贖回。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 免費網格機器人工具](https://www.gate.com/announcements) | Crypto | 領取 15 個免費熱門網格機器人，回頭客享有專屬獎勵。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 周末電力站 TSLAG 領取活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 0.15 TSLAG，交易可再賺 0.3 TSLAG。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Kubernetes 免費控制平面與頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案起價 $12/月，包含免費的控制平面（free control plane）以及免費的頻寬額度（free band | 約 TWD 384（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 起價 $0/月。包含免費的容器註冊表，限制為 1 個 repository 和 500 MiB 的儲存 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Cloud Firewalls 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的雲端防火牆（Free cloud firewalls）。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 免費 DNS 管理](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理服務（Free DNS management）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean VPC 免費建立與傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立無限量的 VPC 無額外費用（Create unlimited VPCs at no additional cost）。VPC 內的資料 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費保留 IP](https://www.digitalocean.com/pricing) | VPS/雲服務 | 分配給 Droplet 時，保留 IP（Reserved IPs）是免費的（Free Reserved IPs when assigned  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Droplets 免費外發頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的外發資料傳輸（free outbound data transfer），起始額度為 500 GiB/月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可使用 90,000 GiB-seconds 免費（Use 90,000 GiB-seconds per month for free） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳號每月包含 1 個免費的 Uptime Check（One Uptime Check/month included with ever | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的 Log 和 Trace 額度（included monthly allowance of 5 GB, s | 約 TWD 130（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，並包含 1,000 至 2,000 個 AI 額度（視方案而定）。 | 約 TWD 3,874（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 年繳最高 40% 折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可享有最高 40% 的折扣。 | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 $0，提供有限儲存空間、Notion AI 試用功能（如生成文件、自動填充資料庫）、基礎表單與網頁發布功能，以及 Notion  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳方案省 20%](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇「Pay yearly」年繳付款模式，最高可節省 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Microsoft Azure 免費額度與雲端服務](https://education.github.com/pack) | 軟體/數位服務 | 提供 25+ 項 Microsoft Azure 雲端服務免費存取權，以及 $100 Azure 點數。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
@@ -98,12 +79,11 @@
 | [玉山信用卡年末犒賞計畫](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 年末促銷活動，具體優惠內容未詳列於此頁。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 消費最高可獲得 5,875 元回饋。 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
 | [玉山冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高可再獲得 10,000 點玉山 e point。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
-| [玉山環球賞 (啟用優惠)](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用指定的玉山萬事達卡可享最高 20% 現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山環球賞 (啟用優惠)](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用指定的玉山萬事達卡可享最高 20% 現金回饋。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡繳學費 0利率分期](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率分期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山信用卡綁定全支付支付稅費，享 3% 全點回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 JCB 卡預訂日本飯店最高享 14% 折扣；使用玉山 Visa 卡訂房享 8% 折扣且無上限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 30% off Copilot Fusion 限時優惠](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
-| [GitHub Copilot 學生免費方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot Student 方案（頁面未標示具體費用，通常為免費，但僅提取明確文字：經驗證的學生可存取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山信用卡綁定全支付支付稅費，享 3% 全點回饋。 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
+| [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 JCB 卡預訂日本飯店最高享 14% 折扣；使用玉山 Visa 卡訂房享 8% 折扣且無上限。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot 學生免費方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot Student 方案（頁面未標示具體費用，通常為免費，但僅提取明確文字：經驗證的學生可存取 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
 | [OKX 2026 Year-End Gift Announcement](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面僅列出活動標題「2026 Year-End Gift Announcement」，未提供具體優惠內容、數字或條件。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 大額匯款手續費折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 GBP 或等值貨幣時，Wise 會對手續費提供折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise Assets 定期存款收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 可對日常餘額賺取 3.47% 的可變利率收益。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -113,3 +93,21 @@
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hours 記憶體、375 vCPU-min CPU、200 GB-hours 磁碟空間以及 1 TB 網路輸出流量（北 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次標準 Class A 操作、1,000 萬次標準 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列表請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 新戶註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取總值超過 10,000 USDT 的獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate GUSD 利率上調與贖回限制](https://www.gate.com/announcements) | Crypto | GUSD 年化利率上調至 3.5%，同時暫停免費贖回功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Launchpool #388 XAUT 空投活動](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以領取 XAUT 空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate BTC 與 ETH 質押利率上調](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 的質押年化利率上調至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 自動投資錦標賽](https://www.gate.com/announcements) | Crypto | 分享活動可贏取 5% APR 加碼券，總獎勵池 20,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Earn 限時利率上調節](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻即可賺取最高 10% 的年化收益率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Gold 空投活動](https://www.gate.com/announcements) | Crypto | 總獎勵價值 720,000 USDx，最高可領 1,852 USDT 等值的 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Convert 幸運抽獎活動](https://www.gate.com/announcements) | Crypto | 花費 1 美元即可解鎖多重獎勵，最高可贏 0.01 BTC | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Gold 現金回饋活動](https://www.gate.com/announcements) | Crypto | 首單交易可獲得神秘盒子，最高可贏 1 個 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 股票回撤返現計劃](https://www.gate.com/announcements) | Crypto | 提供股票交易的額外保護層（回撤返現機制） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate ETF 尋寶節第 13 期](https://www.gate.com/announcements) | Crypto | 每次抽獎最高可贏 88 USDT，交易總計最高可贏 900 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新用戶可獲得 200 美元額度，有效期 60 天，無需信用卡即可開始使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費平台功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建立 3 個靜態網站、無限 VPC、免費入站數據傳輸、免費保留 IP（綁定於 Droplet）、免費 DNS 管理、免費容器註冊表（1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 新用戶 200 美元 60 天額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新用戶可獲得 200 美元、期限為 60 天的免費額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、5 GB 快取出站流量、1 GB 檔案儲存空間。免 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算額度優惠](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro, Team, Enterprise）每月包含 $10 的計算額度（Compute Credits），足以覆蓋一個 Micr | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供7天免費試用，試用期間包含1,000或2,000 AI積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳9折優惠](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可享受最高40%的折扣（Save up to 40% yearly）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
