@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T18:05:17.279Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T19:06:58.345Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,9 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [RackNerd 獨立伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用 Promo code: 15OFFDEDI 可享獨立伺服器 (dedicated servers) 終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供 1GB ($21.99/年)、2GB ($35.99/年)、4GB ($59.99/年)、6GB ($89.99/年)、8GB ($1 | 約 TWD 2,500（AI 估） | 長期活動 | 待核實 |
-| [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 主機板控制檯時，提供 30 天免費試用。 | 約 TWD 400（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Activate Founders Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 5,000 美元的 AWS 促銷額度。起始獲得 1,000 美元額度，特定參與者有資格額外獲得最高 5,000 美元的額度。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Activate Portfolio Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS 促銷額度，基於新創公司的融資階段。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元以上的 AWS 促銷額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -37,3 +34,6 @@
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發服務（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 第一年網域促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域後綴（如 .ac, .academy, .actor, .adult, .ae.org, .agency, .apartments, | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可在所有專用伺服器上節省 15% 的費用，且為終身優惠。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多款 KVM VPS 特價方案，包括 1GB ($21.99/年)、2GB ($35.99/年)、4GB ($59.99/年)、6GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd AdminBolt 免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 控制台安裝 AdminBolt 主機管理面板可享 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
