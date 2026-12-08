@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T02:05:17.308Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T02:37:34.822Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -10,3 +10,7 @@
 | [Humble Bundle 黑色星期五遊戲促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲折扣，包括 The Elder Scrolls V: Skyrim Special Edition (-75%, $10.00)、F | 約 TWD 3,150（AI 估） | 長期活動 | 待核實 |
 | [Setapp 會員 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用，試用期間結束後按月度訂閱費用扣款。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp AI 積分贈送](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac 或 Mac + iOS 方案即獲贈 1,000 AI 積分；訂閱 Power User 方案即獲贈 2,000 AI 積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每個月 $0。包含有限的檔案儲存空間（每個檔案 5 MB，總共 512 MB）、7 天頁面歷史記錄、最多 10 個外部訪客、以及 No | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付費方式最高可節省 20%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion Plus 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $10。包含每個檔案 5 GB 的上傳限制、30 天頁面歷史記錄、256 GB + 5 GB/席位的檔案儲存空間、以及 1,50 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion Business 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $20。包含每個檔案 5 GB 的上傳限制、90 天頁面歷史記錄、512 GB + 10 GB/席位的檔案儲存空間、1,500  | 免費（價值視使用而定） | 長期活動 | 待核實 |
