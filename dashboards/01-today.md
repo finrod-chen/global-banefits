@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T04:05:19.777Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T06:05:18.228Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -41,13 +41,13 @@
 | [Setapp AI 積分贈送](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac 或 Mac + iOS 方案即獲贈 1,000 AI 積分；訂閱 Power User 方案即獲贈 2,000 AI 積分。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 贏取新加坡VIP演唱會套間門票、Kraken VIP邀請及總計10,000 USDG的獎金池。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Prop 聖誕節抽獎](https://blog.kraken.com/) | Crypto | 參加抽獎活動，總獎金為50,000美元現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Atlassian Williams F1 複製品抽獎](https://blog.kraken.com/) | Crypto | 贏取一頂簽名的 Atlassian Williams F1 賽車複製品光環（halo）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken bStocks 轉 xStocks 優惠](https://blog.kraken.com/) | Crypto | 將 bStocks 轉換為 xStocks，可獲得每月 0.25% 的促銷獎金，獎金以 xStocks 支付。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken 聖誕節存款抽獎](https://blog.kraken.com/) | Crypto | 聖誕節期間，每存入1歐元即為一次抽獎機會，總獎金池為500,000歐元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Pro ANTx 交易活動](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx，總計可贏取5,000美元的獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Atlassian Williams F1 複製品抽獎](https://blog.kraken.com/) | Crypto | 贏取一頂簽名的 Atlassian Williams F1 賽車複製品光環（halo）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken bStocks 轉 xStocks 優惠](https://blog.kraken.com/) | Crypto | 將 bStocks 轉換為 xStocks，可獲得每月 0.25% 的促銷獎金，獎金以 xStocks 支付。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken 聖誕節存款抽獎](https://blog.kraken.com/) | Crypto | 聖誕節期間，每存入1歐元即為一次抽獎機會，總獎金池為500,000歐元。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken Pro ANTx 交易活動](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx，總計可贏取5,000美元的獎金。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每個月 $0。包含有限的檔案儲存空間（每個檔案 5 MB，總共 512 MB）、7 天頁面歷史記錄、最多 10 個外部訪客、以及 No | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付費方式最高可節省 20%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion Plus 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $10。包含每個檔案 5 GB 的上傳限制、30 天頁面歷史記錄、256 GB + 5 GB/席位的檔案儲存空間、以及 1,50 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付費方式最高可節省 20%。 | 約 TWD 78（AI 估） | 長期活動 | 待核實 |
+| [Notion Plus 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $10。包含每個檔案 5 GB 的上傳限制、30 天頁面歷史記錄、256 GB + 5 GB/席位的檔案儲存空間、以及 1,50 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Notion Business 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $20。包含每個檔案 5 GB 的上傳限制、90 天頁面歷史記錄、512 GB + 10 GB/席位的檔案儲存空間、1,500  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費提供 100 個專案，每個專案包含 100 CU-hours 運算資源、1 GB 儲存空間、5 GB 出站流量，支援最多 2 CU  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 創業公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段的創業公司最高可獲得 100,000 美元的抵扣金 (credits) 以加速產品發布。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
