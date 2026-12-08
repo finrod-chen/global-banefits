@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T00:05:18.353Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T02:05:17.308Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,11 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新用戶可獲得 200 美元額度，有效期 60 天，無需信用卡即可開始使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費平台功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建立 3 個靜態網站、無限 VPC、免費入站數據傳輸、免費保留 IP（綁定於 Droplet）、免費 DNS 管理、免費容器註冊表（1  | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean 新用戶 200 美元 60 天額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新用戶可獲得 200 美元、期限為 60 天的免費額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、5 GB 快取出站流量、1 GB 檔案儲存空間。免 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案計算額度優惠](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro, Team, Enterprise）每月包含 $10 的計算額度（Compute Credits），足以覆蓋一個 Micr | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 WHOIS 隱私保護功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -32,6 +27,9 @@
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別包含 25 GiB-小時 記憶體、375 vCPU-分鐘 CPU、200 GB-小時 磁碟空間及 1 TB 網絡出口流量（北美 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供每日 100,000 次請求、13,000 GB-s 持續時間、50M SQL 讀取行數、100K SQL 寫入行數、5  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供每日 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 約 TWD 400（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供每日 10 萬次請求、每次調用 10 毫秒 CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供 10 GB-月 標準儲存空間、100 萬次標準 A 類操作及 1000 萬次標準 B 類操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供每日 10 萬次請求、每次調用 10 毫秒 CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供 10 GB-月 標準儲存空間、100 萬次標準 A 類操作及 1000 萬次標準 B 類操作。 | 約 TWD 200（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供 1 GB 儲存資料、每日 100,000 次讀取請求及每日 1,000 次寫入/刪除/列表請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費方案與額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含建立3個靜態網站免費、同資料中心VPC內數據傳輸免費、Ingress數據傳輸免費、建立無限VPC免費、免費保留IP（綁定Droplet） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元。包含 50,000 名每月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB egress、1 GB 檔案儲存空間、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案含 $10 計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro、Team 或 Enterprise 付費方案，每月包含 $10 美元的計算資源額度 (compute credits)，可抵銷 | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T00:05:18.353Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T02:05:17.308Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,4 +26,4 @@
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [ChatGPT Business 限時優惠](https://openai.com/chatgpt/pricing/) | AI 工具 | 在 12 月 7 日前訂閱 ChatGPT Business，可免費獲得 2 倍包含的使用額度及快取模式（fast mode），持續至 12 | 約 TWD 5,700（AI 估） | 長期活動 | AI 預審通過 |
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無限的文字聊天（GPT-6），但上傳訊息、影像創作、語音聊天、深入研究、記憶與上下文、Codex 存取及桌面端 ChatGPT Work | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [ElevenLabs 年繳方案兩個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可獲得 2 個月免費（Starter 年繳 $60、Creator 年繳 $220、Pro 年繳 $990、Scale 年繳 $ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案兩個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可獲得 2 個月免費（Starter 年繳 $60、Creator 年繳 $220、Pro 年繳 $990、Scale 年繳 $ | 約 TWD 384（AI 估） | 長期活動 | 待核實 |
