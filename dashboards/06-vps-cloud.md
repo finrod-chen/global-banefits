@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T02:37:34.822Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T04:05:19.777Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,8 +21,11 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供每日 10 萬次請求、每次調用 10 毫秒 CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供 10 GB-月 標準儲存空間、100 萬次標準 A 類操作及 1000 萬次標準 B 類操作。 | 約 TWD 200（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供 1 GB 儲存資料、每日 100,000 次讀取請求及每日 1,000 次寫入/刪除/列表請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費方案與額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含建立3個靜態網站免費、同資料中心VPC內數據傳輸免費、Ingress數據傳輸免費、建立無限VPC免費、免費保留IP（綁定Droplet） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元。包含 50,000 名每月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB egress、1 GB 檔案儲存空間、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案含 $10 計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro、Team 或 Enterprise 付費方案，每月包含 $10 美元的計算資源額度 (compute credits)，可抵銷 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費方案與額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含建立3個靜態網站免費、同資料中心VPC內數據傳輸免費、Ingress數據傳輸免費、建立無限VPC免費、免費保留IP（綁定Droplet） | 約 TWD 3,300（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元。包含 50,000 名每月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB egress、1 GB 檔案儲存空間、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案含 $10 計算資源額度](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro、Team 或 Enterprise 付費方案，每月包含 $10 美元的計算資源額度 (compute credits)，可抵銷 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費提供 100 個專案，每個專案包含 100 CU-hours 運算資源、1 GB 儲存空間、5 GB 出站流量，支援最多 2 CU  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 創業公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段的創業公司最高可獲得 100,000 美元的抵扣金 (credits) 以加速產品發布。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 獨立伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用 Promo code: 15OFFDEDI 可享獨立伺服器 (dedicated servers) 終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供 1GB ($21.99/年)、2GB ($35.99/年)、4GB ($59.99/年)、6GB ($89.99/年)、8GB ($1 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 主機板控制檯時，提供 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
