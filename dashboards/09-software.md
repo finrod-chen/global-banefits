@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T20:05:18.534Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T22:05:17.961Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -16,5 +16,5 @@
 | [Boot.dev 三個月免費會員](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Boot.dev 完整互動式會員資格 3 個月免費存取權限。 | 約 TWD 900（AI 估） | 長期活動 | AI 預審通過 |
 | [Termius Pro 與 Team 功能免費](https://education.github.com/pack) | 軟體/數位服務 | 學生期間可免費存取所有 Termius Pro 和 Termius Team 功能。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
 | [MongoDB Atlas 額度與學習資源](https://education.github.com/pack) | 軟體/數位服務 | 獲得 50 美元 MongoDB Atlas 額度，以及 MongoDB Compass 和 MongoDB University 存取權（ | 約 TWD 1,600（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7 日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，期間可選擇不同方案並獲得 AI 額度：Mac 方案送 1,000 AI 積分、Mac + iOS 方案送 1,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7 日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，期間可選擇不同方案並獲得 AI 額度：Mac 方案送 1,000 AI 積分、Mac + iOS 方案送 1,000 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | $0 每月，包含 512 MB 檔案空間、有限儲存空間、最多 10 名外部訪客、7 天頁面歷史版本、最多 1 個 notion.site 網 | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T20:05:18.534Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T22:05:17.961Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 | [Gate Trenches 熱門代幣競賽 (Phase 74)](https://www.gate.com/announcements) | Crypto | 交易 ALM、LIANG 等熱門代幣，分享 20,000 USDT 獎勵 | 約 TWD 96,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD Gold Airdrop](https://www.gate.com/announcements) | Crypto | 價值 850,000 USDx 的空投獎勵，簽到額外獲贈 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Social Christmas Carnival](https://www.gate.com/announcements) | Crypto | 聖誕節寶藏 hunt 活動，透過社交互動或任務獲得獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 贏取新加坡VIP演唱會套房門票、Kraken VIP邀請，以及總計 $10,000 USDG 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取 $50,000 現金獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上贏取最高 $100,000 的交易挑戰獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取 €500,000；每存入一歐元即可獲得一次抽獎機會。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 贏取新加坡VIP演唱會套房門票、Kraken VIP邀請，以及總計 $10,000 USDG 的獎勵池。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取 $50,000 現金獎勵。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上贏取最高 $100,000 的交易挑戰獎勵。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取 €500,000；每存入一歐元即可獲得一次抽獎機會。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T20:05:18.534Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T22:05:17.961Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -23,9 +23,9 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | $0/月。包含：無限 API 請求、每月 50,000 活躍使用者 (MAU)、500 MB 資料庫大小、共享 CPU 與 500 MB R | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算額度抵免](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 或 Team 方案時，每月包含 $10 的計算資源額度 (compute credits)，可涵蓋一個 Micro 實例或抵銷 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案首個專案免月租費](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案訂閱費起跳，首個專案免月租費，額外專案每月 $10 起。 | 約 TWD 9,000（AI 估） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，無時間限制且無需信用卡。包含 100 個專案，每個專案享有 100 CU-hrs 計算時數、1 GB 儲存空間、5 GB 出站流 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，無時間限制且無需信用卡。包含 100 個專案，每個專案享有 100 CU-hrs 計算時數、1 GB 儲存空間、5 GB 出站流 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 針對早期新創企業提供最高 100,000 美元 (up to $100k) 的信貸點數 (credits) 以加快上線速度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS 隱私保護（Free WHOIS Privacy）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發服務（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
