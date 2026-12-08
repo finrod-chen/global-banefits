@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T19:06:58.345Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T20:05:18.534Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,10 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Founders Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 5,000 美元的 AWS 促銷額度。起始獲得 1,000 美元額度，特定參與者有資格額外獲得最高 5,000 美元的額度。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Portfolio Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS 促銷額度，基於新創公司的融資階段。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元以上的 AWS 促銷額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發環境的促銷額度，可從初始 Kiro Startup Credits 過渡到 Activate Credits。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無限量文字聊天（GPT-6，受濫用防護措施限制）、有限的上傳訊息、有限的圖像建立、有限的語音聊天、有限的深度研究、有限的記憶與上下文、有 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [ChatGPT Pro 方案 API 額度](https://openai.com/chatgpt/pricing/) | AI 工具 | 訂閱 Pro 方案可獲得每月一定數量的 API 信貸，用於建立自訂應用程式和智能體（具體金額頁面未顯示，僅標註 'Up to in mont | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [Anthropic Claude 付費方案含 API 額度](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）包含每月 $100 的 API 額度；訂閱 Ultra 方案（$200/月）包含每月 $200 的 API | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
@@ -83,14 +79,14 @@
 | [Gate CFD Gold Airdrop](https://www.gate.com/announcements) | Crypto | 價值 850,000 USDx 的空投獎勵，簽到額外獲贈 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Social Christmas Carnival](https://www.gate.com/announcements) | Crypto | 聖誕節寶藏 hunt 活動，透過社交互動或任務獲得獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
-| [玉山冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
+| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com 訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | $0/月。包含：無限 API 請求、每月 50,000 活躍使用者 (MAU)、500 MB 資料庫大小、共享 CPU 與 500 MB R | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算額度抵免](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 或 Team 方案時，每月包含 $10 的計算資源額度 (compute credits)，可涵蓋一個 Micro 實例或抵銷 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案首個專案免月租費](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案訂閱費起跳，首個專案免月租費，額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | $0/月。包含：無限 API 請求、每月 50,000 活躍使用者 (MAU)、500 MB 資料庫大小、共享 CPU 與 500 MB R | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算額度抵免](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 或 Team 方案時，每月包含 $10 的計算資源額度 (compute credits)，可涵蓋一個 Micro 實例或抵銷 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案首個專案免月租費](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案訂閱費起跳，首個專案免月租費，額外專案每月 $10 起。 | 約 TWD 9,000（AI 估） | 長期活動 | 待核實 |
 | [Setapp 7 日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，期間可選擇不同方案並獲得 AI 額度：Mac 方案送 1,000 AI 積分、Mac + iOS 方案送 1,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 贏取新加坡VIP演唱會套房門票、Kraken VIP邀請，以及總計 $10,000 USDG 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取 $50,000 現金獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -107,3 +103,4 @@
 | [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可在所有專用伺服器上節省 15% 的費用，且為終身優惠。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多款 KVM VPS 特價方案，包括 1GB ($21.99/年)、2GB ($35.99/年)、4GB ($59.99/年)、6GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd AdminBolt 免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 控制台安裝 AdminBolt 主機管理面板可享 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元之 AWS 額度（Credits）給符合資格的初創公司。分三級：1) Activate Founders 最高 | 免費（價值視使用而定） | 長期活動 | 待核實 |
