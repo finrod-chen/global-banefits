@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T16:05:19.051Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T18:05:17.279Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -28,4 +28,4 @@
 | [ChatGPT Pro 方案 API 額度](https://openai.com/chatgpt/pricing/) | AI 工具 | 訂閱 Pro 方案可獲得每月一定數量的 API 信貸，用於建立自訂應用程式和智能體（具體金額頁面未顯示，僅標註 'Up to in mont | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [Anthropic Claude 付費方案含 API 額度](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）包含每月 $100 的 API 額度；訂閱 Ultra 方案（$200/月）包含每月 $200 的 API | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 每個月 $0，提供有限的 AI 使用額度、有限的 Chat 請求、有限的 Grok Build agent 請求，以及 X 平台功能（發文、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可享 2 個月免費（Starter 年費 $60、Creator 年費 $220、Pro 年費 $990、Scale 年費 $2 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可享 2 個月免費（Starter 年費 $60、Creator 年費 $220、Pro 年費 $990、Scale 年費 $2 | 約 TWD 77（AI 估） | 長期活動 | 待核實 |

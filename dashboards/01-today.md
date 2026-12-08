@@ -1,21 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T16:05:19.051Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T18:05:17.279Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 贏取新加坡VIP演唱會套間門票、Kraken VIP邀請及總計10,000 USDG的獎金池。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Prop 聖誕節抽獎](https://blog.kraken.com/) | Crypto | 參加抽獎活動，總獎金為50,000美元現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Atlassian Williams F1 複製品抽獎](https://blog.kraken.com/) | Crypto | 贏取一頂簽名的 Atlassian Williams F1 賽車複製品光環（halo）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken bStocks 轉 xStocks 優惠](https://blog.kraken.com/) | Crypto | 將 bStocks 轉換為 xStocks，可獲得每月 0.25% 的促銷獎金，獎金以 xStocks 支付。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken 聖誕節存款抽獎](https://blog.kraken.com/) | Crypto | 聖誕節期間，每存入1歐元即為一次抽獎機會，總獎金池為500,000歐元。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken Pro ANTx 交易活動](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 交易 ANTx，總計可贏取5,000美元的獎金。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每個月 $0。包含有限的檔案儲存空間（每個檔案 5 MB，總共 512 MB）、7 天頁面歷史記錄、最多 10 個外部訪客、以及 No | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付費方式最高可節省 20%。 | 約 TWD 78（AI 估） | 長期活動 | 待核實 |
-| [Notion Plus 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $10。包含每個檔案 5 GB 的上傳限制、30 天頁面歷史記錄、256 GB + 5 GB/席位的檔案儲存空間、以及 1,50 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Notion Business 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $20。包含每個檔案 5 GB 的上傳限制、90 天頁面歷史記錄、512 GB + 10 GB/席位的檔案儲存空間、1,500  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費提供 100 個專案，每個專案包含 100 CU-hours 運算資源、1 GB 儲存空間、5 GB 出站流量，支援最多 2 CU  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 創業公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段的創業公司最高可獲得 100,000 美元的抵扣金 (credits) 以加速產品發布。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 獨立伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用 Promo code: 15OFFDEDI 可享獨立伺服器 (dedicated servers) 終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供 1GB ($21.99/年)、2GB ($35.99/年)、4GB ($59.99/年)、6GB ($89.99/年)、8GB ($1 | 約 TWD 2,500（AI 估） | 長期活動 | 待核實 |
 | [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 主機板控制檯時，提供 30 天免費試用。 | 約 TWD 400（AI 估） | 長期活動 | AI 預審通過 |
@@ -40,14 +28,14 @@
 | [Heroku 每月額度回饋](https://education.github.com/pack) | 軟體/數位服務 | 每月獲得 13 美元額度，持續 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot Student 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 驗證學生可使用 GitHub Copilot，包含無限程式碼補全、AI 額度，以及透過自動模型選擇限制使用的聊天與代理功能。 | 約 TWD 950（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶註冊 DataCamp 訂閱後，可獲得 3 個月的免費存取權限。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
-| [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生可獲得免費訂閱，每年更新一次。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生可獲得免費訂閱，每年更新一次。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
 | [1Password 兩年免費使用](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 兩年，包含 1Password Developer Tools。 | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Boot.dev 三個月免費會員](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Boot.dev 完整互動式會員資格 3 個月免費存取權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Termius Pro 與 Team 功能免費](https://education.github.com/pack) | 軟體/數位服務 | 學生期間可免費存取所有 Termius Pro 和 Termius Team 功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [MongoDB Atlas 額度與學習資源](https://education.github.com/pack) | 軟體/數位服務 | 獲得 50 美元 MongoDB Atlas 額度，以及 MongoDB Compass 和 MongoDB University 存取權（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Boot.dev 三個月免費會員](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Boot.dev 完整互動式會員資格 3 個月免費存取權限。 | 約 TWD 900（AI 估） | 長期活動 | AI 預審通過 |
+| [Termius Pro 與 Team 功能免費](https://education.github.com/pack) | 軟體/數位服務 | 學生期間可免費存取所有 Termius Pro 和 Termius Team 功能。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
+| [MongoDB Atlas 額度與學習資源](https://education.github.com/pack) | 軟體/數位服務 | 獲得 50 美元 MongoDB Atlas 額度，以及 MongoDB Compass 和 MongoDB University 存取權（ | 約 TWD 1,600（AI 估） | 長期活動 | AI 預審通過 |
 | [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 每個月 $0，提供有限的 AI 使用額度、有限的 Chat 請求、有限的 Grok Build agent 請求，以及 X 平台功能（發文、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可享 2 個月免費（Starter 年費 $60、Creator 年費 $220、Pro 年費 $990、Scale 年費 $2 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 註冊優惠](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可享 2 個月免費（Starter 年費 $60、Creator 年費 $220、Pro 年費 $990、Scale 年費 $2 | 約 TWD 77（AI 估） | 長期活動 | 待核實 |
+| [Gate 註冊優惠](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 97,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate GUSD 利率提升與免費贖回暫停](https://www.gate.com/announcements) | Crypto | GUSD 年化利率 (APR) 提升至 3.5%，同時暫停免手續費贖回功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Launchpool Project #388: XAUT](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 參與 Launchpool，有机会獲得 XAUT (Tether Gold) 空投 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate BTC 和 ETH 質押利率提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年化利率 (APR) 最高提升至 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -66,3 +54,16 @@
 | [Supabase 付費方案計算額度抵免](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 或 Team 方案時，每月包含 $10 的計算資源額度 (compute credits)，可涵蓋一個 Micro 實例或抵銷 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個專案免月租費](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案訂閱費起跳，首個專案免月租費，額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 7 日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，期間可選擇不同方案並獲得 AI 額度：Mac 方案送 1,000 AI 積分、Mac + iOS 方案送 1,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Content Mining 獎勵活動](https://www.kucoin.com/announcement) | Crypto | KuCoin Feed 上產出的內容開採獎勵已結算 | 免費（價值視使用而定） | 2026-12-06 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 贏取新加坡VIP演唱會套房門票、Kraken VIP邀請，以及總計 $10,000 USDG 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取 $50,000 現金獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上贏取最高 $100,000 的交易挑戰獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取 €500,000；每存入一歐元即可獲得一次抽獎機會。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，無時間限制且無需信用卡。包含 100 個專案，每個專案享有 100 CU-hrs 計算時數、1 GB 儲存空間、5 GB 出站流 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 針對早期新創企業提供最高 100,000 美元 (up to $100k) 的信貸點數 (credits) 以加快上線速度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS 隱私保護（Free WHOIS Privacy）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發服務（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 第一年網域促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域後綴（如 .ac, .academy, .actor, .adult, .ae.org, .agency, .apartments, | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | $0 每月，包含 512 MB 檔案空間、有限儲存空間、最多 10 名外部訪客、7 天頁面歷史版本、最多 1 個 notion.site 網 | 免費（價值視使用而定） | 長期活動 | 待核實 |
