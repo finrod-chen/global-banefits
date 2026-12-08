@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T10:05:17.273Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T12:05:17.464Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,10 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [ChatGPT Business 限時優惠](https://openai.com/chatgpt/pricing/) | AI 工具 | 在 12 月 7 日前訂閱 ChatGPT Business，可免費獲得 2 倍包含的使用額度及快取模式（fast mode），持續至 12 | 約 TWD 5,700（AI 估） | 長期活動 | AI 預審通過 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無限的文字聊天（GPT-6），但上傳訊息、影像創作、語音聊天、深入研究、記憶與上下文、Codex 存取及桌面端 ChatGPT Work | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 大额转账手续费折扣](https://wise.com/) | 海外銀行/卡 | 汇出金额超过 20,000 GBP（或等值货币）时，Wise 将对手续费提供折扣。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
-| [Wise Assets 存款收益活动](https://wise.com/) | 海外銀行/卡 | 选择参与 Wise Assets，日常余额可获得 3.47% 的可变利率收益。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的基礎網絡與 CDN 服務，包含不計量 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集及 WAF。 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare SASE 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0 永久的 SASE 方案，適用於 50 人以下的團隊或企業概念驗證測試，包含社群論壇支援及最多 24 小時的標準日誌留存。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Free 組別提供每日 10 萬次請求及每請求 10 毫秒 CPU 時間的免費額度。 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
@@ -96,3 +92,7 @@
 | [AWS Activate Portfolio Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS 促銷額度，基於新創公司的融資階段。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元以上的 AWS 促銷額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發環境的促銷額度，可從初始 Kiro Startup Credits 過渡到 Activate Credits。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無限量文字聊天（GPT-6，受濫用防護措施限制）、有限的上傳訊息、有限的圖像建立、有限的語音聊天、有限的深度研究、有限的記憶與上下文、有 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [ChatGPT Pro 方案 API 額度](https://openai.com/chatgpt/pricing/) | AI 工具 | 訂閱 Pro 方案可獲得每月一定數量的 API 信貸，用於建立自訂應用程式和智能體（具體金額頁面未顯示，僅標註 'Up to in mont | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
+| [Anthropic Claude 付費方案含 API 額度](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）包含每月 $100 的 API 額度；訂閱 Ultra 方案（$200/月）包含每月 $200 的 API | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量 30% 折扣 | 約 TWD 25,000（AI 估） | 2024-12-31 | 待核實 |
