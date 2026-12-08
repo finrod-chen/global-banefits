@@ -1,12 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-08T06:05:18.228Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-08T08:05:16.879Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元之 AWS Activate Credits；自助創業者 (Self-funded) 提供最多 5,000 美 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的遊戲下載 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle 黑色星期五遊戲促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲折扣，包括 The Elder Scrolls V: Skyrim Special Edition (-75%, $10.00)、F | 約 TWD 3,150（AI 估） | 長期活動 | 待核實 |
 | [ChatGPT Business 限時優惠](https://openai.com/chatgpt/pricing/) | AI 工具 | 在 12 月 7 日前訂閱 ChatGPT Business，可免費獲得 2 倍包含的使用額度及快取模式（fast mode），持續至 12 | 約 TWD 5,700（AI 估） | 長期活動 | AI 預審通過 |
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無限的文字聊天（GPT-6），但上傳訊息、影像創作、語音聊天、深入研究、記憶與上下文、Codex 存取及桌面端 ChatGPT Work | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 大额转账手续费折扣](https://wise.com/) | 海外銀行/卡 | 汇出金额超过 20,000 GBP（或等值货币）时，Wise 将对手续费提供折扣。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
@@ -49,8 +46,12 @@
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付費方式最高可節省 20%。 | 約 TWD 78（AI 估） | 長期活動 | 待核實 |
 | [Notion Plus 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $10。包含每個檔案 5 GB 的上傳限制、30 天頁面歷史記錄、256 GB + 5 GB/席位的檔案儲存空間、以及 1,50 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Notion Business 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $20。包含每個檔案 5 GB 的上傳限制、90 天頁面歷史記錄、512 GB + 10 GB/席位的檔案儲存空間、1,500  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費提供 100 個專案，每個專案包含 100 CU-hours 運算資源、1 GB 儲存空間、5 GB 出站流量，支援最多 2 CU  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費提供 100 個專案，每個專案包含 100 CU-hours 運算資源、1 GB 儲存空間、5 GB 出站流量，支援最多 2 CU  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 創業公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段的創業公司最高可獲得 100,000 美元的抵扣金 (credits) 以加速產品發布。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 獨立伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用 Promo code: 15OFFDEDI 可享獨立伺服器 (dedicated servers) 終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供 1GB ($21.99/年)、2GB ($35.99/年)、4GB ($59.99/年)、6GB ($89.99/年)、8GB ($1 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 主機板控制檯時，提供 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 獨立伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用 Promo code: 15OFFDEDI 可享獨立伺服器 (dedicated servers) 終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供 1GB ($21.99/年)、2GB ($35.99/年)、4GB ($59.99/年)、6GB ($89.99/年)、8GB ($1 | 約 TWD 2,500（AI 估） | 長期活動 | 待核實 |
+| [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 主機板控制檯時，提供 30 天免費試用。 | 約 TWD 400（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Founders Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 5,000 美元的 AWS 促銷額度。起始獲得 1,000 美元額度，特定參與者有資格額外獲得最高 5,000 美元的額度。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Portfolio Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS 促銷額度，基於新創公司的融資階段。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元以上的 AWS 促銷額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發環境的促銷額度，可從初始 Kiro Startup Credits 過渡到 Activate Credits。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
