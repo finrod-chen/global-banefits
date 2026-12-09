@@ -1,12 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T12:05:25.113Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T14:05:27.198Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享有 30% 折扣，期限至 12 月 31 日 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 英鎊（GBP）或等額貨幣時，Wise 會提供費用折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GitHub Pro 免費方案（學生）](https://education.github.com/pack) | 軟體/數位服務 | 學生在校期間可免費使用 GitHub Pro。 | 約 TWD 1,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Microsoft Azure 雲端服務與代金券](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Azure 雲端服務，並提供 $100 Azure 代金券。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [.TECH 網域免費註冊](https://education.github.com/pack) | 軟體/數位服務 | 免費註冊一個標準 .TECH 網域，有效期一年。 | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
@@ -47,3 +44,7 @@
 | [RackNerd Dedicated Servers 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器（dedicated servers）終身 15% 折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的促銷額度。包含 Activate Founders（最高 $5,000 USD，起始 $1,000 U | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供免費遊戲下載與遊玩 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案，即可獲贈 YouTube Premium 家庭方案，無需額外付費，可與最多 5 位家庭成員共享無 | 約 TWD 3,400（AI 估） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案，即可獲贈 YouTube Premium Lite 個人方案，無需額外付費，可減少大多數影片的廣告。 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
+| [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案，即可獲贈 Google Health Premium，無需額外付 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Fusion 30% 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
