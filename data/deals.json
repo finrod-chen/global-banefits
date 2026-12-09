@@ -4903,7 +4903,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-08T18:07:28.533Z",
     "lastVerified": "2026-12-08",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-09T00:05:16.776Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "免費提供 WHOIS 隱私保護功能。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free WHOIS Privacy",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 500,
+      "basis": "ai-estimate",
+      "note": "保守估算一般使用者每年約 NT$ 500 的隱私保護服務價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20261208-2",
@@ -4931,7 +4957,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-08T18:07:28.533Z",
     "lastVerified": "2026-12-08",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-09T00:05:16.776Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了「Free SSL Certificates」，屬於免費提供的服務項目，符合免費方案的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free SSL Certificates",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261208-3",
@@ -4959,7 +5005,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-08T18:07:28.533Z",
     "lastVerified": "2026-12-08",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-09T00:05:16.776Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示提供免費的電子郵件轉發服務，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Email Forwarding",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261208-4",
@@ -4988,7 +5054,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-08T18:07:28.533Z",
     "lastVerified": "2026-12-08",
     "risks": "續費價格高於促銷價，需注意長期成本。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-09T00:05:16.776Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面主要展示常態的網域註冊、續費與轉移價格，並標示特定後綴的「第一年促銷」（first year sale），屬於一般付費方案的定價展示。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".cloud\n3.88 first year sale\n$21.11 regular price",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "All prices are in USD. Prices shown are for non-premium single year registrations, renewals and transfers. Most transfers include a one year domain renewal.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 110,
+      "basis": "ai-estimate",
+      "note": "以 .xyz 域名為例，頁面顯示促銷價 $2.04 美元，換算成新台幣約 63 元，四捨五入為整數且保守估計。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "notion-pricing-20261208-1",
@@ -5017,7 +5116,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-08T18:07:46.588Z",
     "lastVerified": "2026-12-08",
     "risks": "此方案包含 AI 功能的有限試用與檔案上傳限制，不適用商業無限制的進階 AI 配額。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-09T00:05:16.776Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Notion 提供的免費方案（Free plan）屬於常見的新戶獎勵或基本額度，讓使用者零成本使用部分功能。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "512 MB",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 33600,
+      "basis": "ai-estimate",
+      "note": "以 Notion Plus 方案每座位每月 $10 USD 的基準，保守估算一年（12 個月）的貨幣價值為 $120 USD，換算成新臺幣約 33,600 元（未含稅及匯率波動，僅供保守參考）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "racknerd-specials-20261208-1",
@@ -5046,7 +5173,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-08T19:08:04.338Z",
     "lastVerified": "2026-12-08",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-09T00:05:16.776Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供特定優惠代碼可獲得終身 15% 折扣，屬於促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "racknerd-specials-20261208-2",
@@ -5076,7 +5228,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-08T19:08:04.338Z",
     "lastVerified": "2026-12-08",
     "risks": "優惠方案數量有限，售完即止",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-09T00:05:16.776Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的價格標註為 '/year'，且未提及任何折扣促銷碼或限時免費額度，屬於常態的年繳付費方案定價。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "1 GB KVM VPS\n$ 21.99 /year\n1 vCPU Core\n20 GB SSD Storage\n1 GB RAM\n3 TB Monthly Transfer\n1Gbps Network Port\nFull Root Access\n1 IPv4 Address\nKVM/ctrl Panel\nDeploy in Multiple Locations",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "WHILE AVAILABLE. GET YOURS.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "racknerd-specials-20261208-3",
@@ -5105,7 +5284,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-08T19:08:04.338Z",
     "lastVerified": "2026-12-08",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-09T00:05:16.776Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供第三方面板軟體（AdminBolt）的免費試用期。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Install AdminBolt in one click through ctrl and enjoy a 30-day free trial.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Minimum Requirements: 2+ vCPU · 2+ GB RAM\nInstalls on AlmaLinux 9",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 500,
+      "basis": "ai-estimate",
+      "note": "AdminBolt 為付費面板（約 $10-15/月），30 天免費試用價值約為其月費的一半或全額，保守估算約 500 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "aws-startups-credits-20261208-1",
