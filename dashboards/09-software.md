@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T10:05:17.251Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T12:01:43.351Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -17,6 +17,6 @@
 | [Heroku 每月額度](https://education.github.com/pack) | 軟體/數位服務 | 連續 24 個月，每月提供 13 美元額度。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 針對經驗證學生提供無限程式碼補全功能、特定數量的 GitHub AI 額度，以及僅限透過自動模型選擇的有限 Chat 與 Agent 使用量 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DataCamp 三個月免費體驗](https://education.github.com/pack) | 軟體/數位服務 | 註冊 DataCamp 訂閱後提供三個月免費使用權。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，適用於個人整理專案與生活。包含有限儲存空間（總檔案空間 512 MB，單檔上傳限制 5 MB）、7 天頁面歷史、基本表格功 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，適用於個人整理專案與生活。包含有限儲存空間（總檔案空間 512 MB，單檔上傳限制 5 MB）、7 天頁面歷史、基本表格功 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式可節省最多 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供免費遊戲下載與遊玩 | 免費（價值視使用而定） | 長期活動 | 待核實 |

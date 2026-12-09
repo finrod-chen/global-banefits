@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T10:05:17.251Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T12:01:43.351Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,8 +14,8 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，提供最多 2 個活躍專案、50,000 月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量 (egres | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度回饋](https://supabase.com/pricing) | VPS/雲服務 | Pro 及 Team 付費方案每月包含 10 美元 Compute Credits，可涵蓋一個 Micro 執行個體 (Shared com | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，包含 100 個專案、每個專案 100 CU-hrs 計算力、1 GB 儲存空間、5 GB 出口流量、最高 2 CU (8 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 創業公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創業公司提供最高 $100k 的積分 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 創業公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創業公司提供最高 $100k 的積分 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon Agent Plan](https://neon.com/pricing) | VPS/雲服務 | 為應用生成平台 (App generation platforms) 提供自訂費率與限制，支持數千個資料庫。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd Dedicated Servers 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器（dedicated servers）終身 15% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的促銷額度。包含 Activate Founders（最高 $5,000 USD，起始 $1,000 U | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd Dedicated Servers 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器（dedicated servers）終身 15% 折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的促銷額度。包含 Activate Founders（最高 $5,000 USD，起始 $1,000 U | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |

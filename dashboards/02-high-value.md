@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T10:05:17.251Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T12:01:43.351Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -80,11 +80,11 @@
 | [Krak Credit Card 現金回饋](https://blog.kraken.com/) | Crypto | 使用新的Krak信用卡進行消費，可獲得最高4%的現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken 節日存款抽獎](https://blog.kraken.com/) | Crypto | 在節日季節期間，每個存入的歐元都是參加贏取500,000歐元獎勵的入場券。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，包含 100 個專案、每個專案 100 CU-hrs 計算力、1 GB 儲存空間、5 GB 出口流量、最高 2 CU (8 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 創業公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創業公司提供最高 $100k 的積分 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 創業公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創業公司提供最高 $100k 的積分 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon Agent Plan](https://neon.com/pricing) | VPS/雲服務 | 為應用生成平台 (App generation platforms) 提供自訂費率與限制，支持數千個資料庫。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，適用於個人整理專案與生活。包含有限儲存空間（總檔案空間 512 MB，單檔上傳限制 5 MB）、7 天頁面歷史、基本表格功 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，適用於個人整理專案與生活。包含有限儲存空間（總檔案空間 512 MB，單檔上傳限制 5 MB）、7 天頁面歷史、基本表格功 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式可節省最多 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd Dedicated Servers 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器（dedicated servers）終身 15% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的促銷額度。包含 Activate Founders（最高 $5,000 USD，起始 $1,000 U | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd Dedicated Servers 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器（dedicated servers）終身 15% 折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的促銷額度。包含 Activate Founders（最高 $5,000 USD，起始 $1,000 U | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供免費遊戲下載與遊玩 | 免費（價值視使用而定） | 長期活動 | 待核實 |
