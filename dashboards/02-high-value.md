@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T06:05:17.424Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T08:05:17.284Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,18 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 贏取新加坡VIP演唱會套房門票、Kraken VIP邀請，以及總計 $10,000 USDG 的獎勵池。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取 $50,000 現金獎勵。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上贏取最高 $100,000 的交易挑戰獎勵。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取 €500,000；每存入一歐元即可獲得一次抽獎機會。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，無時間限制且無需信用卡。包含 100 個專案，每個專案享有 100 CU-hrs 計算時數、1 GB 儲存空間、5 GB 出站流 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 針對早期新創企業提供最高 100,000 美元 (up to $100k) 的信貸點數 (credits) 以加快上線速度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊網域時免費提供 WHOIS 隱私保護（Free WHOIS Privacy）。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發服務（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 第一年網域促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域後綴（如 .ac, .academy, .actor, .adult, .ae.org, .agency, .apartments, | 約 TWD 110（AI 估） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | $0 每月，包含 512 MB 檔案空間、有限儲存空間、最多 10 名外部訪客、7 天頁面歷史版本、最多 1 個 notion.site 網 | 約 TWD 33,600（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可在所有專用伺服器上節省 15% 的費用，且為終身優惠。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多款 KVM VPS 特價方案，包括 1GB ($21.99/年)、2GB ($35.99/年)、4GB ($59.99/年)、6GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd AdminBolt 免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 控制台安裝 AdminBolt 主機管理面板可享 30 天免費試用。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
@@ -80,12 +68,24 @@
 | [Claude Ultra API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案可獲得每月 $200 的 API 額度回饋，用於在 Claude Platform 上進行建置。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Earn 限時利率上調活動 (10% APR)](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻可賺取最高 10% 的年化利率 (APR) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate GUSD APR 調升至 3.5%](https://www.gate.com/announcements) | Crypto | GUSD 存款年化利率調升至 3.5%，但暫停免手續費贖回 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Launchpool 第 388 期 XAUT 空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以獲取空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate GUSD APR 調升至 3.5%](https://www.gate.com/announcements) | Crypto | GUSD 存款年化利率調升至 3.5%，但暫停免手續費贖回 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Launchpool 第 388 期 XAUT 空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以獲取空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate BTC 與 ETH 質押 APR 調升至 5.50%](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年化利率最高調升至 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest 冠軍賽](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 總獎勵，贏取 5% APR 提升卷 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Trenches 刮刮卡活動第二期](https://www.gate.com/announcements) | Crypto | 每日刮卡，100% 中獎率，分享 20,000 USDT 總獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Auto-Invest 冠軍賽](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 總獎勵，贏取 5% APR 提升卷 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Trenches 刮刮卡活動第二期](https://www.gate.com/announcements) | Crypto | 每日刮卡，100% 中獎率，分享 20,000 USDT 總獎勵 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 週三冬季暖身站活動](https://www.gate.com/announcements) | Crypto | 解鎖 WLFI、冬季禮物及高收益計劃 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 收益中心 (Earn) 10% APR 獎勵](https://www.gate.com/announcements) | Crypto | 賺取 10% 的年化利率 (APR) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，提供最多 2 個活躍專案、50,000 月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量 (egres | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，提供最多 2 個活躍專案、50,000 月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量 (egres | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度回饋](https://supabase.com/pricing) | VPS/雲服務 | Pro 及 Team 付費方案每月包含 10 美元 Compute Credits，可涵蓋一個 Micro 執行個體 (Shared com | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與亞太區交易挑戰賽，贏取新加坡VIP演唱會門票、Kraken VIP邀請，以及10,000美元USDC獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Prop 節日抽獎](https://blog.kraken.com/) | Crypto | 參加Kraken Prop節日抽獎活動，有資格贏取50,000美元現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Atlassian Williams F1 Team 抽獎](https://blog.kraken.com/) | Crypto | 贏取一輛簽名的Atlassian Williams F1賽車複製品 Halo。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro參與xStocks交易挑戰賽，競爭最高100,000美元的獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Krak Credit Card 現金回饋](https://blog.kraken.com/) | Crypto | 使用新的Krak信用卡進行消費，可獲得最高4%的現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken 節日存款抽獎](https://blog.kraken.com/) | Crypto | 在節日季節期間，每個存入的歐元都是參加贏取500,000歐元獎勵的入場券。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，包含 100 個專案、每個專案 100 CU-hrs 計算力、1 GB 儲存空間、5 GB 出口流量、最高 2 CU (8 GB | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 創業公司計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創業公司提供最高 $100k 的積分 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源專案計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Agent Plan](https://neon.com/pricing) | VPS/雲服務 | 為應用生成平台 (App generation platforms) 提供自訂費率與限制，支持數千個資料庫。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，適用於個人整理專案與生活。包含有限儲存空間（總檔案空間 512 MB，單檔上傳限制 5 MB）、7 天頁面歷史、基本表格功 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式可節省最多 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
