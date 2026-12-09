@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T18:05:26.268Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T20:05:19.096Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,15 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Earn 限時利率上調活動 (10% APR)](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻可賺取最高 10% 的年化利率 (APR) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate GUSD APR 調升至 3.5%](https://www.gate.com/announcements) | Crypto | GUSD 存款年化利率調升至 3.5%，但暫停免手續費贖回 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Launchpool 第 388 期 XAUT 空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以獲取空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate BTC 與 ETH 質押 APR 調升至 5.50%](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年化利率最高調升至 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest 冠軍賽](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 總獎勵，贏取 5% APR 提升卷 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Trenches 刮刮卡活動第二期](https://www.gate.com/announcements) | Crypto | 每日刮卡，100% 中獎率，分享 20,000 USDT 總獎勵 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 週三冬季暖身站活動](https://www.gate.com/announcements) | Crypto | 解鎖 WLFI、冬季禮物及高收益計劃 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 收益中心 (Earn) 10% APR 獎勵](https://www.gate.com/announcements) | Crypto | 賺取 10% 的年化利率 (APR) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，提供最多 2 個活躍專案、50,000 月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量 (egres | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度回饋](https://supabase.com/pricing) | VPS/雲服務 | Pro 及 Team 付費方案每月包含 10 美元 Compute Credits，可涵蓋一個 Micro 執行個體 (Shared com | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與亞太區交易挑戰賽，贏取新加坡VIP演唱會門票、Kraken VIP邀請，以及10,000美元USDC獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -83,4 +74,13 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：10 萬次請求/天、10 ms CPU 時間/調用、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：10 GB 標準儲存空間/月、100 萬次標準 Class A 操作、1000 萬次標準 Class B 操作。 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
 | [Claude Pro API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Pro 方案（年繳 $200 或月繳 $20）每月可獲得價值 $200 的 API 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）每月可獲得 $100 的 API 額度；訂閱 Ultra 方案（$200/月）每月可獲得 $200 的 A | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Max API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）每月可獲得 $100 的 API 額度；訂閱 Ultra 方案（$200/月）每月可獲得 $200 的 A | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
+| [玉山海外實體消費e point活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 800（AI 估） | 長期活動 | 待核實 |
+| [玉山指定萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [玉山繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [玉山信用卡綁定全支付回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [玉山JCB/Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
+| [玉山百貨週年慶回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 刷玉山卡享好禮，開啟「本月推薦」解鎖專屬回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供7天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可節省高達 40% 的費用（Save up to 40% yearly）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

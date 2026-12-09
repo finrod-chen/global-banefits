@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T18:05:26.268Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T20:05:19.096Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -28,4 +28,4 @@
 | [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案，即可獲贈 YouTube Premium Lite 個人方案，無需額外付費，可減少大多數影片的廣告。 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案，即可獲贈 Google Health Premium，無需額外付 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Claude Pro API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Pro 方案（年繳 $200 或月繳 $20）每月可獲得價值 $200 的 API 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）每月可獲得 $100 的 API 額度；訂閱 Ultra 方案（$200/月）每月可獲得 $200 的 A | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Max API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）每月可獲得 $100 的 API 額度；訂閱 Ultra 方案（$200/月）每月可獲得 $200 的 A | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
