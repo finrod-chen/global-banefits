@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T16:05:20.182Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T18:05:26.268Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -19,3 +19,11 @@
 | [Neon Agent Plan](https://neon.com/pricing) | VPS/雲服務 | 為應用生成平台 (App generation platforms) 提供自訂費率與限制，支持數千個資料庫。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd Dedicated Servers 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器（dedicated servers）終身 15% 折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的促銷額度。包含 Activate Founders（最高 $5,000 USD，起始 $1,000 U | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 0 美元，適用於個人或業餘專案。包含：快速易用的 DNS、無限制 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、Web  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（0 美元），適用於 50 人以下的團隊或企業概念驗證測試。包含：最多 50 名使用者、社群論壇與 Discord 支援、標準日誌保 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層每月包含：10 萬次請求/天、10 ms CPU 時間/請求。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟、1 TB 網路出站流量（北美/歐洲） | 約 TWD 400（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：100,000 請求/天、13,000 GB-s 持續時間/天、50M SQL 行讀取/天、100K SQL 行寫入/天、5 G | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：10 分鐘瀏覽器使用時間/天、3 個並列瀏覽器。 | 約 TWD 136（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：10 萬次請求/天、10 ms CPU 時間/調用、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：10 GB 標準儲存空間/月、100 萬次標準 Class A 操作、1000 萬次標準 Class B 操作。 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |

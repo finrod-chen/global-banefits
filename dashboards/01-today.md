@@ -1,23 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T16:05:20.182Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T18:05:26.268Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [GitHub Pro 免費方案（學生）](https://education.github.com/pack) | 軟體/數位服務 | 學生在校期間可免費使用 GitHub Pro。 | 約 TWD 1,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft Azure 雲端服務與代金券](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Azure 雲端服務，並提供 $100 Azure 代金券。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [.TECH 網域免費註冊](https://education.github.com/pack) | 軟體/數位服務 | 免費註冊一個標準 .TECH 網域，有效期一年。 | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
-| [Name.com 免費網域註冊](https://education.github.com/pack) | 軟體/數位服務 | 可選擇特定免費網域註冊，包含超過 25 種擴展名（如 .live, .studio, .software, .app, .dev 等）。 | 約 TWD 350（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap 一年 .me 網域註冊](https://education.github.com/pack) | 軟體/數位服務 | 一年的 .me TLD 網域註冊。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap 一年免費 SSL 憑證](https://education.github.com/pack) | 軟體/數位服務 | 一年期的 SSL 憑證免費。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft 365 生產力應用程式](https://education.github.com/pack) | 軟體/數位服務 | 學生可免費或折扣取得強大的生產力應用程式（內建 AI）、1TB 雲端儲存空間及進階安全防護。 | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 包含 Notion Education 方案的所有功能（Plus 方案內容加上增強的分享協作功能及更長的頁面歷史記錄）與額外 AI 回應額度 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Heroku 每月額度](https://education.github.com/pack) | 軟體/數位服務 | 連續 24 個月，每月提供 13 美元額度。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 針對經驗證學生提供無限程式碼補全功能、特定數量的 GitHub AI 額度，以及僅限透過自動模型選擇的有限 Chat 與 Agent 使用量 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DataCamp 三個月免費體驗](https://education.github.com/pack) | 軟體/數位服務 | 註冊 DataCamp 訂閱後提供三個月免費使用權。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Claude Pro API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Pro 方案可獲得每月 $200 的 API 額度回饋，用於在 Claude Platform 上進行建置。 | 約 TWD 6,000（AI 估） | 長期活動 | 待核實 |
-| [Claude Max API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案可獲得每月 $100 的 API 額度回饋，用於在 Claude Platform 上進行建置。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude Ultra API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案可獲得每月 $200 的 API 額度回饋，用於在 Claude Platform 上進行建置。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Earn 限時利率上調活動 (10% APR)](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻可賺取最高 10% 的年化利率 (APR) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate GUSD APR 調升至 3.5%](https://www.gate.com/announcements) | Crypto | GUSD 存款年化利率調升至 3.5%，但暫停免手續費贖回 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -47,3 +33,13 @@
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案，即可獲贈 YouTube Premium 家庭方案，無需額外付費，可與最多 5 位家庭成員共享無 | 約 TWD 3,400（AI 估） | 長期活動 | 待核實 |
 | [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案，即可獲贈 YouTube Premium Lite 個人方案，無需額外付費，可減少大多數影片的廣告。 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案，即可獲贈 Google Health Premium，無需額外付 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 0 美元，適用於個人或業餘專案。包含：快速易用的 DNS、無限制 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、Web  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（0 美元），適用於 50 人以下的團隊或企業概念驗證測試。包含：最多 50 名使用者、社群論壇與 Discord 支援、標準日誌保 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層每月包含：10 萬次請求/天、10 ms CPU 時間/請求。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟、1 TB 網路出站流量（北美/歐洲） | 約 TWD 400（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：100,000 請求/天、13,000 GB-s 持續時間/天、50M SQL 行讀取/天、100K SQL 行寫入/天、5 G | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：10 分鐘瀏覽器使用時間/天、3 個並列瀏覽器。 | 約 TWD 136（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：10 萬次請求/天、10 ms CPU 時間/調用、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費層包含：10 GB 標準儲存空間/月、100 萬次標準 Class A 操作、1000 萬次標準 Class B 操作。 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
+| [Claude Pro API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Pro 方案（年繳 $200 或月繳 $20）每月可獲得價值 $200 的 API 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Max API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）每月可獲得 $100 的 API 額度；訂閱 Ultra 方案（$200/月）每月可獲得 $200 的 A | 免費（價值視使用而定） | 長期活動 | 待核實 |
