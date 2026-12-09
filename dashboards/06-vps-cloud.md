@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T00:05:16.776Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T02:05:17.730Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -33,4 +33,4 @@
 | [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可在所有專用伺服器上節省 15% 的費用，且為終身優惠。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多款 KVM VPS 特價方案，包括 1GB ($21.99/年)、2GB ($35.99/年)、4GB ($59.99/年)、6GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd AdminBolt 免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 控制台安裝 AdminBolt 主機管理面板可享 30 天免費試用。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元之 AWS 額度（Credits）給符合資格的初創公司。分三級：1) Activate Founders 最高 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元之 AWS 額度（Credits）給符合資格的初創公司。分三級：1) Activate Founders 最高 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

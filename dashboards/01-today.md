@@ -1,12 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T00:05:16.776Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T02:05:17.730Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供無限量文字聊天（GPT-6，受濫用防護措施限制）、有限的上傳訊息、有限的圖像建立、有限的語音聊天、有限的深度研究、有限的記憶與上下文、有 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [ChatGPT Pro 方案 API 額度](https://openai.com/chatgpt/pricing/) | AI 工具 | 訂閱 Pro 方案可獲得每月一定數量的 API 信貸，用於建立自訂應用程式和智能體（具體金額頁面未顯示，僅標註 'Up to in mont | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
-| [Anthropic Claude 付費方案含 API 額度](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）包含每月 $100 的 API 額度；訂閱 Ultra 方案（$200/月）包含每月 $200 的 API | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，提供 Fast, Easy-to-use DNS、無限量 DDoS 保護、CDN、Universal SSL 憑證、免費管理規則 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0 forever），適用於 50 人以下團隊或企業概念驗證測試，提供社群論壇與 Discord 支援，標準日誌保留時間為 24 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求與每請求 10ms CPU 時間免費。超過額度後，請求費用為 $0.30 / 百萬次，CPU 時間費用為 $0. | 約 TWD 153（AI 估） | 長期活動 | AI 預審通過 |
@@ -62,4 +59,7 @@
 | [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可在所有專用伺服器上節省 15% 的費用，且為終身優惠。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多款 KVM VPS 特價方案，包括 1GB ($21.99/年)、2GB ($35.99/年)、4GB ($59.99/年)、6GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd AdminBolt 免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 控制台安裝 AdminBolt 主機管理面板可享 30 天免費試用。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元之 AWS 額度（Credits）給符合資格的初創公司。分三級：1) Activate Founders 最高 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元之 AWS 額度（Credits）給符合資格的初創公司。分三級：1) Activate Founders 最高 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享有 30% 折扣，期限至 12 月 31 日 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 英鎊（GBP）或等額貨幣時，Wise 會提供費用折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

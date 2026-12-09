@@ -2045,180 +2045,6 @@
     }
   },
   {
-    "id": "openai-pricing-20261208-1",
-    "sourceId": "openai-pricing",
-    "name": "ChatGPT 免費方案",
-    "category": "ai",
-    "summary": "提供無限量文字聊天（GPT-6，受濫用防護措施限制）、有限的上傳訊息、有限的圖像建立、有限的語音聊天、有限的深度研究、有限的記憶與上下文、有限的 Codex 存取權限以及有限的桌面版 ChatGPT Work 存取權限。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Get Free」按鈕以開始使用"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-08T12:06:04.198Z",
-    "lastVerified": "2026-12-08",
-    "risks": "免費方案中的無限量文字聊天受濫用防護措施（abuse guardrails）限制。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-08T12:05:17.464Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供了無限量文字聊天等核心功能的免費方案，屬於免費額度/產品。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Unlimited text chats with GPT-6, Limited messages with uploads, Limited image creation, Limited voice chats, Limited deep research, Limited memory and context, Limited Codex access, Limited ChatGPT Work access on desktop",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "openai-pricing-20261208-2",
-    "sourceId": "openai-pricing",
-    "name": "ChatGPT Pro 方案 API 額度",
-    "category": "ai",
-    "summary": "訂閱 Pro 方案可獲得每月一定數量的 API 信貸，用於建立自訂應用程式和智能體（具體金額頁面未顯示，僅標註 'Up to in monthly API credits'）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Pro 付費方案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 ChatGPT Pro 方案"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-08T12:06:04.198Z",
-    "lastVerified": "2026-12-08",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-08T12:05:17.464Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "Pro 是常態付費方案，API 信貸是其訂閱權益之一，非限時促銷或免費額度。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Up to in monthly API credits to build your own apps and agents.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Get Pro",
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1500,
-      "basis": "ai-estimate",
-      "note": "頁面未顯示 API 信貸金額，但 Pro 方案月費約 $20 美元，保守估算每月初始 API 信貸價值相當於其月費，換算台幣約 600-700 元，一年 12 個月約 7200-8400 元；但考量信貸可能低於月費或為附加價值，取較保守的單月約 125 美元 (約 4000 台幣) 的 1/4 作為保守估計較不切實際，改為以 Pro 月費 $20 美元 * 12 = $240 美元為基礎，扣除純模型費後，API credits 的保守估計價值約 $50 美元/年 (約 1500 台幣)。",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "anthropic-pricing-20261208-1",
-    "sourceId": "anthropic-pricing",
-    "name": "Anthropic Claude 付費方案含 API 額度",
-    "category": "ai",
-    "summary": "訂閱 Max 方案（$100/月）包含每月 $100 的 API 額度；訂閱 Ultra 方案（$200/月）包含每月 $200 的 API 額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "訂閱相應的付費方案（Max 或 Ultra）。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇並訂閱 Claude 的 Max 或 Ultra 方案",
-      "使用提供的 API 額度建構於 Claude Platform"
-    ],
-    "officialUrl": "https://www.anthropic.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Anthropic Claude 定價頁」，待人工核實，提取時間 2026-12-08T12:06:22.348Z",
-    "lastVerified": "2026-12-08",
-    "risks": "API 額度每月重置,超出方案用量限制後可能無法使用或需額外付費",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-08T12:05:17.464Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是 Anthropic Claude 標準訂閱方案中明列的定價與包含的服務內容，非特殊限時優惠或折扣。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$100 a month in API credits to build on the Claude Platform † New",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Per month\nTry Claude\nEverything in Pro, plus:\n5x Pro usage every 5 hours and every week*\nFable included, up to half your weekly limit New\n$100 a month in API credits to build on the Claude Platform † New",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3200,
-      "basis": "explicit-amount",
-      "usd": 100,
-      "quote": "$100 a month in API credits to build on the Claude Platform † New",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "cloudflare-plans-20261208-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare 免費方案",
@@ -5347,6 +5173,190 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-08T20:05:48.142Z",
     "lastVerified": "2026-12-08",
     "risks": "額度以美元計價，並受 AWS 推廣條款與細則約束。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-09T02:05:17.730Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供針對特定初創群體的促銷額度與信用額度（Credits），屬於獎勵性質的優惠方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Move from prototype to production faster. Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "copilot-plans-20261209-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 限時折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 用量享有 30% 折扣，期限至 12 月 31 日",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊頁面提示的 'Learn more' 連結以了解更多資訊"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-09T02:06:51.880Z",
+    "lastVerified": "2026-12-09",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-09T02:05:17.730Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供限時折扣，符合\"限時折扣\"類型。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "12"
+      ]
+    }
+  },
+  {
+    "id": "copilot-plans-20261209-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生方案",
+    "category": "ai",
+    "summary": "經過驗證的學生可存取 GitHub Copilot 學生方案",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是已驗證的學生 (Verified students)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊 'Learn more' 連結以了解如何取得學生資格驗證"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-09T02:06:51.880Z",
+    "lastVerified": "2026-12-09",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-09T02:05:17.730Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對特定群體（學生）的專屬優惠方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261209-1",
+    "sourceId": "wise-home",
+    "name": "Wise 大額匯款費用折扣",
+    "category": "banking",
+    "summary": "匯款超過 20,000 英鎊（GBP）或等額貨幣時，Wise 會提供費用折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "英國"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Wise 進行匯款",
+      "匯款金額需超過 20,000 GBP 或等值"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-09T02:07:25.854Z",
+    "lastVerified": "2026-12-09",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-09T02:05:17.730Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項針對特定金額門檻提供費用折扣，屬於限時或條件式的優惠方案，而非一般常態定價。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Wise: The international account | Money without borders | Wise United Kingdom",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   }
 ]
