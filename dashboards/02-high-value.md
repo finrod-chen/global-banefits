@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T04:05:22.285Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T06:05:17.424Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,25 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate 註冊優惠](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 97,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate GUSD 利率提升與免費贖回暫停](https://www.gate.com/announcements) | Crypto | GUSD 年化利率 (APR) 提升至 3.5%，同時暫停免手續費贖回功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Launchpool Project #388: XAUT](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 參與 Launchpool，有机会獲得 XAUT (Tether Gold) 空投 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate BTC 和 ETH 質押利率提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年化利率 (APR) 最高提升至 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Auto-Invest Championship](https://www.gate.com/announcements) | Crypto | 自動投資錦標賽，分享 20,000 USDT 獎勵池，並有机会贏得 5% APR 加速券 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Earn 限時加息節](https://www.gate.com/announcements) | Crypto | 達到淨存幣門檻即可賺取最高 10% 的年化利率 (APR) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Trenches 熱門代幣競賽 (Phase 74)](https://www.gate.com/announcements) | Crypto | 交易 ALM、LIANG 等熱門代幣，分享 20,000 USDT 獎勵 | 約 TWD 96,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Gold Airdrop](https://www.gate.com/announcements) | Crypto | 價值 850,000 USDx 的空投獎勵，簽到額外獲贈 XAUT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Social Christmas Carnival](https://www.gate.com/announcements) | Crypto | 聖誕節寶藏 hunt 活動，透過社交互動或任務獲得獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
-| [玉山冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
-| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Trip.com 訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | $0/月。包含：無限 API 請求、每月 50,000 活躍使用者 (MAU)、500 MB 資料庫大小、共享 CPU 與 500 MB R | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案計算額度抵免](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 或 Team 方案時，每月包含 $10 的計算資源額度 (compute credits)，可涵蓋一個 Micro 實例或抵銷 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案首個專案免月租費](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案訂閱費起跳，首個專案免月租費，額外專案每月 $10 起。 | 約 TWD 9,000（AI 估） | 長期活動 | 待核實 |
-| [Setapp 7 日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，期間可選擇不同方案並獲得 AI 額度：Mac 方案送 1,000 AI 積分、Mac + iOS 方案送 1,000 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 贏取新加坡VIP演唱會套房門票、Kraken VIP邀請，以及總計 $10,000 USDG 的獎勵池。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取 $50,000 現金獎勵。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上贏取最高 $100,000 的交易挑戰獎勵。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -91,9 +72,20 @@
 | [Namecheap 一年免費 SSL 憑證](https://education.github.com/pack) | 軟體/數位服務 | 一年期的 SSL 憑證免費。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Microsoft 365 生產力應用程式](https://education.github.com/pack) | 軟體/數位服務 | 學生可免費或折扣取得強大的生產力應用程式（內建 AI）、1TB 雲端儲存空間及進階安全防護。 | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 包含 Notion Education 方案的所有功能（Plus 方案內容加上增強的分享協作功能及更長的頁面歷史記錄）與額外 AI 回應額度 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Heroku 每月額度](https://education.github.com/pack) | 軟體/數位服務 | 連續 24 個月，每月提供 13 美元額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 針對經驗證學生提供無限程式碼補全功能、特定數量的 GitHub AI 額度，以及僅限透過自動模型選擇的有限 Chat 與 Agent 使用量 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DataCamp 三個月免費體驗](https://education.github.com/pack) | 軟體/數位服務 | 註冊 DataCamp 訂閱後提供三個月免費使用權。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Pro API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Pro 方案可獲得每月 $200 的 API 額度回饋，用於在 Claude Platform 上進行建置。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案可獲得每月 $100 的 API 額度回饋，用於在 Claude Platform 上進行建置。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Ultra API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案可獲得每月 $200 的 API 額度回饋，用於在 Claude Platform 上進行建置。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 每月額度](https://education.github.com/pack) | 軟體/數位服務 | 連續 24 個月，每月提供 13 美元額度。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 針對經驗證學生提供無限程式碼補全功能、特定數量的 GitHub AI 額度，以及僅限透過自動模型選擇的有限 Chat 與 Agent 使用量 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DataCamp 三個月免費體驗](https://education.github.com/pack) | 軟體/數位服務 | 註冊 DataCamp 訂閱後提供三個月免費使用權。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Claude Pro API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Pro 方案可獲得每月 $200 的 API 額度回饋，用於在 Claude Platform 上進行建置。 | 約 TWD 6,000（AI 估） | 長期活動 | 待核實 |
+| [Claude Max API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案可獲得每月 $100 的 API 額度回饋，用於在 Claude Platform 上進行建置。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Claude Ultra API 額度回饋](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案可獲得每月 $200 的 API 額度回饋，用於在 Claude Platform 上進行建置。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Earn 限時利率上調活動 (10% APR)](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻可賺取最高 10% 的年化利率 (APR) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate GUSD APR 調升至 3.5%](https://www.gate.com/announcements) | Crypto | GUSD 存款年化利率調升至 3.5%，但暫停免手續費贖回 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Launchpool 第 388 期 XAUT 空投](https://www.gate.com/announcements) | Crypto | 質押 USDT、GT 或 XAUT 以獲取空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate BTC 與 ETH 質押 APR 調升至 5.50%](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年化利率最高調升至 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Auto-Invest 冠軍賽](https://www.gate.com/announcements) | Crypto | 分享 20,000 USDT 總獎勵，贏取 5% APR 提升卷 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches 刮刮卡活動第二期](https://www.gate.com/announcements) | Crypto | 每日刮卡，100% 中獎率，分享 20,000 USDT 總獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 週三冬季暖身站活動](https://www.gate.com/announcements) | Crypto | 解鎖 WLFI、冬季禮物及高收益計劃 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 收益中心 (Earn) 10% APR 獎勵](https://www.gate.com/announcements) | Crypto | 賺取 10% 的年化利率 (APR) | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，提供最多 2 個活躍專案、50,000 月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量 (egres | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案 Compute 額度回饋](https://supabase.com/pricing) | VPS/雲服務 | Pro 及 Team 付費方案每月包含 10 美元 Compute Credits，可涵蓋一個 Micro 執行個體 (Shared com | 免費（價值視使用而定） | 長期活動 | 待核實 |
