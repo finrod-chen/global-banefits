@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T14:05:27.198Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T16:05:20.182Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,4 +47,3 @@
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案，即可獲贈 YouTube Premium 家庭方案，無需額外付費，可與最多 5 位家庭成員共享無 | 約 TWD 3,400（AI 估） | 長期活動 | 待核實 |
 | [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案，即可獲贈 YouTube Premium Lite 個人方案，無需額外付費，可減少大多數影片的廣告。 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案，即可獲贈 Google Health Premium，無需額外付 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot Fusion 30% 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
