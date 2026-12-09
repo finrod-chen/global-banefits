@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T20:05:19.096Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-09T22:05:31.121Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,9 +13,9 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與亞太區交易挑戰賽，贏取新加坡VIP演唱會門票、Kraken VIP邀請，以及10,000美元USDC獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Prop 節日抽獎](https://blog.kraken.com/) | Crypto | 參加Kraken Prop節日抽獎活動，有資格贏取50,000美元現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Atlassian Williams F1 Team 抽獎](https://blog.kraken.com/) | Crypto | 贏取一輛簽名的Atlassian Williams F1賽車複製品 Halo。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro參與xStocks交易挑戰賽，競爭最高100,000美元的獎勵。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Krak Credit Card 現金回饋](https://blog.kraken.com/) | Crypto | 使用新的Krak信用卡進行消費，可獲得最高4%的現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken 節日存款抽獎](https://blog.kraken.com/) | Crypto | 在節日季節期間，每個存入的歐元都是參加贏取500,000歐元獎勵的入場券。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [KuCoin Earn Wednesday Week 141](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、BTC 或 ETH 可獲得最高 100% 的年化收益率 (APR)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Saturn (STRN) Listing Campaign](https://www.kucoin.com/announcement) | Crypto | 參與活動可獲得共計 483,333 個 STRN 幣的空投。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 提供新加坡VIP演唱會套間門票、Kraken VIP邀請資格及總額$10,000 USDG的分享獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Prop holiday sweepstakes](https://blog.kraken.com/) | Crypto | 有機會贏取總額$50,000的現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro上競爭總額最高$100,000的獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken holiday deposit sweepstakes](https://blog.kraken.com/) | Crypto | 節日 season 贏取€500,000大獎，存款的每一歐元都是一次抽獎名額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
