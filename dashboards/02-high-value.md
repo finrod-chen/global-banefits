@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-10T20:05:17.090Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T22:05:22.151Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,27 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare 免費方案（Free 套餐）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 針對個人或業餘專案提供免費方案，每月 0 美元。包含 DNS、無限量 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare SASE/Zero Trust 免費團隊方案（Free 套餐）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 針對 50 人以下團隊或企業概念驗證測試提供永久免費方案。包含社群論壇與 Discord 支援、最多 24 小時的標準日誌保存。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 產品提供每日 10 萬次請求與每請求 10 毫秒 CPU 時間的免費額度。超出後按量計費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Containers 服務提供每月 25 GiB 小時記憶體、375 vCPU 分鐘 CPU、200 GB 小時磁碟空間以及 1 TB 網路 | 約 TWD 3,500（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Durable Objects 提供每日 100,000 次請求、每日 13,000 GB-s 持續時間、每日 50M 次 SQL 讀取行、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 提供每日 10 分鐘瀏覽器時數及 3 個並列瀏覽器的免費額度。 | 約 TWD 845（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 提供每日 10 萬次請求、每調用 10 毫秒 CPU 時間及 1 GB 儲存的免費額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存提供每月 10 GB 標準儲存空間、100 萬次 Class A 操作及 1,000 萬次 Class B 操作的免費額度。 | 約 TWD 476（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers KV 提供 1 GB 儲存資料、每日 100,000 次讀取請求及每日 1,000 次寫入/刪除/列表請求的免費額度。 | 約 TWD 1,850（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Sign-up Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取總額 10,000+ USDT 的獎勵 | 約 TWD 2,000,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate GUSD 利率優惠](https://www.gate.com/announcements) | Crypto | GUSD 年化收益率 (APR) 提高至 3.5%；同時暫停免費贖回 (Fee-Free Redemption) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Event Contracts 挑戰賽](https://www.gate.com/announcements) | Crypto | Prediction Markets × Event Contracts 冠軍挑戰賽，總獎池 100 USDT | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Staking APR 提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 的 Staking APR (年化收益率) 最高提升至 5.50% | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | CFD 黃金季節活動，總獎池 500,000 USDT，最高可獲 81,200 USDT 獎勵 | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Earn 限時利率提升節](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可獲得最高 10% APR 的限時利率優惠 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Fed Hike Stock Challenge](https://www.gate.com/announcements) | Crypto | 48 小時美股交易挑戰，每輪抽獎皆有獲獎機會 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Stock Trading Bot Season 6](https://www.gate.com/announcements) | Crypto | 股票交易機器人季節活動，分享 20,000 USDT 獎池 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate ETF Airdrop](https://www.gate.com/announcements) | Crypto | 交易 AVGO3L 或 AVGO3S ETF 產品，分享 60,000 USDT 獎池 | 約 TWD 1,920,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Web3 SCOR Swap Competition](https://www.gate.com/announcements) | Crypto | Web3 SCOR Swap 交易競賽第三季，分享 2,000 USDC 獎池 | 約 TWD 64,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Stock Futures Protection Program](https://www.gate.com/announcements) | Crypto | 股票期貨保護計劃，提供三倍獎勵，總計 500,000 USDT 的空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 7-day 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac ($14.99/月)、Mac + iOS ($18.99/月) 或 Power User ($22.99/月) 方案，可享 7 | 約 TWD 478（AI 估） | 長期活動 | 待核實 |
 | [KuMining Holidays: Mine Your Way Into 2027!](https://www.kucoin.com/announcement) | Crypto | 慶祝假期並透過 KuMining 解鎖 100,000 USDT 的獎品。可獲得最多 37 USDT 的購買獎勵，並參加每日抽獎，有機會贏取 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | 贏得 1,500,000 USDT 年度期貨比賽的分配份額。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [KuCoin VIP Premier+: Futures Volatility Challenge](https://www.kucoin.com/announcement) | Crypto | 掌握市場波動，參與挑戰，分享 300,000 USDT 的獎勵池。 | 約 TWD 9,600,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -90,17 +69,42 @@
 | [Epic Games 每週免費遊戲活動 - Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Them's Fightin' Herds》，原價 289 新臺幣，目前折扣價為 289 新臺幣（無折扣，屬免費促銷活動商品） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic Games 每週免費遊戲活動 - Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Model Builder: Complete Edition》，包含基礎遊戲與所有 DLC，原價 318 新臺幣。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
 | [Epic Games 遊戲促銷 - Eternal Threads](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Eternal Threads》（無窮時線）限時 8 折（20% OFF），原價 278 新臺幣，促銷價 55.60 新臺幣。促銷期限 | 免費（價值視使用而定） | 2027-01-07 | 待核實 |
-| [Epic Games 每週免費遊戲活動 - 《幽影行者 2》](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《幽影行者 2》（Shadow Warrior 2），為後世界末日賽博龐克風格的第一人稱砍殺遊戲。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費提供 1 個指定網域（如 .live, .studio, .software, .app, .dev） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 雲端資源與額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲端服務，並提供 $100 的 Azure 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年的 .me 網域註冊免費；1 年的 SSL 憑證免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 1 個標準 .TECH 網域免費 1 年 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生身份期間，免費使用 GitHub Pro 進階功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft 365 學生版](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣價使用 Microsoft 365 生產力應用程式（含 AI 功能）、1TB 雲端儲存空間及進階安全功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Epic Games 每週免費遊戲活動 - 《幽影行者 2》](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《幽影行者 2》（Shadow Warrior 2），為後世界末日賽博龐克風格的第一人稱砍殺遊戲。 | 約 TWD 3,180（AI 估） | 長期活動 | AI 預審通過 |
+| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費提供 1 個指定網域（如 .live, .studio, .software, .app, .dev） | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft Azure 雲端資源與額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲端服務，並提供 $100 的 Azure 額度 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年的 .me 網域註冊免費；1 年的 SSL 憑證免費 | 約 TWD 2,200（AI 估） | 長期活動 | AI 預審通過 |
+| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 1 個標準 .TECH 網域免費 1 年 | 約 TWD 350（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生身份期間，免費使用 GitHub Pro 進階功能 | 約 TWD 2,700（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft 365 學生版](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣價使用 Microsoft 365 生產力應用程式（含 AI 功能）、1TB 雲端儲存空間及進階安全功能 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [Notion 教育版](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 Notion 教育版功能，包含 Plus 版所有功能、增加的分享與協作能力、更長的頁面歷史記錄以及額外的 AI 回應額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Heroku 月度額度](https://education.github.com/pack) | 軟體/數位服務 | 每月獲得 13 美元信貸額度，持續 24 個月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次的程式碼自動補全、一定的 GitHub AI 額度，以及有限的 Chat 和 Agent 使用額度（僅限自動模型選擇） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號訂閱時，提供 3 個月免費存取權 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter、Creator、Pro、Scale、Business）可享 2 個月免費。例如 Starter 年繳 $60（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 首月 $1 優惠](https://elevenlabs.io/pricing) | AI 工具 | 訂閱 Starter 方案，首月僅需 $1，之後每月 $6。活動截止日為 12 月 15 日。 | 免費（價值視使用而定） | 2024-12-15 | 待核實 |
 | [ElevenLabs 再生成免費額度](https://elevenlabs.io/pricing) | AI 工具 | 在網站上進行生成後，如果文字、聲音和模型保持不變，可在 2 小時內免費重新生成 2 次。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Network & CDN 提供免費方案（Free Plan），每月費用為 0 美元。包含：Fast, Easy-to | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare SASE / Zero Trust 提供免費方案（Free Plan），永遠免費（$0 forever），適合 50  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Workers 提供每日 10 萬次請求（Requests）的免費額度，以及每次請求 10 毫秒（10 ms / re | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Containers 提供每月 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Durable Objects 提供每日 100,000 次請求、每日 13,000 GB-s 持續時間、每日 50M | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Browser Rendering 提供每日 10 分鐘瀏覽器使用時間（10 min / day）及 3 個並列瀏覽器 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Workflows 提供每日 10 萬次請求（100k / day）、每次調用 10 毫秒 CPU 時間（10 ms  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare R2 提供每月 10 GB 標準儲存空間、每月 100 萬次 Class A 操作及 1000 萬次 Class B  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Workers KV 提供 1 GB 儲存資料、每日 10 萬次讀取請求及每日 1,000 次寫入、刪除或列舉請求的免 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | Pro 方案年繳享折扣，月費 $17（預付 $200），月繳則為 $20。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Max API 額度贈送](https://claude.com/pricing) | AI 工具 | Max 方案使用者每月可獲得 $100 的 API 額度（API credits），用於 Claude Platform。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Ultra API 額度贈送](https://claude.com/pricing) | AI 工具 | Ultra 方案使用者每月可獲得 $200 的 API 額度（API credits），用於 Claude Platform。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Sign up 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊並領取 10,000+ USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Launchpool 空投活動](https://www.gate.com/announcements) | Crypto | 快速質押以獲取潛在的新代幣空投 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate GUSD 利率調升](https://www.gate.com/announcements) | Crypto | GUSD APR 調升至 3.5%，並暫停免手續費贖回 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Prediction Markets 挑戰賽](https://www.gate.com/announcements) | Crypto | 參與 Event Contracts 100 USDT 挑戰 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Staking 利率調升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH Staking APR 調升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺取 81,200 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Earn 限時利率活動](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Square 發文挑戰賽](https://www.gate.com/announcements) | Crypto | 每日賺取 10 USDT，分享總計 20,000 USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Stock Challenge 活動](https://www.gate.com/announcements) | Crypto | Fed Hike 48 小時股票挑戰賽，每輪抽獎皆中獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Stock Trading Bot 活動](https://www.gate.com/announcements) | Crypto | 第 6 季股票交易機器人活動，分享 20,000 USDT 獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate ETF 空投活動](https://www.gate.com/announcements) | Crypto | 交易 AVGO3L/3S 分享 60,000 USDT 空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Web3 SCOR 交易挑戰](https://www.gate.com/announcements) | Crypto | 第 3 季 Web3 SCOR 交易挑戰，分享 2,000 USDC 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供所有訂閱方案（Mac、Mac + iOS、Power User）7天免費試用，並隨方案贈送1,000或2,000點AI積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方式最多可節省40%的訂閱費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
