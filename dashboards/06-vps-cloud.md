@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-10T18:05:19.303Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T20:05:17.090Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -22,10 +22,10 @@
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers KV 提供 1 GB 儲存資料、每日 100,000 次讀取請求及每日 1,000 次寫入/刪除/列表請求的免費額度。 | 約 TWD 1,850（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare 新創方案 (Startup Program)](https://www.cloudflare.com/startups/) | VPS/雲服務 | 針對新創公司的 Cloudflare 優惠方案，頁面未明確列出免費額度、折扣百分比或回饋細節 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 每月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、1 GB 檔案儲存空間、50 萬次邊緣函數調用， | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 0 美元，無時間限制且無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 0 美元，無時間限制且無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每 | 約 TWD 2,040（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創始企業提供高達 100,000 美元的使用額度信用點 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 主機伺服器永久 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有主機伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Founders 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。起步提供 $1,000 USD 額度，選定的參與者可能符合資格獲得額外額度，總額最高達 $ | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate Portfolio Pre-Series B 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度，依據創新的資金階段提供促銷額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Portfolio Pre-Series B 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度，依據創新的資金階段提供促銷額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 超過 $200,000 USD 的 AWS 額度。投資規模隨工作負載大小擴展，曾向創新提供從數千美元到數百萬美元的額度。僅限受邀且在完成 A | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro Startup Credits 以幫助創新從構想到生產。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro Startup Credits 以幫助創新從構想到生產。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

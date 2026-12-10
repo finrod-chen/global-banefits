@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-10T18:05:19.303Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T20:05:17.090Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,16 +13,6 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 提供每日 10 萬次請求、每調用 10 毫秒 CPU 時間及 1 GB 儲存的免費額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存提供每月 10 GB 標準儲存空間、100 萬次 Class A 操作及 1,000 萬次 Class B 操作的免費額度。 | 約 TWD 476（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers KV 提供 1 GB 儲存資料、每日 100,000 次讀取請求及每日 1,000 次寫入/刪除/列表請求的免費額度。 | 約 TWD 1,850（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft Azure 學生雲端服務與代金券](https://education.github.com/pack) | 軟體/數位服務 | 免費存取超過 25 種 Microsoft Azure 雲端服務，並獲得 $100 Azure 代金券 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Heroku 每月代金券](https://education.github.com/pack) | 軟體/數位服務 | 每月 $13 USD 的代金券，連續 24 個月 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap 免費域名與 SSL](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 域名註冊免費；1 張 SSL 證書免費 1 年 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 免費域名](https://education.github.com/pack) | 軟體/數位服務 | 1 個標準 .TECH 域名免費 1 年 | 約 TWD 600（AI 估） | 長期活動 | 待核實 |
-| [Name.com 免費域名](https://education.github.com/pack) | 軟體/數位服務 | 免費建立專案，支援 .live、.studio、.software、.app、.dev 等超過 25 種域名後綴 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion 教育版方案](https://education.github.com/pack) | 軟體/數位服務 | 包含 Notion Education 方案所有功能（Plus 方案功能 + 增加共享與協作能力、更長的頁面歷史記錄）以及額外的 AI 回應 | 約 TWD 1,800（AI 估） | 長期活動 | AI 預審通過 |
-| [DataCamp 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 3 個月免費存取 DataCamp 訂閱服務 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，需每年續期 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
-| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter、Creator、Pro、Scale、Business）可享受 2 個月免費，實際月費低於月繳價格（例如 Sta | 約 TWD 32,600（AI 估） | 長期活動 | 待核實 |
 | [Gate Sign-up Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取總額 10,000+ USDT 的獎勵 | 約 TWD 2,000,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate GUSD 利率優惠](https://www.gate.com/announcements) | Crypto | GUSD 年化收益率 (APR) 提高至 3.5%；同時暫停免費贖回 (Fee-Free Redemption) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate Event Contracts 挑戰賽](https://www.gate.com/announcements) | Crypto | Prediction Markets × Event Contracts 冠軍挑戰賽，總獎池 100 USDT | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -46,17 +36,30 @@
 | [Kraken Holiday Deposit Promo](https://blog.kraken.com/) | Crypto | 節慶季節活動，最高總獎金€500,000；每存入1歐元即獲得1個抽獎資格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 新創方案 (Startup Program)](https://www.cloudflare.com/startups/) | VPS/雲服務 | 針對新創公司的 Cloudflare 優惠方案，頁面未明確列出免費額度、折扣百分比或回饋細節 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 每月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、1 GB 檔案儲存空間、50 萬次邊緣函數調用， | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 0 美元，無時間限制且無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 0 美元，無時間限制且無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每 | 約 TWD 2,040（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創始企業提供高達 100,000 美元的使用額度信用點 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，包含有限量的 AI 功能試用、基本表單、基礎網站功能、日曆連接、資料庫功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 主機伺服器永久 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有主機伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Founders 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。起步提供 $1,000 USD 額度，選定的參與者可能符合資格獲得額外額度，總額最高達 $ | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate Portfolio Pre-Series B 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度，依據創新的資金階段提供促銷額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Portfolio Pre-Series B 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度，依據創新的資金階段提供促銷額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 超過 $200,000 USD 的 AWS 額度。投資規模隨工作負載大小擴展，曾向創新提供從數千美元到數百萬美元的額度。僅限受邀且在完成 A | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro Startup Credits 以幫助創新從構想到生產。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可以存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro Startup Credits 以幫助創新從構想到生產。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可以存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Epic Games 每週免費遊戲活動 - Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Them's Fightin' Herds》，原價 289 新臺幣，目前折扣價為 289 新臺幣（無折扣，屬免費促銷活動商品） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Epic Games 每週免費遊戲活動 - Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Model Builder: Complete Edition》，包含基礎遊戲與所有 DLC，原價 318 新臺幣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Epic Games 每週免費遊戲活動 - Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Model Builder: Complete Edition》，包含基礎遊戲與所有 DLC，原價 318 新臺幣。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
 | [Epic Games 遊戲促銷 - Eternal Threads](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Eternal Threads》（無窮時線）限時 8 折（20% OFF），原價 278 新臺幣，促銷價 55.60 新臺幣。促銷期限 | 免費（價值視使用而定） | 2027-01-07 | 待核實 |
 | [Epic Games 每週免費遊戲活動 - 《幽影行者 2》](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《幽影行者 2》（Shadow Warrior 2），為後世界末日賽博龐克風格的第一人稱砍殺遊戲。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費提供 1 個指定網域（如 .live, .studio, .software, .app, .dev） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 雲端資源與額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲端服務，並提供 $100 的 Azure 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年的 .me 網域註冊免費；1 年的 SSL 憑證免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 1 個標準 .TECH 網域免費 1 年 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生身份期間，免費使用 GitHub Pro 進階功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft 365 學生版](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣價使用 Microsoft 365 生產力應用程式（含 AI 功能）、1TB 雲端儲存空間及進階安全功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 教育版](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 Notion 教育版功能，包含 Plus 版所有功能、增加的分享與協作能力、更長的頁面歷史記錄以及額外的 AI 回應額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 月度額度](https://education.github.com/pack) | 軟體/數位服務 | 每月獲得 13 美元信貸額度，持續 24 個月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次的程式碼自動補全、一定的 GitHub AI 額度，以及有限的 Chat 和 Agent 使用額度（僅限自動模型選擇） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號訂閱時，提供 3 個月免費存取權 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter、Creator、Pro、Scale、Business）可享 2 個月免費。例如 Starter 年繳 $60（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 首月 $1 優惠](https://elevenlabs.io/pricing) | AI 工具 | 訂閱 Starter 方案，首月僅需 $1，之後每月 $6。活動截止日為 12 月 15 日。 | 免費（價值視使用而定） | 2024-12-15 | 待核實 |
+| [ElevenLabs 再生成免費額度](https://elevenlabs.io/pricing) | AI 工具 | 在網站上進行生成後，如果文字、聲音和模型保持不變，可在 2 小時內免費重新生成 2 次。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
