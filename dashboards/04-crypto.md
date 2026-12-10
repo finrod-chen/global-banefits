@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-10T14:05:18.794Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T16:05:20.244Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -25,11 +25,11 @@
 | [Gate Web3 SCOR Swap Competition](https://www.gate.com/announcements) | Crypto | Web3 SCOR Swap 交易競賽第三季，分享 2,000 USDC 獎池 | 約 TWD 64,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Stock Futures Protection Program](https://www.gate.com/announcements) | Crypto | 股票期貨保護計劃，提供三倍獎勵，總計 500,000 USDT 的空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [KuMining Holidays: Mine Your Way Into 2027!](https://www.kucoin.com/announcement) | Crypto | 慶祝假期並透過 KuMining 解鎖 100,000 USDT 的獎品。可獲得最多 37 USDT 的購買獎勵，並參加每日抽獎，有機會贏取 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | 贏得 1,500,000 USDT 年度期貨比賽的分配份額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin VIP Premier+: Futures Volatility Challenge](https://www.kucoin.com/announcement) | Crypto | 掌握市場波動，參與挑戰，分享 300,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Earn Wednesday Week 141](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、BTC、ETH 獲得最高 100% 的年利率 (APR)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參加者可競爭贏得新加坡VIP演唱會套房門票、Kraken VIP邀請以及共$10,000 USDG的獎金池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金高達$50,000現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken F1 Team Car Replica Halo Promo](https://blog.kraken.com/) | Crypto | 有機會贏得一輛Atlassian簽名的Williams F1賽車複製品Halo頭盔。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro參與xStocks交易挑戰賽，最高可競爭$100,000獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | 贏得 1,500,000 USDT 年度期貨比賽的分配份額。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [KuCoin VIP Premier+: Futures Volatility Challenge](https://www.kucoin.com/announcement) | Crypto | 掌握市場波動，參與挑戰，分享 300,000 USDT 的獎勵池。 | 約 TWD 9,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Earn Wednesday Week 141](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、BTC、ETH 獲得最高 100% 的年利率 (APR)。 | 約 TWD 114,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參加者可競爭贏得新加坡VIP演唱會套房門票、Kraken VIP邀請以及共$10,000 USDG的獎金池。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金高達$50,000現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken F1 Team Car Replica Halo Promo](https://blog.kraken.com/) | Crypto | 有機會贏得一輛Atlassian簽名的Williams F1賽車複製品Halo頭盔。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro參與xStocks交易挑戰賽，最高可競爭$100,000獎金。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Holiday Deposit Promo](https://blog.kraken.com/) | Crypto | 節慶季節活動，最高總獎金€500,000；每存入1歐元即獲得1個抽獎資格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

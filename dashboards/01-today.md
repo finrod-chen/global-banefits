@@ -1,15 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-10T14:05:18.794Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T16:05:20.244Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，可與最多 5 名家庭成員分享無廣告的 You | 約 TWD 11,290（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium，提供由 Gemini 驅動的個人化健身、睡眠與 | 約 TWD 2,040（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 Gemini 驅動的個人化健身、睡 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開啟免費帳戶 (Open a free account) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 大額匯款折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值貨幣時，將對費用進行折扣 (We'll discount our fee) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案（Free 套餐）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 針對個人或業餘專案提供免費方案，每月 0 美元。包含 DNS、無限量 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE/Zero Trust 免費團隊方案（Free 套餐）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 針對 50 人以下團隊或企業概念驗證測試提供永久免費方案。包含社群論壇與 Discord 支援、最多 24 小時的標準日誌保存。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 產品提供每日 10 萬次請求與每請求 10 毫秒 CPU 時間的免費額度。超出後按量計費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -42,13 +36,13 @@
 | [Gate Stock Futures Protection Program](https://www.gate.com/announcements) | Crypto | 股票期貨保護計劃，提供三倍獎勵，總計 500,000 USDT 的空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 7-day 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac ($14.99/月)、Mac + iOS ($18.99/月) 或 Power User ($22.99/月) 方案，可享 7 | 約 TWD 478（AI 估） | 長期活動 | 待核實 |
 | [KuMining Holidays: Mine Your Way Into 2027!](https://www.kucoin.com/announcement) | Crypto | 慶祝假期並透過 KuMining 解鎖 100,000 USDT 的獎品。可獲得最多 37 USDT 的購買獎勵，並參加每日抽獎，有機會贏取 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | 贏得 1,500,000 USDT 年度期貨比賽的分配份額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin VIP Premier+: Futures Volatility Challenge](https://www.kucoin.com/announcement) | Crypto | 掌握市場波動，參與挑戰，分享 300,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Earn Wednesday Week 141](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、BTC、ETH 獲得最高 100% 的年利率 (APR)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參加者可競爭贏得新加坡VIP演唱會套房門票、Kraken VIP邀請以及共$10,000 USDG的獎金池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金高達$50,000現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken F1 Team Car Replica Halo Promo](https://blog.kraken.com/) | Crypto | 有機會贏得一輛Atlassian簽名的Williams F1賽車複製品Halo頭盔。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro參與xStocks交易挑戰賽，最高可競爭$100,000獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | 贏得 1,500,000 USDT 年度期貨比賽的分配份額。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [KuCoin VIP Premier+: Futures Volatility Challenge](https://www.kucoin.com/announcement) | Crypto | 掌握市場波動，參與挑戰，分享 300,000 USDT 的獎勵池。 | 約 TWD 9,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Earn Wednesday Week 141](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、BTC、ETH 獲得最高 100% 的年利率 (APR)。 | 約 TWD 114,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參加者可競爭贏得新加坡VIP演唱會套房門票、Kraken VIP邀請以及共$10,000 USDG的獎金池。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金高達$50,000現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken F1 Team Car Replica Halo Promo](https://blog.kraken.com/) | Crypto | 有機會贏得一輛Atlassian簽名的Williams F1賽車複製品Halo頭盔。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro參與xStocks交易挑戰賽，最高可競爭$100,000獎金。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Holiday Deposit Promo](https://blog.kraken.com/) | Crypto | 節慶季節活動，最高總獎金€500,000；每存入1歐元即獲得1個抽獎資格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 新創方案 (Startup Program)](https://www.cloudflare.com/startups/) | VPS/雲服務 | 針對新創公司的 Cloudflare 優惠方案，頁面未明確列出免費額度、折扣百分比或回饋細節 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 每月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、1 GB 檔案儲存空間、50 萬次邊緣函數調用， | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -61,3 +55,5 @@
 | [AWS Activate Portfolio Pre-Series B 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度，依據創新的資金階段提供促銷額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 超過 $200,000 USD 的 AWS 額度。投資規模隨工作負載大小擴展，曾向創新提供從數千美元到數百萬美元的額度。僅限受邀且在完成 A | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro Startup Credits 以幫助創新從構想到生產。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 30% Fusion 使用費折扣](https://github.com/features/copilot/plans) | AI 工具 | 在12月31日前，Copilot Fusion 的使用費用享有30%的折扣。 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可以存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
