@@ -4280,7 +4280,30 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 新創方案」，待人工核實，提取時間 2026-12-10T12:06:52.841Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-10T18:05:19.303Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅顯示導航與圖示程式碼，未包含任何具體的優惠內容、定價或條款資訊。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "supabase-pricing-20261210-1",
@@ -4310,7 +4333,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-10T12:07:10.313Z",
     "lastVerified": "2026-12-10",
     "risks": "專案在無活動 1 週後會自動暫停；若專案恢復活動或升級至付費方案，將開始計費。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-10T18:05:19.303Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供每月 $0 的免費方案，包含特定額度，符合免費方案或額度的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20261210-1",
@@ -4339,7 +4389,8 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-10T12:07:28.866Z",
     "lastVerified": "2026-12-10",
     "risks": "若專案每月使用超過 100 CU-hrs 或 5 GB 出站流量，該專案的運算將暫停至下一個計費週期；儲存空間超過 1 GB/專案或總共 20 GB 時，增加儲存的操作會失敗。",
-    "status": "pending"
+    "status": "pending",
+    "reviewAttempts": 1
   },
   {
     "id": "neon-pricing-20261210-2",
@@ -4367,7 +4418,36 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-10T12:07:28.866Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-10T18:05:19.303Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供給特定對象（早期創始企業）高達 10 萬美元的額度信用點，屬於新戶/特定群體獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "100000"
+      ]
+    }
   },
   {
     "id": "notion-pricing-20261210-1",
@@ -4395,7 +4475,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-10T14:05:45.749Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-10T18:05:19.303Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案為每座位每月 $0 的永久免費方案。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261210-2",
@@ -4423,7 +4525,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-10T14:05:45.749Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-10T18:05:19.303Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的年繳定價結構，而非限時促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Select payment mode:\nPay monthly\nPay yearly",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1000,
+      "basis": "ai-estimate",
+      "note": "保守估算：假設一般用戶購買1席Plus方案（月繳$10），年繳節省20%即每年省$24，換算約新臺幣700-800元；若計入Business方案或更高折扣率，上限約$100/年（約新臺幣3000元），取中間偏保守值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "racknerd-specials-20261210-1",
@@ -4453,7 +4588,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-10T14:06:36.749Z",
     "lastVerified": "2026-12-10",
     "risks": "代碼可能隨時失效或改變,僅適用於主機伺服器，不適用於 VPS",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-10T18:05:19.303Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供促銷代碼並聲稱對所有主機伺服器提供終身折扣，符合折扣促銷的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261210-1",
@@ -4485,7 +4640,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-10T14:06:57.023Z",
     "lastVerified": "2026-12-10",
     "risks": "額度僅限 USD，且受 AWS Promotional Credit 條款與條件約束。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-10T18:05:19.303Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供給創新的AWS優惠額度，符合免費方案或額度的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Up to $5,000 USD in Activate Credits *Start with $1,000 USD in Activate Credits. Select participants may qualify for additional credits up to $5,000",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received\nApply directly if you’re bootstrapped or self-fu",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000,
+      "basis": "explicit-amount",
+      "usd": 5000,
+      "quote": "Up to $5,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "aws-startups-credits-20261210-2",
@@ -4577,35 +4767,6 @@
     "status": "pending"
   },
   {
-    "id": "copilot-plans-20261210-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 30% Fusion 使用費折扣",
-    "category": "ai",
-    "summary": "在12月31日前，Copilot Fusion 的使用費用享有30%的折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2025-12-31",
-    "ongoing": false,
-    "steps": [
-      "前往 GitHub Copilot 訂閱或使用頁面",
-      "在截止日期前使用 Copilot Fusion 功能"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-10T16:06:52.963Z",
-    "lastVerified": "2026-12-10",
-    "risks": "活動期限過後，折扣將自動取消，恢復原價。",
-    "status": "pending"
-  },
-  {
     "id": "copilot-plans-20261210-2",
     "sourceId": "copilot-plans",
     "name": "GitHub Copilot 學生方案",
@@ -4632,6 +4793,126 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-10T16:06:52.963Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "epic-free-games-20261210-1",
+    "sourceId": "epic-free-games",
+    "name": "Epic Games 每週免費遊戲活動 - Them's Fightin' Herds",
+    "category": "software",
+    "summary": "免費領取遊戲《Them's Fightin' Herds》，原價 289 新臺幣，目前折扣價為 289 新臺幣（無折扣，屬免費促銷活動商品）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "TW"
+    ],
+    "startDate": "2022-12-19",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "開啟 Epic Games 應用程式或網頁",
+      "進入《Them's Fightin' Herds》商品頁面",
+      "點擊「取得」或「兌換」按鈕領取遊戲"
+    ],
+    "officialUrl": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-10T18:05:49.651Z",
+    "lastVerified": "2026-12-10",
+    "risks": "遊戲領取後歸屬於領取帳號，無法轉讓,部分遊戲可能有地區限制，請確認所在地區支援",
+    "status": "pending"
+  },
+  {
+    "id": "epic-free-games-20261210-2",
+    "sourceId": "epic-free-games",
+    "name": "Epic Games 每週免費遊戲活動 - Model Builder: Complete Edition",
+    "category": "software",
+    "summary": "免費領取遊戲《Model Builder: Complete Edition》，包含基礎遊戲與所有 DLC，原價 318 新臺幣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "TW"
+    ],
+    "startDate": "2023-01-16",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "開啟 Epic Games 應用程式或網頁",
+      "進入《Model Builder: Complete Edition》商品頁面",
+      "點擊「取得」或「兌換」按鈕領取遊戲"
+    ],
+    "officialUrl": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-10T18:05:49.651Z",
+    "lastVerified": "2026-12-10",
+    "risks": "遊戲領取後歸屬於領取帳號，無法轉讓,部分遊戲可能有地區限制，請確認所在地區支援",
+    "status": "pending"
+  },
+  {
+    "id": "epic-free-games-20261210-3",
+    "sourceId": "epic-free-games",
+    "name": "Epic Games 遊戲促銷 - Eternal Threads",
+    "category": "software",
+    "summary": "遊戲《Eternal Threads》（無窮時線）限時 8 折（20% OFF），原價 278 新臺幣，促銷價 55.60 新臺幣。促銷期限至 2027-01-07。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "TW"
+    ],
+    "startDate": "2026-12-10",
+    "endDate": "2027-01-07",
+    "ongoing": false,
+    "steps": [
+      "開啟 Epic Games 應用程式或網頁",
+      "進入《Eternal Threads》商品頁面",
+      "購買遊戲"
+    ],
+    "officialUrl": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-10T18:05:49.651Z",
+    "lastVerified": "2026-12-10",
+    "risks": "促銷價格僅在有效期限內有效，逾期恢復原價,購買前請確認帳號所在地區與支付方式",
+    "status": "pending"
+  },
+  {
+    "id": "epic-free-games-20261210-4",
+    "sourceId": "epic-free-games",
+    "name": "Epic Games 每週免費遊戲活動 - 《幽影行者 2》",
+    "category": "software",
+    "summary": "免費領取遊戲《幽影行者 2》（Shadow Warrior 2），為後世界末日賽博龐克風格的第一人稱砍殺遊戲。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "TW"
+    ],
+    "startDate": "2023-10-26",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "開啟 Epic Games 應用程式或網頁",
+      "進入《幽影行者 2》商品頁面",
+      "點擊「取得」或「兌換」按鈕領取遊戲"
+    ],
+    "officialUrl": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-10T18:05:49.651Z",
+    "lastVerified": "2026-12-10",
+    "risks": "遊戲領取後歸屬於領取帳號，無法轉讓,部分遊戲可能有地區限制，請確認所在地區支援",
     "status": "pending"
   }
 ]

@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-10T16:05:20.244Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T18:05:19.303Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -90,11 +90,14 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 0 美元，無時間限制且無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創始企業提供高達 100,000 美元的使用額度信用點 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，包含有限量的 AI 功能試用、基本表單、基礎網站功能、日曆連接、資料庫功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 主機伺服器永久 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有主機伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Founders 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。起步提供 $1,000 USD 額度，選定的參與者可能符合資格獲得額外額度，總額最高達 $ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
+| [RackNerd 主機伺服器永久 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有主機伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate Founders 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。起步提供 $1,000 USD 額度，選定的參與者可能符合資格獲得額外額度，總額最高達 $ | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Portfolio Pre-Series B 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度，依據創新的資金階段提供促銷額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 超過 $200,000 USD 的 AWS 額度。投資規模隨工作負載大小擴展，曾向創新提供從數千美元到數百萬美元的額度。僅限受邀且在完成 A | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro Startup Credits 以幫助創新從構想到生產。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 30% Fusion 使用費折扣](https://github.com/features/copilot/plans) | AI 工具 | 在12月31日前，Copilot Fusion 的使用費用享有30%的折扣。 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可以存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Epic Games 每週免費遊戲活動 - Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Them's Fightin' Herds》，原價 289 新臺幣，目前折扣價為 289 新臺幣（無折扣，屬免費促銷活動商品） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Epic Games 每週免費遊戲活動 - Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Model Builder: Complete Edition》，包含基礎遊戲與所有 DLC，原價 318 新臺幣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Epic Games 遊戲促銷 - Eternal Threads](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Eternal Threads》（無窮時線）限時 8 折（20% OFF），原價 278 新臺幣，促銷價 55.60 新臺幣。促銷期限 | 免費（價值視使用而定） | 2027-01-07 | 待核實 |
+| [Epic Games 每週免費遊戲活動 - 《幽影行者 2》](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《幽影行者 2》（Shadow Warrior 2），為後世界末日賽博龐克風格的第一人稱砍殺遊戲。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
