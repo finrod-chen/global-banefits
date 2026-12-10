@@ -1,12 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-09T22:05:31.121Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T00:05:20.667Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [RackNerd Dedicated Servers 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器（dedicated servers）終身 15% 折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的促銷額度。包含 Activate Founders（最高 $5,000 USD，起始 $1,000 U | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供免費遊戲下載與遊玩 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案，即可獲贈 YouTube Premium 家庭方案，無需額外付費，可與最多 5 位家庭成員共享無 | 約 TWD 3,400（AI 估） | 長期活動 | 待核實 |
 | [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案，即可獲贈 YouTube Premium Lite 個人方案，無需額外付費，可減少大多數影片的廣告。 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案，即可獲贈 Google Health Premium，無需額外付 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -34,12 +31,15 @@
 | [KuCoin Earn Wednesday Week 141](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、BTC 或 ETH 可獲得最高 100% 的年化收益率 (APR)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Saturn (STRN) Listing Campaign](https://www.kucoin.com/announcement) | Crypto | 參與活動可獲得共計 483,333 個 STRN 幣的空投。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 提供新加坡VIP演唱會套間門票、Kraken VIP邀請資格及總額$10,000 USDG的分享獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Prop holiday sweepstakes](https://blog.kraken.com/) | Crypto | 有機會贏取總額$50,000的現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro上競爭總額最高$100,000的獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken holiday deposit sweepstakes](https://blog.kraken.com/) | Crypto | 節日 season 贏取€500,000大獎，存款的每一歐元都是一次抽獎名額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，包含 100 個專案，每個專案每月 100 CU 小時、1 GB 儲存空間、5 GB 出口流量；無時間限制 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得高達 $100k 的信點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Prop holiday sweepstakes](https://blog.kraken.com/) | Crypto | 有機會贏取總額$50,000的現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro上競爭總額最高$100,000的獎勵。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken holiday deposit sweepstakes](https://blog.kraken.com/) | Crypto | 節日 season 贏取€500,000大獎，存款的每一歐元都是一次抽獎名額。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，包含 100 個專案，每個專案每月 100 CU 小時、1 GB 儲存空間、5 GB 出口流量；無時間限制 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得高達 $100k 的信點 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計劃](https://neon.com/pricing) | VPS/雲服務 | 為所維護的開源專案提供贊助 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域第一年限時折扣](https://porkbun.com/products/domains) | VPS/雲服務 | 多款常見網域（如 .xyz, .shop, .sbs, .lat 等）提供第一年限時優惠價格（1st Yr Sale!），價格從 $1.54 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域第一年限時折扣](https://porkbun.com/products/domains) | VPS/雲服務 | 多款常見網域（如 .xyz, .shop, .sbs, .lat 等）提供第一年限時優惠價格（1st Yr Sale!），價格從 $1.54 | 約 TWD 62（AI 估） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私、SSL 憑證、Email 轉發等贈品](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊 Porkbun 網域時，可獲得免費的 WHOIS 隱私保護、免費 SSL 憑證、免費 Email 轉發與免費 API/MCP 存取（頁 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳方案 8 折優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 年繳付款模式可節省最多 20% 費用 (Save up to 20% with yearly) | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度 (Founders)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 5,000 美元 AWS Activate 額度。起點為 1,000 美元，部分參與者可能符合資格獲得額外額度達 5,000 美元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度 (Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 200,000 美元 AWS Activate 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS AI 新創額度 (Invite Only)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上 AWS 額度。投資規模隨新創工作負載規模而調整，額度範圍從數千到數百萬美元不等。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
