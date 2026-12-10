@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-10T12:05:19.638Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T14:05:18.794Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,10 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳方案 8 折優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 年繳付款模式可節省最多 20% 費用 (Save up to 20% with yearly) | 約 TWD 4,608（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate 新創額度 (Founders)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 5,000 美元 AWS Activate 額度。起點為 1,000 美元，部分參與者可能符合資格獲得額外額度達 5,000 美元。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate 新創額度 (Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 200,000 美元 AWS Activate 額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS AI 新創額度 (Invite Only)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上 AWS 額度。投資規模隨新創工作負載規模而調整，額度範圍從數千到數百萬美元不等。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，可與最多 5 名家庭成員分享無廣告的 You | 約 TWD 11,290（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium，提供由 Gemini 驅動的個人化健身、睡眠與 | 約 TWD 2,040（AI 估） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 Gemini 驅動的個人化健身、睡 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
@@ -79,14 +75,14 @@
 | [Gate Event Contracts 挑戰賽](https://www.gate.com/announcements) | Crypto | Prediction Markets × Event Contracts 冠軍挑戰賽，總獎池 100 USDT | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Staking APR 提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 的 Staking APR (年化收益率) 最高提升至 5.50% | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | CFD 黃金季節活動，總獎池 500,000 USDT，最高可獲 81,200 USDT 獎勵 | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Earn 限時利率提升節](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可獲得最高 10% APR 的限時利率優惠 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Fed Hike Stock Challenge](https://www.gate.com/announcements) | Crypto | 48 小時美股交易挑戰，每輪抽獎皆有獲獎機會 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Stock Trading Bot Season 6](https://www.gate.com/announcements) | Crypto | 股票交易機器人季節活動，分享 20,000 USDT 獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate ETF Airdrop](https://www.gate.com/announcements) | Crypto | 交易 AVGO3L 或 AVGO3S ETF 產品，分享 60,000 USDT 獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Web3 SCOR Swap Competition](https://www.gate.com/announcements) | Crypto | Web3 SCOR Swap 交易競賽第三季，分享 2,000 USDC 獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Stock Futures Protection Program](https://www.gate.com/announcements) | Crypto | 股票期貨保護計劃，提供三倍獎勵，總計 500,000 USDT 的空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7-day 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac ($14.99/月)、Mac + iOS ($18.99/月) 或 Power User ($22.99/月) 方案，可享 7 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuMining Holidays: Mine Your Way Into 2027!](https://www.kucoin.com/announcement) | Crypto | 慶祝假期並透過 KuMining 解鎖 100,000 USDT 的獎品。可獲得最多 37 USDT 的購買獎勵，並參加每日抽獎，有機會贏取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Earn 限時利率提升節](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可獲得最高 10% APR 的限時利率優惠 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Fed Hike Stock Challenge](https://www.gate.com/announcements) | Crypto | 48 小時美股交易挑戰，每輪抽獎皆有獲獎機會 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Stock Trading Bot Season 6](https://www.gate.com/announcements) | Crypto | 股票交易機器人季節活動，分享 20,000 USDT 獎池 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate ETF Airdrop](https://www.gate.com/announcements) | Crypto | 交易 AVGO3L 或 AVGO3S ETF 產品，分享 60,000 USDT 獎池 | 約 TWD 1,920,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Web3 SCOR Swap Competition](https://www.gate.com/announcements) | Crypto | Web3 SCOR Swap 交易競賽第三季，分享 2,000 USDC 獎池 | 約 TWD 64,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Stock Futures Protection Program](https://www.gate.com/announcements) | Crypto | 股票期貨保護計劃，提供三倍獎勵，總計 500,000 USDT 的空投獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Setapp 7-day 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac ($14.99/月)、Mac + iOS ($18.99/月) 或 Power User ($22.99/月) 方案，可享 7 | 約 TWD 478（AI 估） | 長期活動 | 待核實 |
+| [KuMining Holidays: Mine Your Way Into 2027!](https://www.kucoin.com/announcement) | Crypto | 慶祝假期並透過 KuMining 解鎖 100,000 USDT 的獎品。可獲得最多 37 USDT 的購買獎勵，並參加每日抽獎，有機會贏取 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | 贏得 1,500,000 USDT 年度期貨比賽的分配份額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [KuCoin VIP Premier+: Futures Volatility Challenge](https://www.kucoin.com/announcement) | Crypto | 掌握市場波動，參與挑戰，分享 300,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Earn Wednesday Week 141](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、BTC、ETH 獲得最高 100% 的年利率 (APR)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -99,3 +95,10 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 每月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、1 GB 檔案儲存空間、50 萬次邊緣函數調用， | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 0 美元，無時間限制且無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創始企業提供高達 100,000 美元的使用額度信用點 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，包含有限量的 AI 功能試用、基本表單、基礎網站功能、日曆連接、資料庫功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 主機伺服器永久 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有主機伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Founders 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。起步提供 $1,000 USD 額度，選定的參與者可能符合資格獲得額外額度，總額最高達 $ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Portfolio Pre-Series B 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度，依據創新的資金階段提供促銷額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 超過 $200,000 USD 的 AWS 額度。投資規模隨工作負載大小擴展，曾向創新提供從數千美元到數百萬美元的額度。僅限受邀且在完成 A | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro Startup Credits 以幫助創新從構想到生產。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
