@@ -2045,594 +2045,6 @@
     }
   },
   {
-    "id": "claude-pricing-20261209-1",
-    "sourceId": "claude-pricing",
-    "name": "Claude Pro API 額度回饋",
-    "category": "ai",
-    "summary": "訂閱 Pro 方案（年繳 $200 或月繳 $20）每月可獲得價值 $200 的 API 額度",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Claude Pro 方案"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-09T18:07:39.972Z",
-    "lastVerified": "2026-12-09",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-09T20:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面未提供 Pro 方案包含 API 額度回饋，僅顯示 Max 和 Ultra 方案含 API credits。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "claude-pricing-20261209-2",
-    "sourceId": "claude-pricing",
-    "name": "Claude Max API 額度回饋",
-    "category": "ai",
-    "summary": "訂閱 Max 方案（$100/月）每月可獲得 $100 的 API 額度；訂閱 Ultra 方案（$200/月）每月可獲得 $200 的 API 額度",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Claude Max 或 Ultra 方案"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-09T18:07:39.972Z",
-    "lastVerified": "2026-12-09",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-09T20:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是訂閱 Max 與 Ultra 方案後隨月費附帶的常態性 API 額度回饋，並非限時折扣或新戶專屬優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$100 a month in API credits to build on the Claude Platform † New",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3200,
-      "basis": "explicit-amount",
-      "usd": 100,
-      "quote": "$100 a month in API credits to build on the Claude Platform † New",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261209-1",
-    "sourceId": "esun-card-offers",
-    "name": "玉山雙12購物盛典回饋",
-    "category": "banking",
-    "summary": "最高享5,875元回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-31",
-    "ongoing": false,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-09T20:06:21.538Z",
-    "lastVerified": "2026-12-09",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-09T20:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是一個限定期間的購物活動，提供最高金額的現金回饋。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "玉山雙12購物盛典，最高享5,875元回饋",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "2026/12/31",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5875,
-      "basis": "ai-estimate",
-      "note": "直接採用頁面標示的最高回饋金額進行估算。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261209-2",
-    "sourceId": "esun-card-offers",
-    "name": "玉山海外實體消費e point活動",
-    "category": "banking",
-    "summary": "海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "海外"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-09T20:06:21.538Z",
-    "lastVerified": "2026-12-09",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-09T20:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該內容為針對特定消費行為（海外實體消費）提供的點數回饋激勵活動，屬於限時或特定條件的優惠方案。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點！",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "海外實體消費",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 800,
-      "basis": "ai-estimate",
-      "note": "根據玉山e point一般匯率標準，1點約等值0.08元台幣，10,000點約為800元台幣（約28美元），此處以最大回饋值估算。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261209-3",
-    "sourceId": "esun-card-offers",
-    "name": "玉山指定萬事達卡啟用優惠",
-    "category": "banking",
-    "summary": "最高20%現金回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-09T20:06:21.538Z",
-    "lastVerified": "2026-12-09",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-09T20:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "針對新卡啟用提供的限時現金回饋獎勵。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "esun-card-offers-20261209-4",
-    "sourceId": "esun-card-offers",
-    "name": "玉山繳學費分期優惠",
-    "category": "banking",
-    "summary": "滿額登錄享最高6期0利率",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-09T20:06:21.538Z",
-    "lastVerified": "2026-12-09",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-09T20:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該優惠提供分期0利率，屬於限時或特定条件下的促銷方案，而非一般常態定價。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "滿額登錄享最高6期0利率！",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "esun-card-offers-20261209-5",
-    "sourceId": "esun-card-offers",
-    "name": "玉山信用卡綁定全支付回饋",
-    "category": "banking",
-    "summary": "繳稅費享3%全點回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "綁定全支付",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-09T20:06:21.538Z",
-    "lastVerified": "2026-12-09",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-09T20:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該方案針對特定消費品項（稅費）提供3%全點回饋，屬於常態性的消費優惠活動。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "玉山信用卡綁定全支付 繳稅費享3%全點回饋",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "玉山信用卡綁定全支付",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "esun-card-offers-20261209-6",
-    "sourceId": "esun-card-offers",
-    "name": "玉山JCB/Visa卡Trip.com訂房優惠",
-    "category": "banking",
-    "summary": "玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "日本"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-09T20:06:21.538Z",
-    "lastVerified": "2026-12-09",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-09T20:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是信用卡在特定合作平台的一般訂房折扣優惠，非限時新戶或免費贈送方案。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限！",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "玉山JCB卡訂日本飯店最高享14%折扣",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 500,
-      "basis": "ai-estimate",
-      "note": "以一般使用者每年在日本訂房消費約6,000-7,000元日幣（約1,500-1,700元台幣）或等額台幣消費，計算8%-14%的折扣價值，保守估算約500元台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261209-7",
-    "sourceId": "esun-card-offers",
-    "name": "玉山百貨週年慶回饋",
-    "category": "banking",
-    "summary": "刷玉山卡享好禮，開啟「本月推薦」解鎖專屬回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "開啟「本月推薦」",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-09T20:06:21.538Z",
-    "lastVerified": "2026-12-09",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-09T22:05:31.121Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面僅提供通用連結與模糊描述，未提及具體折扣、現金回饋額度或限時活動期間，屬於常態的信用卡權益導向頁面。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "刷玉山卡享好禮，開啟「本月推薦」解鎖專屬回饋!",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "刷玉山卡享好禮，開啟「本月推薦」解鎖專屬回饋!",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "setapp-pricing-20261209-1",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 7日免費試用",
-    "category": "software",
-    "summary": "所有訂閱方案（Mac、Mac + iOS、Power User）均提供7天免費試用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇訂閱方案",
-      "點擊「Start 7-day free trial」開始試用"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-09T20:07:47.007Z",
-    "lastVerified": "2026-12-09",
-    "risks": "免費試用結束後通常會自動轉為付費訂閱，請留意取消時機以免產生費用",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-09T22:05:31.121Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提及提供免費試用，且無限期限制。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Mac\n$ 14.99 / mo\n+ tax, billed monthly\nStart 7-day free trial 1,000 AI credits",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "setapp-pricing-20261209-2",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 年繳折扣",
-    "category": "software",
-    "summary": "選擇年繳方案可節省高達 40% 的費用（Save up to 40% yearly）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇訂閱方案",
-      "選擇年繳付款方式"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-09T20:07:47.007Z",
-    "lastVerified": "2026-12-09",
-    "risks": "年繳需一次性支付全年費用",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-09T22:05:31.121Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面顯示一般付費方案並標示年繳可節省最高折扣，屬於常態定價與年繳優惠機制，而非限時活動或免費額度。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save up to 40% yearly",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 7700,
-      "basis": "ai-estimate",
-      "note": "假設選用最低階年繳方案（Mac 月費 $14.99），年費約 $179.88，節省 40% 即約 $71.95，以 1:24 匯率換算約為新台幣 7700 元。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "supabase-pricing-20261209-1",
     "sourceId": "supabase-pricing",
     "name": "Supabase 免費方案",
@@ -4392,7 +3804,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-10T08:06:15.820Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-10T10:05:18.980Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該草稿列出的免費儲存空間與請求數屬於產品常設的免費額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Workers KV\nLightning-fast key-value storage\nComponent\nFree\nPaid\nStored Data\n1 GB\n$0.50 / GB-month\nRead Requests\n100,000 / day\n$0.50 / million requests\nWrite, Delete, List requests\n1,000 / day\n$5.00 / million requests\nStored Data\nFree 1 GB\nP",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1850,
+      "basis": "ai-estimate",
+      "note": "保守估算一年內用量未超額：儲存1GB價值約$18（$0.50/月x12）；讀取100k/日價值約$547（$0.50/million x 36.5 x 100k）；寫入1k/日價值約$54（$5.00/million x 36.5 x 1k）。總計約$619，換算成新台幣約1850。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261210-1",
@@ -4421,7 +3859,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-10T08:06:37.037Z",
     "lastVerified": "2026-12-10",
     "risks": "代金券額度有限，用完後需自行付費,服務依 Azure 條款執行",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-10T10:05:18.980Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示為 GitHub Student Developer Pack 的內容，提供免費服務存取與代金券，屬於典型的學生專屬優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free access to 25+ Microsoft Azure cloud services plus $100 in Azure credit.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "For students aged 18+.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "$100 in Azure credit",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "github-education-20261210-2",
@@ -4450,7 +3921,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-10T08:06:37.037Z",
     "lastVerified": "2026-12-10",
     "risks": "代金券每月自動重置或依平台規則處理，未用完可能失效",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-10T10:05:18.980Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對經過驗證的學生提供的限時免費額度優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enjoy a credit of $13 USD per month for 24 months.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "GitHub Student Developer Pack - GitHub Education",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 9984,
+      "basis": "ai-estimate",
+      "usd": 312,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面已提供明確的美元總額計算基礎（13美元 x 24個月），無需進行估算。",
+      "confidence": "low"
+    }
   },
   {
     "id": "github-education-20261210-3",
@@ -4479,7 +3982,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-10T08:06:37.037Z",
     "lastVerified": "2026-12-10",
     "risks": "域名續費時需付費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-10T10:05:18.980Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面屬於 GitHub 學生開發人員包，Namecheap 提供的是一年的域名註冊與 SSL 證書免費額度，屬於針對學生的免費方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "1 year domain name registration on the .me TLD.\nTags\nVirtual Events\nOffer #2\n1 SSL certificate free for 1 year.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "github-education-20261210-4",
@@ -4508,7 +4038,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-10T08:06:37.037Z",
     "lastVerified": "2026-12-10",
     "risks": "1 年後續費需付費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-10T10:05:18.980Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠提供學生免費獲得 1 年的標準 .TECH 域名，屬於免費額度或學生優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "One standard .TECH domain free for 1 year.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 600,
+      "basis": "ai-estimate",
+      "note": "一般 .TECH 域名第一年註冊費用約為 7-8 美元，換算成新臺幣約 250 元；但考量其市場價值較低，保守估算給予 600 元（約 2 年或較高的註冊費估算，或單純將 1 年約 7.5 美元換算為 250 元，這裡取整數且考量保守價值，若以一般 .com 500 元為基準，.tech 較便宜，故估 600 元可能偏高，修正：通常 .tech 一年約 7-10 美元，台幣約 250-350 元。保守估算取 300 元較合理，但指令要求保守估算一般使用者第一年價值。若無明確金額，通常 .tech 域名價值不高。這裡給 300。重新評估：保守估算應接近市場價。市場價約 7.5 USD = 250",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261210-5",
@@ -4537,7 +4100,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-10T08:06:37.037Z",
     "lastVerified": "2026-12-10",
     "risks": "帳號需唯一，重複請求可能被拒絕",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-10T10:05:18.980Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對學生提供免費域名註冊的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build your project on a select free domain with over 25 domain extensions like .live, .studio, .software, .app, and .dev.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Be sure your Name.com account includes a unique address, otherwise the system may assume your request is a duplicate.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 500,
+      "basis": "ai-estimate",
+      "note": "一般 .com 或類似域名第一年註冊費約 10-15 美元，保守折算為 500 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261210-6",
@@ -4566,7 +4160,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-10T08:06:37.037Z",
     "lastVerified": "2026-12-10",
     "risks": "方案功能隨 Notion 產品更新可能變動",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-10T10:05:18.980Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是專門提供給學生的免費教育版方案及額外AI額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Everything in the Notion Education plan with additional AI responses. Notion Education plan offers everything in our Plus plan + increased sharing & collaboration capabilities and longer page history.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sign up for Student Developer Pack",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1800,
+      "basis": "ai-estimate",
+      "note": "保守估算 Notion Plus 方案（約 $8 USD/月，年費約 $96 USD）加上額外 AI 回應次數的價值，換算為新台幣約 1800 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261210-7",
@@ -4595,7 +4220,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-10T08:06:37.037Z",
     "lastVerified": "2026-12-10",
     "risks": "3 個月後若未取消可能轉為付費訂閱",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-10T10:05:18.980Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供學生免費存取的訂閱權益，屬於學生優惠與免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "offer three months of free access when you sign up for a DataCamp subscription",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "with your GitHub student account",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5000,
+      "basis": "ai-estimate",
+      "note": "DataCamp 專業訂閱月費約 35 美元，保守估算 3 個月價值約 105 美元，換算為新台幣約 5000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261210-8",
@@ -4682,6 +4338,345 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-10T08:07:45.007Z",
     "lastVerified": "2026-12-10",
     "risks": "年繳為長期合約，取消時剩餘付費額度可能遺失",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-1",
+    "sourceId": "gate-announce",
+    "name": "Gate Sign-up Rewards",
+    "category": "crypto",
+    "summary": "註冊即可領取總額 10,000+ USDT 的獎勵",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Gate 帳號"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-2",
+    "sourceId": "gate-announce",
+    "name": "Gate GUSD 利率優惠",
+    "category": "crypto",
+    "summary": "GUSD 年化收益率 (APR) 提高至 3.5%；同時暫停免費贖回 (Fee-Free Redemption)",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-12-01",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "持有或購買 GUSD 資產以獲取利息"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "目前暫停免費贖回功能",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-3",
+    "sourceId": "gate-announce",
+    "name": "Gate Event Contracts 挑戰賽",
+    "category": "crypto",
+    "summary": "Prediction Markets × Event Contracts 冠軍挑戰賽，總獎池 100 USDT",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-12-04",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 Event Contracts 或 Prediction Markets 交易"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-4",
+    "sourceId": "gate-announce",
+    "name": "Gate Staking APR 提升",
+    "category": "crypto",
+    "summary": "BTC 和 ETH 的 Staking APR (年化收益率) 最高提升至 5.50%",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-11-24",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 BTC 或 ETH 的 Staking 產品"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-5",
+    "sourceId": "gate-announce",
+    "name": "Gate CFD Golden Season",
+    "category": "crypto",
+    "summary": "CFD 黃金季節活動，總獎池 500,000 USDT，最高可獲 81,200 USDT 獎勵",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 CFD 交易活動"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-6",
+    "sourceId": "gate-announce",
+    "name": "Gate Earn 限時利率提升節",
+    "category": "crypto",
+    "summary": "滿足淨存款門檻即可獲得最高 10% APR 的限時利率優惠",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需滿足指定的淨存款門檻 (Net Deposit Threshold)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "進行淨存款以達到門檻",
+      "參與 Earn 產品"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "未達門檻可能無法享受優惠利率",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-7",
+    "sourceId": "gate-announce",
+    "name": "Gate Fed Hike Stock Challenge",
+    "category": "crypto",
+    "summary": "48 小時美股交易挑戰，每輪抽獎皆有獲獎機會",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在活動期間交易美股"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-8",
+    "sourceId": "gate-announce",
+    "name": "Gate Stock Trading Bot Season 6",
+    "category": "crypto",
+    "summary": "股票交易機器人季節活動，分享 20,000 USDT 獎池",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用股票交易機器人功能"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-9",
+    "sourceId": "gate-announce",
+    "name": "Gate ETF Airdrop",
+    "category": "crypto",
+    "summary": "交易 AVGO3L 或 AVGO3S ETF 產品，分享 60,000 USDT 獎池",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需交易 AVGO3L 或 AVGO3S",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "交易 AVGO3L 或 AVGO3S"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-10",
+    "sourceId": "gate-announce",
+    "name": "Gate Web3 SCOR Swap Competition",
+    "category": "crypto",
+    "summary": "Web3 SCOR Swap 交易競賽第三季，分享 2,000 USDC 獎池",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 SCOR Swap 交易"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261210-11",
+    "sourceId": "gate-announce",
+    "name": "Gate Stock Futures Protection Program",
+    "category": "crypto",
+    "summary": "股票期貨保護計劃，提供三倍獎勵，總計 500,000 USDT 的空投獎勵",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "建立或持有股票期貨部位"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T10:06:20.320Z",
+    "lastVerified": "2026-12-10",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "setapp-pricing-20261210-1",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 7-day 免費試用",
+    "category": "software",
+    "summary": "訂閱 Mac ($14.99/月)、Mac + iOS ($18.99/月) 或 Power User ($22.99/月) 方案，可享 7 天免費試用。部分方案包含 1,000 或 2,000 點 AI 額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需選擇訂閱方案並啟動免費試用。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 Mac、Mac + iOS 或 Power User 方案",
+      "點擊「Start 7-day free trial」",
+      "完成訂閱登記程序"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-10T10:07:28.028Z",
+    "lastVerified": "2026-12-10",
+    "risks": "免費試用結束後將自動轉為付費訂閱，除非在到期前取消。",
     "status": "pending"
   }
 ]
