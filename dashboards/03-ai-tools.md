@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-10T10:05:18.980Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T12:05:19.638Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -28,4 +28,4 @@
 | [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium，提供由 Gemini 驅動的個人化健身、睡眠與 | 約 TWD 2,040（AI 估） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 Gemini 驅動的個人化健身、睡 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter、Creator、Pro、Scale、Business）可享受 2 個月免費，實際月費低於月繳價格（例如 Sta | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter、Creator、Pro、Scale、Business）可享受 2 個月免費，實際月費低於月繳價格（例如 Sta | 約 TWD 32,600（AI 估） | 長期活動 | 待核實 |

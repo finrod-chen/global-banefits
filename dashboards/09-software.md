@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-10T10:05:18.980Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T12:05:19.638Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,6 +14,6 @@
 | [Name.com 免費域名](https://education.github.com/pack) | 軟體/數位服務 | 免費建立專案，支援 .live、.studio、.software、.app、.dev 等超過 25 種域名後綴 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 教育版方案](https://education.github.com/pack) | 軟體/數位服務 | 包含 Notion Education 方案所有功能（Plus 方案功能 + 增加共享與協作能力、更長的頁面歷史記錄）以及額外的 AI 回應 | 約 TWD 1,800（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 3 個月免費存取 DataCamp 訂閱服務 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，需每年續期 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，需每年續期 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
+| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 7-day 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac ($14.99/月)、Mac + iOS ($18.99/月) 或 Power User ($22.99/月) 方案，可享 7 | 免費（價值視使用而定） | 長期活動 | 待核實 |
