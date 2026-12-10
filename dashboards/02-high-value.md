@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-10T00:05:20.667Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-10T02:05:18.739Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -80,7 +80,7 @@
 | [Neon 開源計劃](https://neon.com/pricing) | VPS/雲服務 | 為所維護的開源專案提供贊助 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域第一年限時折扣](https://porkbun.com/products/domains) | VPS/雲服務 | 多款常見網域（如 .xyz, .shop, .sbs, .lat 等）提供第一年限時優惠價格（1st Yr Sale!），價格從 $1.54 | 約 TWD 62（AI 估） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私、SSL 憑證、Email 轉發等贈品](https://porkbun.com/products/domains) | VPS/雲服務 | 註冊 Porkbun 網域時，可獲得免費的 WHOIS 隱私保護、免費 SSL 憑證、免費 Email 轉發與免費 API/MCP 存取（頁 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳方案 8 折優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 年繳付款模式可節省最多 20% 費用 (Save up to 20% with yearly) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate 新創額度 (Founders)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 5,000 美元 AWS Activate 額度。起點為 1,000 美元，部分參與者可能符合資格獲得額外額度達 5,000 美元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate 新創額度 (Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 200,000 美元 AWS Activate 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS AI 新創額度 (Invite Only)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上 AWS 額度。投資規模隨新創工作負載規模而調整，額度範圍從數千到數百萬美元不等。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳方案 8 折優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 年繳付款模式可節省最多 20% 費用 (Save up to 20% with yearly) | 約 TWD 4,608（AI 估） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度 (Founders)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 5,000 美元 AWS Activate 額度。起點為 1,000 美元，部分參與者可能符合資格獲得額外額度達 5,000 美元。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate 新創額度 (Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 200,000 美元 AWS Activate 額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS AI 新創額度 (Invite Only)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上 AWS 額度。投資規模隨新創工作負載規模而調整，額度範圍從數千到數百萬美元不等。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
