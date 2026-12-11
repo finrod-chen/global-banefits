@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T12:05:24.382Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-11T14:05:21.104Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -29,7 +29,7 @@
 | [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案，享有較少廣告。 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，最多 5 位同住者可免費使用無廣告 YouT | 約 TWD 864（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 G | 約 TWD 12,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費使用 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 月費 $0，包含有限的 AI 使用量、有限的 Grok 聊天請求、有限的 Grok Build 代理請求，以及 X 平台上的貼文、回覆與追蹤 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳促銷（2 個月免費）](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳可享受 2 個月免費，例如 Starter 年繳 $60（原價每月 $6，現折後每月 $5）、Creator 年繳 $220（原價每 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 G | 約 TWD 6,800（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費使用 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 月費 $0，包含有限的 AI 使用量、有限的 Grok 聊天請求、有限的 Grok Build 代理請求，以及 X 平台上的貼文、回覆與追蹤 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [ElevenLabs 年繳促銷（2 個月免費）](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳可享受 2 個月免費，例如 Starter 年繳 $60（原價每月 $6，現折後每月 $5）、Creator 年繳 $220（原價每 | 約 TWD 120（AI 估） | 長期活動 | AI 預審通過 |

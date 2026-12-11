@@ -2296,694 +2296,6 @@
     }
   },
   {
-    "id": "setapp-pricing-20261210-1",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 7天免費試用",
-    "category": "software",
-    "summary": "提供所有訂閱方案（Mac、Mac + iOS、Power User）7天免費試用，並隨方案贈送1,000或2,000點AI積分。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇訂閱方案（Mac、Mac + iOS 或 Power User）",
-      "點擊「Start 7-day free trial」"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-10T22:07:35.430Z",
-    "lastVerified": "2026-12-10",
-    "risks": "免費試用結束後會自動轉為付費訂閱，需留意取消時間以免扣款。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-11T04:05:19.200Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供 7 天免費試用及 AI 點數贈送，屬於試用與額度優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Start 7-day free trial 1,000 AI credits",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "null",
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": "null",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 42000,
-      "basis": "ai-estimate",
-      "note": "以 Mac + iOS 方案月費 18.99 美元計算，7 天約為 1/4 個月，約 4.75 美元；保守估算一年若持續訂閱或等值服務價值約 18.99 * 12 = 227.88 美元，換算新台幣約 70000 元；但題目要求「一般使用者第一年能得到的價值」，若僅指試用期價值極低，若指常態方案年費價值則較高。此处保守估算常態年費價值（18.99 * 12 * 36 ≈ 8181 TWD? No, 18.99 USD * 12 = 227.88 USD. 227.88 * 30 = 6836 TWD. Let's look at the prompt 'estimateTWD' usually",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "setapp-pricing-20261210-2",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 年繳折扣",
-    "category": "software",
-    "summary": "選擇年繳方式最多可節省40%的訂閱費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在定價頁面選擇年繳選項"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-10T22:07:35.430Z",
-    "lastVerified": "2026-12-10",
-    "risks": "年繳折扣為常態定價結構，非時限促銷。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-11T06:05:17.990Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出的是常態訂閱定價與年繳折扣比例，非限時活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save up to 40% yearly",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "kucoin-announce-20261211-1",
-    "sourceId": "kucoin-announce",
-    "name": "KuMining Holidays: Mine Your Way Into 2027",
-    "category": "crypto",
-    "summary": "Celebrate the holidays with KuMining and unlock 100,000 USDT in rewards. Earn up to 37 USDT in purchase rewards and enter daily draws for a chance to win iPhone Duo, 1,000 USDT, and more.",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": "2026-12-10",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "Participate in KuMining to unlock rewards.",
-      "Make purchases to earn up to 37 USDT in rewards.",
-      "Enter daily draws for a chance to win iPhone Duo, 1,000 USDT, and more."
-    ],
-    "officialUrl": "https://www.kucoin.com/announcement",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-11T02:06:21.605Z",
-    "lastVerified": "2026-12-11",
-    "risks": "null",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-11T08:05:16.864Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "活動提供限時獎勵（100,000 USDT）、購買獎勵及抽獎機會，屬於限時促銷或新戶/活動獎勵類型。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Celebrate the holidays with KuMining and unlock 100,000 USDT in rewards! Earn up to 37 USDT in purchase rewards and enter daily draws for a chance to win iPhone Duo, 1,000 USDT, and more!",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1184,
-      "basis": "explicit-amount",
-      "usd": 37,
-      "quote": "Earn up to 37 USDT in purchase rewards",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "kucoin-announce-20261211-2",
-    "sourceId": "kucoin-announce",
-    "name": "KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest",
-    "category": "crypto",
-    "summary": "Win Your Share of 1,500,000 USDT",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": "2026-12-10",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "Participate in the annual futures contest."
-    ],
-    "officialUrl": "https://www.kucoin.com/announcement",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-11T02:06:21.605Z",
-    "lastVerified": "2026-12-11",
-    "risks": "null",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-11T08:05:16.864Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動提供總額達 1,500,000 USDT 的獎勵，屬於限時的新戶/交易活動獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest Is Live!",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 48000000,
-      "basis": "explicit-amount",
-      "usd": 1500000,
-      "quote": "1,500,000 USDT",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "kucoin-announce-20261211-3",
-    "sourceId": "kucoin-announce",
-    "name": "KuCoin VIP Premier+: Futures Volatility Challenge",
-    "category": "crypto",
-    "summary": "Master the Market. Rise to the Challenge. Share 300,000 USDT in Rewards!",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": "2026-12-10",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "Participate in the Futures Volatility Challenge."
-    ],
-    "officialUrl": "https://www.kucoin.com/announcement",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-11T02:06:21.605Z",
-    "lastVerified": "2026-12-11",
-    "risks": "null",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-11T08:05:16.864Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "活動提供總額為 300,000 USDT 的獎勵池供參與者分擔，屬於限時新戶獎勵性質。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Master the Market. Rise to the Challenge. Share 300,000 USDT in Rewards!",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 9600000,
-      "basis": "explicit-amount",
-      "usd": 300000,
-      "quote": "Share 300,000 USDT in Rewards",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "kucoin-announce-20261211-4",
-    "sourceId": "kucoin-announce",
-    "name": "Earn Wednesday Week 141: Earn up to 100% APR with USDT, BTC, ETH",
-    "category": "crypto",
-    "summary": "Earn up to 100% APR with USDT, BTC, ETH",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": "2026-12-09",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "Deposit USDT, BTC, or ETH to Earn Wednesday rewards."
-    ],
-    "officialUrl": "https://www.kucoin.com/announcement",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-11T02:06:21.605Z",
-    "lastVerified": "2026-12-11",
-    "risks": "null",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-11T08:05:16.864Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面內容不包含草稿所述活動的資訊，無法判斷其優惠類型。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "numbers-missing",
-        "quote-missing"
-      ],
-      "numbersMissing": [
-        "100"
-      ]
-    }
-  },
-  {
-    "id": "kraken-blog-20261211-1",
-    "sourceId": "kraken-blog",
-    "name": "Kraken xStocks 交易挑戰",
-    "category": "crypto",
-    "summary": "在 Kraken Pro 上參與 xStocks 交易挑戰，爭奪總額最高可達 $100,000 的獎池。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "US"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-11T02:06:57.007Z",
-    "lastVerified": "2026-12-11",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-11T08:05:16.864Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是一個透過參與特定活動（交易挑戰）來爭奪獎金池的促銷活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Compete for up to $100,000 in the xStocks Trading Challenge on Kraken Pro",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3200000,
-      "basis": "explicit-amount",
-      "usd": 100000,
-      "quote": "up to $100,000",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "kraken-blog-20261211-2",
-    "sourceId": "kraken-blog",
-    "name": "Kraken APAC 交易挑戰",
-    "category": "crypto",
-    "summary": "參與 APAC 地區交易挑戰，獎金池包括新加坡 VIP 演唱會套票、Kraken VIP 邀請資格以及總額 $10,000 的 USDG（代幣穩定幣）獎勵。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "APAC"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-11T02:06:57.007Z",
-    "lastVerified": "2026-12-11",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-11T08:05:16.864Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "活動提供現金獎勵與門票、VIP資格等獎勵，屬於限時或特定活動的優惠方案。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "The APAC Trading Challenge: VIP concert suite tickets in Singapore, Kraken VIP invites, and $10,000 USDG to share",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "APAC",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 320000,
-      "basis": "explicit-amount",
-      "usd": 10000,
-      "quote": "$10,000 USDG",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "kraken-blog-20261211-3",
-    "sourceId": "kraken-blog",
-    "name": "Kraken Prop 節慶抽獎活動",
-    "category": "crypto",
-    "summary": "參與 Kraken Prop 節慶抽獎活動，總獎金池為 $50,000 現金。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-11T02:06:57.007Z",
-    "lastVerified": "2026-12-11",
-    "risks": "",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-11T08:05:16.864Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標題明確指出這是一個節慶抽獎活動，總獎金池為 50,000 美元現金。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Unwrap $50,000 in cash with the Kraken Prop holiday sweepstakes",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1600000,
-      "basis": "explicit-amount",
-      "usd": 50000,
-      "quote": "$50,000 in cash",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "kraken-blog-20261211-4",
-    "sourceId": "kraken-blog",
-    "name": "Kraken 節日存款抽獎活動",
-    "category": "crypto",
-    "summary": "節日季節期間，每存入一歐元即獲一次抽獎機會，總獎池為 €500,000。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "EU"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-11T02:06:57.007Z",
-    "lastVerified": "2026-12-11",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-11T10:05:17.769Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是一項以存款次數作為抽獎機會的節日促銷活動，提供現金獎金。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Win €500,000 this holiday season: every euro you deposit is an entry",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "racknerd-specials-20261211-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd 專用伺服器 15% 終身折扣",
-    "category": "vps-cloud",
-    "summary": "使用優惠代碼 15OFFDEDI 可享受所有專用伺服器（dedicated servers）終身 15% 折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需輸入促銷代碼 15OFFDEDI",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往專用伺服器頁面",
-      "在結帳時輸入促銷代碼 15OFFDEDI"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-11T02:07:30.967Z",
-    "lastVerified": "2026-12-11",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-11T10:05:17.769Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提供促銷代碼以獲得特定折扣，屬於限時折扣或促銷活動。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5,
-      "basis": "ai-estimate",
-      "usd": 0.15,
-      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面未提供專用伺服器（Dedicated Servers）具體價格，僅提供百分比折扣，無法估算第一年絕對價值。",
-      "confidence": "low"
-    }
-  },
-  {
     "id": "aws-startups-credits-20261211-1",
     "sourceId": "aws-startups-credits",
     "name": "AWS Activate Credits - Founders 階層",
@@ -3840,7 +3152,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-11T06:06:21.882Z",
     "lastVerified": "2026-12-11",
     "risks": "僅在 Google Health Premium 可用的國家/地區有效；硬件設備需另外購買。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-11T14:05:21.104Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是訂閱付費方案後包含的常態權益，並非限時免費或折扣優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "A Google AI Ultra or AI Pro subscription includes Google Health Premium for no extra cost. 1",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Requires the Google Health app and a Pixel Watch or Fitbit device (sold separately). Only available with Google AI Pro or Google AI Ultra plans in countries where Google Health Premium is available.",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "in countries where Google Health Premium is available",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6800,
+      "basis": "ai-estimate",
+      "note": "Google Health Premium 單獨訂閱月費約為 $9.99 USD，一年約 $119.88，換算成新台幣約 3700 元；但頁面未明確標示該服務的獨立價格，且需搭配硬體，故此估算僅為保守參考，實際價值可能較低或依地區而異。",
+      "confidence": "low"
+    }
   },
   {
     "id": "copilot-plans-20261211-2",
@@ -3869,7 +3219,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-11T06:06:56.484Z",
     "lastVerified": "2026-12-11",
     "risks": "需持續維持學生身份資格",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T14:05:21.104Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提及特定族群（經驗證的學生）可存取專門的學生方案，屬於學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cursor-pricing-20261211-1",
@@ -3897,7 +3272,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cursor 定價頁」，待人工核實，提取時間 2026-12-11T10:06:52.839Z",
     "lastVerified": "2026-12-11",
     "risks": "僅提供有限的 AI 功能與請求次數，無 AI 圖像或影片生成，無 Grok API 存取權限，且無雲端代理或自動化功能。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T14:05:21.104Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供月費為0的免費方案，包含有限的AI使用額度及基礎功能，屬於免費額度類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$ 0 /month\nGet started\nLimited\nAI usage\nAI features\nLimited Chat requests\nLimited Grok Build agent requests\nX features\nPost, reply, and follow",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "elevenlabs-pricing-20261211-2",
@@ -3925,7 +3320,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-11T10:07:10.856Z",
     "lastVerified": "2026-12-11",
     "risks": "年繳費用需一次付清",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T14:05:21.104Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "年繳方案提供「2 個月免費」的折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "ElevenLabs offers annual billing with two months free. Annual prices are $60 (Starter), $220 (Creator), $990 (Pro), $2,990 (Scale), and $9,900 (Business), which is $5, $18.33, $82.50, $249.17, and $825 per month.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 120,
+      "basis": "ai-estimate",
+      "note": "保守估算以最低價的 Starter 年繳方案為例，2 個月免費等於免除 2 個月月費 $6*2=$12，換算成新台幣約 120。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261211-1",
@@ -3954,7 +3375,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-11T12:05:49.097Z",
     "lastVerified": "2026-12-11",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T14:05:21.104Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供標價為 $0/月 的永久免費方案，符合免費額度定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\nFor personal or hobby projects that aren&#x27;t business-critical.\n$0\n/month",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5000,
+      "basis": "ai-estimate",
+      "note": "保守估算：假設一般個人使用者使用基礎版（Pro）等效服務（$20/月）作為參考價值，一年約 $240，換算新台幣約 7200 元；但考慮到免費方案功能較少（無 PCI DSS、無優先網路等），且實際個人用戶可能僅需更低量級，故取低於 Pro 方案全額的保守估值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261211-2",
@@ -3983,7 +3430,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-11T12:05:49.097Z",
     "lastVerified": "2026-12-11",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-11T14:05:21.104Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示 SASE/Zero Trust 的免費方案為 $0 且永久（forever），提供給特定條件下的團隊使用，符合免費方案定義。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Teams under 50 users or enterprise proof-of-concept tests.\n$0\nforever\nGet started\nSupport\nCommunity forums + Discord\nStandard Log Retention\nUp to 24 hours",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "Teams under 50 users or enterprise proof-of-concept tests.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261211-3",
@@ -4012,7 +3486,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-11T12:05:49.097Z",
     "lastVerified": "2026-12-11",
     "risks": "超出免費額度（100k 請求/日或 10ms CPU/請求）後，超出部分將按標準付費價格（$0.30 / 百萬請求，$0.02 / 百萬 CPU ms）計費。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T14:05:21.104Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示 Workers 服務提供每日請求與 CPU 時間的免費額度（Free tier）。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Requests\nFree 100k / day\nPaid $0.30 / million requests\nCPU Time\nFree 10 ms / request\nPaid $0.02 / million CPU ms",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Workers\nServerless functions that run everywhere, instantly",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3000,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者僅使用免費額度不付費，其價值約為避免產生額外費用。若計算付費部分（例如每月產生 $10 的額外使用量），保守估算一年價值約 120 美元，換算為新台幣約 3,600 元，取整數保守值 3,000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261211-4",
@@ -4041,7 +3546,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-11T12:05:49.097Z",
     "lastVerified": "2026-12-11",
     "risks": "超出免費額度後，將按標準付費價格（如 $0.0000025 / GiB-second 等）計費。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-11T14:05:21.104Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的免費額度是包含在標準計價模型中的基礎配額，而非限時的推廣優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Memory\nFree\n25 GiB-hrs included\n$0.0000025 / GiB-second\nCPU\n375 vCPU-min included\n$0.000020 / vCPU-second\nDisk\n200 GB-hrs included\n$0.00000007 / GB-second\nNetwork Egress (NA/EU)\n1 TB included\n$0.025 / GB",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261211-5",
@@ -4383,34 +3916,6 @@
     "status": "pending"
   },
   {
-    "id": "gate-announce-20261211-10",
-    "sourceId": "gate-announce",
-    "name": "Gate Live 挖礦計畫加碼獎勵",
-    "category": "crypto",
-    "summary": "2026 年 11 月 30 日至 12 月 6 日 Live 挖礦計畫獎勵分發",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-11-30",
-    "endDate": "2026-12-06",
-    "ongoing": false,
-    "steps": [
-      "參與 Live 挖礦"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-11T12:06:43.593Z",
-    "lastVerified": "2026-12-11",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
-  },
-  {
     "id": "gate-announce-20261211-11",
     "sourceId": "gate-announce",
     "name": "Gate 股票新手三重獎勵 37,000 USDT",
@@ -4593,6 +4098,261 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-11T12:07:01.671Z",
     "lastVerified": "2026-12-11",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "setapp-pricing-20261211-1",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 7日免費試用",
+    "category": "software",
+    "summary": "提供7天免費試用，包含Mac、Mac + iOS及Power User方案。Mac與Mac + iOS方案含1,000個AI積分，Power User方案含2,000個AI積分。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需輸入付款資訊以開始試用（頁面按鈕顯示 'Start 7-day free trial'，通常隐含綁定支付方式以防止無支付資料註冊，但頁面未明寫 '綁卡'，故依頁面內容 null 或保守處理。頁面未明確寫出隱藏條件，故 null）",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇付費方案（Mac, Mac + iOS, 或 Power User）",
+      "點擊 'Start 7-day free trial' 按鈕"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-11T14:05:44.794Z",
+    "lastVerified": "2026-12-11",
+    "risks": "試用結束後可能自動轉為付費訂閱，需留意取消時間點；頁面標示 'Cancel anytime' 但需確認是否需在計費週期內取消以避免扣款。",
+    "status": "pending"
+  },
+  {
+    "id": "kucoin-announce-20261211-1",
+    "sourceId": "kucoin-announce",
+    "name": "KuCoin Jingle All the Yield: Share 30,000 U with BoostEarn",
+    "category": "crypto",
+    "summary": "透過 BoostEarn 分享，總共分配 30,000 U",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 BoostEarn 活動進行分享"
+    ],
+    "officialUrl": "https://www.kucoin.com/announcement",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-11T14:06:36.246Z",
+    "lastVerified": "2026-12-11",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "kucoin-announce-20261211-2",
+    "sourceId": "kucoin-announce",
+    "name": "KuMining Holidays: Mine Your Way Into 2027",
+    "category": "crypto",
+    "summary": "節日慶祝活動，可解鎖總計 100,000 USDT 的獎勵；購買獎勵最高可得 37 USDT；每日抽獎有机会贏取 iPhone Duo、1,000 USDT 等獎品",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需進行購買以獲得最高 37 USDT 的購買獎勵",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 KuMining 節日活動",
+      "進行購買以獲得購買獎勵",
+      "參加每日抽獎"
+    ],
+    "officialUrl": "https://www.kucoin.com/announcement",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-11T14:06:36.246Z",
+    "lastVerified": "2026-12-11",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261211-1",
+    "sourceId": "kraken-blog",
+    "name": "Kraken APAC Trading Challenge",
+    "category": "crypto",
+    "summary": "分享 $10,000 USDG、新加坡 VIP 演唱會貴賓室門票及 Kraken VIP 邀請。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "參與亞太地區的 Trading Challenge（頁面未詳細說明具體交易門檻）。",
+    "regions": [
+      "APAC"
+    ],
+    "startDate": "2026-12-03",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 Kraken APAC Trading Challenge"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-11T14:07:12.021Z",
+    "lastVerified": "2026-12-11",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261211-2",
+    "sourceId": "kraken-blog",
+    "name": "Kraken Prop Holiday Sweepstakes",
+    "category": "crypto",
+    "summary": "節慶抽獎活動，總獎金 $50,000 現金。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "參與 Kraken Prop 節慶抽獎（頁面未明確說明抽獎資格或門檻）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-12-02",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 Kraken Prop 節慶抽獎活動"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-11T14:07:12.021Z",
+    "lastVerified": "2026-12-11",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261211-3",
+    "sourceId": "kraken-blog",
+    "name": "Kraken F1 Car Replica Sweepstakes",
+    "category": "crypto",
+    "summary": "贏取簽名的 Atlassian Williams F1 賽車複製品頭盔（halo）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "null",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-12-01",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 Kraken 促銷活動"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-11T14:07:12.021Z",
+    "lastVerified": "2026-12-11",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261211-4",
+    "sourceId": "kraken-blog",
+    "name": "Kraken xStocks Trading Challenge",
+    "category": "crypto",
+    "summary": "在 Kraken Pro 參與 xStocks Trading Challenge，爭奪高達 $100,000 獎金。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "在 Kraken Pro 平台參與 xStocks Trading Challenge。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-11-27",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 Kraken Pro 參與 xStocks Trading Challenge"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-11T14:07:12.021Z",
+    "lastVerified": "2026-12-11",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261211-5",
+    "sourceId": "kraken-blog",
+    "name": "Krak Credit Card",
+    "category": "crypto",
+    "summary": "新 Krak 信用卡，所有消費最高可獲得 4% 現金回饋。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "持有新 Krak 信用卡。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-11-24",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "申請並使用 Krak 信用卡進行消費"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-11T14:07:12.021Z",
+    "lastVerified": "2026-12-11",
+    "risks": "回饋比率標註為「up to 4%」，實際回饋可能因類別或條件而異。",
+    "status": "pending"
+  },
+  {
+    "id": "kraken-blog-20261211-6",
+    "sourceId": "kraken-blog",
+    "name": "Kraken Euro Deposit Sweepstakes",
+    "category": "crypto",
+    "summary": "節慶期間，每存入 1 歐元即獲得一次抽獎機會，總獎金 €500,000。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "存入歐元。",
+    "regions": [
+      "歐洲（推測自歐元計價）"
+    ],
+    "startDate": "2026-11-20",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "向 Kraken 存入歐元以獲取抽獎次數"
+    ],
+    "officialUrl": "https://blog.kraken.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-11T14:07:12.021Z",
+    "lastVerified": "2026-12-11",
+    "risks": "需要實際入金參與，存款可能涉及市場波動風險。",
     "status": "pending"
   }
 ]
