@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T04:05:19.200Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-11T06:05:17.990Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,7 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可以存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Epic Games 每週免費遊戲活動 - Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Them's Fightin' Herds》，原價 289 新臺幣，目前折扣價為 289 新臺幣（無折扣，屬免費促銷活動商品） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic Games 每週免費遊戲活動 - Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Model Builder: Complete Edition》，包含基礎遊戲與所有 DLC，原價 318 新臺幣。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
 | [Epic Games 遊戲促銷 - Eternal Threads](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Eternal Threads》（無窮時線）限時 8 折（20% OFF），原價 278 新臺幣，促銷價 55.60 新臺幣。促銷期限 | 約 TWD 556（AI 估） | 2027-01-07 | 待核實 |
@@ -89,12 +88,12 @@
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供所有訂閱方案（Mac、Mac + iOS、Power User）7天免費試用，並隨方案贈送1,000或2,000點AI積分。 | 約 TWD 42,000（AI 估） | 長期活動 | 待核實 |
 | [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方式最多可節省40%的訂閱費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡年末犒賞計畫](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 年末消費回饋活動（頁面未顯示具體回饋比例或金額，僅標示「是時候好好寵愛自己」） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費最高可享 5,875 元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
-| [冬日旅行季玉山e point回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山 e point 10,000 點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山環球賞指定萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後消費，最高享 20% 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [繳學費 就愛刷玉山信用卡分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費最高可享 5,875 元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | AI 預審通過 |
+| [冬日旅行季玉山e point回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山 e point 10,000 點 | 約 TWD 200（AI 估） | 長期活動 | AI 預審通過 |
+| [玉山環球賞指定萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後消費，最高享 20% 現金回饋 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
+| [繳學費 就愛刷玉山信用卡分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 透過全支付繳納稅費，享 3% 全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Trip.com 玉山JCB卡日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 JCB 卡預訂日本飯店，最高享 14% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com 玉山JCB卡日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 JCB 卡預訂日本飯店，最高享 14% 折扣 | 約 TWD 7,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Trip.com 玉山Visa卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 Visa 卡在 Trip.com 訂房，享 8% 折扣且無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [KuMining Holidays: Mine Your Way Into 2027](https://www.kucoin.com/announcement) | Crypto | Celebrate the holidays with KuMining and unlock 100,000 USDT in reward | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | Win Your Share of 1,500,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -114,3 +113,11 @@
 | [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期階段新創公司提供最高 10 萬美元 (up to $100k) 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域註冊轉運移轉免費服務](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發（Free Email Forwarding）、WHOIS 隱私保護（Free WHOIS Privacy）、S | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳可節省高達 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [OpenAI ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供每月免費方案，包含無限次 GPT-6 文字對話（受濫用保護機制限制）、有限制的上傳訊息、圖片生成、語音對話、深度研究、記憶與上下文、Co | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 學生免費一年優惠](https://one.google.com/about/google-ai-plans/) | AI 工具 | 學生可免費獲得 Google AI Pro 方案 1 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案，享有較少廣告。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，最多 5 位同住者可免費使用無廣告 YouT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 30% 折扣促銷](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費使用 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
