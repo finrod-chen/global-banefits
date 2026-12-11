@@ -1,15 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T02:05:19.975Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-11T04:05:19.200Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Cloudflare 新創方案 (Startup Program)](https://www.cloudflare.com/startups/) | VPS/雲服務 | 針對新創公司的 Cloudflare 優惠方案，頁面未明確列出免費額度、折扣百分比或回饋細節 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 每月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、1 GB 檔案儲存空間、50 萬次邊緣函數調用， | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 0 美元，無時間限制且無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每 | 約 TWD 2,040（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創始企業提供高達 100,000 美元的使用額度信用點 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，包含有限量的 AI 功能試用、基本表單、基礎網站功能、日曆連接、資料庫功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可以存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Epic Games 每週免費遊戲活動 - Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Them's Fightin' Herds》，原價 289 新臺幣，目前折扣價為 289 新臺幣（無折扣，屬免費促銷活動商品） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic Games 每週免費遊戲活動 - Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Model Builder: Complete Edition》，包含基礎遊戲與所有 DLC，原價 318 新臺幣。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
@@ -45,13 +39,13 @@
 | [Gate Prediction Markets 挑戰賽](https://www.gate.com/announcements) | Crypto | 參與 Event Contracts 100 USDT 挑戰 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Staking 利率調升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH Staking APR 調升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺取 81,200 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Earn 限時利率活動](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Square 發文挑戰賽](https://www.gate.com/announcements) | Crypto | 每日賺取 10 USDT，分享總計 20,000 USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Earn 限時利率活動](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Square 發文挑戰賽](https://www.gate.com/announcements) | Crypto | 每日賺取 10 USDT，分享總計 20,000 USDT 獎勵 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Stock Challenge 活動](https://www.gate.com/announcements) | Crypto | Fed Hike 48 小時股票挑戰賽，每輪抽獎皆中獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Stock Trading Bot 活動](https://www.gate.com/announcements) | Crypto | 第 6 季股票交易機器人活動，分享 20,000 USDT 獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate ETF 空投活動](https://www.gate.com/announcements) | Crypto | 交易 AVGO3L/3S 分享 60,000 USDT 空投獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Web3 SCOR 交易挑戰](https://www.gate.com/announcements) | Crypto | 第 3 季 Web3 SCOR 交易挑戰，分享 2,000 USDC 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供所有訂閱方案（Mac、Mac + iOS、Power User）7天免費試用，並隨方案贈送1,000或2,000點AI積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Stock Trading Bot 活動](https://www.gate.com/announcements) | Crypto | 第 6 季股票交易機器人活動，分享 20,000 USDT 獎池 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate ETF 空投活動](https://www.gate.com/announcements) | Crypto | 交易 AVGO3L/3S 分享 60,000 USDT 空投獎勵 | 約 TWD 465,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Web3 SCOR 交易挑戰](https://www.gate.com/announcements) | Crypto | 第 3 季 Web3 SCOR 交易挑戰，分享 2,000 USDC 獎勵 | 約 TWD 40,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供所有訂閱方案（Mac、Mac + iOS、Power User）7天免費試用，並隨方案贈送1,000或2,000點AI積分。 | 約 TWD 42,000（AI 估） | 長期活動 | 待核實 |
 | [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方式最多可節省40%的訂閱費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡年末犒賞計畫](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 年末消費回饋活動（頁面未顯示具體回饋比例或金額，僅標示「是時候好好寵愛自己」） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費最高可享 5,875 元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
@@ -74,3 +68,8 @@
 | [AWS Activate Credits - Portfolio 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 200,000 USD 的 AWS 積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 USD 以上的 AWS 積分；投資規模隨新創公司工作負載大小縮放，已部署的積分提案範圍從數千到數百萬美元不等。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 新創公司積分，可用於從提示轉化為可代碼、結構化設計和實施任務的智能開發環境。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含無限 API 請求、50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間，以及社群 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案、每個專案每月 100 CU-小時、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量、最 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期階段新創公司提供最高 10 萬美元 (up to $100k) 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域註冊轉運移轉免費服務](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發（Free Email Forwarding）、WHOIS 隱私保護（Free WHOIS Privacy）、S | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳可節省高達 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

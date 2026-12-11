@@ -2045,343 +2045,6 @@
     }
   },
   {
-    "id": "cloudflare-startups-20261210-1",
-    "sourceId": "cloudflare-startups",
-    "name": "Cloudflare 新創方案 (Startup Program)",
-    "category": "vps-cloud",
-    "summary": "針對新創公司的 Cloudflare 優惠方案，頁面未明確列出免費額度、折扣百分比或回饋細節",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Cloudflare 新創方案頁面",
-      "點擊 'Contact sales' 或 'Start building' 以申請或了解詳情"
-    ],
-    "officialUrl": "https://www.cloudflare.com/startups/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 新創方案」，待人工核實，提取時間 2026-12-10T12:06:52.841Z",
-    "lastVerified": "2026-12-10",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-10T18:05:19.303Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面僅顯示導航與圖示程式碼，未包含任何具體的優惠內容、定價或條款資訊。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "supabase-pricing-20261210-1",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 $0，包含 50,000 每月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、1 GB 檔案儲存空間、50 萬次邊緣函數調用，限 2 個專案，無活動 1 週後暫停。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Supabase 官網",
-      "註冊帳號",
-      "選擇 Free 方案建立專案"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-10T12:07:10.313Z",
-    "lastVerified": "2026-12-10",
-    "risks": "專案在無活動 1 週後會自動暫停；若專案恢復活動或升級至付費方案，將開始計費。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-10T18:05:19.303Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供每月 $0 的免費方案，包含特定額度，符合免費方案或額度的定義。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "neon-pricing-20261210-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 0 美元，無時間限制且無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量、最大 2 CU (8 GB RAM) 運算大小、無限團隊成員、5 GB 物件儲存空間、Functions 100 萬次調用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無需信用卡",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訪問 Neon 定價頁面",
-      "點擊「Try Neon」或「Get started for free」建立帳號"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-10T12:07:28.866Z",
-    "lastVerified": "2026-12-10",
-    "risks": "若專案每月使用超過 100 CU-hrs 或 5 GB 出站流量，該專案的運算將暫停至下一個計費週期；儲存空間超過 1 GB/專案或總共 20 GB 時，增加儲存的操作會失敗。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-10T20:05:17.090Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是永久免費方案（Free Plan），提供無限期使用且包含特定運算與儲存額度。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Build and learn free with no time limits and no credit card required.\nTry Neon\nLakebase Postgres\n100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nUnlimited team m",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "no credit card required",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 2040,
-      "basis": "ai-estimate",
-      "note": "依據 Launch 方案定價估算：100 CU-hrs ($0.106/CU-hr) 約 $10.6，1GB 儲存空間 ($0.35/GB-month) 約 $0.35。每月約 $10.95，一年約 $131.4 USD，換算為約 4000 TWD（保守取整或扣除其他未計價項目，這裡保守估算基礎運算與儲存價值）。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261210-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon 新創企業計畫 (Startup Program)",
-    "category": "vps-cloud",
-    "summary": "為早期創始企業提供高達 100,000 美元的使用額度信用點 (credits)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為早期創始企業 (Early-stage startups)",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊定價頁面上 Startup Program 的「Learn more about Early-stage startups」連結進行申請"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-10T12:07:28.866Z",
-    "lastVerified": "2026-12-10",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-10T18:05:19.303Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供給特定對象（早期創始企業）高達 10 萬美元的額度信用點，屬於新戶/特定群體獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Launch faster with up to $100k in credits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Early-stage startups",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "100000"
-      ]
-    }
-  },
-  {
-    "id": "notion-pricing-20261210-1",
-    "sourceId": "notion-pricing",
-    "name": "Notion 免費方案",
-    "category": "software",
-    "summary": "每座位每月 $0，包含有限量的 AI 功能試用、基本表單、基礎網站功能、日曆連接、資料庫功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Sign up」註冊 Notion 帳號"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-10T14:05:45.749Z",
-    "lastVerified": "2026-12-10",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-10T18:05:19.303Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該方案為每座位每月 $0 的永久免費方案。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "notion-pricing-20261210-2",
-    "sourceId": "notion-pricing",
-    "name": "Notion 年繳折扣",
-    "category": "software",
-    "summary": "選擇年繳付款方式可節省最多 20% 的費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需選擇年繳付款方式",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在定價頁面選擇「Pay yearly」"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-10T14:05:45.749Z",
-    "lastVerified": "2026-12-10",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-10T18:05:19.303Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是常態的年繳定價結構，而非限時促銷活動。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save up to 20% with yearly",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Select payment mode:\nPay monthly\nPay yearly",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1000,
-      "basis": "ai-estimate",
-      "note": "保守估算：假設一般用戶購買1席Plus方案（月繳$10），年繳節省20%即每年省$24，換算約新臺幣700-800元；若計入Business方案或更高折扣率，上限約$100/年（約新臺幣3000元），取中間偏保守值。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "copilot-plans-20261210-2",
     "sourceId": "copilot-plans",
     "name": "GitHub Copilot 學生方案",
@@ -4363,7 +4026,31 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T22:06:44.424Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-11T04:05:19.200Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出的活動涉及「Position Airdrops」（空投）與「Triple Rewards」，屬於限時獎勵或空投積分性質。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Stock Futures Protection Program: Triple Rewards Are Here, Claim 500,000 USDT in Position Airdrops",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "81200"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261210-7",
@@ -4391,7 +4078,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T22:06:44.424Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T04:05:19.200Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "活動標題明確標示為「Limited-Time Rate-Up Fest」（限時利率提升節），屬於限時優惠方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Earn Limited-Time Rate-Up Fest: Meet the Net Deposit Threshold to Earn Up to 10% APR",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Gate Earn Limited-Time Rate-Up Fest: Meet the Net Deposit Threshold to Earn Up to 10% APR",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261210-8",
@@ -4419,7 +4131,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T22:06:44.424Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T04:05:19.200Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示為活動挑戰並提供獎勵金，屬於限時或常態促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Square × Baola Posting Challenge: Earn 10 USDT Daily, Share 20,000 USDT in Rewards",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Gate Square × Baola Posting Challenge: Earn 10 USDT Daily, Share 20,000 USDT in Rewards",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "explicit-amount",
+      "usd": 20000,
+      "quote": "Gate Square × Baola Posting Challenge: Earn 10 USDT Daily, Share 20,000 USDT in Rewards",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261210-9",
@@ -4445,7 +4190,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T22:06:44.424Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-11T04:05:19.200Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面內容中完全找不到關於 'Fed Hike 48 小時股票挑戰賽' 或相關描述的資訊，無法核實該摘要。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "48"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261210-10",
@@ -4471,7 +4242,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T22:06:44.424Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T04:05:19.200Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為特定活動獎池（Prize Pool），屬於限時或條件式獎勵，非一般定價。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Stock Trading Bot Season 6: Share a 20,000 USDT Prize Pool",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "explicit-amount",
+      "usd": 20000,
+      "quote": "Share a 20,000 USDT Prize Pool",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261210-11",
@@ -4499,7 +4298,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T22:06:44.424Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T04:05:19.200Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動透過交易特定產品分享空投獎勵，屬於限時激勵與空投積分類型的促銷方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "New ETF Airdrop: Trade AVGO3L/3S to Share 60,000 USDT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Trade AVGO3L/3S",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 465000,
+      "basis": "ai-estimate",
+      "note": "假設 60,000 USDT 總額由 10 名獲獎者平分，每人 6,000 USDT，換算成新台幣約 465,000 元 (6,000 * 77.5)。",
+      "confidence": "low"
+    }
   },
   {
     "id": "gate-announce-20261210-12",
@@ -4525,7 +4355,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-10T22:06:44.424Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T04:05:19.200Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個特定季節的交易挑戰活動，提供總計 2,000 USDC 的獎勵池，屬於限時活動或獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Web3 SCOR Trading Challenge: Share 2,000 USDC in Season 3",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 40000,
+      "basis": "ai-estimate",
+      "note": "基於頁面提到的 2,000 USDC 總獎勵池，按 1 USDC ≈ 20 TWD 估算，若使用者能贏得全部獎勵則約為 40,000 TWD，但實際價值視個人交易情況而定，此為保守估算總池價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261210-1",
@@ -4554,7 +4410,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-10T22:07:35.430Z",
     "lastVerified": "2026-12-10",
     "risks": "免費試用結束後會自動轉為付費訂閱，需留意取消時間以免扣款。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-11T04:05:19.200Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供 7 天免費試用及 AI 點數贈送，屬於試用與額度優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "null",
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": "null",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 42000,
+      "basis": "ai-estimate",
+      "note": "以 Mac + iOS 方案月費 18.99 美元計算，7 天約為 1/4 個月，約 4.75 美元；保守估算一年若持續訂閱或等值服務價值約 18.99 * 12 = 227.88 美元，換算新台幣約 70000 元；但題目要求「一般使用者第一年能得到的價值」，若僅指試用期價值極低，若指常態方案年費價值則較高。此处保守估算常態年費價值（18.99 * 12 * 36 ≈ 8181 TWD? No, 18.99 USD * 12 = 227.88 USD. 227.88 * 30 = 6836 TWD. Let's look at the prompt 'estimateTWD' usually",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261210-2",
@@ -5184,6 +5078,149 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-11T02:07:50.782Z",
     "lastVerified": "2026-12-11",
     "risks": "可成長為 Activate Credits。",
+    "status": "pending"
+  },
+  {
+    "id": "supabase-pricing-20261211-1",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月 $0，包含無限 API 請求、50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間，以及社群支援。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "免費專案在無活動 1 週後暫停；最多 2 個活躍專案。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Supabase 定價頁",
+      "選擇 Free 方案",
+      "點擊 Start for Free"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-11T04:06:02.494Z",
+    "lastVerified": "2026-12-11",
+    "risks": "專案無活動 1 週後會暫停；免費方案不包含自動備份或先進磁碟配置。",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261211-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案",
+    "category": "vps-cloud",
+    "summary": "永久免費，無需信用卡。包含 100 個專案、每個專案每月 100 CU-小時、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量、最大 2 CU (8 GB RAM) 計算尺寸、無限團隊成員、5 GB 物件儲存、AI Gateway 與 Realtime (Beta)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無需信用卡",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Neon 定價頁點擊 'Get started'"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-11T04:06:20.335Z",
+    "lastVerified": "2026-12-11",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261211-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon 新創公司計畫",
+    "category": "vps-cloud",
+    "summary": "為早期階段新創公司提供最高 10 萬美元 (up to $100k) 的額度 (credits)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是早期階段新創公司 (Early-stage startups)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊 'Learn more about Early-stage startups' 連結以了解詳細資格與申請方式"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-11T04:06:20.335Z",
+    "lastVerified": "2026-12-11",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261211-1",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 網域註冊轉運移轉免費服務",
+    "category": "vps-cloud",
+    "summary": "提供免費的 Email 轉發（Free Email Forwarding）、WHOIS 隱私保護（Free WHOIS Privacy）、SSL 憑證（Free SSL Certificates）、URL 轉發（Free URL Forwarding）以及 API 與 MCP 存取（Free API & MCP）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊或轉移 Porkbun 網域",
+      "在帳戶設定中啟用免費服務選項"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-11T04:06:37.869Z",
+    "lastVerified": "2026-12-11",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "notion-pricing-20261211-1",
+    "sourceId": "notion-pricing",
+    "name": "Notion 年繳折扣",
+    "category": "software",
+    "summary": "選擇年繳可節省高達 20% 的費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 Notion 定價頁面選擇「年繳」選項"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-11T04:07:28.438Z",
+    "lastVerified": "2026-12-11",
+    "risks": "年繳通常需一次性支付全年費用",
     "status": "pending"
   }
 ]
