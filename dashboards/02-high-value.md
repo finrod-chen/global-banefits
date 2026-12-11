@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T00:05:18.153Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-11T02:05:19.975Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,26 +45,12 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [KuMining Holidays: Mine Your Way Into 2027!](https://www.kucoin.com/announcement) | Crypto | 慶祝假期並透過 KuMining 解鎖 100,000 USDT 的獎品。可獲得最多 37 USDT 的購買獎勵，並參加每日抽獎，有機會贏取 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | 贏得 1,500,000 USDT 年度期貨比賽的分配份額。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [KuCoin VIP Premier+: Futures Volatility Challenge](https://www.kucoin.com/announcement) | Crypto | 掌握市場波動，參與挑戰，分享 300,000 USDT 的獎勵池。 | 約 TWD 9,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Earn Wednesday Week 141](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、BTC、ETH 獲得最高 100% 的年利率 (APR)。 | 約 TWD 114,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參加者可競爭贏得新加坡VIP演唱會套房門票、Kraken VIP邀請以及共$10,000 USDG的獎金池。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金高達$50,000現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken F1 Team Car Replica Halo Promo](https://blog.kraken.com/) | Crypto | 有機會贏得一輛Atlassian簽名的Williams F1賽車複製品Halo頭盔。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在Kraken Pro參與xStocks交易挑戰賽，最高可競爭$100,000獎金。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Holiday Deposit Promo](https://blog.kraken.com/) | Crypto | 節慶季節活動，最高總獎金€500,000；每存入1歐元即獲得1個抽獎資格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 新創方案 (Startup Program)](https://www.cloudflare.com/startups/) | VPS/雲服務 | 針對新創公司的 Cloudflare 優惠方案，頁面未明確列出免費額度、折扣百分比或回饋細節 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 每月活躍用戶、500 MB 資料庫大小、5 GB 出站流量、1 GB 檔案儲存空間、50 萬次邊緣函數調用， | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 0 美元，無時間限制且無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每 | 約 TWD 2,040（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 為早期創始企業提供高達 100,000 美元的使用額度信用點 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，包含有限量的 AI 功能試用、基本表單、基礎網站功能、日曆連接、資料庫功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
-| [RackNerd 主機伺服器永久 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有主機伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Founders 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。起步提供 $1,000 USD 額度，選定的參與者可能符合資格獲得額外額度，總額最高達 $ | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate Portfolio Pre-Series B 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度，依據創新的資金階段提供促銷額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 超過 $200,000 USD 的 AWS 額度。投資規模隨工作負載大小擴展，曾向創新提供從數千美元到數百萬美元的額度。僅限受邀且在完成 A | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro Startup Credits 以幫助創新從構想到生產。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可以存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Epic Games 每週免費遊戲活動 - Them's Fightin' Herds](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Them's Fightin' Herds》，原價 289 新臺幣，目前折扣價為 289 新臺幣（無折扣，屬免費促銷活動商品） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic Games 每週免費遊戲活動 - Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Model Builder: Complete Edition》，包含基礎遊戲與所有 DLC，原價 318 新臺幣。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
@@ -91,13 +77,13 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Workflows 提供每日 10 萬次請求（100k / day）、每次調用 10 毫秒 CPU 時間（10 ms  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare R2 提供每月 10 GB 標準儲存空間、每月 100 萬次 Class A 操作及 1000 萬次 Class B  | 約 TWD 420（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Workers KV 提供 1 GB 儲存資料、每日 10 萬次讀取請求及每日 1,000 次寫入、刪除或列舉請求的免 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
-| [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | Pro 方案年繳享折扣，月費 $17（預付 $200），月繳則為 $20。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max API 額度贈送](https://claude.com/pricing) | AI 工具 | Max 方案使用者每月可獲得 $100 的 API 額度（API credits），用於 Claude Platform。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Ultra API 額度贈送](https://claude.com/pricing) | AI 工具 | Ultra 方案使用者每月可獲得 $200 的 API 額度（API credits），用於 Claude Platform。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Sign up 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊並領取 10,000+ USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | Pro 方案年繳享折扣，月費 $17（預付 $200），月繳則為 $20。 | 約 TWD 450（AI 估） | 長期活動 | 待核實 |
+| [Claude Max API 額度贈送](https://claude.com/pricing) | AI 工具 | Max 方案使用者每月可獲得 $100 的 API 額度（API credits），用於 Claude Platform。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Claude Ultra API 額度贈送](https://claude.com/pricing) | AI 工具 | Ultra 方案使用者每月可獲得 $200 的 API 額度（API credits），用於 Claude Platform。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [Gate Sign up 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊並領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Launchpool 空投活動](https://www.gate.com/announcements) | Crypto | 快速質押以獲取潛在的新代幣空投 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate GUSD 利率調升](https://www.gate.com/announcements) | Crypto | GUSD APR 調升至 3.5%，並暫停免手續費贖回 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Prediction Markets 挑戰賽](https://www.gate.com/announcements) | Crypto | 參與 Event Contracts 100 USDT 挑戰 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate GUSD 利率調升](https://www.gate.com/announcements) | Crypto | GUSD APR 調升至 3.5%，並暫停免手續費贖回 | 約 TWD 3,350（AI 估） | 長期活動 | 待核實 |
+| [Gate Prediction Markets 挑戰賽](https://www.gate.com/announcements) | Crypto | 參與 Event Contracts 100 USDT 挑戰 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Staking 利率調升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH Staking APR 調升至最高 5.50% | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺取 81,200 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Earn 限時利率活動](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -116,3 +102,16 @@
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 透過全支付繳納稅費，享 3% 全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com 玉山JCB卡日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 JCB 卡預訂日本飯店，最高享 14% 折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com 玉山Visa卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 Visa 卡在 Trip.com 訂房，享 8% 折扣且無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuMining Holidays: Mine Your Way Into 2027](https://www.kucoin.com/announcement) | Crypto | Celebrate the holidays with KuMining and unlock 100,000 USDT in reward | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | Win Your Share of 1,500,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin VIP Premier+: Futures Volatility Challenge](https://www.kucoin.com/announcement) | Crypto | Master the Market. Rise to the Challenge. Share 300,000 USDT in Reward | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Earn Wednesday Week 141: Earn up to 100% APR with USDT, BTC, ETH](https://www.kucoin.com/announcement) | Crypto | Earn up to 100% APR with USDT, BTC, ETH | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks 交易挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上參與 xStocks 交易挑戰，爭奪總額最高可達 $100,000 的獎池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken APAC 交易挑戰](https://blog.kraken.com/) | Crypto | 參與 APAC 地區交易挑戰，獎金池包括新加坡 VIP 演唱會套票、Kraken VIP 邀請資格以及總額 $10,000 的 USDG（代 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Prop 節慶抽獎活動](https://blog.kraken.com/) | Crypto | 參與 Kraken Prop 節慶抽獎活動，總獎金池為 $50,000 現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken 節日存款抽獎活動](https://blog.kraken.com/) | Crypto | 節日季節期間，每存入一歐元即獲一次抽獎機會，總獎池為 €500,000。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可享受所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits - Founders 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 5,000 USD 的 AWS 積分；起始提供 1,000 USD 積分，部分參與者可能符合額外高達 5,000 USD 的資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits - Portfolio 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 200,000 USD 的 AWS 積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 USD 以上的 AWS 積分；投資規模隨新創公司工作負載大小縮放，已部署的積分提案範圍從數千到數百萬美元不等。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 新創公司積分，可用於從提示轉化為可代碼、結構化設計和實施任務的智能開發環境。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
