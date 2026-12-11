@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T06:05:17.990Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-11T08:05:16.864Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -53,14 +53,14 @@
 | [繳學費 就愛刷玉山信用卡分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 透過全支付繳納稅費，享 3% 全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com 玉山JCB卡日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 JCB 卡預訂日本飯店，最高享 14% 折扣 | 約 TWD 7,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Trip.com 玉山Visa卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 Visa 卡在 Trip.com 訂房，享 8% 折扣且無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuMining Holidays: Mine Your Way Into 2027](https://www.kucoin.com/announcement) | Crypto | Celebrate the holidays with KuMining and unlock 100,000 USDT in reward | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | Win Your Share of 1,500,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin VIP Premier+: Futures Volatility Challenge](https://www.kucoin.com/announcement) | Crypto | Master the Market. Rise to the Challenge. Share 300,000 USDT in Reward | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com 玉山Visa卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 Visa 卡在 Trip.com 訂房，享 8% 折扣且無上限 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
+| [KuMining Holidays: Mine Your Way Into 2027](https://www.kucoin.com/announcement) | Crypto | Celebrate the holidays with KuMining and unlock 100,000 USDT in reward | 約 TWD 1,184（AI 估） | 長期活動 | 待核實 |
+| [KuCoin PROOF: Tis the Season — 1,500,000 USDT Annual Futures Contest](https://www.kucoin.com/announcement) | Crypto | Win Your Share of 1,500,000 USDT | 約 TWD 48,000,000（AI 估） | 長期活動 | 待核實 |
+| [KuCoin VIP Premier+: Futures Volatility Challenge](https://www.kucoin.com/announcement) | Crypto | Master the Market. Rise to the Challenge. Share 300,000 USDT in Reward | 約 TWD 9,600,000（AI 估） | 長期活動 | 待核實 |
 | [Earn Wednesday Week 141: Earn up to 100% APR with USDT, BTC, ETH](https://www.kucoin.com/announcement) | Crypto | Earn up to 100% APR with USDT, BTC, ETH | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken xStocks 交易挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上參與 xStocks 交易挑戰，爭奪總額最高可達 $100,000 的獎池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC 交易挑戰](https://blog.kraken.com/) | Crypto | 參與 APAC 地區交易挑戰，獎金池包括新加坡 VIP 演唱會套票、Kraken VIP 邀請資格以及總額 $10,000 的 USDG（代 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Prop 節慶抽獎活動](https://blog.kraken.com/) | Crypto | 參與 Kraken Prop 節慶抽獎活動，總獎金池為 $50,000 現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks 交易挑戰](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上參與 xStocks 交易挑戰，爭奪總額最高可達 $100,000 的獎池。 | 約 TWD 3,200,000（AI 估） | 長期活動 | 待核實 |
+| [Kraken APAC 交易挑戰](https://blog.kraken.com/) | Crypto | 參與 APAC 地區交易挑戰，獎金池包括新加坡 VIP 演唱會套票、Kraken VIP 邀請資格以及總額 $10,000 的 USDG（代 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
+| [Kraken Prop 節慶抽獎活動](https://blog.kraken.com/) | Crypto | 參與 Kraken Prop 節慶抽獎活動，總獎金池為 $50,000 現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken 節日存款抽獎活動](https://blog.kraken.com/) | Crypto | 節日季節期間，每存入一歐元即獲一次抽獎機會，總獎池為 €500,000。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可享受所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits - Founders 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 5,000 USD 的 AWS 積分；起始提供 1,000 USD 積分，部分參與者可能符合額外高達 5,000 USD 的資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -78,5 +78,4 @@
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，最多 5 位同住者可免費使用無廣告 YouT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 30% 折扣促銷](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
 | [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費使用 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
