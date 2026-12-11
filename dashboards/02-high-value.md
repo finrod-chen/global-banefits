@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T18:05:24.179Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-11T20:05:18.623Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -49,11 +49,6 @@
 | [Epic Games 每週免費遊戲活動 - Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Model Builder: Complete Edition》，包含基礎遊戲與所有 DLC，原價 318 新臺幣。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
 | [Epic Games 遊戲促銷 - Eternal Threads](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Eternal Threads》（無窮時線）限時 8 折（20% OFF），原價 278 新臺幣，促銷價 55.60 新臺幣。促銷期限 | 約 TWD 556（AI 估） | 2027-01-07 | 待核實 |
 | [Epic Games 每週免費遊戲活動 - 《幽影行者 2》](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《幽影行者 2》（Shadow Warrior 2），為後世界末日賽博龐克風格的第一人稱砍殺遊戲。 | 約 TWD 3,180（AI 估） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含無限 API 請求、50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間，以及社群 | 約 TWD 1,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案、每個專案每月 100 CU-小時、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量、最 | 約 TWD 140（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期階段新創公司提供最高 10 萬美元 (up to $100k) 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域註冊轉運移轉免費服務](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發（Free Email Forwarding）、WHOIS 隱私保護（Free WHOIS Privacy）、S | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳可節省高達 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 月費 $0，包含有限的 AI 使用量、有限的 Grok 聊天請求、有限的 Grok Build 代理請求，以及 X 平台上的貼文、回覆與追蹤 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [ElevenLabs 年繳促銷（2 個月免費）](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳可享受 2 個月免費，例如 Starter 年繳 $60（原價每月 $6，現折後每月 $5）、Creator 年繳 $220（原價每 | 約 TWD 120（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月的永久免費方案，適用於個人或非關鍵商業項目。包含：不限量的 DDoS 防護、CDN、Universal SSL 憑證、WAF  | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -84,13 +79,20 @@
 | [KuMining Holidays: Mine Your Way Into 2027](https://www.kucoin.com/announcement) | Crypto | 節日慶祝活動，可解鎖總計 100,000 USDT 的獎勵；購買獎勵最高可得 37 USDT；每日抽獎有机会贏取 iPhone Duo、1, | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 分享 $10,000 USDG、新加坡 VIP 演唱會貴賓室門票及 Kraken VIP 邀請。 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
 | [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金 $50,000 現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
-| [Kraken F1 Car Replica Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取簽名的 Atlassian Williams F1 賽車複製品頭盔（halo）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參與 xStocks Trading Challenge，爭奪高達 $100,000 獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken F1 Car Replica Sweepstakes](https://blog.kraken.com/) | Crypto | 贏取簽名的 Atlassian Williams F1 賽車複製品頭盔（halo）。 | 約 TWD 50,000（AI 估） | 長期活動 | 待核實 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參與 xStocks Trading Challenge，爭奪高達 $100,000 獎金。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Krak Credit Card](https://blog.kraken.com/) | Crypto | 新 Krak 信用卡，所有消費最高可獲得 4% 現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Euro Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶期間，每存入 1 歐元即獲得一次抽獎機會，總獎金 €500,000。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Founders 自資創始人額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 5,000 美元（USD）的 AWS Activate Credits，起始為 1,000 美元，部分合格參與者可能獲得額外額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Portfolio Pre-Series B 投資組合額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（USD）的 AWS Activate Credits。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Credits for AI Startups AI 新創專屬額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元（USD）以上的 AWS Credits，具體金額隨新創公司工作負載規模擴大而增加，過去曾發放從數千到數百萬美元不 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kiro Startup Credits 新創開發額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro（AI 代理開發環境）的啟動額度，讓合格新創開始使用 Kiro，之後可擴展至 Activate Credits。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 30% 折扣活動](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [Kraken Euro Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶期間，每存入 1 歐元即獲得一次抽獎機會，總獎金 €500,000。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate Founders 自資創始人額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 5,000 美元（USD）的 AWS Activate Credits，起始為 1,000 美元，部分合格參與者可能獲得額外額度。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Portfolio Pre-Series B 投資組合額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（USD）的 AWS Activate Credits。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
+| [AWS Credits for AI Startups AI 新創專屬額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元（USD）以上的 AWS Credits，具體金額隨新創公司工作負載規模擴大而增加，過去曾發放從數千到數百萬美元不 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kiro Startup Credits 新創開發額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro（AI 代理開發環境）的啟動額度，讓合格新創開始使用 Kiro，之後可擴展至 Activate Credits。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生免費方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費使用 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含 50,000 名每月活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算金幣 (Compute Credits)](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro 與 Team) 每月包含 10 美元計算金幣，可用於抵銷一個 Micro 實例費用或衝抵其他計算實例成本。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 計算單位、1 GB 儲存空間、5 GB 出站流量、最多 100 個專案、無限團隊成員、5 GB 物件儲存空 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供早期新創企業最高 $100k 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle Black Friday Store Deals](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如 Hollow Knight: Silksong -25%、DYNASTY WARRIORS 8: Xtreme Le | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每座位每月 $0 的免費方案，包含有限的儲存空間、AI 功能試用、基本表單、Notion Calendar 以及資料庫功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
