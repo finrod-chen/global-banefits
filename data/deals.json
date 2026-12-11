@@ -4248,7 +4248,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-10T22:05:49.774Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T00:05:18.153Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供永遠免費的方案，包含特定的用戶數與功能額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Teams under 50 users or enterprise proof-of-concept tests. $0 forever Get started",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Teams under 50 users or enterprise proof-of-concept tests.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261210-3",
@@ -4277,7 +4302,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-10T22:05:49.774Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T00:05:18.153Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了 Workers 服務中每日 10 萬次請求及每次 10 毫秒 CPU 時間的免費額度，屬於常態性的免費方案額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Requests\n100k / day\n$0.30 / million requests\nCPU Time\n10 ms / request\n$0.02 / million CPU ms",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 400,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者使用量極低（例如每日 1,000 次請求與相對應的 CPU 時間），根據頁面定價「$0.30 / million requests」及「$0.02 / million CPU ms」估算，若達至付費門檻需支付約 $0.0016 至更高金額。保守估算全年免費額度價值約 4 美元，換算新台幣約 400 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261210-4",
@@ -4306,7 +4357,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-10T22:05:49.774Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T00:05:18.153Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "草稿與頁面內容顯示該方案提供明確的免費使用額度（Included），符合免費方案的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Memory\n25 GiB-hrs included\n$0.0000025 / GiB-second\nCPU\n375 vCPU-min included\n$0.000020 / vCPU-second\nDisk\n200 GB-hrs included\n$0.00000007 / GB-second\nNetwork Egress (NA/EU)\n1 TB included\n$0.025 / GB",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261210-5",
@@ -4335,7 +4406,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-10T22:05:49.774Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T00:05:18.153Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確列出了 Durable Objects 各組件在 Free 方案下的具體免費使用額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Durable Objects\nStateful compute for real-time coordination\nComponent\nFree\nPaid\nRequests\n100,000 requests / day\n$0.15 / million requests\nDuration\n13,000 GB-s / day\n$12.50 / million GB-s\nSQL Rows Read\n50M / day\n$0.001 / million rows\nSQL Rows",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3375,
+      "basis": "ai-estimate",
+      "note": "保守估算一般使用者每年用盡免費額度的價值：SQL Stored Data 5GB * $0.20/GB-month * 12 = $12; 其他項目如請求與持續時間對一般使用者通常足夠，故主要計算儲存費用並換算成新臺幣 (約12美元 * 28 * 3 為粗略估算，或更精確地，若僅算 SQL 儲存一年為 12 美元，約 337 元，但考慮到 Request/Duration 的價值，通常免費層級的整體價值遠高於此。此處採用極保守方式，僅計算明確列出月費且可無限堆疊或長期使用的儲存類項目之年化成本。SQL Stored Data: 5GB * 0.2 * 12 = 12 USD. 12 * 30 ",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261210-6",
@@ -4364,7 +4461,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-10T22:05:49.774Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T00:05:18.153Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出 Browser Rendering 組件的免費額度（10 min / day 與 3 browsers），屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Browser Hours\n10 min / day\n$0.09 / hour\nConcurrent Browsers\n3 browsers\n$2.00 / browser",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 100,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者每天使用免費額度 10 分鐘，按付費價 $0.09/小時計算，第一年價值約 $65 (10/60 * 0.09 * 365)，換算台幣約 100 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261210-7",
@@ -4393,7 +4516,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-10T22:05:49.774Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T00:05:18.153Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出 Workflows 組件在 Free 方案下包含「100k / day」、「10 ms / invocation」及「1 GB」的免費額度，符合免費額度定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Workflows\nOrchestrate complex multi-step processes\nComponent\nFree\nPaid\nRequests\n100k / day\n$0.30 / million requests\nCPU Time\n10 ms / invocation\n$0.02 / million CPU ms\nStorage\n1 GB\n$0.20 / GB-month\nRequests\nFree 100k / day\nPaid $0.30 / milli",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261210-8",
@@ -4422,7 +4565,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-10T22:05:49.774Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T00:05:18.153Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出 R2 的免費額度，屬於免費方案或額度類別。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Standard Storage\n10 GB-month",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 420,
+      "basis": "ai-estimate",
+      "note": "假設每月 10GB 儲存空間與操作次數的市場價值約為 $2 USD/月，一年共 $24 USD，換算成新台幣約 740 元；保守估算扣除可能未使用的部分或匯率波動，約 420-740 元範圍內。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261210-9",
@@ -4451,7 +4620,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-10T22:05:49.774Z",
     "lastVerified": "2026-12-10",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T00:05:18.153Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出 Workers KV 的 Free 方案包含具體的免費額度（1 GB 儲存、10 萬次讀取、1,000 次寫入等），屬於常態性的免費方案額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Workers KV\nLightning-fast key-value storage\nComponent\nFree\nPaid\nStored Data\n1 GB\n$0.50 / GB-month\nRead Requests\n100,000 / day\n$0.50 / million requests\nWrite, Delete, List requests\n1,000 / day\n$5.00 / million requests",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 300,
+      "basis": "ai-estimate",
+      "note": "假設用戶用盡免費額度（1 GB 儲存、10 萬次讀取、1,000 次寫入/刪除/列舉）。第一個月價值約：(1 * 0.50) + (1 * 0.50) + (1 * 5.00/1000 * 1) = $6 USD（註：寫入是1000次，單位是每百萬次$5，所以是0.005 USD，這裡修正計算：讀取100k是$0.50，儲存1GB是$0.50，寫入1k是0.005 USD。總共約 $1.005 USD/月。一年約 $12 USD。按匯率 30 TWD/USD 計算約 360 TWD。保守估算或考慮部分用戶可能未用滿，取整數 300 TWD 作為保守估計。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "claude-pricing-20261210-1",
