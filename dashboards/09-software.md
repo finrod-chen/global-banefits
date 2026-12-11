@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T16:05:16.685Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-11T18:05:24.179Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,4 +11,4 @@
 | [Epic Games 遊戲促銷 - Eternal Threads](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Eternal Threads》（無窮時線）限時 8 折（20% OFF），原價 278 新臺幣，促銷價 55.60 新臺幣。促銷期限 | 約 TWD 556（AI 估） | 2027-01-07 | 待核實 |
 | [Epic Games 每週免費遊戲活動 - 《幽影行者 2》](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《幽影行者 2》（Shadow Warrior 2），為後世界末日賽博龐克風格的第一人稱砍殺遊戲。 | 約 TWD 3,180（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳可節省高達 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用，包含Mac、Mac + iOS及Power User方案。Mac與Mac + iOS方案含1,000個AI積分，Power | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用，包含Mac、Mac + iOS及Power User方案。Mac與Mac + iOS方案含1,000個AI積分，Power | 約 TWD 450（AI 估） | 長期活動 | 待核實 |
