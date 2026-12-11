@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T08:05:16.864Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-11T10:05:17.769Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -20,12 +20,12 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Workflows 提供每日 10 萬次請求（100k / day）、每次調用 10 毫秒 CPU 時間（10 ms  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare R2 提供每月 10 GB 標準儲存空間、每月 100 萬次 Class A 操作及 1000 萬次 Class B  | 約 TWD 420（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Workers KV 提供 1 GB 儲存資料、每日 10 萬次讀取請求及每日 1,000 次寫入、刪除或列舉請求的免 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
-| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可享受所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits - Founders 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 5,000 USD 的 AWS 積分；起始提供 1,000 USD 積分，部分參與者可能符合額外高達 5,000 USD 的資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits - Portfolio 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 200,000 USD 的 AWS 積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 USD 以上的 AWS 積分；投資規模隨新創公司工作負載大小縮放，已部署的積分提案範圍從數千到數百萬美元不等。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 新創公司積分，可用於從提示轉化為可代碼、結構化設計和實施任務的智能開發環境。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含無限 API 請求、50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間，以及社群 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案、每個專案每月 100 CU-小時、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量、最 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可享受所有專用伺服器（dedicated servers）終身 15% 折扣。 | 約 TWD 5（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits - Founders 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 5,000 USD 的 AWS 積分；起始提供 1,000 USD 積分，部分參與者可能符合額外高達 5,000 USD 的資格 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits - Portfolio 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 200,000 USD 的 AWS 積分。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 USD 以上的 AWS 積分；投資規模隨新創公司工作負載大小縮放，已部署的積分提案範圍從數千到數百萬美元不等。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 新創公司積分，可用於從提示轉化為可代碼、結構化設計和實施任務的智能開發環境。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含無限 API 請求、50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間，以及社群 | 約 TWD 1,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案、每個專案每月 100 CU-小時、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量、最 | 約 TWD 140（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期階段新創公司提供最高 10 萬美元 (up to $100k) 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域註冊轉運移轉免費服務](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發（Free Email Forwarding）、WHOIS 隱私保護（Free WHOIS Privacy）、S | 免費（價值視使用而定） | 長期活動 | 待核實 |

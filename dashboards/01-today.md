@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T08:05:16.864Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-11T10:05:17.769Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -8,18 +8,6 @@
 | [Epic Games 每週免費遊戲活動 - Model Builder: Complete Edition](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《Model Builder: Complete Edition》，包含基礎遊戲與所有 DLC，原價 318 新臺幣。 | 約 TWD 318（AI 估） | 長期活動 | 待核實 |
 | [Epic Games 遊戲促銷 - Eternal Threads](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲《Eternal Threads》（無窮時線）限時 8 折（20% OFF），原價 278 新臺幣，促銷價 55.60 新臺幣。促銷期限 | 約 TWD 556（AI 估） | 2027-01-07 | 待核實 |
 | [Epic Games 每週免費遊戲活動 - 《幽影行者 2》](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取遊戲《幽影行者 2》（Shadow Warrior 2），為後世界末日賽博龐克風格的第一人稱砍殺遊戲。 | 約 TWD 3,180（AI 估） | 長期活動 | AI 預審通過 |
-| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費提供 1 個指定網域（如 .live, .studio, .software, .app, .dev） | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft Azure 雲端資源與額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲端服務，並提供 $100 的 Azure 額度 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年的 .me 網域註冊免費；1 年的 SSL 憑證免費 | 約 TWD 2,200（AI 估） | 長期活動 | AI 預審通過 |
-| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 1 個標準 .TECH 網域免費 1 年 | 約 TWD 350（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生身份期間，免費使用 GitHub Pro 進階功能 | 約 TWD 2,700（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft 365 學生版](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣價使用 Microsoft 365 生產力應用程式（含 AI 功能）、1TB 雲端儲存空間及進階安全功能 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
-| [Notion 教育版](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 Notion 教育版功能，包含 Plus 版所有功能、增加的分享與協作能力、更長的頁面歷史記錄以及額外的 AI 回應額度 | 約 TWD 6,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Heroku 月度額度](https://education.github.com/pack) | 軟體/數位服務 | 每月獲得 13 美元信貸額度，持續 24 個月 | 約 TWD 416（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次的程式碼自動補全、一定的 GitHub AI 額度，以及有限的 Chat 和 Agent 使用額度（僅限自動模型選擇） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號訂閱時，提供 3 個月免費存取權 | 約 TWD 1,050（AI 估） | 長期活動 | AI 預審通過 |
-| [ElevenLabs 年繳方案 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter、Creator、Pro、Scale、Business）可享 2 個月免費。例如 Starter 年繳 $60（ | 約 TWD 2,500（AI 估） | 長期活動 | 待核實 |
-| [ElevenLabs 再生成免費額度](https://elevenlabs.io/pricing) | AI 工具 | 在網站上進行生成後，如果文字、聲音和模型保持不變，可在 2 小時內免費重新生成 2 次。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Network & CDN 提供免費方案（Free Plan），每月費用為 0 美元。包含：Fast, Easy-to | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare SASE / Zero Trust 提供免費方案（Free Plan），永遠免費（$0 forever），適合 50  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Cloudflare Workers 提供每日 10 萬次請求（Requests）的免費額度，以及每次請求 10 毫秒（10 ms / re | 約 TWD 400（AI 估） | 長期活動 | AI 預審通過 |
@@ -62,13 +50,13 @@
 | [Kraken APAC 交易挑戰](https://blog.kraken.com/) | Crypto | 參與 APAC 地區交易挑戰，獎金池包括新加坡 VIP 演唱會套票、Kraken VIP 邀請資格以及總額 $10,000 的 USDG（代 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
 | [Kraken Prop 節慶抽獎活動](https://blog.kraken.com/) | Crypto | 參與 Kraken Prop 節慶抽獎活動，總獎金池為 $50,000 現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken 節日存款抽獎活動](https://blog.kraken.com/) | Crypto | 節日季節期間，每存入一歐元即獲一次抽獎機會，總獎池為 €500,000。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可享受所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits - Founders 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 5,000 USD 的 AWS 積分；起始提供 1,000 USD 積分，部分參與者可能符合額外高達 5,000 USD 的資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits - Portfolio 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 200,000 USD 的 AWS 積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 USD 以上的 AWS 積分；投資規模隨新創公司工作負載大小縮放，已部署的積分提案範圍從數千到數百萬美元不等。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 新創公司積分，可用於從提示轉化為可代碼、結構化設計和實施任務的智能開發環境。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含無限 API 請求、50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間，以及社群 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案、每個專案每月 100 CU-小時、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量、最 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可享受所有專用伺服器（dedicated servers）終身 15% 折扣。 | 約 TWD 5（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits - Founders 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 5,000 USD 的 AWS 積分；起始提供 1,000 USD 積分，部分參與者可能符合額外高達 5,000 USD 的資格 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits - Portfolio 階層](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 200,000 USD 的 AWS 積分。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 USD 以上的 AWS 積分；投資規模隨新創公司工作負載大小縮放，已部署的積分提案範圍從數千到數百萬美元不等。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 新創公司積分，可用於從提示轉化為可代碼、結構化設計和實施任務的智能開發環境。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含無限 API 請求、50,000 月活躍用戶、500 MB 資料庫大小、5 GB 出口流量、1 GB 檔案儲存空間，以及社群 | 約 TWD 1,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案、每個專案每月 100 CU-小時、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量、最 | 約 TWD 140（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期階段新創公司提供最高 10 萬美元 (up to $100k) 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域註冊轉運移轉免費服務](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發（Free Email Forwarding）、WHOIS 隱私保護（Free WHOIS Privacy）、S | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳可節省高達 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -79,3 +67,5 @@
 | [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium，提供由 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費使用 GitHub Copilot Student 方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 月費 $0，包含有限的 AI 使用量、有限的 Grok 聊天請求、有限的 Grok Build 代理請求，以及 X 平台上的貼文、回覆與追蹤 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳促銷（2 個月免費）](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳可享受 2 個月免費，例如 Starter 年繳 $60（原價每月 $6，現折後每月 $5）、Creator 年繳 $220（原價每 | 免費（價值視使用而定） | 長期活動 | 待核實 |
