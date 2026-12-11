@@ -2296,108 +2296,6 @@
     }
   },
   {
-    "id": "cursor-pricing-20261211-1",
-    "sourceId": "cursor-pricing",
-    "name": "Grok 免費方案",
-    "category": "ai",
-    "summary": "月費 $0，包含有限的 AI 使用量、有限的 Grok 聊天請求、有限的 Grok Build 代理請求，以及 X 平台上的貼文、回覆與追蹤功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊頁面中的「Get started」或「Try Grok for free」按鈕註冊帳戶。"
-    ],
-    "officialUrl": "https://cursor.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cursor 定價頁」，待人工核實，提取時間 2026-12-11T10:06:52.839Z",
-    "lastVerified": "2026-12-11",
-    "risks": "僅提供有限的 AI 功能與請求次數，無 AI 圖像或影片生成，無 Grok API 存取權限，且無雲端代理或自動化功能。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-11T14:05:21.104Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供月費為0的免費方案，包含有限的AI使用額度及基礎功能，屬於免費額度類型。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\n$ 0 /month\nGet started\nLimited\nAI usage\nAI features\nLimited Chat requests\nLimited Grok Build agent requests\nX features\nPost, reply, and follow",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "elevenlabs-pricing-20261211-2",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs 年繳促銷（2 個月免費）",
-    "category": "ai",
-    "summary": "選擇年繳可享受 2 個月免費，例如 Starter 年繳 $60（原價每月 $6，現折後每月 $5）、Creator 年繳 $220（原價每月 $22，現折後每月 $18.33）、Pro 年繳 $990（原價每月 $99，現折後每月 $82.50）、Scale 年繳 $2,990（原價每月 $299，現折後每月 $249.17）、Business 年繳 $9,900（原價每月 $990，現折後每月 $825）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在定價頁選擇年繳（Yearly billing）選項"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-11T10:07:10.856Z",
-    "lastVerified": "2026-12-11",
-    "risks": "年繳費用需一次付清",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-11T14:05:21.104Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "年繳方案提供「2 個月免費」的折扣優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "ElevenLabs offers annual billing with two months free. Annual prices are $60 (Starter), $220 (Creator), $990 (Pro), $2,990 (Scale), and $9,900 (Business), which is $5, $18.33, $82.50, $249.17, and $825 per month.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 120,
-      "basis": "ai-estimate",
-      "note": "保守估算以最低價的 Starter 年繳方案為例，2 個月免費等於免除 2 個月月費 $6*2=$12，換算成新台幣約 120。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "cloudflare-plans-20261211-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare 免費方案",
@@ -4524,7 +4422,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-11T18:06:52.885Z",
     "lastVerified": "2026-12-11",
     "risks": "若不再具備學生身分，資格可能失效",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T22:05:21.155Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對特定群體（驗證學生）的免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "supabase-pricing-20261211-1",
@@ -4554,7 +4477,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-11T20:06:01.340Z",
     "lastVerified": "2026-12-11",
     "risks": "專案在無活動 1 週後會自動暫停,限制最多 2 個活躍專案",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T22:05:21.155Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該草稿描述的是 Supabase 的免費方案（$0/月），屬於產品提供的免費額度，符合promotion中的免費方案定義。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\nPerfect for passion projects & simple websites.\n$ 0\n/ month\nStart for Free Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.\nGet started with:\nUnlimited API requests\n50,000 monthly active users\n500 MB dat",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Limit of 2 active projects.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "supabase-pricing-20261211-2",
@@ -4582,7 +4530,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-11T20:06:01.340Z",
     "lastVerified": "2026-12-11",
     "risks": "需支付方案訂閱費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T22:05:21.155Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該條款描述付費方案每月包含的固定計算金幣額度，屬於產品方案內含的優惠/額度性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance or offset the cost of any other instance.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "First project included. Additional from $10/mo. See how pricing scales",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "$10 /month in compute credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "neon-pricing-20261211-1",
@@ -4610,7 +4591,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-11T20:06:20.023Z",
     "lastVerified": "2026-12-11",
     "risks": "當專案使用完每月的 100 CU-hours 或 5 GB 網路傳輸量時，該專案的運算將暫停至下一計費週期開始",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T22:05:21.155Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示為 Free plan 且為 permanent not a trial，提供長期免費額度與功能，符合免費方案的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The Free plan is permanent, not a trial, and doesn't require a credit card.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20261211-2",
@@ -4638,7 +4639,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-11T20:06:20.023Z",
     "lastVerified": "2026-12-11",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T22:05:21.155Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該計畫提供針對特定對象（早期新創企業）的額度（credits）補貼，屬於獎勵性質的促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20261211-3",
@@ -4666,7 +4692,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-11T20:06:20.023Z",
     "lastVerified": "2026-12-11",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T22:05:21.155Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該專案明確列出提供贊助 (Sponsorship) 給開源專案維護者，屬於針對特定群體的優惠或免費額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sponsorship for the open source you maintain.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Open source projects",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261211-1",
@@ -4696,7 +4747,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-11T20:07:10.842Z",
     "lastVerified": "2026-12-11",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-11T22:05:21.155Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題為「Black Friday Store Deals」並列出多款遊戲的折扣，屬於限時折扣活動。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Black Friday Store Deals\nHollow Knight: Silksong\n-25%\n$14.99\nEnshrouded\n$39.99\nProject Zomboid\n+ 2\n$24.99\nRoots of Pacha\n-50%\n$12.50\nDYNASTY WARRIORS 8: Xtreme Legends Complete Edition\n-70%\n$15.00\nReStory: Chill Electronics Repairs\n-25%\n$14",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 60000,
+      "basis": "ai-estimate",
+      "note": "保守估算使用者購買多款中低價遊戲（如$15-$30區間）並結合高折扣遊戲（如$50+的-70%），總價值約$100-$150 USD，換算約為新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "notion-pricing-20261211-1",
@@ -4726,7 +4803,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-11T20:07:28.937Z",
     "lastVerified": "2026-12-11",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-11T22:05:21.155Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "草稿與頁面內容均明確標示為「Free」（免費）方案，符合 promotion 中免費方案或額度的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261211-2",
@@ -4755,6 +4854,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-11T20:07:28.937Z",
     "lastVerified": "2026-12-11",
     "risks": "需一次性支付全年費用",
+    "status": "pending"
+  },
+  {
+    "id": "elevenlabs-pricing-20261211-2",
+    "sourceId": "elevenlabs-pricing",
+    "name": "ElevenLabs 年繳方案免費 2 個月",
+    "category": "ai",
+    "summary": "選擇年繳方式時，Starter、Creator、Pro、Scale 及 Business 方案均包含 2 個月的免費使用期間（相對於月繳價格），例如 Starter 年繳 $60 相當於 $5/月，Pro 年繳 $990 相當於 $82.50/月。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須選擇年繳計費方式",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇付費方案",
+      "選擇 Yearly billing（年繳）"
+    ],
+    "officialUrl": "https://elevenlabs.io/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-11T22:07:16.854Z",
+    "lastVerified": "2026-12-11",
+    "risks": "需一次繳付全年費用",
     "status": "pending"
   }
 ]

@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T20:05:18.623Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-11T22:05:21.155Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -22,8 +22,8 @@
 | [AWS Activate Portfolio Pre-Series B 投資組合額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（USD）的 AWS Activate Credits。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
 | [AWS Credits for AI Startups AI 新創專屬額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元（USD）以上的 AWS Credits，具體金額隨新創公司工作負載規模擴大而增加，過去曾發放從數千到數百萬美元不 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kiro Startup Credits 新創開發額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro（AI 代理開發環境）的啟動額度，讓合格新創開始使用 Kiro，之後可擴展至 Activate Credits。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含 50,000 名每月活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算金幣 (Compute Credits)](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro 與 Team) 每月包含 10 美元計算金幣，可用於抵銷一個 Micro 實例費用或衝抵其他計算實例成本。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 計算單位、1 GB 儲存空間、5 GB 出站流量、最多 100 個專案、無限團隊成員、5 GB 物件儲存空 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供早期新創企業最高 $100k 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含 50,000 名每月活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算金幣 (Compute Credits)](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro 與 Team) 每月包含 10 美元計算金幣，可用於抵銷一個 Micro 實例費用或衝抵其他計算實例成本。 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 計算單位、1 GB 儲存空間、5 GB 出站流量、最多 100 個專案、無限團隊成員、5 GB 物件儲存空 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供早期新創企業最高 $100k 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 開源計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
