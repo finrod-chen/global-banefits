@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T14:05:16.641Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T16:05:16.469Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,22 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含快易 DNS、無限量 DDoS 防護、CDN、Universal SSL 憑證、免費託管規則集、Web 應用防火牆 (WAF | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費 ($0 forever)，適用於 50 人以下團隊或企業驗證性測試。包含 50 個使用者、社群論壇與 Discord 支援、標準日 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求 (Requests) 與每請求 10 毫秒 CPU 時間 (CPU Time) 免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 與 200 GB-hrs 磁碟空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求、每日 13,000 GB-s 持續時間、每日 50M SQL 讀取列數、每日 100K SQL 寫入列數、5  | 約 TWD 250,000（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時數 (Browser Hours) 與 3 個並行瀏覽器 (Concurrent Browsers)。 | 約 TWD 3,650（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、每次調用 10 毫秒 CPU 時間與 1 GB 儲存空間。 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 標準儲存每月 10 GB、每月 100 萬次 Class A 操作與 1000 萬次 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存空間、每日 100,000 次讀取請求、每日 1,000 次寫入/刪除/列出請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | Claude Pro 方案年繳每月僅 $17（總計 $200 一次付清），較月繳 $20 便宜 | 約 TWD 430（AI 估） | 長期活動 | 待核實 |
-| [Claude Max API 額度贈禮](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲每月 $100 的 API credits 用於 Claude Platform 開發 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude Ultra API 額度贈禮](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲每月 $200 的 API credits 用於 Claude Platform 開發 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
-| [Gate 新戶註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊後可領取 10,000 以上 USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
-| [Gate Gate Square Verified Creator Incentive Program 創作激勵](https://www.gate.com/announcements) | Crypto | 驗證創作者恢復創作並賺取最高可達 30 USDT | 約 TWD 960（AI 估） | 長期活動 | 待核實 |
-| [Gate Master Grid Bots 新用戶幸運抽獎](https://www.gate.com/announcements) | Crypto | 新機器人工作用戶專屬幸運抽獎活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Gate Prediction Markets × Event Contracts 100 USDT 挑戰](https://www.gate.com/announcements) | Crypto | 參與預測市場與事件合約交易挑戰，總獎勵 100 USDT | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | AI 預審通過 |
 | [玉山JCB卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂房享8%折扣無上限 | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
@@ -102,3 +86,13 @@
 | [Porkbun 第一年特價](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域擴充字尾提供第一年註冊特價（1st Yr Sale），例如 .xyz 第一年 $2.04（原價 $14.21）、.inc 第一年 $ | 約 TWD 220（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 轉入免費](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域轉入費用為 $0.00。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 一般特價](https://porkbun.com/products/domains) | VPS/雲服務 | 部分網域擴充字尾提供註冊、續費或轉入的特價（Sale），例如 .ac 註冊原價 $46.65 特價 $26.06，.bh 註冊原價 $65. | 約 TWD 350（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含不限量的 DDoS 防護、CDN、Universal SSL 憑證、免費 Managed Ruleset、WAF 等核心功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare SASE / Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，永久免費。支援最多 50 名使用者，包含社群論壇與 Discord 支援，標準日誌保留最多 24 小時。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers Free 額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 100k 請求、每次請求 10ms CPU 時間。超出部分按量計費。 | 約 TWD 10（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Containers Free 額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間及 1 TB 網路出站流量（NA/E | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects Free 額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 100,000 請求、每日 13,000 GB-s 持續時間、每日 50M SQL 讀取行數、每日 100K SQL 寫入行數 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering Free 額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 10 分鐘瀏覽器運行時間及 3 個並列瀏覽器。 | 約 TWD 10,600（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workflows Free 額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 100k 請求、每次調用 10ms CPU 時間及 1 GB 儲存空間。 | 約 TWD 120（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 Free 額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含 10 GB-month 標準儲存空間、100 萬次 Class A 操作及 1,000 萬次 Class B 操作。R2 無出站流 | 約 TWD 756（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers KV Free 額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含 1 GB 儲存資料、每日 100,000 次讀取請求及每日 1,000 次寫入/刪除/列出請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude 年繳折扣](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Pro 年繳方案可獲折扣，每月僅 $17（年繳共計 $200），相較於月繳 $20 節省費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

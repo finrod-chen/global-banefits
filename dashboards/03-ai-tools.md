@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T14:05:16.641Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T16:05:16.469Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,9 +24,6 @@
 | [v0 免費方案](https://v0.app/pricing) | AI 工具 | 每月 $0，包含 v0 免費存取、部署應用程式到 Vercel、使用 Design Mode 視覺編輯、與 GitHub 同步，限制為每日  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | Claude Pro 方案年繳每月僅 $17（總計 $200 一次付清），較月繳 $20 便宜 | 約 TWD 430（AI 估） | 長期活動 | 待核實 |
-| [Claude Max API 額度贈禮](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲每月 $100 的 API credits 用於 Claude Platform 開發 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude Ultra API 額度贈禮](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲每月 $200 的 API credits 用於 Claude Platform 開發 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月免費使用，功能包含：無限制的文本聊天（GPT-6，受限於濫用防護措施）、有限的上傳、圖像創建、語音聊天、深度研究、記憶體與上下文、Cod | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
 | [ChatGPT 高等教育方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 頁面導航選單列出面向「高等教育」的定價方案，但此頁面未提供該方案的具體內容或價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ChatGPT K-12 教師方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 頁面導航選單列出面向「K-12 教師」的定價方案，但此頁面未提供該方案的具體內容或價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -34,3 +31,4 @@
 | [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案包含 YouTube Premium Lite 個人方案，可減少影片廣告，不額外收費 | 約 TWD 2,750（AI 估） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 YouTube Premium Family](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案包含 YouTube Premium 家庭方案，可為最多 5 名成員提供無廣告影片與音樂離線背景播 | 約 TWD 3,108（AI 估） | 長期活動 | 待核實 |
 | [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案包含 Google Health Premium，提供個性化健身、 | 約 TWD 7,200（AI 估） | 長期活動 | 待核實 |
+| [Claude 年繳折扣](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Pro 年繳方案可獲折扣，每月僅 $17（年繳共計 $200），相較於月繳 $20 節省費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
