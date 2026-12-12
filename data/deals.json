@@ -2045,60 +2045,6 @@
     }
   },
   {
-    "id": "copilot-plans-20261211-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生免費方案",
-    "category": "ai",
-    "summary": "經驗證的學生可免費使用 GitHub Copilot 學生方案",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為經驗證的學生 (Verified students)",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "驗證學生身分",
-      "前往 GitHub Copilot 方案頁面申領學生方案"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-11T18:06:52.885Z",
-    "lastVerified": "2026-12-11",
-    "risks": "若不再具備學生身分，資格可能失效",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-11T22:05:21.155Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "針對特定群體（驗證學生）的免費方案。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "supabase-pricing-20261211-1",
     "sourceId": "supabase-pricing",
     "name": "Supabase 免費方案",
@@ -3938,8 +3884,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-12T04:06:48.253Z",
     "lastVerified": "2026-12-12",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "reviewAttempts": 1
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T08:05:20.239Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動明確標示為節慶抽獎（sweepstakes），提供現金獎金，屬於促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unwrap $50,000 in cash with the Kraken Prop holiday sweepstakes",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1600000,
+      "basis": "explicit-amount",
+      "usd": 50000,
+      "quote": "$50,000 in cash",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261212-3",
@@ -3967,7 +3940,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-12T04:06:48.253Z",
     "lastVerified": "2026-12-12",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T08:05:20.239Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個限時交易挑戰，獎金高達 10 萬美元，符合促銷活動特徵。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Compete for up to $100,000 in the xStocks Trading Challenge on Kraken Pro",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200000,
+      "basis": "explicit-amount",
+      "usd": 100000,
+      "quote": "$100,000",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "kraken-blog-20261212-4",
@@ -3995,7 +3996,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-12T04:06:48.253Z",
     "lastVerified": "2026-12-12",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T08:05:20.239Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "節慶期間的存款抽獎活動屬於限時的新戶/用戶獎勵與促銷。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Win €500,000 this holiday season: every euro you deposit is an entry",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "every euro you deposit is an entry",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "racknerd-specials-20261212-1",
@@ -4025,7 +4051,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-12T04:07:22.052Z",
     "lastVerified": "2026-12-12",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-12T08:05:20.239Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供特定優惠碼以換取獨立伺服機的永久折扣，屬於限時或活動性質的折扣優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261212-1",
@@ -4056,7 +4114,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-12T04:07:42.641Z",
     "lastVerified": "2026-12-12",
     "risks": "額度為推廣性質，適用 AWS 推廣額度條款與細則；回覆時間約需 5 至 10 個工作天。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T08:05:20.239Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供新創企業免費的雲端服務額度（Credits）用於抵銷費用，屬於新創專屬優惠方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Activate Founders Self-funded\nUp to $5,000 USD in Activate Credits\n*Start with $1,000 USD in Activate Credits. Select participants may qualify for additional credits up to $5,000",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Apply directly if you’re bootstrapped or self-funded",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000,
+      "basis": "explicit-amount",
+      "usd": 5000,
+      "quote": "Up to $5,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "aws-startups-credits-20261212-2",
@@ -4086,7 +4177,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-12T04:07:42.641Z",
     "lastVerified": "2026-12-12",
     "risks": "額度為推廣性質，適用 AWS 推廣額度條款與細則；回覆時間約需 5 至 10 個工作天。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T08:05:20.239Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠提供最高 200,000 美元的促銷雲端額度，屬於特定對象的免費額度或方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Up to $200,000 USD in Activate Credits",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "You must have an Organization ID (Org ID) from your Activate Provider, such as an accelerator, angel investor, and venture capital firm",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Up to $200,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "aws-startups-credits-20261212-3",
@@ -4115,7 +4239,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-12T04:07:42.641Z",
     "lastVerified": "2026-12-12",
     "risks": "額度金額非固定，取決於工作量規模；僅限受邀者申請。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-12T08:05:20.239Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對特定資格的 AI 新創公司提供的促銷額度（Credits）方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$200,000+ USD in AWS Credits\n*Our investment scales with the size of the startup's workload. We have deployed credit offers to startups ranging from thousands into the millions.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "AWS Credits for AI Startups Invite only, after Activate Portfolio\n...Talk with your Account Manager",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "$200,000+ USD in AWS Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "aws-startups-credits-20261212-4",
@@ -4143,7 +4302,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-12T04:07:42.641Z",
     "lastVerified": "2026-12-12",
     "risks": "僅限未持有目前 Activate Credits 的企業申請。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T08:05:20.239Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供免費額度（Kiro Startup Credits）供特定資格的新創企業使用，屬於額度與免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Turn prompts into working code, structured designs, and implementation tasks with an agentic development environment built on frontier models.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Available to eligible startups without current Activate Credits",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "setapp-pricing-20261212-1",
@@ -4229,6 +4413,260 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-12T06:05:39.720Z",
     "lastVerified": "2026-12-12",
     "risks": "年繳通常需一次性支付全年費用。",
+    "status": "pending"
+  },
+  {
+    "id": "openai-pricing-20261212-1",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT 免費方案",
+    "category": "ai",
+    "summary": "每月免費使用，功能包含：無限制的文本聊天（GPT-6，受限於濫用防護措施）、有限的上傳、圖像創建、語音聊天、深度研究、記憶體與上下文、Codex 訪問以及桌面端 ChatGPT Work 訪問。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Get Free」開始使用"
+    ],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-12T08:05:41.987Z",
+    "lastVerified": "2026-12-12",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "openai-pricing-20261212-2",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT 高等教育方案",
+    "category": "ai",
+    "summary": "頁面導航選單列出面向「高等教育」的定價方案，但此頁面未提供該方案的具體內容或價格。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "可能僅限高等教育機構用戶（頁面未明確說明）",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-12T08:05:41.987Z",
+    "lastVerified": "2026-12-12",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "openai-pricing-20261212-3",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT K-12 教師方案",
+    "category": "ai",
+    "summary": "頁面導航選單列出面向「K-12 教師」的定價方案，但此頁面未提供該方案的具體內容或價格。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "可能僅限 K-12 教師（頁面未明確說明）",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-12T08:05:41.987Z",
+    "lastVerified": "2026-12-12",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gemini-plans-20261212-1",
+    "sourceId": "gemini-plans",
+    "name": "Google AI 方案免費儲空間",
+    "category": "ai",
+    "summary": "15 GB 儲存空間包含在 Google One 方案中，與 Google Account 一同提供",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Google 帳號"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-12T08:06:17.624Z",
+    "lastVerified": "2026-12-12",
+    "risks": "該 15GB 儲存空間與 Google One 付費方案的儲存空間合併計算，超過總配額可能會影響資料同步",
+    "status": "pending"
+  },
+  {
+    "id": "gemini-plans-20261212-2",
+    "sourceId": "gemini-plans",
+    "name": "Google AI Pro 贈送 YouTube Premium Lite",
+    "category": "ai",
+    "summary": "訂閱 Google AI Pro 方案包含 YouTube Premium Lite 個人方案，可減少影片廣告，不額外收費",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "訂閱 Google AI Pro 方案",
+    "regions": [
+      "部分國家地區提供，詳見國家清單"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Pro 方案",
+      "確認所在地區是否在 YouTube Premium Lite 支持列表中"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-12T08:06:17.624Z",
+    "lastVerified": "2026-12-12",
+    "risks": "訂閱方案通常為自動續約，取消後福利將停止；此福利仅限部分國家地區",
+    "status": "pending"
+  },
+  {
+    "id": "gemini-plans-20261212-3",
+    "sourceId": "gemini-plans",
+    "name": "Google AI Ultra 贈送 YouTube Premium Family",
+    "category": "ai",
+    "summary": "訂閱 Google AI Ultra 方案包含 YouTube Premium 家庭方案，可為最多 5 名成員提供無廣告影片與音樂離線背景播放功能，不額外收費",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "訂閱 Google AI Ultra 方案",
+    "regions": [
+      "部分國家地區提供，詳見國家清單"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Ultra 方案",
+      "確認所在地區是否在 YouTube Premium 支持列表中",
+      "將家庭成員加入 YouTube 家庭計劃"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-12T08:06:17.624Z",
+    "lastVerified": "2026-12-12",
+    "risks": "家庭方案僅限特定國家；訂閱後自動續約，需留意取消期限",
+    "status": "pending"
+  },
+  {
+    "id": "gemini-plans-20261212-4",
+    "sourceId": "gemini-plans",
+    "name": "Google AI Pro 與 Ultra 贈送 Google Health Premium",
+    "category": "ai",
+    "summary": "訂閱 Google AI Pro 或 Google AI Ultra 方案包含 Google Health Premium，提供個性化健身、睡眠與健康教練功能，不額外收費",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "訂閱 Google AI Pro 或 Ultra 方案；需要使用 Google Health App 並搭配 Pixel Watch 或 Fitbit 裝置（另行購買）",
+    "regions": [
+      "僅在 Google Health Premium 提供的 Google AI Pro 或 Ultra 地區可用"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Pro 或 Ultra 方案",
+      "下載並設定 Google Health App",
+      "連結 Pixel Watch 或 Fitbit 裝置"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-12T08:06:17.624Z",
+    "lastVerified": "2026-12-12",
+    "risks": "需要額外購買特定硬體裝置；福利僅限部分國家與地區",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261212-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 30% off Copilot Fusion 限時促銷",
+    "category": "ai",
+    "summary": "Copilot Fusion usage 享 30% 折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "點擊頁面上的「Learn more」連結以了解詳情"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-12T08:06:51.600Z",
+    "lastVerified": "2026-12-12",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261212-1",
+    "sourceId": "wise-home",
+    "name": "Wise 免費帳戶",
+    "category": "banking",
+    "summary": "免費開戶，享有全球匯款、多幣種帳戶及免月費等多種功能",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "Global"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Wise 官網或應用程式",
+      "註冊並開設帳戶"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-12T08:07:25.674Z",
+    "lastVerified": "2026-12-12",
+    "risks": "頁面未列出具體風險提示，請參考官方條款以了解費用結構及潛在限制",
     "status": "pending"
   }
 ]

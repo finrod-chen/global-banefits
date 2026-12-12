@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T06:05:16.972Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T08:05:20.239Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 標準儲存每月 10 GB、每月 100 萬次 Class A 操作與 1000 萬次 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存空間、每日 100,000 次讀取請求、每日 1,000 次寫入/刪除/列出請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd Dedicated Servers 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有 Dedicated Servers（獨立伺服機）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits (Activate Founders Self-funded)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 5,000 美元的 AWS Activate 額度，初始提供 1,000 美元，特定參與者有資格額外獲得最多 5,000 美元的額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits (Activate Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 200,000 美元的 AWS Activate 額度，適用於已獲得風險投資機構或加速器支持的新創企業。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上的 AWS 額度，具體投資額視新創公司的工作量規模而定（範圍從數千美元到數百萬美元）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發工具額度，供新創公司將提示詞轉化為可用程式碼、結構設計及實施任務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits (Activate Founders Self-funded)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 5,000 美元的 AWS Activate 額度，初始提供 1,000 美元，特定參與者有資格額外獲得最多 5,000 美元的額度。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits (Activate Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 200,000 美元的 AWS Activate 額度，適用於已獲得風險投資機構或加速器支持的新創企業。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上的 AWS 額度，具體投資額視新創公司的工作量規模而定（範圍從數千美元到數百萬美元）。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發工具額度，供新創公司將提示詞轉化為可用程式碼、結構設計及實施任務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

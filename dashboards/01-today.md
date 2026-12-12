@@ -1,10 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T06:05:16.972Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T08:05:20.239Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [GitHub Copilot 學生免費方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費使用 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含 50,000 名每月活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算金幣 (Compute Credits)](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro 與 Team) 每月包含 10 美元計算金幣，可用於抵銷一個 Micro 實例費用或衝抵其他計算實例成本。 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 計算單位、1 GB 儲存空間、5 GB 出站流量、最多 100 個專案、無限團隊成員、5 GB 物件儲存空 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -37,14 +36,23 @@
 | [玉山信用卡綁定全支付繳稅費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [KuCoin BoostEarn Jingle All the Yield 活動](https://www.kucoin.com/announcement) | Crypto | 透過 BoostEarn 分享 30,000 U 獎勵 | 約 TWD 960,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易挑戰，可贏取新加坡 VIP 演唱會票務、Kraken VIP 邀請以及總額 10,000 美元 (USDG) 的獎金池。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金為 50,000 美元現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 平台參與 xStocks 交易挑戰，總獎金高達 100,000 美元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶存款抽獎活動，總獎金池為 500,000 歐元，每存入 1 歐元視為 1 個抽獎名額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金為 50,000 美元現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 平台參與 xStocks 交易挑戰，總獎金高達 100,000 美元。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶存款抽獎活動，總獎金池為 500,000 歐元，每存入 1 歐元視為 1 個抽獎名額。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd Dedicated Servers 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有 Dedicated Servers（獨立伺服機）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits (Activate Founders Self-funded)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 5,000 美元的 AWS Activate 額度，初始提供 1,000 美元，特定參與者有資格額外獲得最多 5,000 美元的額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits (Activate Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 200,000 美元的 AWS Activate 額度，適用於已獲得風險投資機構或加速器支持的新創企業。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上的 AWS 額度，具體投資額視新創公司的工作量規模而定（範圍從數千美元到數百萬美元）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發工具額度，供新創公司將提示詞轉化為可用程式碼、結構設計及實施任務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits (Activate Founders Self-funded)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 5,000 美元的 AWS Activate 額度，初始提供 1,000 美元，特定參與者有資格額外獲得最多 5,000 美元的額度。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits (Activate Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 200,000 美元的 AWS Activate 額度，適用於已獲得風險投資機構或加速器支持的新創企業。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上的 AWS 額度，具體投資額視新創公司的工作量規模而定（範圍從數千美元到數百萬美元）。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發工具額度，供新創公司將提示詞轉化為可用程式碼、結構設計及實施任務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間內提供 1,000 AI credits。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp Power User 方案 2,000 AI credits](https://setapp.com/pricing) | 軟體/數位服務 | Power User 方案訂閱者每月獲得 2,000 AI credits。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 年繳節省 40% 活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可節省高達 40% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月免費使用，功能包含：無限制的文本聊天（GPT-6，受限於濫用防護措施）、有限的上傳、圖像創建、語音聊天、深度研究、記憶體與上下文、Cod | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT 高等教育方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 頁面導航選單列出面向「高等教育」的定價方案，但此頁面未提供該方案的具體內容或價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT K-12 教師方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 頁面導航選單列出面向「K-12 教師」的定價方案，但此頁面未提供該方案的具體內容或價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI 方案免費儲空間](https://one.google.com/about/google-ai-plans/) | AI 工具 | 15 GB 儲存空間包含在 Google One 方案中，與 Google Account 一同提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案包含 YouTube Premium Lite 個人方案，可減少影片廣告，不額外收費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 YouTube Premium Family](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案包含 YouTube Premium 家庭方案，可為最多 5 名成員提供無廣告影片與音樂離線背景播 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案包含 Google Health Premium，提供個性化健身、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 30% off Copilot Fusion 限時促銷](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion usage 享 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開戶，享有全球匯款、多幣種帳戶及免月費等多種功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
