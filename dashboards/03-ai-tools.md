@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T20:05:15.535Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T22:05:18.557Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,11 +24,12 @@
 | [v0 免費方案](https://v0.app/pricing) | AI 工具 | 每月 $0，包含 v0 免費存取、部署應用程式到 Vercel、使用 Design Mode 視覺編輯、與 GitHub 同步，限制為每日  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月免費使用，功能包含：無限制的文本聊天（GPT-6，受限於濫用防護措施）、有限的上傳、圖像創建、語音聊天、深度研究、記憶體與上下文、Cod | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
-| [ChatGPT 高等教育方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 頁面導航選單列出面向「高等教育」的定價方案，但此頁面未提供該方案的具體內容或價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ChatGPT K-12 教師方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 頁面導航選單列出面向「K-12 教師」的定價方案，但此頁面未提供該方案的具體內容或價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI 方案免費儲空間](https://one.google.com/about/google-ai-plans/) | AI 工具 | 15 GB 儲存空間包含在 Google One 方案中，與 Google Account 一同提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案包含 YouTube Premium Lite 個人方案，可減少影片廣告，不額外收費 | 約 TWD 2,750（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 YouTube Premium Family](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案包含 YouTube Premium 家庭方案，可為最多 5 名成員提供無廣告影片與音樂離線背景播 | 約 TWD 3,108（AI 估） | 長期活動 | 待核實 |
-| [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案包含 Google Health Premium，提供個性化健身、 | 約 TWD 7,200（AI 估） | 長期活動 | 待核實 |
 | [Claude 年繳折扣](https://claude.com/pricing) | AI 工具 | 訂閱 Claude Pro 年繳方案可獲折扣，每月僅 $17（年繳共計 $200），相較於月繳 $20 節省費用。 | 約 TWD 1,136（AI 估） | 長期活動 | 待核實 |
+| [Google AI 學生專屬優惠](https://one.google.com/about/google-ai-plans/) | AI 工具 | 學生可免費使用 1 年的 Google AI Pro 方案；或升級組合方案（包含 AI Pro 與 YouTube Premium 無廣告影 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
+| [Google AI Pro 學生組合優惠（AI Pro + YouTube Premium）](https://one.google.com/about/google-ai-plans/) | AI 工具 | 學生以 $8.99/mo 訂閱 Google AI Pro 並同時獲得 YouTube Premium（無廣告影片與音樂），相較於單獨購買總 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
+| [Google AI Pro / Ultra 贈送 YouTube Premium 方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可獲得 YouTube Premium 家庭方案（無額外費用，適用於最多 5 名家庭成員）；訂閱 Go | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro / Ultra 贈送 Google Home Premium 方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 Google Home Premium 進階方案（Advanced plan）；訂閱 Go | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro / Ultra 贈送 Google Health Premium 方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 或 Google AI Pro 可免費獲得 Google Health Premium 方案，包含個性 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
+| [Google AI Ultra 早期創新體驗（Project Genie）](https://one.google.com/about/google-ai-plans/) | AI 工具 | Google AI Ultra 訂閱者可獲得「Project Genie」等最新 AI 創新的早期存取權限，可創造與探索無限多樣的世界。 | 約 TWD 4,500（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | 30% off Copilot Fusion usage until Dec 31 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | Verified students have access to the GitHub Copilot Student plan | 免費（價值視使用而定） | 長期活動 | 待核實 |
