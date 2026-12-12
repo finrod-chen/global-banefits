@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T02:05:20.035Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T04:05:16.775Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,6 +26,6 @@
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生免費方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費使用 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [ElevenLabs 年繳方案免費 2 個月](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方式時，Starter、Creator、Pro、Scale 及 Business 方案均包含 2 個月的免費使用期間（相對於月繳價格 | 約 TWD 5,500（AI 估） | 長期活動 | 待核實 |
-| [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | Claude Pro 方案年繳每月僅 $17（總計 $200 一次付清），較月繳 $20 便宜 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max API 額度贈禮](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲每月 $100 的 API credits 用於 Claude Platform 開發 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Ultra API 額度贈禮](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲每月 $200 的 API credits 用於 Claude Platform 開發 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | Claude Pro 方案年繳每月僅 $17（總計 $200 一次付清），較月繳 $20 便宜 | 約 TWD 430（AI 估） | 長期活動 | 待核實 |
+| [Claude Max API 額度贈禮](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲每月 $100 的 API credits 用於 Claude Platform 開發 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Claude Ultra API 額度贈禮](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲每月 $200 的 API credits 用於 Claude Platform 開發 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
