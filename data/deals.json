@@ -2045,68 +2045,6 @@
     }
   },
   {
-    "id": "elevenlabs-pricing-20261211-2",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs 年繳方案免費 2 個月",
-    "category": "ai",
-    "summary": "選擇年繳方式時，Starter、Creator、Pro、Scale 及 Business 方案均包含 2 個月的免費使用期間（相對於月繳價格），例如 Starter 年繳 $60 相當於 $5/月，Pro 年繳 $990 相當於 $82.50/月。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須選擇年繳計費方式",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇付費方案",
-      "選擇 Yearly billing（年繳）"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-11T22:07:16.854Z",
-    "lastVerified": "2026-12-11",
-    "risks": "需一次繳付全年費用",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-12T00:05:21.847Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "年繳方案通常比月繳便宜，此處標示為「2 months free」，屬於常態的年繳比月繳便宜的定價結構。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Billed yearly, $60 a year regular price $6 , now $5 /mo 2 months free",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Billed yearly, $60 a year regular price $6 , now $5 /mo",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5500,
-      "basis": "ai-estimate",
-      "note": "保守估算使用者選擇年繳 Starter 方案，第一年總金額為 $60（約 $5/月 x 12個月），換算為新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "cloudflare-plans-20261212-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare Free 方案",
@@ -4833,7 +4771,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-12T09:57:30.947Z",
     "lastVerified": "2026-12-12",
     "risks": "若未在 72 小時內主張，專案將受限於 100 MB 儲存空間和 1 GB 流量",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T12:05:25.080Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供無帳號及信用卡門檻的臨時免費資料庫體驗，屬於新戶獎勵/試用性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Claimable Neon gives you, or an AI agent working for you, an instant Postgres project with no account and no credit card. Claim it to a Neon account within 72 hours to keep it. Unclaimed projects are capped at 100 MB of storage and 1 GB of ",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Claim it to a Neon account within 72 hours to keep it.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261212-1",
@@ -4862,7 +4825,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-12T09:58:24.057Z",
     "lastVerified": "2026-12-12",
     "risks": "需持續支付會員月費或年費,若選擇年費方案，頁面顯示可隨時取消",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-12T12:05:25.080Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的付費訂閱方案及其附帶的商店折扣權益，而非免費額度或限時促銷。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Members save up to 20% in our store, including hot new releases",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Get a curated mix of PC games every month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640,
+      "basis": "explicit-amount",
+      "usd": 20,
+      "quote": "up to 20%",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "notion-pricing-20261212-1",
@@ -4891,7 +4889,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-12T09:58:41.454Z",
     "lastVerified": "2026-12-12",
     "risks": "檔案上傳大小與總儲存量有限制,AI 功能僅提供有限度的試用額度",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T12:05:25.080Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供每月 0 美元的 Free 方案，包含 AI 試用額度與基礎功能，屬於常態性的免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$0 per seat / month",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261212-1",
@@ -4919,7 +4937,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-12T10:05:42.295Z",
     "lastVerified": "2026-12-12",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T12:05:25.080Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目標示為「免費」，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free WHOIS Privacy",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 300,
+      "basis": "ai-estimate",
+      "note": "根據一般市場上 WHOIS 隱私保護服務的年費（約10美元），保守估算其價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20261212-2",
@@ -4947,7 +4991,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-12T10:05:42.295Z",
     "lastVerified": "2026-12-12",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T12:05:25.080Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確列出免費服務項目（Free SSL Certificates），符合免費方案的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free SSL Certificates",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261212-3",
@@ -4975,7 +5039,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-12T10:05:42.295Z",
     "lastVerified": "2026-12-12",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T12:05:25.080Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目被明確標示為「Free」（免費），屬於免費額度或服務類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free URL Forwarding",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261212-4",
@@ -5003,7 +5087,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-12T10:05:42.295Z",
     "lastVerified": "2026-12-12",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T12:05:25.080Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示該功能為「Free」（免費），屬於免費服務項目。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Email Forwarding",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261212-5",
@@ -5032,7 +5136,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-12T10:05:42.295Z",
     "lastVerified": "2026-12-12",
     "risks": "續費價格通常遠高於第一年特價，請留意成本變動。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-12T12:05:25.080Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示多款網域為 'first year sale' 並列出原價比較，屬於限時或特惠折扣方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "These are some of the hottest extensions around. .xyz 2.04 first year sale $14.21 regular price .inc 257.98 first year sale $2,060.25 regular price .club 4.12 first year sale $15.96 regular price .one 4.63 first year sale $20.08 regular pri",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "All prices are in USD. Prices shown are for non-premium single year registrations, renewals and transfers. Most transfers include a one year domain renewal. All prices include ICANN and any other fees.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 220,
+      "basis": "ai-estimate",
+      "note": "以 .xyz 第一年特價 $2.04 換算為新台幣約 65 元，加上常見的 .com/.net 等主流網域第一年低價（如 .com $11.81 約 370 元），保守估算一般使用者若選擇最熱門的低價網域組合，第一年總支出約在幾百至一千多台幣區間，但此處取極端低價 .xyz 的價值約 65 元加 .club 約 130 元等低價選項組合，估算保守價值約 220 台幣（假設只算最便宜的 .xyz 與 .sbs 等超低價網域的第一年總和約 3.84 USD ≈ 120 TWD，加上其他常見低價網域 .shop 2.06 USD，總和約 5.9 USD ≈ 190 TWD，取整數 220 作為涵蓋數",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20261212-6",

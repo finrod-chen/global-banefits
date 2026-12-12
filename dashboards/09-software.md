@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T10:05:16.200Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T12:05:25.080Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -9,5 +9,5 @@
 | [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間內提供 1,000 AI credits。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp Power User 方案 2,000 AI credits](https://setapp.com/pricing) | 軟體/數位服務 | Power User 方案訂閱者每月獲得 2,000 AI credits。 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
 | [Setapp 年繳節省 40% 活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可節省高達 40% 的費用。 | 約 TWD 4,200（AI 估） | 長期活動 | 待核實 |
-| [Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 每月可獲得精選 PC 遊戲，會員在商店購買遊戲（包含熱門新作）最多可享 8 折優惠（節省最多 20%）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每個月 0 美元，提供有限度的儲存空間（總檔案儲存量 512 MB，單檔上傳上限 5 MB），頁面歷史 7 天，以及 Notion AI | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 每月可獲得精選 PC 遊戲，會員在商店購買遊戲（包含熱門新作）最多可享 8 折優惠（節省最多 20%）。 | 約 TWD 640（AI 估） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每個月 0 美元，提供有限度的儲存空間（總檔案儲存量 512 MB，單檔上傳上限 5 MB），頁面歷史 7 天，以及 Notion AI | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

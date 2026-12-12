@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T10:05:16.200Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T12:05:25.080Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,7 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [ElevenLabs 年繳方案免費 2 個月](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方式時，Starter、Creator、Pro、Scale 及 Business 方案均包含 2 個月的免費使用期間（相對於月繳價格 | 約 TWD 5,500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含快易 DNS、無限量 DDoS 防護、CDN、Universal SSL 憑證、免費託管規則集、Web 應用防火牆 (WAF | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費 ($0 forever)，適用於 50 人以下團隊或企業驗證性測試。包含 50 個使用者、社群論壇與 Discord 支援、標準日 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求 (Requests) 與每請求 10 毫秒 CPU 時間 (CPU Time) 免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -93,13 +92,13 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，無需信用卡。包含 100 個專案，每個專案每月 100 CU-小時、1 GB 儲存空間、5 GB 流量。不限團隊成員數。Obje | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業計劃 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 10 萬美元 (up to $100k) 的信用額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon Claimable Neon 體驗](https://neon.com/pricing) | VPS/雲服務 | 無需帳號或信用卡即可立即獲得 Postgres 專案。未主張 (Unclaimed) 專案上限為 100 MB 儲存空間和 1 GB 流量。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 每月可獲得精選 PC 遊戲，會員在商店購買遊戲（包含熱門新作）最多可享 8 折優惠（節省最多 20%）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每個月 0 美元，提供有限度的儲存空間（總檔案儲存量 512 MB，單檔上傳上限 5 MB），頁面歷史 7 天，以及 Notion AI | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 網域註冊包含免費的 WHOIS 隱私保護（Free WHOIS Privacy）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費網址轉址](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的網址轉址功能（Free URL Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發功能（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 第一年特價](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域擴充字尾提供第一年註冊特價（1st Yr Sale），例如 .xyz 第一年 $2.04（原價 $14.21）、.inc 第一年 $ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Claimable Neon 體驗](https://neon.com/pricing) | VPS/雲服務 | 無需帳號或信用卡即可立即獲得 Postgres 專案。未主張 (Unclaimed) 專案上限為 100 MB 儲存空間和 1 GB 流量。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 每月可獲得精選 PC 遊戲，會員在商店購買遊戲（包含熱門新作）最多可享 8 折優惠（節省最多 20%）。 | 約 TWD 640（AI 估） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每個月 0 美元，提供有限度的儲存空間（總檔案儲存量 512 MB，單檔上傳上限 5 MB），頁面歷史 7 天，以及 Notion AI | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 網域註冊包含免費的 WHOIS 隱私保護（Free WHOIS Privacy）。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費網址轉址](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的網址轉址功能（Free URL Forwarding）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發功能（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 第一年特價](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域擴充字尾提供第一年註冊特價（1st Yr Sale），例如 .xyz 第一年 $2.04（原價 $14.21）、.inc 第一年 $ | 約 TWD 220（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 轉入免費](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域轉入費用為 $0.00。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 一般特價](https://porkbun.com/products/domains) | VPS/雲服務 | 部分網域擴充字尾提供註冊、續費或轉入的特價（Sale），例如 .ac 註冊原價 $46.65 特價 $26.06，.bh 註冊原價 $65. | 免費（價值視使用而定） | 長期活動 | 待核實 |
