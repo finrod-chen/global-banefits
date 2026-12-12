@@ -5195,7 +5195,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-12T10:05:42.295Z",
     "lastVerified": "2026-12-12",
     "risks": "轉入通常包含一年的續約，請確認自動續費設定。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-12T14:05:16.641Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示 .au 網域轉入費用為 $0.00，屬於免費方案。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$ 0.00",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261212-7",
@@ -5224,6 +5256,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-12T10:05:42.295Z",
     "lastVerified": "2026-12-12",
     "risks": "特價可能隨時變動或結束，請以當下顯示價格為準。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-12T14:05:16.641Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示特定網域擴充字尾提供「1st Yr Sale」或「Sale」標示，屬於限時折扣優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".ac\n$46.65 1st Yr Sale! $ 26.06\n$ 46.65\n$ 46.65",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 350,
+      "basis": "ai-estimate",
+      "note": "以 .ac 網域為例，第一year特價 $26.06 約莫 850 台幣，但相比原價節省約 $20.59 (約 650 台幣)。考量到用戶可能購買的是其他低價網域（如 .asia 第一year $1.03），保守估算一般使用者若能取得低價特網域，價值可能在幾百台幣區間，故取 350 台幣作為保守估值（參考 .asia $1.03 + 基礎費用或 .ac 折價部分）。",
+      "confidence": "medium"
+    }
   }
 ]
