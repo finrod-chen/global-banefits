@@ -1,10 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T04:05:16.775Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T06:05:16.972Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用，包含Mac、Mac + iOS及Power User方案。Mac與Mac + iOS方案含1,000個AI積分，Power | 約 TWD 450（AI 估） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生免費方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費使用 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含 50,000 名每月活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算金幣 (Compute Credits)](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro 與 Team) 每月包含 10 美元計算金幣，可用於抵銷一個 Micro 實例費用或衝抵其他計算實例成本。 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
@@ -31,13 +30,13 @@
 | [Gate Gate Square Verified Creator Incentive Program 創作激勵](https://www.gate.com/announcements) | Crypto | 驗證創作者恢復創作並賺取最高可達 30 USDT | 約 TWD 960（AI 估） | 長期活動 | 待核實 |
 | [Gate Master Grid Bots 新用戶幸運抽獎](https://www.gate.com/announcements) | Crypto | 新機器人工作用戶專屬幸運抽獎活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Gate Prediction Markets × Event Contracts 100 USDT 挑戰](https://www.gate.com/announcements) | Crypto | 參與預測市場與事件合約交易挑戰，總獎勵 100 USDT | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
-| [玉山JCB卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | AI 預審通過 |
+| [玉山JCB卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [玉山Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂房享8%折扣無上限 | 約 TWD 4,000（AI 估） | 長期活動 | 待核實 |
 | [玉山信用卡繳學費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付繳稅費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin BoostEarn Jingle All the Yield 活動](https://www.kucoin.com/announcement) | Crypto | 透過 BoostEarn 分享 30,000 U 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易挑戰，可贏取新加坡 VIP 演唱會票務、Kraken VIP 邀請以及總額 10,000 美元 (USDG) 的獎金池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡綁定全支付繳稅費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [KuCoin BoostEarn Jingle All the Yield 活動](https://www.kucoin.com/announcement) | Crypto | 透過 BoostEarn 分享 30,000 U 獎勵 | 約 TWD 960,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 參與交易挑戰，可贏取新加坡 VIP 演唱會票務、Kraken VIP 邀請以及總額 10,000 美元 (USDG) 的獎金池。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶抽獎活動，總獎金為 50,000 美元現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 平台參與 xStocks 交易挑戰，總獎金高達 100,000 美元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶存款抽獎活動，總獎金池為 500,000 歐元，每存入 1 歐元視為 1 個抽獎名額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -46,3 +45,6 @@
 | [AWS Activate Credits (Activate Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 200,000 美元的 AWS Activate 額度，適用於已獲得風險投資機構或加速器支持的新創企業。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上的 AWS 額度，具體投資額視新創公司的工作量規模而定（範圍從數千美元到數百萬美元）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發工具額度，供新創公司將提示詞轉化為可用程式碼、結構設計及實施任務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間內提供 1,000 AI credits。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp Power User 方案 2,000 AI credits](https://setapp.com/pricing) | 軟體/數位服務 | Power User 方案訂閱者每月獲得 2,000 AI credits。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳節省 40% 活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可節省高達 40% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
