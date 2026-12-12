@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T08:05:20.239Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T09:56:34.416Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -151,3 +151,4 @@
 | [GitHub Copilot 30% 折扣促銷](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-11T08:05:16.864Z |
 | [Gate Live 挖礦計畫加碼獎勵](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-11T14:05:21.104Z |
 | [GitHub Copilot Fusion 30% 折扣活動](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-11T20:05:18.623Z |
+| [GitHub Copilot 30% off Copilot Fusion 限時促銷](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-12T09:56:34.416Z |

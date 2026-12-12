@@ -1,17 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T08:05:20.239Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T09:56:34.416Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含 50,000 名每月活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案計算金幣 (Compute Credits)](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro 與 Team) 每月包含 10 美元計算金幣，可用於抵銷一個 Micro 實例費用或衝抵其他計算實例成本。 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月每專案 100 CU-hrs 計算單位、1 GB 儲存空間、5 GB 出站流量、最多 100 個專案、無限團隊成員、5 GB 物件儲存空 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供早期新創企業最高 $100k 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 開源計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Bundle Black Friday Store Deals](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如 Hollow Knight: Silksong -25%、DYNASTY WARRIORS 8: Xtreme Le | 約 TWD 60,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每座位每月 $0 的免費方案，包含有限的儲存空間、AI 功能試用、基本表單、Notion Calendar 以及資料庫功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 約 TWD 4,900（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案免費 2 個月](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方式時，Starter、Creator、Pro、Scale 及 Business 方案均包含 2 個月的免費使用期間（相對於月繳價格 | 約 TWD 5,500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含快易 DNS、無限量 DDoS 防護、CDN、Universal SSL 憑證、免費託管規則集、Web 應用防火牆 (WAF | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費 ($0 forever)，適用於 50 人以下團隊或企業驗證性測試。包含 50 個使用者、社群論壇與 Discord 支援、標準日 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -44,15 +36,22 @@
 | [AWS Activate Credits (Activate Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 200,000 美元的 AWS Activate 額度，適用於已獲得風險投資機構或加速器支持的新創企業。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上的 AWS 額度，具體投資額視新創公司的工作量規模而定（範圍從數千美元到數百萬美元）。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
 | [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發工具額度，供新創公司將提示詞轉化為可用程式碼、結構設計及實施任務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間內提供 1,000 AI credits。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp Power User 方案 2,000 AI credits](https://setapp.com/pricing) | 軟體/數位服務 | Power User 方案訂閱者每月獲得 2,000 AI credits。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 年繳節省 40% 活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可節省高達 40% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月免費使用，功能包含：無限制的文本聊天（GPT-6，受限於濫用防護措施）、有限的上傳、圖像創建、語音聊天、深度研究、記憶體與上下文、Cod | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間內提供 1,000 AI credits。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp Power User 方案 2,000 AI credits](https://setapp.com/pricing) | 軟體/數位服務 | Power User 方案訂閱者每月獲得 2,000 AI credits。 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
+| [Setapp 年繳節省 40% 活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可節省高達 40% 的費用。 | 約 TWD 4,200（AI 估） | 長期活動 | 待核實 |
+| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月免費使用，功能包含：無限制的文本聊天（GPT-6，受限於濫用防護措施）、有限的上傳、圖像創建、語音聊天、深度研究、記憶體與上下文、Cod | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
 | [ChatGPT 高等教育方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 頁面導航選單列出面向「高等教育」的定價方案，但此頁面未提供該方案的具體內容或價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ChatGPT K-12 教師方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 頁面導航選單列出面向「K-12 教師」的定價方案，但此頁面未提供該方案的具體內容或價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI 方案免費儲空間](https://one.google.com/about/google-ai-plans/) | AI 工具 | 15 GB 儲存空間包含在 Google One 方案中，與 Google Account 一同提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案包含 YouTube Premium Lite 個人方案，可減少影片廣告，不額外收費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案包含 YouTube Premium Lite 個人方案，可減少影片廣告，不額外收費 | 約 TWD 2,750（AI 估） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 YouTube Premium Family](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案包含 YouTube Premium 家庭方案，可為最多 5 名成員提供無廣告影片與音樂離線背景播 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案包含 Google Health Premium，提供個性化健身、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 30% off Copilot Fusion 限時促銷](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion usage 享 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
 | [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開戶，享有全球匯款、多幣種帳戶及免月費等多種功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 方案，包含無限制 API 請求、50,000 月度活躍使用者、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的計算資源點數 (compute credits)，足以覆蓋一台 Micro 實例或抵銷其他實例 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，無需信用卡。包含 100 個專案，每個專案每月 100 CU-小時、1 GB 儲存空間、5 GB 流量。不限團隊成員數。Obje | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計劃 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 10 萬美元 (up to $100k) 的信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源專案計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Claimable Neon 體驗](https://neon.com/pricing) | VPS/雲服務 | 無需帳號或信用卡即可立即獲得 Postgres 專案。未主張 (Unclaimed) 專案上限為 100 MB 儲存空間和 1 GB 流量。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 每月可獲得精選 PC 遊戲，會員在商店購買遊戲（包含熱門新作）最多可享 8 折優惠（節省最多 20%）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每個月 0 美元，提供有限度的儲存空間（總檔案儲存量 512 MB，單檔上傳上限 5 MB），頁面歷史 7 天，以及 Notion AI | 免費（價值視使用而定） | 長期活動 | 待核實 |
