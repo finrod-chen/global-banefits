@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T09:56:34.416Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T10:05:16.200Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -85,14 +85,21 @@
 | [ChatGPT K-12 教師方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 頁面導航選單列出面向「K-12 教師」的定價方案，但此頁面未提供該方案的具體內容或價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI 方案免費儲空間](https://one.google.com/about/google-ai-plans/) | AI 工具 | 15 GB 儲存空間包含在 Google One 方案中，與 Google Account 一同提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案包含 YouTube Premium Lite 個人方案，可減少影片廣告，不額外收費 | 約 TWD 2,750（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 YouTube Premium Family](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案包含 YouTube Premium 家庭方案，可為最多 5 名成員提供無廣告影片與音樂離線背景播 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案包含 Google Health Premium，提供個性化健身、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開戶，享有全球匯款、多幣種帳戶及免月費等多種功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 方案，包含無限制 API 請求、50,000 月度活躍使用者、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的計算資源點數 (compute credits)，足以覆蓋一台 Micro 實例或抵銷其他實例 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 YouTube Premium Family](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案包含 YouTube Premium 家庭方案，可為最多 5 名成員提供無廣告影片與音樂離線背景播 | 約 TWD 3,108（AI 估） | 長期活動 | 待核實 |
+| [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案包含 Google Health Premium，提供個性化健身、 | 約 TWD 7,200（AI 估） | 長期活動 | 待核實 |
+| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開戶，享有全球匯款、多幣種帳戶及免月費等多種功能 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 方案，包含無限制 API 請求、50,000 月度活躍使用者、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的計算資源點數 (compute credits)，足以覆蓋一台 Micro 實例或抵銷其他實例 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，無需信用卡。包含 100 個專案，每個專案每月 100 CU-小時、1 GB 儲存空間、5 GB 流量。不限團隊成員數。Obje | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計劃 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 10 萬美元 (up to $100k) 的信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源專案計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計劃 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 10 萬美元 (up to $100k) 的信用額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 開源專案計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon Claimable Neon 體驗](https://neon.com/pricing) | VPS/雲服務 | 無需帳號或信用卡即可立即獲得 Postgres 專案。未主張 (Unclaimed) 專案上限為 100 MB 儲存空間和 1 GB 流量。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Choice 會員折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 每月可獲得精選 PC 遊戲，會員在商店購買遊戲（包含熱門新作）最多可享 8 折優惠（節省最多 20%）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每個月 0 美元，提供有限度的儲存空間（總檔案儲存量 512 MB，單檔上傳上限 5 MB），頁面歷史 7 天，以及 Notion AI | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 網域註冊包含免費的 WHOIS 隱私保護（Free WHOIS Privacy）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費網址轉址](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的網址轉址功能（Free URL Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發功能（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 第一年特價](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域擴充字尾提供第一年註冊特價（1st Yr Sale），例如 .xyz 第一年 $2.04（原價 $14.21）、.inc 第一年 $ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 轉入免費](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域轉入費用為 $0.00。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 一般特價](https://porkbun.com/products/domains) | VPS/雲服務 | 部分網域擴充字尾提供註冊、續費或轉入的特價（Sale），例如 .ac 註冊原價 $46.65 特價 $26.06，.bh 註冊原價 $65. | 免費（價值視使用而定） | 長期活動 | 待核實 |

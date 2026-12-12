@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T09:56:34.416Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T10:05:16.200Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -25,9 +25,16 @@
 | [AWS Activate Credits (Activate Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 200,000 美元的 AWS Activate 額度，適用於已獲得風險投資機構或加速器支持的新創企業。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上的 AWS 額度，具體投資額視新創公司的工作量規模而定（範圍從數千美元到數百萬美元）。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
 | [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 Kiro 開發工具額度，供新創公司將提示詞轉化為可用程式碼、結構設計及實施任務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 方案，包含無限制 API 請求、50,000 月度活躍使用者、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的計算資源點數 (compute credits)，足以覆蓋一台 Micro 實例或抵銷其他實例 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 方案，包含無限制 API 請求、50,000 月度活躍使用者、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的計算資源點數 (compute credits)，足以覆蓋一台 Micro 實例或抵銷其他實例 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，無需信用卡。包含 100 個專案，每個專案每月 100 CU-小時、1 GB 儲存空間、5 GB 流量。不限團隊成員數。Obje | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計劃 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 10 萬美元 (up to $100k) 的信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源專案計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計劃 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 10 萬美元 (up to $100k) 的信用額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 開源專案計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon Claimable Neon 體驗](https://neon.com/pricing) | VPS/雲服務 | 無需帳號或信用卡即可立即獲得 Postgres 專案。未主張 (Unclaimed) 專案上限為 100 MB 儲存空間和 1 GB 流量。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 網域註冊包含免費的 WHOIS 隱私保護（Free WHOIS Privacy）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費網址轉址](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的網址轉址功能（Free URL Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發功能（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 第一年特價](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域擴充字尾提供第一年註冊特價（1st Yr Sale），例如 .xyz 第一年 $2.04（原價 $14.21）、.inc 第一年 $ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 轉入免費](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域轉入費用為 $0.00。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 一般特價](https://porkbun.com/products/domains) | VPS/雲服務 | 部分網域擴充字尾提供註冊、續費或轉入的特價（Sale），例如 .ac 註冊原價 $46.65 特價 $26.06，.bh 註冊原價 $65. | 免費（價值視使用而定） | 長期活動 | 待核實 |

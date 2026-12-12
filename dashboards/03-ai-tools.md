@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-12T09:56:34.416Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T10:05:16.200Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -33,5 +33,5 @@
 | [ChatGPT K-12 教師方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 頁面導航選單列出面向「K-12 教師」的定價方案，但此頁面未提供該方案的具體內容或價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI 方案免費儲空間](https://one.google.com/about/google-ai-plans/) | AI 工具 | 15 GB 儲存空間包含在 Google One 方案中，與 Google Account 一同提供 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Pro 贈送 YouTube Premium Lite](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案包含 YouTube Premium Lite 個人方案，可減少影片廣告，不額外收費 | 約 TWD 2,750（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 YouTube Premium Family](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案包含 YouTube Premium 家庭方案，可為最多 5 名成員提供無廣告影片與音樂離線背景播 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案包含 Google Health Premium，提供個性化健身、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 YouTube Premium Family](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案包含 YouTube Premium 家庭方案，可為最多 5 名成員提供無廣告影片與音樂離線背景播 | 約 TWD 3,108（AI 估） | 長期活動 | 待核實 |
+| [Google AI Pro 與 Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案包含 Google Health Premium，提供個性化健身、 | 約 TWD 7,200（AI 估） | 長期活動 | 待核實 |
