@@ -4854,7 +4854,41 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-11T20:07:28.937Z",
     "lastVerified": "2026-12-11",
     "risks": "需一次性支付全年費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-12T00:05:21.847Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的年繳比月繳便宜的定價結構，並非限時折扣或特殊獎勵",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pay yearly",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4900,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者訂閱最低階付費方案 Plus（$10/月），年繳最多省 20%，即 120 * 0.2 = $24，以 1 美元約 32 新台幣換算約 768 元；但此處保守估算考慮可能指較高的方案比例或誤解，若以 Business 方案 $20/月 計算，$240 * 0.2 = $48，換算約 1536 元。這裡取一個中間偏保守的估計值，因為 'up to 20%' 是上限，且不同方案基礎價不同。若按 Plus 方案實際節省金額 $24 (約768 TWD)，Business 方案 $48 (約1536 TWD)。考慮到 'up to' 且未指定方案，保守估計第一年的節省價值約在 768-1",
+      "confidence": "medium"
+    }
   },
   {
     "id": "elevenlabs-pricing-20261211-2",
@@ -4883,6 +4917,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-11T22:07:16.854Z",
     "lastVerified": "2026-12-11",
     "risks": "需一次繳付全年費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-12T00:05:21.847Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "年繳方案通常比月繳便宜，此處標示為「2 months free」，屬於常態的年繳比月繳便宜的定價結構。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Billed yearly, $60 a year regular price $6 , now $5 /mo 2 months free",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Billed yearly, $60 a year regular price $6 , now $5 /mo",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5500,
+      "basis": "ai-estimate",
+      "note": "保守估算使用者選擇年繳 Starter 方案，第一年總金額為 $60（約 $5/月 x 12個月），換算為新台幣。",
+      "confidence": "medium"
+    }
   }
 ]

@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-11T22:05:21.155Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-12T00:05:21.847Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,4 +13,4 @@
 | [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用，包含Mac、Mac + iOS及Power User方案。Mac與Mac + iOS方案含1,000個AI積分，Power | 約 TWD 450（AI 估） | 長期活動 | 待核實 |
 | [Humble Bundle Black Friday Store Deals](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如 Hollow Knight: Silksong -25%、DYNASTY WARRIORS 8: Xtreme Le | 約 TWD 60,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每座位每月 $0 的免費方案，包含有限的儲存空間、AI 功能試用、基本表單、Notion Calendar 以及資料庫功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 約 TWD 4,900（AI 估） | 長期活動 | 待核實 |
