@@ -2208,284 +2208,6 @@
     }
   },
   {
-    "id": "aws-startups-credits-20261213-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate Credits 新創額度",
-    "category": "vps-cloud",
-    "summary": "提供新創企業最高 200,000 美元之 AWS 促銷代金券（Credits）。其中 Activate Founders 階層提供最高 5,000 美元額度（起始為 1,000 美元，部分參與者可額外獲得至 5,000 美元）；Activate Portfolio 階層提供最高 200,000 美元額度；AI 新創企業在 Activate Portfolio 之後可獲得 200,000 美元以上之額外代金券。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "須為 Pre-series B 階段、成立於過去 10 年內、擁有付費層級之 AWS 帳戶、且為首次申請 Activate Credits 或請求高於先前獲配額度者。Activate Founders 須為自資或 bootstrap 類型；Activate Portfolio 須持有來自 Activate Provider（如加速器、天使投資人、風投機構）之 Organization ID (Org ID)。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 AWS Builder ID 並完成個人檔案",
-      "選擇適合的代金券階層（Activate Founders 或 Activate Portfolio）",
-      "提供新創企業產品、融資階段及公司檔案等詳細資訊以確認資格",
-      "連結或建立 AWS 帳戶至 Builder ID 並提交申請"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-13T10:05:44.022Z",
-    "lastVerified": "2026-12-13",
-    "risks": "代金券受 AWS 促銷代金券條款與細則約束,審核過程約需 5-10 個工作日",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-13T10:05:19.907Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供新創企業最高 20 萬美元的促銷代金券額度。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Move from prototype to production faster. Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "setapp-pricing-20261213-1",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 免費試用",
-    "category": "software",
-    "summary": "提供 7 天免費試用，包含 1,000 個 AI 點數（Mac、Mac + iOS 方案）或 2,000 個 AI 點數（Power User 方案）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無明確說明是否需要綁卡，但通常免費試用需填寫信用卡資訊。頁面未明確寫出「免費註冊即可」或其他特定門檻。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇一個訂閱方案（Mac、Mac + iOS 或 Power User）",
-      "點擊 'Start 7-day free trial' 按鈕"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-13T10:06:01.737Z",
-    "lastVerified": "2026-12-13",
-    "risks": "免費試用結束後會自動轉為付費訂閱，除非取消,年繳方案可能有 40% 的折扣（頁面標註 Save up to 40% yearly），需注意計費週期",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-13T10:05:19.907Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供 7 天免費試用期間與 AI 點數額度。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Start 7-day free trial 1,000 AI credits",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 165,
-      "basis": "ai-estimate",
-      "note": "以最低階 Mac 方案 $14.99/月換算，7 天（約 1/4 個月）價值約 $3.75，依 1 USD = 44 TWD 保守換算。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "openai-pricing-20261213-1",
-    "sourceId": "openai-pricing",
-    "name": "OpenAI ChatGPT 免費方案",
-    "category": "ai",
-    "summary": "提供免費使用額度，包含無限次 GPT-6 文字聊天、有限的上傳訊息、圖片生成、語音聊天、深度研究、記憶與上下文、Codex 存取以及桌面上的 ChatGPT Work 存取。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需透過「Sign up for free」建立帳號",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往官方定價頁面",
-      "點擊「Sign up for free」或「Get Free」"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-13T10:06:19.602Z",
-    "lastVerified": "2026-12-13",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-13T10:05:19.907Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供「Free」方案，屬於常態性的免費使用額度。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Unlimited text chats with GPT-6\nLimited messages with uploads\nLimited image creation\nLimited voice chats\nLimited deep research\nLimited memory and context\nLimited Codex access\nLimited ChatGPT Work access on desktop",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Sign up for free",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "openai-pricing-20261213-2",
-    "sourceId": "openai-pricing",
-    "name": "OpenAI ChatGPT Pro 方案 API 額度",
-    "category": "ai",
-    "summary": "Pro 訂閱方案包含每月可使用的 API 額度（頁面文字顯示為「Up to [數字缺失] in monthly API credits」，具體數字未明確寫出），可用於建立自己的應用程式與代理。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Pro 方案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 ChatGPT Pro 方案"
-    ],
-    "officialUrl": "https://openai.com/chatgpt/pricing/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-13T10:06:19.602Z",
-    "lastVerified": "2026-12-13",
-    "risks": "API 額度使用有限制",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-13T10:05:19.907Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "此為 Pro 付費訂閱方案的標準定價與權益說明，非臨時性優惠或限時折扣。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Up to in monthly API credits to build your own apps and agents.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Everything in Plus and:\nYour choice of 3 usage tiers\nPro reasoning powered by GPT-6 Astra",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "copilot-plans-20261213-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生方案",
-    "category": "ai",
-    "summary": "經驗證的學生可存取 GitHub Copilot 學生方案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是經驗證的學生",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-13T10:07:26.967Z",
-    "lastVerified": "2026-12-13",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-13T10:05:19.907Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提及針對經驗證學生提供的特定方案存取權，屬於學生優惠類別。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "wise-home-20261213-1",
     "sourceId": "wise-home",
     "name": "Wise 免費帳戶",
@@ -4592,5 +4314,705 @@
       "note": "玉山e point 1點通常可抵用10元新臺幣（或等值貨幣），10,000點約合100,000元。但由於標註為「最高再享」且未明確說明換算標準，保守估算一般使用者第一年能獲得的實際價值極低，設定為100元。",
       "confidence": "low"
     }
+  },
+  {
+    "id": "openai-pricing-20261213-1",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT 免費方案",
+    "category": "ai",
+    "summary": "每月0美元，包含無限文字聊天（GPT-6，受濫用防護欄限制）、有限訊息上傳、有限圖像生成、有限語音聊天、有限深度研究、有限記憶與上下文、有限 Codex 及桌面版 ChatGPT Work 存取。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往官方網站",
+      "點選「Get Free」或「Sign up for free」"
+    ],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-13T22:19:57.127Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T22:19:32.529Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案為零付費的免費方案，符合免費額度或免費方案的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unlimited text chats with GPT-6 Limited messages with uploads Limited image creation Limited voice chats Limited deep research Limited memory and context Limited Codex access Limited ChatGPT Work access on desktop",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "0"
+      ]
+    }
+  },
+  {
+    "id": "openai-pricing-20261213-2",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT Go 方案",
+    "category": "ai",
+    "summary": "擴充存取權限，包含比免費方案更多的工具訊息、上傳、圖像生成、語音聊天及更長記憶。此方案可能包含廣告。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往官方網站",
+      "點選「Get Go」"
+    ],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-13T22:19:57.127Z",
+    "lastVerified": "2026-12-13",
+    "risks": "可能包含廣告",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T22:19:32.529Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的付費方案（Go），並非免費額度、試用或限時折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Everything in Free and: More messages with tools More uploads More image creation More voice chats Longer memory This plan may include ads. Learn more",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 99,
+      "basis": "ai-estimate",
+      "note": "ChatGPT Go方案在部分市場（如印度）的定價約為$1美元，保守估計其價值。",
+      "confidence": "low"
+    }
+  },
+  {
+    "id": "openai-pricing-20261213-3",
+    "sourceId": "openai-pricing",
+    "name": "ChatGPT Pro 方案 API 積分",
+    "category": "ai",
+    "summary": "Pro 方案訂閱者每月可獲得 API 積分，用於建立自己的應用程式與代理（具體金額頁面顯示為「Up to in monthly API credits」，數字未在文字中明確給出）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需訂閱 Pro 方案",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Pro 方案",
+      "使用提供的 API 積分建立應用程式"
+    ],
+    "officialUrl": "https://openai.com/chatgpt/pricing/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「OpenAI ChatGPT 定價頁」，待人工核實，提取時間 2026-12-13T22:19:57.127Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T22:19:32.529Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是一般 Pro 付費訂閱方案中包含了 API 積分的額度，屬於常態的定價方案內容，而非獨立的促銷或限時活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Up to in monthly API credits to build your own apps and agents.****",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pro\nMaximize your productivity\nFrom\n/ month\nGet Pro",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 20000,
+      "basis": "ai-estimate",
+      "note": "假設該 API 額度可涵蓋一般開發者每月約 2 至 3 百萬 tokens 的消耗量，依 OpenAI API 現行價格（如 GPT-4o 或 GPT-3.5 混合使用）折算，約等於每月 500 美元，一年即 6000 美元（約 20 萬台幣），但扣除 Pro 方案本身已含的高額 API 成本，純增益估算保守給出 20000 台幣，或直接依方案費率推算。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "gemini-plans-20261213-2",
+    "sourceId": "gemini-plans",
+    "name": "Google AI Pro 贈送 Google Health Premium",
+    "category": "ai",
+    "summary": "訂閱 Google AI Pro 可免費獲得 Google Health Premium，提供由 Gemini 驅動個性化健身、睡眠與健康教練服務。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "訂閱 Google AI Pro 方案；需要 Google Health 應用程式以及 Pixel Watch 或 Fitbit 裝置（需另外購買）。",
+    "regions": [
+      "美國",
+      "特定國家"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Pro 方案"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-13T22:20:32.436Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T22:19:32.529Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是付費方案 Google AI Pro 的常態內含權益（bundled perks），非限時折扣、試用或免費贈送活動。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "A Google AI Ultra or AI Pro subscription includes Google Health Premium for no extra cost.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Requires the Google Health app and a Pixel Watch or Fitbit device (sold separately).",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Only available with Google AI Pro or Google AI Ultra plans in countries where Google Health Premium is available.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 10500,
+      "basis": "ai-estimate",
+      "note": "依據頁面下方儲蓄計算機中標註的 'Fitness and wellness' 月費 $10/mo 估算，$10 * 12 個月 * 匯率 35 (保守估算)。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "gemini-plans-20261213-3",
+    "sourceId": "gemini-plans",
+    "name": "Google AI Ultra 贈送 Google Health Premium",
+    "category": "ai",
+    "summary": "訂閱 Google AI Ultra 可免費獲得 Google Health Premium，提供由 Gemini 驅動個性化健身、睡眠與健康教練服務。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "訂閱 Google AI Ultra 方案；需要 Google Health 應用程式以及 Pixel Watch 或 Fitbit 裝置（需另外購買）。",
+    "regions": [
+      "美國",
+      "特定國家"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Ultra 方案"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-13T22:20:32.436Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T22:19:32.529Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該項目為付費訂閱方案中包含的常態權益，非限時折扣或試用。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "A Google AI Ultra or AI Pro subscription includes Google Health Premium for no extra cost.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Requires the Google Health app and a Pixel Watch or Fitbit device (sold separately).",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Only available with Google AI Pro or Google AI Ultra plans in countries where Google Health Premium is available.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4800,
+      "basis": "ai-estimate",
+      "note": "頁面比較計算器中列舉 Google Health Premium 的独立月費參考值為 $10/mo，一年約 $120，換算成新台幣約 4800 元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "gemini-plans-20261213-4",
+    "sourceId": "gemini-plans",
+    "name": "Google AI Pro 贈送 Google Home Premium Standard",
+    "category": "ai",
+    "summary": "訂閱 Google AI Pro 可免費獲得 Google Home Premium Standard，可隨時升級為 Advanced 方案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "訂閱 Google AI Pro 方案。",
+    "regions": [
+      "美國",
+      "特定國家"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Pro 方案"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-13T22:20:32.436Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-13T22:19:32.529Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "訂閱特定方案可免費獲得另一項付費服務（Google Home Premium）。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "A Google AI Pro subscription includes Google Home Premium for no additional cost, and can upgrade to Advanced for  /month any time. 8",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "A Google AI Pro subscription includes Google Home Premium for no additional cost, and can upgrade to Advanced for  /month any time. 8",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Only available with Google AI Pro or Google AI Ultra plans in countries where Google Home Premium is available.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 700,
+      "basis": "ai-estimate",
+      "note": "假設 Google Home Premium 單獨訂閱月費約為 $2 USD（約 65 台幣），一年約 780 台幣，保守取整。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "gemini-plans-20261213-5",
+    "sourceId": "gemini-plans",
+    "name": "Google AI Ultra 贈送 Google Home Premium Advanced",
+    "category": "ai",
+    "summary": "訂閱 Google AI Ultra 可免費獲得 Google Home Premium Advanced 方案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "訂閱 Google AI Ultra 方案。",
+    "regions": [
+      "美國",
+      "特定國家"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Google AI Ultra 方案"
+    ],
+    "officialUrl": "https://one.google.com/about/google-ai-plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-13T22:20:32.436Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T22:19:32.529Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是訂閱常態方案（Google AI Ultra）內含的附加權益，並非獨立的限時優惠或免費試用。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Google AI Ultra subscribers get the Advanced plan of Google Home Premium for no extra cost. 1",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Google AI Ultra subscribers get the Advanced plan of Google Home Premium for no extra cost. 1",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Only available with Google AI Pro or Google AI Ultra plans in countries where Google Home Premium is available.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1560,
+      "basis": "ai-estimate",
+      "note": "Google Home Premium Advanced 方案每月 $9.99 USD，一年約 $119.88，換算成新台幣約 3724 元；但考量到頁面未標明該附加權益獨立出售之完整價目，且部分功能受限於硬體，保守估算為 1560 元 (假設每月價值 $4 USD，共 12 個月)。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "copilot-plans-20261213-1",
+    "sourceId": "copilot-plans",
+    "name": "Copilot Fusion 限時折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 用量享 30% 優惠，有效期至 12 月 31 日。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往官方頁面了解詳情"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-13T22:21:06.533Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T22:19:32.529Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面頂部公告明確標示 Copilot Fusion 用量在特定日期前享 30% 折扣，屬於限時折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31. Learn more",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "12"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 725,
+      "basis": "ai-estimate",
+      "note": "假設使用者每月使用 Pro 方案的 2 美元額外用量，一年累積 24 美元，享受 30% 折扣約 7.2 美元，保守換算約 725 新臺幣。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "copilot-plans-20261213-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生優惠",
+    "category": "ai",
+    "summary": "經驗證的學生可申請 GitHub Copilot 學生方案（頁面提及存在學生方案，但未列出具體定價或權益細節）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需驗證學生身份",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "驗證學生身份以取得 GitHub Copilot 學生方案存取權"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-13T22:21:06.533Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "aws-startups-credits-20261213-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Founders 新創額度",
+    "category": "vps-cloud",
+    "summary": "最高 $5,000 USD 的 AWS 優惠額度。所有符合資格的創始者先獲得 $1,000 USD，部分被選中的創始者可再獲得額外額度，累計最高 $5,000 USD。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "創始者需自行負擔資金（bootstrapped 或 self-funded），且須符合 AWS Activate 基本資格（Pre-Series B 之前階段、成立 10 年內、已使用付費帳戶、未曾在該帳戶領取過 Activate 額度或本次申請額度需高於以往已領額度）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "建立 AWS Builder ID（使用專業電子郵件）",
+      "選擇 Apply 直接申請 Activate Founders",
+      "填寫產品、融資階段及公司資訊",
+      "連結 AWS 帳號並提交申請"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-13T22:21:42.325Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "aws-startups-credits-20261213-2",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Portfolio Pre-Series B 新創額度",
+    "category": "vps-cloud",
+    "summary": "最高 $200,000 USD 的 AWS 優惠額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "創始者必須持有 Activate Provider（例如加速器、天使投資人、風投）提供的組織 ID（Org ID）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "取得 Activate Provider 的 Org ID",
+      "建立 AWS Builder ID",
+      "選擇 Apply 使用 Org ID 申請 Activate Portfolio",
+      "填寫產品、融資階段及公司資訊",
+      "連結 AWS 帳號並提交申請"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-13T22:21:42.325Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "aws-startups-credits-20261213-3",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Credits for AI Startups 邀請額度",
+    "category": "vps-cloud",
+    "summary": "200,000 USD 以上的 AWS 額度，實際額度依新創公司的工作負載規模而定（已提供案例由數千到數百萬美元不等）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "僅限受邀者（Invite only），且必須已獲得 Activate Portfolio 額度。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過客戶經理洽談並申請"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-13T22:21:42.325Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "setapp-pricing-20261213-1",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 7天免費試用",
+    "category": "software",
+    "summary": "提供7天免費試用期，試用於Mac、Mac + iOS或Power User方案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇訂閱方案（Mac, Mac + iOS, 或 Power User）",
+      "點擊「Start 7-day free trial」開始試用"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-13T22:22:00.161Z",
+    "lastVerified": "2026-12-13",
+    "risks": "需信用卡資訊以進行扣款，試用期滿後可能自動轉為付費訂閱，需留意取消時限。",
+    "status": "pending"
+  },
+  {
+    "id": "setapp-pricing-20261213-2",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp AI Credits 贈送活動",
+    "category": "software",
+    "summary": "訂閱Mac或Mac + iOS方案可獲得1,000 AI credits；訂閱Power User方案可獲得2,000 AI credits。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須訂閱對應的付費方案",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱Mac、Mac + iOS 或 Power User 方案"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-13T22:22:00.161Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "setapp-pricing-20261213-3",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 年繳折扣活動",
+    "category": "software",
+    "summary": "選擇年繳方案最高可節省40%費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "選擇年繳訂閱方式",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在定價頁選擇年繳選項"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-13T22:22:00.161Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
   }
 ]
