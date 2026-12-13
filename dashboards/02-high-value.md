@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T04:56:13.446Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T06:05:18.230Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -105,8 +105,8 @@
 | [Gate BTC 和 ETH Staking 利率提升至 5.50% 活動](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 的质押年化收益率（APR）提升至最高 5.50%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 半導體交易挑戰賽 65,000 USDT 獎勵池](https://www.gate.com/announcements) | Crypto | 交易 SOXL 和 SOXS 即可分享 65,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate CFD 黃金季節活動 81,200 USDT 獎勵](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 總獎勵池，單用戶最高可賺取 81,200 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Earn 限時利率提升節最高 10% APR](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可賺取最高 10% 的年化收益率（APR）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Square 認證創作者激勵計畫](https://www.gate.com/announcements) | Crypto | 回歸創作並賺取最高 30 USDT 的獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 網格機器人新手專屬抽獎活動](https://www.gate.com/announcements) | Crypto | 掌握網格機器人的新用戶可參加專屬抽獎。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Earn 限時利率提升節最高 10% APR](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可賺取最高 10% 的年化收益率（APR）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Square 認證創作者激勵計畫](https://www.gate.com/announcements) | Crypto | 回歸創作並賺取最高 30 USDT 的獎勵。 | 約 TWD 960（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 網格機器人新手專屬抽獎活動](https://www.gate.com/announcements) | Crypto | 掌握網格機器人的新用戶可參加專屬抽獎。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新註冊帳戶獲得 100 美元信用額度，有效期為 60 天，可用於支付任何 DigitalOcean 產品或服務（需扣除稅金）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 平台包含免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 所有帳戶均包含以下免費權益：建立 3 個靜態網站、VPC 內部數據傳輸免費、 ingress 數據傳輸免費、未分配給 Droplet 的保留 | 免費（價值視使用而定） | 長期活動 | 待核實 |

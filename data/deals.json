@@ -5267,7 +5267,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-13T04:06:47.013Z",
     "lastVerified": "2026-12-13",
     "risks": "暫停免費贖回",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T06:05:18.230Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面未提供GUSD具體利率為3.5%或暫停免費贖回的資訊，僅有GUSD產品連結",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "null",
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "3.5"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261213-4",
@@ -5295,7 +5321,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-13T04:06:47.013Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T06:05:18.230Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面內容未提及 BTC 或 ETH staking 利率提升至 5.50% 的活動，僅列出一般功能與部分其他活動。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "5.50"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261213-5",
@@ -5324,7 +5376,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-13T04:06:47.013Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T06:05:18.230Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面文字中完全找不到與「半導體交易挑戰賽」或「SOXL/SOXS 交易」相關的資訊，無法確認該促銷活動的存在。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "65000"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261213-6",
@@ -5352,7 +5435,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-13T04:06:47.013Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T06:05:18.230Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面內容未提及任何黃金相關活動、獎勵池或特定金額，無法驗證草稿中的優惠資訊。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "500000",
+        "81200"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261213-7",
@@ -5381,7 +5490,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-13T04:06:47.013Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-13T06:05:18.230Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個明確標示為「限時（Limited-Time）」的特定活動，提供高於常態的利率獎勵，屬於限時優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Earn Limited-Time Rate-Up Fest: Meet the Net Deposit Threshold to Earn Up to 10% APR",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Meet the Net Deposit Threshold to Earn Up to 10% APR",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261213-8",
@@ -5410,7 +5544,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-13T04:06:47.013Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-13T06:05:18.230Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動旨在透過激勵創作者回歸創作，並提供USDT獎勵，屬於特定活動的限時優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Square Verified Creator Incentive Program: Return to Creating and Earn Up to 30 USDT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified Creator",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 960,
+      "basis": "explicit-amount",
+      "usd": 30,
+      "quote": "Up to 30 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261213-9",
@@ -5439,7 +5606,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-13T04:06:47.013Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-13T06:05:18.230Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目標明為針對新用戶的專屬抽獎活動，屬於特定對象的推廣獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Master Grid Bots in One Minute, Episode 20: Exclusive Lucky Draw for New Bot Users",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Master Grid Bots in One Minute, Episode 20: Exclusive Lucky Draw for New Bot Users",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261213-1",
@@ -5467,7 +5659,30 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-13T04:07:05.695Z",
     "lastVerified": "2026-12-13",
     "risks": "信用額度僅限 60 天內使用，逾期未使用將失效；若未設定支付方式，帳戶可能因無法扣費而被暫停。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T06:05:18.230Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面主要列舉各產品的起始價格與計費方式，未提及新戶免費試用額度。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261213-2",
