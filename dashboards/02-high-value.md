@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T08:05:18.145Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T10:05:19.907Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,18 +47,6 @@
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 方案，包含無限制 API 請求、50,000 月度活躍使用者、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的計算資源點數 (compute credits)，足以覆蓋一台 Micro 實例或抵銷其他實例 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate Founders 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 5,000 美元 AWS 促銷額度。自資（bootstrapped）或自籌資金的新創公司起訖 1,000 美元，特定受選者最高達 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Portfolio 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 200,000 美元 AWS 促銷額度。適用有外部資金支持（VC 或加速器）的新創公司。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS AI Startups Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 超過 200,000 美元 AWS 額度（視工作負載大小而定，從數千到數百萬元不等）。針對準備擴展規模的 AI 新創公司。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac, Mac + iOS, Power User）均提供 7 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp Free AI Credits](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac 或 Mac + iOS 方案者贈送 1,000 點 AI 積分；訂閱 Power User 方案者贈送 2,000 點 AI  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI 學生專屬優惠](https://one.google.com/about/google-ai-plans/) | AI 工具 | 學生可免費使用 1 年的 Google AI Pro 方案；或升級組合方案（包含 AI Pro 與 YouTube Premium 無廣告影 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Pro 學生組合優惠（AI Pro + YouTube Premium）](https://one.google.com/about/google-ai-plans/) | AI 工具 | 學生以 $8.99/mo 訂閱 Google AI Pro 並同時獲得 YouTube Premium（無廣告影片與音樂），相較於單獨購買總 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Pro / Ultra 贈送 YouTube Premium 方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可獲得 YouTube Premium 家庭方案（無額外費用，適用於最多 5 名家庭成員）；訂閱 Go | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro / Ultra 贈送 Google Home Premium 方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 Google Home Premium 進階方案（Advanced plan）；訂閱 Go | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro / Ultra 贈送 Google Health Premium 方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 或 Google AI Pro 可免費獲得 Google Health Premium 方案，包含個性 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 早期創新體驗（Project Genie）](https://one.google.com/about/google-ai-plans/) | AI 工具 | Google AI Ultra 訂閱者可獲得「Project Genie」等最新 AI 創新的早期存取權限，可創造與探索無限多樣的世界。 | 約 TWD 4,500（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | Verified students have access to the GitHub Copilot Student plan | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開立 Wise 帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 高額轉賬折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 英鎊或其等值貨幣時，Wise 將對其費用提供折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案 (Free Plan)](https://neon.com/pricing) | VPS/雲服務 | $0 永久免費方案，無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 計算資源、每個專案 1 GB 儲存空間、每個專案  | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
@@ -105,3 +93,9 @@
 | [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 每存入 1 歐元即為一次抽獎機會，贏取總計 €500,000 現金 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd 獨立式伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI，所有獨立式伺服器（Dedicated Servers）享 15% 終身折扣。 | 約 TWD 4,680（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 通過 ctrl 面板一鍵安裝 AdminBolt，提供 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供新創企業最高 200,000 美元之 AWS 促銷代金券（Credits）。其中 Activate Founders 階層提供最高 5, | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，包含 1,000 個 AI 點數（Mac、Mac + iOS 方案）或 2,000 個 AI 點數（Power Use | 約 TWD 165（AI 估） | 長期活動 | 待核實 |
+| [OpenAI ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供免費使用額度，包含無限次 GPT-6 文字聊天、有限的上傳訊息、圖片生成、語音聊天、深度研究、記憶與上下文、Codex 存取以及桌面上的 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [OpenAI ChatGPT Pro 方案 API 額度](https://openai.com/chatgpt/pricing/) | AI 工具 | Pro 訂閱方案包含每月可使用的 API 額度（頁面文字顯示為「Up to [數字缺失] in monthly API credits」，具 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 30% 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量 7 折（30% off），期限至 12 月 31 日。 | 約 TWD 1,500（AI 估） | 2025-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
