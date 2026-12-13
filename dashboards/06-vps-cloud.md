@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T06:05:18.230Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T08:05:18.145Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -30,4 +30,6 @@
 | [Cloudflare Compute & Storage R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 免費額度包含 10 GB-month 標準儲存空間、100 萬次標準 Class A 操作以及 1,000 萬次標準 Class B  | 約 TWD 5（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Compute & Storage Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers KV 免費額度包含 1 GB 儲存數據、每日 100,000 次讀取請求以及每日 1,000 次寫入、刪除、列出請求。超過免 | 約 TWD 165（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新註冊帳戶獲得 100 美元信用額度，有效期為 60 天，可用於支付任何 DigitalOcean 產品或服務（需扣除稅金）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 平台包含免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 所有帳戶均包含以下免費權益：建立 3 個靜態網站、VPC 內部數據傳輸免費、 ingress 數據傳輸免費、未分配給 Droplet 的保留 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 平台包含免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 所有帳戶均包含以下免費權益：建立 3 個靜態網站、VPC 內部數據傳輸免費、 ingress 數據傳輸免費、未分配給 Droplet 的保留 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
+| [RackNerd 獨立式伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI，所有獨立式伺服器（Dedicated Servers）享 15% 終身折扣。 | 約 TWD 4,680（AI 估） | 長期活動 | AI 預審通過 |
+| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 通過 ctrl 面板一鍵安裝 AdminBolt，提供 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
