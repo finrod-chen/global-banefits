@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T14:05:18.841Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T16:05:18.229Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -91,9 +91,9 @@
 | [Microsoft 365 生產力應用與儲存空間](https://education.github.com/pack) | 軟體/數位服務 | 學生可免費或折扣使用含 AI 功能的生产力應用、1TB 雲端儲存空間及進階安全性功能。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 教育版方案](https://education.github.com/pack) | 軟體/數位服務 | Notion 教育版方案（包含 Plus 版功能、擴增分享與協作功能、更長頁面歷史紀錄）加上額外 AI 回應。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Heroku 月費代金券](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元代金券，持續 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼補全、GitHub AI 額度，並包含有限的聊天與代理功能（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DataCamp 3 個月免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱時，提供 3 個月免費存取權。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供免費訂閱，每年續約。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳優惠](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案享有 2 個月免費，等效於每月價格低於月繳。例如 Starter 年繳 $60（原 $6/月），實際為 $5/月；Pro 年繳 $9 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼補全、GitHub AI 額度，並包含有限的聊天與代理功能（僅限自動模型選擇）。 | 約 TWD 7,080（AI 估） | 長期活動 | AI 預審通過 |
+| [DataCamp 3 個月免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱時，提供 3 個月免費存取權。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供免費訂閱，每年續約。 | 約 TWD 2,800（AI 估） | 長期活動 | AI 預審通過 |
+| [ElevenLabs 年繳優惠](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案享有 2 個月免費，等效於每月價格低於月繳。例如 Starter 年繳 $60（原 $6/月），實際為 $5/月；Pro 年繳 $9 | 約 TWD 4,095（AI 估） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活跃專案、50,000 名月度活躍使用者 (MAU)、500 MB 資料庫大小、1 GB 檔案儲存空間、5 GB 出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算資源優惠](https://supabase.com/pricing) | VPS/雲服務 | Pro ($25/月) 與 Team ($599/月) 方案每月包含 $10 的計算資源代幣 (Compute Credits)，足以覆蓋一 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算資源優惠](https://supabase.com/pricing) | VPS/雲服務 | Pro ($25/月) 與 Team ($599/月) 方案每月包含 $10 的計算資源代幣 (Compute Credits)，足以覆蓋一 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |

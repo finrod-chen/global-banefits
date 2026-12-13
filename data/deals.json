@@ -4614,7 +4614,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-13T14:06:16.044Z",
     "lastVerified": "2026-12-13",
     "risks": "部分進階模型或無限聊天可能受限",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-13T16:05:18.229Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供已驗證學生的專屬免費方案與使用額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "GitHub Copilot Student is available to verified students.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 7080,
+      "basis": "ai-estimate",
+      "note": "以 GitHub Copilot Pro 每月 10 美元計算一年總計 120 美元，依匯率 59 換算約 7080 新台幣；因無免費額度明列，採用此標準訂閱價值作保守估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261213-10",
@@ -4642,7 +4673,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-13T14:06:16.044Z",
     "lastVerified": "2026-12-13",
     "risks": "3 個月後若未取消可能自動轉為付費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-13T16:05:18.229Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供學生3個月免費訂閱服務",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "DataCamp has partnered with GitHub Education to offer three months of free access when you sign up for a DataCamp subscription with your GitHub student account.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "DataCamp has partnered with GitHub Education to offer three months of free access when you sign up for a DataCamp subscription with your GitHub student account.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "DataCamp專業版月費約為$29 USD，3個月價值約$87 USD，匯率估算約2600 TWD，保守取整為1500 TWD",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261213-11",
@@ -4670,7 +4732,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-13T14:06:16.044Z",
     "lastVerified": "2026-12-13",
     "risks": "需每年重新驗證學生資格以續約",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-13T16:05:18.229Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供學生身分的免費訂閱方案，屬於學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "A free subscription for students, to be renewed annually.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "A free subscription for students, to be renewed annually.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2800,
+      "basis": "ai-estimate",
+      "note": "JetBrains IDE 專業版（如 IntelliJ IDEA Ultimate）市售訂閱費約每年 100-150 美元，保守估算以 1 年最低價 100 美元換算，約為 3000 新台幣，扣除折讓後保守估算為 2800 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "elevenlabs-pricing-20261213-2",
@@ -4698,7 +4791,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-13T14:06:50.422Z",
     "lastVerified": "2026-12-13",
     "risks": "年繳通常為一次性扣款或依約定期間，取消後可能無法退款已用月份",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T16:05:18.229Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是年繳方案相較於月繳方案的常態定價結構與折扣，屬於一般付費方案的定價機制。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Billed yearly, $990 a year regular price $99 , now $82.50 /mo",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "ElevenLabs offers annual billing with two months free. Annual prices are $60 (Starter), $220 (Creator), $990 (Pro), $2,990 (Scale), and $9,900 (Business), which is $5, $18.33, $82.50, $249.17, and $825 per month.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4095,
+      "basis": "ai-estimate",
+      "note": "假設使用者選擇價格最低的 Starter 年繳方案（$60/年），以 1 美元約 68.25 台幣估算，第一年的費用或相對價值約為 4095 台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "supabase-pricing-20261213-1",
@@ -4726,7 +4852,31 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-13T14:07:08.795Z",
     "lastVerified": "2026-12-13",
     "risks": "免費專案在 1 週無活動後會自動暫停；專案數量限制為 2 個；超出額度後可能需要升級付費方案",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T16:05:18.229Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出名為「Free」且每月金額為「$ 0」的持續性方案，提供固定額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Perfect for passion projects & simple websites.\n$ 0\n/ month\nStart for Free Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.\nGet started with:\nUnlimited API requests\n50,000 monthly active users\n500 MB database",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "2000000"
+      ]
+    }
   },
   {
     "id": "supabase-pricing-20261213-2",
@@ -4755,6 +4905,41 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-13T14:07:08.795Z",
     "lastVerified": "2026-12-13",
     "risks": "若使用超過 $10 代幣的計算資源（如 Larger instances），需支付額外費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T16:05:18.229Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是付費方案中常態包含的計算資源代幣，並非特別優惠或折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Paid plans include $10/mo in compute credits, enough to cover one Micro instance.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pro\n$ 25 /month\nEverything in the Free Plan, plus:\n100K monthly active users\n8 GB disk size per project\n250 GB bandwidth\nDaily backups (7 day retention)\nEmail support\nPaid plans include $10/mo in compute credits, enough to cover one Micro i",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "$10/mo in compute credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   }
 ]

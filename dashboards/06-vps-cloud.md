@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T14:05:18.841Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T16:05:18.229Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -28,4 +28,4 @@
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 通過 ctrl 面板一鍵安裝 AdminBolt，提供 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供新創企業最高 200,000 美元之 AWS 促銷代金券（Credits）。其中 Activate Founders 階層提供最高 5, | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活跃專案、50,000 名月度活躍使用者 (MAU)、500 MB 資料庫大小、1 GB 檔案儲存空間、5 GB 出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算資源優惠](https://supabase.com/pricing) | VPS/雲服務 | Pro ($25/月) 與 Team ($599/月) 方案每月包含 $10 的計算資源代幣 (Compute Credits)，足以覆蓋一 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算資源優惠](https://supabase.com/pricing) | VPS/雲服務 | Pro ($25/月) 與 Team ($599/月) 方案每月包含 $10 的計算資源代幣 (Compute Credits)，足以覆蓋一 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
