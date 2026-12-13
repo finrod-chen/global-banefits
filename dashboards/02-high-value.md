@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T10:05:19.907Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T12:05:18.451Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,14 +47,9 @@
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 方案，包含無限制 API 請求、50,000 月度活躍使用者、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源點數](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的計算資源點數 (compute credits)，足以覆蓋一台 Micro 實例或抵銷其他實例 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開立 Wise 帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 高額轉賬折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 英鎊或其等值貨幣時，Wise 將對其費用提供折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案 (Free Plan)](https://neon.com/pricing) | VPS/雲服務 | $0 永久免費方案，無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 計算資源、每個專案 1 GB 儲存空間、每個專案  | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 創新的 Startup Program](https://neon.com/pricing) | VPS/雲服務 | 為早期創新的新創公司提供最高 $100k 的 Credits 額度，以加速啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域轉讓免費](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域轉讓費用為 $0.00 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 免費方案每月每席位 $0，提供有限的儲存空間、Notion AI 試驗版功能（如文件生成或資料庫自動填充）、基本表單、網頁發布與 Notio | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年度付費模式（Pay yearly）可獲得最高 20% 的折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Free Tier 短期試用 (Short-term trial)](https://aws.amazon.com/free/) | VPS/雲服務 | 允許使用者透過限定的免費試用期體驗選定的付費方案（Paid plan）服務。試用開始時啟用服務，且符合資格的信用額度會自動適用於超出試用限制 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub 學生開發者包中的免費 GitHub Pro 方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間可免費使用 GitHub Pro 方案 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 包含無限程式碼自動補全、GitHub AI 額度，以及有限的聊天與智能體使用權限（僅限自動模型選擇） | 約 TWD 24,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -97,5 +92,8 @@
 | [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，包含 1,000 個 AI 點數（Mac、Mac + iOS 方案）或 2,000 個 AI 點數（Power Use | 約 TWD 165（AI 估） | 長期活動 | 待核實 |
 | [OpenAI ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供免費使用額度，包含無限次 GPT-6 文字聊天、有限的上傳訊息、圖片生成、語音聊天、深度研究、記憶與上下文、Codex 存取以及桌面上的 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [OpenAI ChatGPT Pro 方案 API 額度](https://openai.com/chatgpt/pricing/) | AI 工具 | Pro 訂閱方案包含每月可使用的 API 額度（頁面文字顯示為「Up to [數字缺失] in monthly API credits」，具 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 30% 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量 7 折（30% off），期限至 12 月 31 日。 | 約 TWD 1,500（AI 估） | 2025-12-31 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開啟免費帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle 黑五商店優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，例如 Hello Neighbor: Hide and Seek 折扣 -80%（$6.00）、Hollow Knig | 約 TWD 1,800（AI 估） | 長期活動 | AI 預審通過 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每人每月 0 美元。包含有限儲存空間、Notion AI 功能試用（生成文件或自動填充資料庫）、基本表單功能、發布網頁，以及 Notio | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Notion 年繳方案折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳支付模式可節省最多 20% 的費用（例如 Plus 方案年繳比月繳便宜）。 | 約 TWD 640（AI 估） | 長期活動 | 待核實 |

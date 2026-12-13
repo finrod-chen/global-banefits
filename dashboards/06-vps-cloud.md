@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T10:05:19.907Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T12:05:18.451Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -16,7 +16,6 @@
 | [Neon 免費方案 (Free Plan)](https://neon.com/pricing) | VPS/雲服務 | $0 永久免費方案，無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 計算資源、每個專案 1 GB 儲存空間、每個專案  | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 創新的 Startup Program](https://neon.com/pricing) | VPS/雲服務 | 為早期創新的新創公司提供最高 $100k 的 Credits 額度，以加速啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域轉讓免費](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域轉讓費用為 $0.00 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Free Tier 短期試用 (Short-term trial)](https://aws.amazon.com/free/) | VPS/雲服務 | 允許使用者透過限定的免費試用期體驗選定的付費方案（Paid plan）服務。試用開始時啟用服務，且符合資格的信用額度會自動適用於超出試用限制 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，適用於非商業關鍵的個人或閒置項目。包含無限流量 DDoS 防護、CDN、Universal SSL 憑證、免費受管規則集、Web | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Compute & Storage Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 免費額度包含每日 10 萬次請求及 10ms/請求的 CPU 時間。超過免費額度後，請求按每百萬次 $0.30 計費，CPU | 免費（價值視使用而定） | 長期活動 | 待核實 |

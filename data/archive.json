@@ -6339,5 +6339,69 @@
     "status": "expired",
     "archivedAt": "2026-12-13T00:05:17.824Z",
     "archiveReason": "endDate passed"
+  },
+  {
+    "id": "copilot-plans-20261213-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 30% 限時折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量 7 折（30% off），期限至 12 月 31 日。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2025-12-31",
+    "ongoing": false,
+    "steps": [],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-13T10:07:26.967Z",
+    "lastVerified": "2026-12-13",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "expired",
+    "review": {
+      "at": "2026-12-13T10:05:19.907Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面頂端明確標示 Copilot Fusion 使用量享有 30% 折扣，並註明截止日為 12 月 31 日，屬於限時折扣優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "expired"
+      ],
+      "numbersMissing": [
+        "12"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者每月使用量相當於 Pro 方案的 $15 月度總額度，30% 折扣意味著每年節省約 $54 (15*12*0.3)，換算成新台幣約為 1500 元。",
+      "confidence": "low"
+    },
+    "archivedAt": "2026-12-13T12:05:18.451Z",
+    "archiveReason": "endDate passed"
   }
 ]
