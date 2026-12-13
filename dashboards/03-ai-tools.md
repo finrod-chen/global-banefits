@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T12:05:18.451Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T14:05:18.841Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,9 +24,8 @@
 | [v0 免費方案](https://v0.app/pricing) | AI 工具 | 每月 $0，包含 v0 免費存取、部署應用程式到 Vercel、使用 Design Mode 視覺編輯、與 GitHub 同步，限制為每日  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [ElevenLabs 年繳促銷](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案享有 2 個月免費（總計 14 個月服務）。Starter 年繳 $60（原價 $72）、Creator 年繳 $220（原價 $2 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
-| [ElevenLabs 首次生成免費重新生成](https://elevenlabs.io/pricing) | AI 工具 | 在網站上，若文字、聲音和模型相同，2 小時內可免費重新生成 2 次。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | 年繳 $200（折合每月 $17），比月繳 $20 便宜 | 約 TWD 155（AI 估） | 長期活動 | 待核實 |
 | [OpenAI ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供免費使用額度，包含無限次 GPT-6 文字聊天、有限的上傳訊息、圖片生成、語音聊天、深度研究、記憶與上下文、Codex 存取以及桌面上的 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [OpenAI ChatGPT Pro 方案 API 額度](https://openai.com/chatgpt/pricing/) | AI 工具 | Pro 訂閱方案包含每月可使用的 API 額度（頁面文字顯示為「Up to [數字缺失] in monthly API credits」，具 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [ElevenLabs 年繳優惠](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案享有 2 個月免費，等效於每月價格低於月繳。例如 Starter 年繳 $60（原 $6/月），實際為 $5/月；Pro 年繳 $9 | 免費（價值視使用而定） | 長期活動 | 待核實 |
