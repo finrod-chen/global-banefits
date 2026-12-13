@@ -4837,7 +4837,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-13T04:05:53.008Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T04:56:13.446Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了Durable Objects的免費額度，超過後才計費，屬於免費方案或額度類型。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Requests\nFree 100,000 requests / day\nDuration\nFree 13,000 GB-s / day\nSQL Rows Read\nFree 50M / day\nSQL Rows Written\nFree 100K / day\nSQL Stored Data\nFree 5 GB\nStored Data (KV Storage Backend)\nFree 1 GB",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261213-5",
@@ -4865,7 +4887,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-13T04:05:53.008Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-13T04:56:13.446Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示了該服務包含的免費額度（Free tier），屬於免費方案或額度類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Browser Hours\nFree 10 min / day\nPaid $0.09 / hour\nConcurrent Browsers\nFree 3 browsers\nPaid $2.00 / browser",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261213-6",
@@ -4893,7 +4935,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-13T04:05:53.008Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T04:56:13.446Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出 Workflows 的標準計費方式及包含在內部的免費額度，屬於一般付費方案的常態定價，而非限時優惠或折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Requests\n100k / day\n$0.30 / million requests\nCPU Time\n10 ms / invocation\n$0.02 / million CPU ms\nStorage\n1 GB\n$0.20 / GB-month\nRequests\nFree 100k / day\nPaid $0.30 / million requests\nCPU Time\nFree 10 ms / invocation\nPaid $0.02 / million CPU m",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261213-7",
@@ -4921,7 +4985,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-13T04:05:53.008Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-13T04:56:13.446Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供了明確的免費額度（10GB空間與操作次數），符合免費方案或額度的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Standard Storage Free 10 GB-month Paid $0.015 / GB-month\nStandard Class A operations Free 1 million Paid $4.50 / million requests\nStandard Class B operations Free 10 million Paid $0.36 / million requests",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5,
+      "basis": "ai-estimate",
+      "usd": 0.15,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；免費額度本身為 10 GB-month 儲存空間，若按付費價 $0.015/GB-month 計算，10GB * $0.015 = $0.15。未計入操作次數的節省價值（保守估算或依儲存空間計算，因操作次數無明確定價換算基準且依需求而異，保守以空間計或視為極小金額。若僅依空間，約 $0.15，換算 TWD 約 5 元，但因題目要求保守估算第一年價值，且未說明操作次數上限的總價值，通常此類 API 免費額度價值視使用量而定，保守以儲存空間計算較合理，或直接視為 0 若未定義操作次數總量。此處依空間換算約 $0.15。",
+      "confidence": "low"
+    }
   },
   {
     "id": "cloudflare-plans-20261213-8",
@@ -4949,7 +5040,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-13T04:05:53.008Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T04:56:13.446Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是一般服務方案的 Free 額度與 Paid 階層的標準計費價格，並無限時折扣或專屬優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Workers KV\nLightning-fast key-value storage\nComponent\nFree\nPaid\nStored Data\n1 GB\n$0.50 / GB-month\nRead Requests\n100,000 / day\n$0.50 / million requests\nWrite, Delete, List requests\n1,000 / day\n$5.00 / million requests",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 165,
+      "basis": "ai-estimate",
+      "note": "假設使用者每個月使用滿 1 GB 儲存空間且未超過免費額度，第一年價值約為 12 × $0.50 = $6 USD，匯率以 27.5 TWD/USD 估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "claude-pricing-20261213-1",
@@ -4978,7 +5097,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-13T04:06:10.587Z",
     "lastVerified": "2026-12-13",
     "risks": "年繳需一次性預付 $200,價格未包含相關稅項,價格與方案可能因 Anthropic 單方面裁決而變更",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T04:56:13.446Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是標準訂閱方案的年繳定價與月繳定價比較，屬於常態定價結構，並非限時折扣或新戶專屬優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$17\nPer month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 155,
+      "basis": "ai-estimate",
+      "note": "年繳總價 $200 對比月繳總價 $240，一年節省 $40 的現金支出。依約 30 的匯率保守估算，約為 1,200 台幣；此處填入節省金額的等值估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20261213-1",
@@ -5007,7 +5154,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-13T04:06:47.013Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-13T04:56:13.446Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面內容顯示這是針對新註冊用戶（Sign up）的獎勵活動。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sign up to claim 10,000+ USDT rewards",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320000,
+      "basis": "explicit-amount",
+      "usd": 10000,
+      "quote": "10,000+ USDT rewards",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261213-2",
@@ -5036,7 +5211,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-13T04:06:47.013Z",
     "lastVerified": "2026-12-13",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-13T04:56:13.446Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面提及的是常態的年化收益率(APR)資訊與註冊獎勵，並非特定活動的免費額度或限時折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Announcements\nSign up to claim 10,000+ USDT rewards",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 30000,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者參與註冊活動，保守估算可獲得的最低價值為註冊獎勵 10,000 USDT 的等值新台幣 (約 1,000 萬)，但因缺乏明確活動規則且 10% APR 視存款而定無法精確計算，故取註冊獎勵的保守下限或依一般試探性入金(如 1 萬 USD 本金)計算第一年 10% APR 收益。若取保守的常態 1 萬美元本金，10% 收益為 1,000 美元(約 3 萬新台幣)。",
+      "confidence": "low"
+    }
   },
   {
     "id": "gate-announce-20261213-3",

@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T04:05:28.275Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T04:56:13.446Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -19,8 +19,8 @@
 | [Kraken Atlassian Williams F1 Prize](https://blog.kraken.com/) | Crypto | 贏得一輛簽名的 Atlassian Williams F1 賽車複製版 halo。 | 約 TWD 3,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Pro xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參與 xStocks 交易挑戰賽，總獎金池高達 100,000 美元。 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 節慶季節每存入 1 歐元即為一次抽獎入選機會，總獎金 500,000 歐元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊後可領取超過 10,000 USDT 的獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate VIP Rewards 10% APR 收益活動](https://www.gate.com/announcements) | Crypto | 參與 Rewards 活動可獲得 10% APR 的年化收益率。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊後可領取超過 10,000 USDT 的獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate VIP Rewards 10% APR 收益活動](https://www.gate.com/announcements) | Crypto | 參與 Rewards 活動可獲得 10% APR 的年化收益率。 | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
 | [Gate GUSD 利率提升至 3.5% 公告](https://www.gate.com/announcements) | Crypto | GUSD 的年化收益率（APR）提升至 3.5%，同時暫停免費贖回功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate BTC 和 ETH Staking 利率提升至 5.50% 活動](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 的质押年化收益率（APR）提升至最高 5.50%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 半導體交易挑戰賽 65,000 USDT 獎勵池](https://www.gate.com/announcements) | Crypto | 交易 SOXL 和 SOXS 即可分享 65,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

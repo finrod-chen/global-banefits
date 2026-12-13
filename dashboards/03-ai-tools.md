@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T04:05:28.275Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T04:56:13.446Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -33,4 +33,4 @@
 | [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | Verified students have access to the GitHub Copilot Student plan | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [ElevenLabs 年繳促銷](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案享有 2 個月免費（總計 14 個月服務）。Starter 年繳 $60（原價 $72）、Creator 年繳 $220（原價 $2 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 首次生成免費重新生成](https://elevenlabs.io/pricing) | AI 工具 | 在網站上，若文字、聲音和模型相同，2 小時內可免費重新生成 2 次。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | 年繳 $200（折合每月 $17），比月繳 $20 便宜 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | 年繳 $200（折合每月 $17），比月繳 $20 便宜 | 約 TWD 155（AI 估） | 長期活動 | 待核實 |
