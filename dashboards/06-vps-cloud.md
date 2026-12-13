@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T16:05:18.229Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T18:05:18.592Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,18 +14,9 @@
 | [Neon 免費方案 (Free Plan)](https://neon.com/pricing) | VPS/雲服務 | $0 永久免費方案，無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 計算資源、每個專案 1 GB 儲存空間、每個專案  | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 創新的 Startup Program](https://neon.com/pricing) | VPS/雲服務 | 為早期創新的新創公司提供最高 $100k 的 Credits 額度，以加速啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，適用於非商業關鍵的個人或閒置項目。包含無限流量 DDoS 防護、CDN、Universal SSL 憑證、免費受管規則集、Web | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Compute & Storage Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 免費額度包含每日 10 萬次請求及 10ms/請求的 CPU 時間。超過免費額度後，請求按每百萬次 $0.30 計費，CPU | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Container 免費額度包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs 磁碟空間以及  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Durable Objects 免費額度包含每日 100,000 次請求、13,000 GB-s 持續時間、50M SQL 讀取行、100K | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 免費額度包含每日 10 分鐘瀏覽器使用時間及 3 個並行瀏覽器。超過免費額度後，瀏覽器小時按 $0.09 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Compute & Storage Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 免費額度包含每日 10 萬次請求、10 ms/調用的 CPU 時間以及 1 GB 儲存空間。超過免費額度後，按使用量計費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 免費額度包含 10 GB-month 標準儲存空間、100 萬次標準 Class A 操作以及 1,000 萬次標準 Class B  | 約 TWD 5（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Compute & Storage Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers KV 免費額度包含 1 GB 儲存數據、每日 100,000 次讀取請求以及每日 1,000 次寫入、刪除、列出請求。超過免 | 約 TWD 165（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新註冊帳戶獲得 100 美元信用額度，有效期為 60 天，可用於支付任何 DigitalOcean 產品或服務（需扣除稅金）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 平台包含免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 所有帳戶均包含以下免費權益：建立 3 個靜態網站、VPC 內部數據傳輸免費、 ingress 數據傳輸免費、未分配給 Droplet 的保留 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 獨立式伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI，所有獨立式伺服器（Dedicated Servers）享 15% 終身折扣。 | 約 TWD 4,680（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 通過 ctrl 面板一鍵安裝 AdminBolt，提供 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供新創企業最高 200,000 美元之 AWS 促銷代金券（Credits）。其中 Activate Founders 階層提供最高 5, | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活跃專案、50,000 名月度活躍使用者 (MAU)、500 MB 資料庫大小、1 GB 檔案儲存空間、5 GB 出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案計算資源優惠](https://supabase.com/pricing) | VPS/雲服務 | Pro ($25/月) 與 Team ($599/月) 方案每月包含 $10 的計算資源代幣 (Compute Credits)，足以覆蓋一 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，適用於個人或非關鍵業務的專案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

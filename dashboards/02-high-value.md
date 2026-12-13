@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T16:05:18.229Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-13T18:05:18.592Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -48,26 +48,6 @@
 | [Neon 免費方案 (Free Plan)](https://neon.com/pricing) | VPS/雲服務 | $0 永久免費方案，無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 計算資源、每個專案 1 GB 儲存空間、每個專案  | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 創新的 Startup Program](https://neon.com/pricing) | VPS/雲服務 | 為早期創新的新創公司提供最高 $100k 的 Credits 額度，以加速啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，適用於非商業關鍵的個人或閒置項目。包含無限流量 DDoS 防護、CDN、Universal SSL 憑證、免費受管規則集、Web | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Compute & Storage Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 免費額度包含每日 10 萬次請求及 10ms/請求的 CPU 時間。超過免費額度後，請求按每百萬次 $0.30 計費，CPU | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Container 免費額度包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs 磁碟空間以及  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Durable Objects 免費額度包含每日 100,000 次請求、13,000 GB-s 持續時間、50M SQL 讀取行、100K | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 免費額度包含每日 10 分鐘瀏覽器使用時間及 3 個並行瀏覽器。超過免費額度後，瀏覽器小時按 $0.09 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Compute & Storage Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 免費額度包含每日 10 萬次請求、10 ms/調用的 CPU 時間以及 1 GB 儲存空間。超過免費額度後，按使用量計費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Compute & Storage R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 免費額度包含 10 GB-month 標準儲存空間、100 萬次標準 Class A 操作以及 1,000 萬次標準 Class B  | 約 TWD 5（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Compute & Storage Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers KV 免費額度包含 1 GB 儲存數據、每日 100,000 次讀取請求以及每日 1,000 次寫入、刪除、列出請求。超過免 | 約 TWD 165（AI 估） | 長期活動 | 待核實 |
-| [Claude Pro 年繳折扣](https://claude.com/pricing) | AI 工具 | 年繳 $200（折合每月 $17），比月繳 $20 便宜 | 約 TWD 155（AI 估） | 長期活動 | 待核實 |
-| [Gate 註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊後可領取超過 10,000 USDT 的獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate VIP Rewards 10% APR 收益活動](https://www.gate.com/announcements) | Crypto | 參與 Rewards 活動可獲得 10% APR 的年化收益率。 | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
-| [Gate GUSD 利率提升至 3.5% 公告](https://www.gate.com/announcements) | Crypto | GUSD 的年化收益率（APR）提升至 3.5%，同時暫停免費贖回功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate BTC 和 ETH Staking 利率提升至 5.50% 活動](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 的质押年化收益率（APR）提升至最高 5.50%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 半導體交易挑戰賽 65,000 USDT 獎勵池](https://www.gate.com/announcements) | Crypto | 交易 SOXL 和 SOXS 即可分享 65,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD 黃金季節活動 81,200 USDT 獎勵](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 總獎勵池，單用戶最高可賺取 81,200 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Earn 限時利率提升節最高 10% APR](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可賺取最高 10% 的年化收益率（APR）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Square 認證創作者激勵計畫](https://www.gate.com/announcements) | Crypto | 回歸創作並賺取最高 30 USDT 的獎勵。 | 約 TWD 960（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 網格機器人新手專屬抽獎活動](https://www.gate.com/announcements) | Crypto | 掌握網格機器人的新用戶可參加專屬抽獎。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新註冊帳戶獲得 100 美元信用額度，有效期為 60 天，可用於支付任何 DigitalOcean 產品或服務（需扣除稅金）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 平台包含免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 所有帳戶均包含以下免費權益：建立 3 個靜態網站、VPC 內部數據傳輸免費、 ingress 數據傳輸免費、未分配給 Droplet 的保留 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
 | [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 獲得新加坡VIP演唱會套房門票、Kraken VIP邀請及總計 $10,000 USDG 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 參與抽獎贏取總計 $50,000 現金 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上參與交易挑戰，贏取總計最高 $100,000 獎勵 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -97,3 +77,13 @@
 | [ElevenLabs 年繳優惠](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案享有 2 個月免費，等效於每月價格低於月繳。例如 Starter 年繳 $60（原 $6/月），實際為 $5/月；Pro 年繳 $9 | 約 TWD 4,095（AI 估） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活跃專案、50,000 名月度活躍使用者 (MAU)、500 MB 資料庫大小、1 GB 檔案儲存空間、5 GB 出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案計算資源優惠](https://supabase.com/pricing) | VPS/雲服務 | Pro ($25/月) 與 Team ($599/月) 方案每月包含 $10 的計算資源代幣 (Compute Credits)，足以覆蓋一 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，適用於個人或非關鍵業務的專案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Claude Pro 年繳方案](https://claude.com/pricing) | AI 工具 | Pro 方案選擇年繳可享折扣價 $17/月，總計 $200 預先付款，較月繳 $20 便宜 | 約 TWD 988（AI 估） | 長期活動 | 待核實 |
+| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | Max 訂閱者（$100/月）每月獲贈 $100 API 額度，用於 Claude Platform 開發 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | Ultra 訂閱者（$200/月）每月獲贈 $200 API 額度，高於 Max 方案的 $100 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [Gate Sign up to claim 10,000+ USDT rewards 新戶獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000 以上 USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Prediction Markets × Event Contracts 100 USDT Challenge 挑戰活動](https://www.gate.com/announcements) | Crypto | 參與預測市場與事件合約挑戰，總獎金池 100 USDT | 約 TWD 3,200（AI 估） | 2026-12-04 | 待核實 |
+| [Gate Semiconductor Trading Challenge 半導體交易挑戰賽](https://www.gate.com/announcements) | Crypto | 交易 SOXL 與 SOXS 股票，分享總獎金 65,000 USDT | 約 TWD 500,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD Golden Season  CFD 黃金賽季活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎金池，最高可賺取 81,200 USDT 獎勵 | 約 TWD 2,598,400（AI 估） | 2026-12-09 | 待核實 |
+| [Gate Earn Limited-Time Rate-Up Fest 限時利率提升活動](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻即可賺取最高 10% APR | 免費（價值視使用而定） | 2026-12-07 | 待核實 |
+| [Gate Square Verified Creator Incentive Program 創作者激勵計劃](https://www.gate.com/announcements) | Crypto | 返回創作內容，最高可賺取 30 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
