@@ -1,12 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-14T14:56:33.056Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T16:05:16.825Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Neon 免費方案 (Free Plan)](https://neon.com/pricing) | VPS/雲服務 | $0 永久免費方案，無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 計算資源、每個專案 1 GB 儲存空間、每個專案  | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
-| [Neon 創新的 Startup Program](https://neon.com/pricing) | VPS/雲服務 | 為早期創新的新創公司提供最高 $100k 的 Credits 額度，以加速啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 的永久免費方案。包含無限量 API 請求、每月 50,000 活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 外發流量 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案計算機額度](https://supabase.com/pricing) | VPS/雲服務 | Pro、Team 及 Enterprise 付費方案每月包含 $10 的計算機額度 (compute credits)，可覆蓋一個 Micr | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的遊戲免費領取或購買 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -54,14 +51,14 @@
 | [RackNerd 獨立伺服器促銷代碼 15OFFDEDI](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有獨立伺服器永久 85 折（節省 15%）。 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 RackNerd VPS 的 ctrl 面板一鍵安裝 AdminBolt，可享受 30 天免費試用。 | 約 TWD 4,200（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經核實的學生可獲得 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。Activate Founders 最高 $5,000 USD（起始 $1,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | Setapp 所有訂閱方案（Mac、Mac + iOS、Power User）皆提供 7 天免費試用期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 新戶 AI 額度獎勵](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Setapp Mac 或 Mac + iOS 方案可獲得 1,000 AI 積分；訂閱 Power User 方案可獲得 2,000  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方式最高可節省 40% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。Activate Founders 最高 $5,000 USD（起始 $1,000 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | Setapp 所有訂閱方案（Mac、Mac + iOS、Power User）皆提供 7 天免費試用期。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Setapp 新戶 AI 額度獎勵](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Setapp Mac 或 Mac + iOS 方案可獲得 1,000 AI 積分；訂閱 Power User 方案可獲得 2,000  | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方式最高可節省 40% 費用。 | 約 TWD 800（AI 估） | 長期活動 | 待核實 |
 | [Wise 大額匯款折扣](https://wise.com/) | 海外銀行/卡 | 匯出超過 20,000 GBP 或等值金額時，Wise 將提供手續費折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Name.com 免費網域優惠](https://education.github.com/pack) | 軟體/數位服務 | 在 Name.com 選擇特定免費網域，支援超過 25 種副檔名（如 .live, .studio, .software, .app, .d | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 雲服務與額度優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲服務，並提供 100 美元 Azure 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 頂級網域註冊費全免；1 年 SSL 憑證免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Name.com 免費網域優惠](https://education.github.com/pack) | 軟體/數位服務 | 在 Name.com 選擇特定免費網域，支援超過 25 種副檔名（如 .live, .studio, .software, .app, .d | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft Azure 雲服務與額度優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲服務，並提供 100 美元 Azure 額度。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 頂級網域註冊費全免；1 年 SSL 憑證免費。 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [.TECH 免費網域優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得 1 年標準 .TECH 網域。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 身為學生期間可免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Microsoft 365 免費或折扣方案](https://education.github.com/pack) | 軟體/數位服務 | 提供免費或折扣的生產力應用程式（內建 AI 助手 Copilot）、1TB 雲端儲存空間以及進階數據與裝置安全性保護。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -72,3 +69,5 @@
 | [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年續約。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter, Creator, Pro, Scale, Business）可享受相等於 2 個月免費的價格折扣。年費分別為 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs 免費重新生成 2 次](https://elevenlabs.io/pricing) | AI 工具 | 在 ElevenLabs 網站端，如果文字、聲音和模型保持不變，在 2 小時內可以免費重新生成 2 次。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案；每個專案每月 100 CU 小時；每個專案 1 GB 儲存空間；每個專案 5 GB 流量；支援最 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 早期階級新創企業方案](https://neon.com/pricing) | VPS/雲服務 | 提供最高 100,000 美元 (100k) 的點數/信貸 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
