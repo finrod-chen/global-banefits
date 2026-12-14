@@ -4382,7 +4382,43 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-14T10:06:47.036Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-14T14:56:33.056Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面內容不包含任何關於「歐洲節慶儲款抽獎」或「總獎金 €500,000」的信息，且目前顯示的活動均與草稿描述不符或地區/幣種不匹配。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "500000"
+      ]
+    }
   },
   {
     "id": "esun-card-offers-20261214-1",
@@ -4408,7 +4444,46 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-14T10:07:22.160Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-14T14:56:33.056Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示為限時活動並提供高額現金回饋。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "最高享5,875元回饋",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "2026/12/31",
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5600,
+      "basis": "ai-estimate",
+      "usd": 175,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面已提供明確的優惠上限金額，故無需估算。",
+      "confidence": "low"
+    }
   },
   {
     "id": "esun-card-offers-20261214-2",
@@ -4434,7 +4509,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-14T10:07:22.160Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T14:56:33.056Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對特定卡片啟用時的限時或特定狀態獎勵，屬於新戶或啟用激勵類型。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 20000,
+      "basis": "ai-estimate",
+      "note": "假設第一年消費額為100,000 TWD，20%現金回饋約為20,000 TWD；由於未明確消費門檻，採用保守估算。",
+      "confidence": "low"
+    }
   },
   {
     "id": "esun-card-offers-20261214-3",
@@ -4460,7 +4566,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-14T10:07:22.160Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-14T14:56:33.056Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為結合特定支付平台（全支付）的信用卡繳稅回饋優惠方案",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山信用卡綁定全支付\n繳稅費享3%全點回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山信用卡綁定全支付",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 300,
+      "basis": "ai-estimate",
+      "note": "保守假設一年繳稅費金額為10,000元，享受3%回饋即300元（以全點價值換算）",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261214-4",
@@ -4486,7 +4630,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-14T10:07:22.160Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-14T14:56:33.056Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該優惠為持續性的信用卡消費折扣，屬於常態付費方案與定價範圍。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "racknerd-specials-20261214-1",
@@ -4515,7 +4692,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-14T10:07:40.312Z",
     "lastVerified": "2026-12-14",
     "risks": "此優惠僅適用於獨立伺服器（Dedicated Servers），不適用於 VPS 或其他主機類型,促銷代碼可能隨時無預警失效",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-14T14:56:33.056Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供特定促銷代碼，讓使用者在購買獨立伺服器時獲得永久折扣，屬於限時或活動型的優惠促銷。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "85"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "假設使用者購買一台年費約 200 美元（約 6,000 新台幣）的獨立伺服器，15% 的折扣約為 30 美元（約 900 新台幣）。考慮到獨立伺服器通常價格較高，且促銷對象為「所有獨立伺服器」，若購買更昂貴的方案（如 400 美元年費），節省金額會更高。此處保守估算為一般低階獨立伺服器第一年的折扣價值約 1500 新台幣（基於約 100 美元年費的基礎計算 15% 為 15 美元，約 450 元；但獨立伺服器較 VPS 貴，通常年費在 200-400 美元，15% 折扣約 30-60 美元。取保守值 1500 新台幣對應約 50 美元折扣，即 333 美元年費的 15%）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "racknerd-specials-20261214-2",
@@ -4544,7 +4751,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-14T10:07:40.312Z",
     "lastVerified": "2026-12-14",
     "risks": "免費試用期結束後可能產生額外費用,安裝一鍵應用程式可能會清除 VPS 上的既有資料",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T14:56:33.056Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供 30 天免費試用資格，屬於免費試用類型的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Install AdminBolt in one click through ctrl and enjoy a 30-day free trial.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Minimum Requirements: 2+ vCPU · 2+ GB RAM\nInstalls on AlmaLinux 9",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4200,
+      "basis": "ai-estimate",
+      "note": "假設 AdminBolt 標準版訂閱費約每月 10-15 USD，30 天免費試用約等於一個月費用，換算成新台幣約 350-450 元，保守取 4200 元(約 10 USD)作為保守估計，但頁面未明確標出 AdminBolt 的標準訂閱價格，僅標註免費試用時長。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "copilot-plans-20261214-2",
@@ -4572,7 +4810,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-14T12:06:55.959Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T14:56:33.056Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提及經核實學生可獲得特定的學生方案，符合學生優惠類型。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261214-1",
