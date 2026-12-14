@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-14T10:05:16.935Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T12:05:27.068Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -48,21 +48,6 @@
 | [Neon 免費方案 (Free Plan)](https://neon.com/pricing) | VPS/雲服務 | $0 永久免費方案，無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 計算資源、每個專案 1 GB 儲存空間、每個專案  | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 創新的 Startup Program](https://neon.com/pricing) | VPS/雲服務 | 為早期創新的新創公司提供最高 $100k 的 Credits 額度，以加速啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月0美元，包含無限文字聊天（GPT-6，受濫用防護欄限制）、有限訊息上傳、有限圖像生成、有限語音聊天、有限深度研究、有限記憶與上下文、有限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ChatGPT Go 方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 擴充存取權限，包含比免費方案更多的工具訊息、上傳、圖像生成、語音聊天及更長記憶。此方案可能包含廣告。 | 約 TWD 99（AI 估） | 長期活動 | 待核實 |
-| [ChatGPT Pro 方案 API 積分](https://openai.com/chatgpt/pricing/) | AI 工具 | Pro 方案訂閱者每月可獲得 API 積分，用於建立自己的應用程式與代理（具體金額頁面顯示為「Up to in monthly API cr | 約 TWD 20,000（AI 估） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可免費獲得 Google Health Premium，提供由 Gemini 驅動個性化健身、睡眠與健康教 | 約 TWD 10,500（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 Google Health Premium，提供由 Gemini 驅動個性化健身、睡眠與健 | 約 TWD 4,800（AI 估） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 Google Home Premium Standard](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可免費獲得 Google Home Premium Standard，可隨時升級為 Advanced 方案 | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Ultra 贈送 Google Home Premium Advanced](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 Google Home Premium Advanced 方案。 | 約 TWD 1,560（AI 估） | 長期活動 | 待核實 |
-| [Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 優惠，有效期至 12 月 31 日。 | 約 TWD 725（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可申請 GitHub Copilot 學生方案（頁面提及存在學生方案，但未列出具體定價或權益細節）。 | 約 TWD 1,320（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Founders 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。所有符合資格的創始者先獲得 $1,000 USD，部分被選中的創始者可再獲得額外額度，累計 | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate Portfolio Pre-Series B 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Credits for AI Startups 邀請額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 USD 以上的 AWS 額度，實際額度依新創公司的工作負載規模而定（已提供案例由數千到數百萬美元不等）。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，試用於Mac、Mac + iOS或Power User方案。 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp AI Credits 贈送活動](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱Mac或Mac + iOS方案可獲得1,000 AI credits；訂閱Power User方案可獲得2,000 AI credits | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 年繳折扣活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可節省40%費用。 | 約 TWD 1,280（AI 估） | 長期活動 | 待核實 |
 | [Microsoft Azure 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25+ 項 Microsoft Azure 雲端服務，以及 $100 的 Azure 點數 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub 學生免費 Pro 帳號](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro 服務 | 約 TWD 1,440（AI 估） | 長期活動 | AI 預審通過 |
 | [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費註冊一個特定網域（如 .live, .studio, .software, .app, .dev 等超過 25 種網域副標） | 約 TWD 450（AI 估） | 長期活動 | AI 預審通過 |
@@ -103,9 +88,9 @@
 | [Gate 推薦超級返佣率調整活動](https://www.gate.com/announcements) | Crypto | 平台調整了推薦制度的超級返佣率（Super Rebate Rates）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean App Platform 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月前 5,000 小時無限制使用（5000 小時/月），以及 100 GiB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 叢集的控制平面（Control Plane）免費，且包含免費的頻寬配額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費執行額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月提供 90,000 GiB-seconds 的免費執行時間，且無函式調用次數費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean VPC 免費建立與流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | 無限制建立 VPC 無需額外費用；資料中心內部的 VPC 流量及 Ingress 數據傳輸免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 平台免費基礎設施功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建立 3 個靜態網站、免費 DNS 管理、免費雲端防火牆、免費容器註冊表（1 個儲存庫及 500 MiB 儲存空間）、免費保留 IP（綁 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Functions 免費執行額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月提供 90,000 GiB-seconds 的免費執行時間，且無函式調用次數費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean VPC 免費建立與流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | 無限制建立 VPC 無需額外費用；資料中心內部的 VPC 流量及 Ingress 數據傳輸免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean 平台免費基礎設施功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建立 3 個靜態網站、免費 DNS 管理、免費雲端防火牆、免費容器註冊表（1 個儲存庫及 500 MiB 儲存空間）、免費保留 IP（綁 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Insights 每月免費流量額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的免費 Log 和 Trace 流量配額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Uptime Monitoring 每月免費檢查](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳號每月包含 1 次 Uptime Check（端點監控）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Secrets Manager 每月免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month equivalents 以及 100K 次成功的檢索請求（per billing accoun | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -121,3 +106,9 @@
 | [Trip.com 玉山信用卡訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 獨立伺服器促銷代碼 15OFFDEDI](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有獨立伺服器永久 85 折（節省 15%）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 RackNerd VPS 的 ctrl 面板一鍵安裝 AdminBolt，可享受 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經核實的學生可獲得 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。Activate Founders 最高 $5,000 USD（起始 $1,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | Setapp 所有訂閱方案（Mac、Mac + iOS、Power User）皆提供 7 天免費試用期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 新戶 AI 額度獎勵](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Setapp Mac 或 Mac + iOS 方案可獲得 1,000 AI 積分；訂閱 Power User 方案可獲得 2,000  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方式最高可節省 40% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

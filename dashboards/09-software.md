@@ -1,14 +1,11 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-14T10:05:16.935Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T12:05:27.068Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [GitHub Student Developer Pack（學生開發者大禮包）](https://education.github.com/pack) | 軟體/數位服務 | 經學校身分驗證的學生可免費獲得數十項開發者工具與額度，包括 GitHub Copilot、Codespaces、雲服務抵免額、網域、IDE  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Figma Starter 免費方案](https://www.figma.com/pricing/) | 軟體/數位服務 | 免費享有有限度的 Figma 產品存取權限，包含無限草稿、UI 套件與模板，以及每天 150 點 AI 額度（每月上限 500 點 AI 額 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，試用於Mac、Mac + iOS或Power User方案。 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp AI Credits 贈送活動](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱Mac或Mac + iOS方案可獲得1,000 AI credits；訂閱Power User方案可獲得2,000 AI credits | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 年繳折扣活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可節省40%費用。 | 約 TWD 1,280（AI 估） | 長期活動 | 待核實 |
 | [Microsoft Azure 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25+ 項 Microsoft Azure 雲端服務，以及 $100 的 Azure 點數 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub 學生免費 Pro 帳號](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro 服務 | 約 TWD 1,440（AI 估） | 長期活動 | AI 預審通過 |
 | [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費註冊一個特定網域（如 .live, .studio, .software, .app, .dev 等超過 25 種網域副標） | 約 TWD 450（AI 估） | 長期活動 | AI 預審通過 |
@@ -26,3 +23,6 @@
 | [GOG 忠誠貨幣活動](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 帳戶顯示忠誠貨幣（Coins）剩余天數，暗示有積分或貨幣獎勵機制 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每月 $0，提供有限儲存空間、Notion AI 功能試用（Trial AI capabilities）、基本表單、發布網頁、日曆整合、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式可比月繳節省最多 20%。 | 約 TWD 3,360（AI 估） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | Setapp 所有訂閱方案（Mac、Mac + iOS、Power User）皆提供 7 天免費試用期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 新戶 AI 額度獎勵](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Setapp Mac 或 Mac + iOS 方案可獲得 1,000 AI 積分；訂閱 Power User 方案可獲得 2,000  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方式最高可節省 40% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
