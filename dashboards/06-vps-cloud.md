@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-14T02:05:21.139Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T04:05:17.873Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,9 +14,9 @@
 | [Neon 免費方案 (Free Plan)](https://neon.com/pricing) | VPS/雲服務 | $0 永久免費方案，無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 計算資源、每個專案 1 GB 儲存空間、每個專案  | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 創新的 Startup Program](https://neon.com/pricing) | VPS/雲服務 | 為早期創新的新創公司提供最高 $100k 的 Credits 額度，以加速啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活跃專案、50,000 名月度活躍使用者 (MAU)、500 MB 資料庫大小、1 GB 檔案儲存空間、5 GB 出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算資源優惠](https://supabase.com/pricing) | VPS/雲服務 | Pro ($25/月) 與 Team ($599/月) 方案每月包含 $10 的計算資源代幣 (Compute Credits)，足以覆蓋一 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，適用於個人或非關鍵業務的專案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Founders 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。所有符合資格的創始者先獲得 $1,000 USD，部分被選中的創始者可再獲得額外額度，累計 | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Portfolio Pre-Series B 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Credits for AI Startups 邀請額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 USD 以上的 AWS 額度，實際額度依新創公司的工作負載規模而定（已提供案例由數千到數百萬美元不等）。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 的永久免費方案。包含無限量 API 請求、每月 50,000 活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 外發流量 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算機額度](https://supabase.com/pricing) | VPS/雲服務 | Pro、Team 及 Enterprise 付費方案每月包含 $10 的計算機額度 (compute credits)，可覆蓋一個 Micr | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
