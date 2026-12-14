@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-14T08:05:16.708Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T10:05:16.935Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -48,18 +48,6 @@
 | [Neon 免費方案 (Free Plan)](https://neon.com/pricing) | VPS/雲服務 | $0 永久免費方案，無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs 計算資源、每個專案 1 GB 儲存空間、每個專案  | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 創新的 Startup Program](https://neon.com/pricing) | VPS/雲服務 | 為早期創新的新創公司提供最高 $100k 的 Credits 額度，以加速啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源項目提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 分享 $10,000 USDG、新加坡 VIP 演唱會套間門票及 Kraken VIP 邀請 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 機會抽中總計 $50,000 現金 | 約 TWD 1,650,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Atlassian Williams F1 Team Sweepstakes](https://blog.kraken.com/) | Crypto | 機會抽中經 Atlassian Williams F1 車隊簽名的 F1 車輛複製品光環 | 約 TWD 960,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 上競爭最高可達 $100,000 的獎池 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Krak Credit Card](https://blog.kraken.com/) | Crypto | 所有消費可享最高 4% 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Holiday Deposit Sweepstakes](https://blog.kraken.com/) | Crypto | 抽獎總獎金 €500,000，每個存入的歐元都是一次抽獎入場券 | 約 TWD 16,000,000（AI 估） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
-| [玉山環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 指定萬事達卡啟用最高享20%現金回饋 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 約 TWD 900（AI 估） | 長期活動 | 待核實 |
-| [玉山JCB卡日本飯店訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | JCB卡訂日本飯店最高享14%折扣；Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [玉山信用卡冬日旅行季回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
 | [ChatGPT 免費方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 每月0美元，包含無限文字聊天（GPT-6，受濫用防護欄限制）、有限訊息上傳、有限圖像生成、有限語音聊天、有限深度研究、有限記憶與上下文、有限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ChatGPT Go 方案](https://openai.com/chatgpt/pricing/) | AI 工具 | 擴充存取權限，包含比免費方案更多的工具訊息、上傳、圖像生成、語音聊天及更長記憶。此方案可能包含廣告。 | 約 TWD 99（AI 估） | 長期活動 | 待核實 |
 | [ChatGPT Pro 方案 API 積分](https://openai.com/chatgpt/pricing/) | AI 工具 | Pro 方案訂閱者每月可獲得 API 積分，用於建立自己的應用程式與代理（具體金額頁面顯示為「Up to in monthly API cr | 約 TWD 20,000（AI 估） | 長期活動 | 待核實 |
@@ -102,14 +90,14 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 10 分鐘瀏覽器時間，3 個並行瀏覽器。 | 約 TWD 16,430（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次 10ms CPU 時間，1 GB 儲存空間。 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 10 GB-月標準儲存空間、100 萬次 Class A 操作、1000 萬次 Class B 操作。無出口流量費。 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列表請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude 年繳折扣](https://claude.com/pricing) | AI 工具 | Pro 方案年繳價格為 $17/月（總計 $200 一次性繳費），低於月繳 $20/月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | Max 訂閱方案每月包含 $100 API 額度，可用於在 Claude Platform 上開發。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | Ultra 訂閱方案每月包含 $200 API 額度（高於 Max 方案的 $100），可用於在 Claude Platform 上開發。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 註冊領取 10,000+ USDT 獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊即可領取總價值超過 10,000 USDT 的獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Launchpool 項目 #389: XAUT (Tether Gold) 質押空投](https://www.gate.com/announcements) | Crypto | 質押 BTC、ETH 或 XAUT 以獲取 XAUT (Tether Gold) 空投獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Prediction Markets × Event Contracts: 100 USDT 挑戰](https://www.gate.com/announcements) | Crypto | 參與預測市場與事件合約挑戰，獲獎池為 100 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Earn 限時利率提升節](https://www.gate.com/announcements) | Crypto | 達到淨存入門檻可賺取高達 10% 的年息（APR）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers KV 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 1 GB 儲存空間、每天 100,000 次讀取請求、每天 1,000 次寫入/刪除/列表請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Claude 年繳折扣](https://claude.com/pricing) | AI 工具 | Pro 方案年繳價格為 $17/月（總計 $200 一次性繳費），低於月繳 $20/月。 | 約 TWD 650（AI 估） | 長期活動 | 待核實 |
+| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | Max 訂閱方案每月包含 $100 API 額度，可用於在 Claude Platform 上開發。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | Ultra 訂閱方案每月包含 $200 API 額度（高於 Max 方案的 $100），可用於在 Claude Platform 上開發。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [Gate 註冊領取 10,000+ USDT 獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊即可領取總價值超過 10,000 USDT 的獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Launchpool 項目 #389: XAUT (Tether Gold) 質押空投](https://www.gate.com/announcements) | Crypto | 質押 BTC、ETH 或 XAUT 以獲取 XAUT (Tether Gold) 空投獎勵。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Prediction Markets × Event Contracts: 100 USDT 挑戰](https://www.gate.com/announcements) | Crypto | 參與預測市場與事件合約挑戰，獲獎池為 100 USDT。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Earn 限時利率提升節](https://www.gate.com/announcements) | Crypto | 達到淨存入門檻可賺取高達 10% 的年息（APR）。 | 約 TWD 100,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Trenches Solana 幸運盲盒第二階段](https://www.gate.com/announcements) | Crypto | 通過交易解鎖抽獎資格，宣稱 100% 中獎率。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate CFD 領隊交易大賽](https://www.gate.com/announcements) | Crypto | 領隊與跟單交易者總計可獲得 8,000 USDT 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 推薦超級返佣率調整活動](https://www.gate.com/announcements) | Crypto | 平台調整了推薦制度的超級返佣率（Super Rebate Rates）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -121,3 +109,15 @@
 | [DigitalOcean Insights 每月免費流量額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的免費 Log 和 Trace 流量配額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Uptime Monitoring 每月免費檢查](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳號每月包含 1 次 Uptime Check（端點監控）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Secrets Manager 每月免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month equivalents 以及 100K 次成功的檢索請求（per billing accoun | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge 交易挑戰賽](https://blog.kraken.com/) | Crypto | 總獎池 $10,000 USDG、新加坡 VIP 演唱會門票及 Kraken VIP 邀請資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Prop 節慶抽獎活動](https://blog.kraken.com/) | Crypto | 有機會贏取總計 $50,000 現金 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken F1 車隊模型抽獎](https://blog.kraken.com/) | Crypto | 贏取 Atlassian 簽名版 Williams F1 團隊賽車複製品 Halo | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Pro xStocks 交易挑戰賽](https://blog.kraken.com/) | Crypto | 總獎金高達 $100,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Krak 信用卡回饋活動](https://blog.kraken.com/) | Crypto | 所有消費最高享 4% 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken 歐洲節慶儲款抽獎活動](https://blog.kraken.com/) | Crypto | 總獎金 €500,000，每次存入歐元均獲得抽獎資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
+| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com 玉山信用卡訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 獨立伺服器促銷代碼 15OFFDEDI](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有獨立伺服器永久 85 折（節省 15%）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 RackNerd VPS 的 ctrl 面板一鍵安裝 AdminBolt，可享受 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
