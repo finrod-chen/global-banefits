@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-14T12:05:27.068Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T14:05:24.296Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -157,3 +157,4 @@
 | [Gate Prediction Markets × Event Contracts 100 USDT Challenge 挑戰活動](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-13T20:05:29.327Z |
 | [Gate CFD Golden Season  CFD 黃金賽季活動](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-13T20:05:29.327Z |
 | [Gate Earn Limited-Time Rate-Up Fest 限時利率提升活動](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-13T20:05:29.327Z |
+| [GitHub Copilot Fusion 限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-14T14:05:24.296Z |
