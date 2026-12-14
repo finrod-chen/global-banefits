@@ -2045,393 +2045,6 @@
     }
   },
   {
-    "id": "supabase-pricing-20261214-1",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 $0 的永久免費方案。包含無限量 API 請求、每月 50,000 活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 外發流量、1 GB 檔案儲存空間。限制為最多 2 個專案，且專案若無活動 1 週後會暫停。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Supabase 網站",
-      "註冊並建立免費專案"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-14T04:05:42.859Z",
-    "lastVerified": "2026-12-14",
-    "risks": "免費專案在 1 週無活動後會被暫停；超過免費額度（如 MAU、儲存空間、流量）需升級至付費方案或付費。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-14T04:05:17.873Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該草稿描述的是每月 $0 的永久免費方案，屬於無條件的免費額度/方案。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "supabase-pricing-20261214-2",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 付費方案計算機額度",
-    "category": "vps-cloud",
-    "summary": "Pro、Team 及 Enterprise 付費方案每月包含 $10 的計算機額度 (compute credits)，可覆蓋一個 Micro 實例或抵銷其他實例費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須訂閱 Pro ($25/月起)、Team ($599/月起) 或 Enterprise 方案。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Supabase 付費方案 (Pro, Team, 或 Enterprise)"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-14T04:05:42.859Z",
-    "lastVerified": "2026-12-14",
-    "risks": "此為付費方案的標準功能，非獨立優惠；未用完的額度通常不累積（頁面未明確說明是否累積，請留意一般付費服務條款）。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-14T04:05:17.873Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是付費方案的常態定價與內含額度，而非限時或一次性優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance or offset the cost of any other instance.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "First instance free on paid plans",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 320,
-      "basis": "explicit-amount",
-      "usd": 10,
-      "quote": "$10 /month in compute credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "gog-free-games-20261214-1",
-    "sourceId": "gog-free-games",
-    "name": "GOG 免費遊戲",
-    "category": "software",
-    "summary": "提供價格為 0 的遊戲免費領取或購買",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "瀏覽 GOG 商店免費遊戲分類",
-      "將免費遊戲加入購物車並結帳"
-    ],
-    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-14T04:06:17.623Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-14T04:05:17.873Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面為遊戲分類列表，顯示免費選項，但無明確標示為特定推廣方案（如限時免費、新戶獎勵等）。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "OWNED -{{ gamesProduct.price.discountPercentage }}% FREE $",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gog-free-games-20261214-2",
-    "sourceId": "gog-free-games",
-    "name": "GOG 歡迎優惠",
-    "category": "software",
-    "summary": "限時特別交易，讓新用戶開始遊戲收藏",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "限時活動，頁面顯示倒數計時",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊歡迎優惠橫幅",
-      "瀏覽限時交易並購買"
-    ],
-    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-14T04:06:17.623Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T04:05:17.873Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面內容提及「Welcome Offer」與「limited-time deals」，屬於針對新用戶的限時折扣與推廣活動。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Don’t miss your Welcome Offer! Start your game collection with these special limited-time deals!",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Browse the deals {{countdown}} left!",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gog-free-games-20261214-3",
-    "sourceId": "gog-free-games",
-    "name": "GOG 忠誠貨幣活動",
-    "category": "software",
-    "summary": "帳戶顯示忠誠貨幣（Coins）剩余天數，暗示有積分或貨幣獎勵機制",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需登入帳戶查看",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 GOG 帳戶",
-      "查看帳戶頁面忠誠貨幣狀態"
-    ],
-    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-14T04:06:17.623Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T06:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面顯示忠誠貨幣（Coins）的計數與領取機制，屬於積分或貨幣獎勵類型的優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "{{ account.loyaltyCoinsDaysRemaining }} day until your next Coin!",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Sign in Sign in",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "notion-pricing-20261214-1",
-    "sourceId": "notion-pricing",
-    "name": "Notion 免費方案",
-    "category": "software",
-    "summary": "每人每月 $0，提供有限儲存空間、Notion AI 功能試用（Trial AI capabilities）、基本表單、發布網頁、日曆整合、資料庫功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Notion 定價頁面",
-      "選擇 Free 方案",
-      "點擊 Sign up 註冊"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-14T04:06:52.118Z",
-    "lastVerified": "2026-12-14",
-    "risks": "檔案上傳大小限制為 5 MB,總檔案儲存空間限制為 512 MB,頁面歷史記錄僅保留 7 天,外部訪客上限為 10 人",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T06:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供 $0 的免費方案，包含有限功能與 AI 試用額度，符合免費方案或試用之定義。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\n$0 per seat / month\nFor individuals to organize personal projects and life.\nSign up\nPlus\n$10 per seat / month\nFor small teams and professionals to work together.\nGet started\nIncludes:\nLimited storage\nTrial AI capabilities like generati",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "notion-pricing-20261214-2",
-    "sourceId": "notion-pricing",
-    "name": "Notion 年繳折扣",
-    "category": "software",
-    "summary": "選擇年繳付款模式可比月繳節省最多 20%。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需選擇 Pay yearly 付款模式",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Notion 定價頁面",
-      "選擇 Pay yearly 選項",
-      "選定付費方案並訂閱"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-14T04:06:52.118Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-14T06:05:18.421Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是常態的定價選項，鼓勵客戶選擇年繳以獲取較低單價，而非限時或特定群體的促銷活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save up to 20% with yearly",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Pay yearly",
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3360,
-      "basis": "ai-estimate",
-      "note": "以 Plus 方案月費 10 美元、單人年繳最多節省 20% 的假設，計算首年 120 美元的折扣價值，換算成約 3,360 新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "cloudflare-plans-20261214-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare 免費方案",
@@ -5163,7 +4776,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T18:05:16.569Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標註「免費獲得 1 年標準 .TECH 網域」，屬於學生或特定活動下的免費額度/獎勵方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "One standard .TECH domain free for 1 year.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1200,
+      "basis": "ai-estimate",
+      "note": ".TECH 網域註冊費用通常在每年 10-20 美元之間，保守估算其市場價值約為 1200 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261214-5",
@@ -5191,7 +4830,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T18:05:16.569Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "學生可免費獲得 GitHub Pro 方案，屬於針對特定群體的免費方案或額度優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free GitHub Pro while you are a student.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "github-education-20261214-6",
@@ -5220,7 +4879,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T18:05:16.569Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示提供免費或折扣方案給學生。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Students can now get free or discounted access to our powerful productivity apps with AI built in, 1TB of cloud Storage, and and advanced security for your data and devices.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sign up today to unlock all your benefits.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5000,
+      "basis": "ai-estimate",
+      "note": "以 1TB 雲端儲存空間及生產力應用軟體（含 AI 功能）的保守市場價值估算，未包含進階安全保護的商業價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261214-7",
@@ -5249,7 +4939,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T18:05:16.569Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對學生提供免費的 Notion 教育方案，包含額外 AI 回應及進階功能，屬於學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Everything in the Notion Education plan with additional AI responses. Notion Education plan offers everything in our Plus plan + increased sharing & collaboration capabilities and longer page history.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3000,
+      "basis": "ai-estimate",
+      "note": "Notion Plus 方案每月約 $10 USD，學生教育方案通常提供全年或較長時間的免費使用，保守估算一年價值約 $10 USD * 12 * 100 TWD (匯率及保守折扣) = 3000 TWD。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261214-8",
@@ -5278,7 +4994,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T18:05:16.569Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供了每月固定金額的信用額度持續 24 個月。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enjoy a credit of $13 USD per month for 24 months.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 9984,
+      "basis": "ai-estimate",
+      "usd": 312,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
+      "confidence": "low"
+    }
   },
   {
     "id": "github-education-20261214-9",
@@ -5307,7 +5050,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T18:05:16.569Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對已驗證學生的免費方案，提供工具與額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "GitHub Copilot Student is available to verified students.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2500,
+      "basis": "ai-estimate",
+      "note": "GitHub Copilot 個人版市價約每月 $10 USD，一年約 $120 USD (約 $3,600 TWD)。由於包含「有限的」額外功能且針對學生，保守估值約為 $80-100 USD/年。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261214-10",
@@ -5335,7 +5109,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T18:05:16.569Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對使用特定學生帳號訂閱的用戶提供限定時限（三個月）的免費存取，屬於新戶獎勵與學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "DataCamp has partnered with GitHub Education to offer three months of free access when you sign up for a DataCamp subscription with your GitHub student account.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "when you sign up for a DataCamp subscription with your GitHub student account.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 450,
+      "basis": "ai-estimate",
+      "note": "DataCamp 訂閱制服務，一般月費約 35 美元左右，三個月約 105 美元，保守以約 450 新台幣估算其等值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261214-11",
@@ -5364,7 +5169,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T18:05:16.569Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供學生免費訂閱，屬於明確的學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Professional desktop IDEs: IntelliJ IDEA, PyCharm, and more.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "A free subscription for students, to be renewed annually.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 20000,
+      "basis": "ai-estimate",
+      "note": "JetBrains 專業 IDE（如 IntelliJ IDEA）的訂閱費大約是每年 150-200 美元，保守估算第一年價值約為 5000 美元，換算成新台幣約為 20000 元（依匯率 40 計算，僅供參考）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "elevenlabs-pricing-20261214-2",
@@ -5478,6 +5314,91 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-14T16:06:02.262Z",
     "lastVerified": "2026-12-14",
     "risks": "",
+    "status": "pending"
+  },
+  {
+    "id": "supabase-pricing-20261214-1",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月 0 美元，包含無限 API 請求、每月 50,000 名月活躍用戶、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存空間，以及社群支援。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無明確寫出綁卡要求；免費專案在 1 週不活躍後會暫停；限制 2 個活躍專案。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Supabase 官方網站",
+      "點選 'Start for Free'"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-14T18:05:45.423Z",
+    "lastVerified": "2026-12-14",
+    "risks": "免費專案若 1 週未活躍將自動暫停；最多少數活躍專案限制為 2 個。",
+    "status": "pending"
+  },
+  {
+    "id": "notion-pricing-20261214-1",
+    "sourceId": "notion-pricing",
+    "name": "Notion Free 方案",
+    "category": "software",
+    "summary": "提供免費方案，價格為每月每席位 $0。包含有限的儲存空間、Notion AI 功能測試、Notion AI 試用、基本表單、公開網頁、基本網站、Notion 日曆、資料庫（包含子任務、依賴關係、自訂屬性等）。檔案上傳大小限制為 5 MB，歷史版本紀錄保留 7 天。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Sign up」"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-14T18:07:11.208Z",
+    "lastVerified": "2026-12-14",
+    "risks": "檔案上傳大小限制為 5 MB,總檔案儲存空間限制為 512 MB,外部賓客人數限制為 10 位,Notion AI 功能僅為有限測試額度",
+    "status": "pending"
+  },
+  {
+    "id": "notion-pricing-20261214-2",
+    "sourceId": "notion-pricing",
+    "name": "Notion 年繳折扣",
+    "category": "software",
+    "summary": "選擇年繳付款方式，可節省最多 20% 的費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須選擇年繳付款方式",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在定價頁面選擇「Pay yearly」"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-14T18:07:11.208Z",
+    "lastVerified": "2026-12-14",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
   }
 ]
