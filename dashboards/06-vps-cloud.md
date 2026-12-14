@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T22:19:32.529Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T00:05:16.201Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -17,6 +17,6 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活跃專案、50,000 名月度活躍使用者 (MAU)、500 MB 資料庫大小、1 GB 檔案儲存空間、5 GB 出 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案計算資源優惠](https://supabase.com/pricing) | VPS/雲服務 | Pro ($25/月) 與 Team ($599/月) 方案每月包含 $10 的計算資源代幣 (Compute Credits)，足以覆蓋一 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，適用於個人或非關鍵業務的專案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Founders 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。所有符合資格的創始者先獲得 $1,000 USD，部分被選中的創始者可再獲得額外額度，累計 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Portfolio Pre-Series B 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Credits for AI Startups 邀請額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 USD 以上的 AWS 額度，實際額度依新創公司的工作負載規模而定（已提供案例由數千到數百萬美元不等）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Founders 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。所有符合資格的創始者先獲得 $1,000 USD，部分被選中的創始者可再獲得額外額度，累計 | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
+| [AWS Activate Portfolio Pre-Series B 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Credits for AI Startups 邀請額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 USD 以上的 AWS 額度，實際額度依新創公司的工作負載規模而定（已提供案例由數千到數百萬美元不等）。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |

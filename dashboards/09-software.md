@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T22:19:32.529Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T00:05:16.201Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -20,6 +20,6 @@
 | [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼補全、GitHub AI 額度，並包含有限的聊天與代理功能（僅限自動模型選擇）。 | 約 TWD 7,080（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 3 個月免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱時，提供 3 個月免費存取權。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供免費訂閱，每年續約。 | 約 TWD 2,800（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，試用於Mac、Mac + iOS或Power User方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，試用於Mac、Mac + iOS或Power User方案。 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp AI Credits 贈送活動](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱Mac或Mac + iOS方案可獲得1,000 AI credits；訂閱Power User方案可獲得2,000 AI credits | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 年繳折扣活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可節省40%費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳折扣活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可節省40%費用。 | 約 TWD 1,280（AI 估） | 長期活動 | 待核實 |

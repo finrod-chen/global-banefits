@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T22:19:32.529Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T00:05:16.201Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -36,4 +36,4 @@
 | [Google AI Pro 贈送 Google Home Premium Standard](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可免費獲得 Google Home Premium Standard，可隨時升級為 Advanced 方案 | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Ultra 贈送 Google Home Premium Advanced](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 Google Home Premium Advanced 方案。 | 約 TWD 1,560（AI 估） | 長期活動 | 待核實 |
 | [Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 優惠，有效期至 12 月 31 日。 | 約 TWD 725（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可申請 GitHub Copilot 學生方案（頁面提及存在學生方案，但未列出具體定價或權益細節）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可申請 GitHub Copilot 學生方案（頁面提及存在學生方案，但未列出具體定價或權益細節）。 | 約 TWD 1,320（AI 估） | 長期活動 | AI 預審通過 |

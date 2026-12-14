@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-13T22:19:32.529Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T00:05:16.201Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -93,10 +93,10 @@
 | [Google AI Pro 贈送 Google Home Premium Standard](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可免費獲得 Google Home Premium Standard，可隨時升級為 Advanced 方案 | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Ultra 贈送 Google Home Premium Advanced](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 Google Home Premium Advanced 方案。 | 約 TWD 1,560（AI 估） | 長期活動 | 待核實 |
 | [Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 優惠，有效期至 12 月 31 日。 | 約 TWD 725（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可申請 GitHub Copilot 學生方案（頁面提及存在學生方案，但未列出具體定價或權益細節）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Founders 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。所有符合資格的創始者先獲得 $1,000 USD，部分被選中的創始者可再獲得額外額度，累計 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Portfolio Pre-Series B 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Credits for AI Startups 邀請額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 USD 以上的 AWS 額度，實際額度依新創公司的工作負載規模而定（已提供案例由數千到數百萬美元不等）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，試用於Mac、Mac + iOS或Power User方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可申請 GitHub Copilot 學生方案（頁面提及存在學生方案，但未列出具體定價或權益細節）。 | 約 TWD 1,320（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Founders 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $5,000 USD 的 AWS 優惠額度。所有符合資格的創始者先獲得 $1,000 USD，部分被選中的創始者可再獲得額外額度，累計 | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
+| [AWS Activate Portfolio Pre-Series B 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高 $200,000 USD 的 AWS 優惠額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Credits for AI Startups 邀請額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 USD 以上的 AWS 額度，實際額度依新創公司的工作負載規模而定（已提供案例由數千到數百萬美元不等）。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，試用於Mac、Mac + iOS或Power User方案。 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp AI Credits 贈送活動](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱Mac或Mac + iOS方案可獲得1,000 AI credits；訂閱Power User方案可獲得2,000 AI credits | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 年繳折扣活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可節省40%費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳折扣活動](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可節省40%費用。 | 約 TWD 1,280（AI 估） | 長期活動 | 待核實 |
