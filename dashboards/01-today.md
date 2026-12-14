@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-14T04:05:17.873Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T06:05:18.421Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -57,6 +57,6 @@
 | [Supabase 付費方案計算機額度](https://supabase.com/pricing) | VPS/雲服務 | Pro、Team 及 Enterprise 付費方案每月包含 $10 的計算機額度 (compute credits)，可覆蓋一個 Micr | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的遊戲免費領取或購買 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 歡迎優惠](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 限時特別交易，讓新用戶開始遊戲收藏 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GOG 忠誠貨幣活動](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 帳戶顯示忠誠貨幣（Coins）剩余天數，暗示有積分或貨幣獎勵機制 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每月 $0，提供有限儲存空間、Notion AI 功能試用（Trial AI capabilities）、基本表單、發布網頁、日曆整合、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式可比月繳節省最多 20%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG 忠誠貨幣活動](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 帳戶顯示忠誠貨幣（Coins）剩余天數，暗示有積分或貨幣獎勵機制 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每月 $0，提供有限儲存空間、Notion AI 功能試用（Trial AI capabilities）、基本表單、發布網頁、日曆整合、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式可比月繳節省最多 20%。 | 約 TWD 3,360（AI 估） | 長期活動 | 待核實 |

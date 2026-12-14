@@ -5119,7 +5119,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-14T04:06:17.623Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T06:05:18.421Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示忠誠貨幣（Coins）的計數與領取機制，屬於積分或貨幣獎勵類型的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "{{ account.loyaltyCoinsDaysRemaining }} day until your next Coin!",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sign in Sign in",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261214-1",
@@ -5149,7 +5174,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-14T04:06:52.118Z",
     "lastVerified": "2026-12-14",
     "risks": "檔案上傳大小限制為 5 MB,總檔案儲存空間限制為 512 MB,頁面歷史記錄僅保留 7 天,外部訪客上限為 10 人",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-14T06:05:18.421Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供 $0 的免費方案，包含有限功能與 AI 試用額度，符合免費方案或試用之定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$0 per seat / month\nFor individuals to organize personal projects and life.\nSign up\nPlus\n$10 per seat / month\nFor small teams and professionals to work together.\nGet started\nIncludes:\nLimited storage\nTrial AI capabilities like generati",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261214-2",
@@ -5179,6 +5224,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-14T04:06:52.118Z",
     "lastVerified": "2026-12-14",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-14T06:05:18.421Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的定價選項，鼓勵客戶選擇年繳以獲取較低單價，而非限時或特定群體的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pay yearly",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3360,
+      "basis": "ai-estimate",
+      "note": "以 Plus 方案月費 10 美元、單人年繳最多節省 20% 的假設，計算首年 120 美元的折扣價值，換算成約 3,360 新台幣。",
+      "confidence": "medium"
+    }
   }
 ]
