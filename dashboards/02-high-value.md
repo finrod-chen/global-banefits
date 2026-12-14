@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-14T20:05:18.196Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T22:05:19.621Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,18 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken APAC Trading Challenge 交易挑戰賽](https://blog.kraken.com/) | Crypto | 總獎池 $10,000 USDG、新加坡 VIP 演唱會門票及 Kraken VIP 邀請資格 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
-| [Kraken Prop 節慶抽獎活動](https://blog.kraken.com/) | Crypto | 有機會贏取總計 $50,000 現金 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
-| [Kraken F1 車隊模型抽獎](https://blog.kraken.com/) | Crypto | 贏取 Atlassian 簽名版 Williams F1 團隊賽車複製品 Halo | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Pro xStocks 交易挑戰賽](https://blog.kraken.com/) | Crypto | 總獎金高達 $100,000 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Krak 信用卡回饋活動](https://blog.kraken.com/) | Crypto | 所有消費最高享 4% 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken 歐洲節慶儲款抽獎活動](https://blog.kraken.com/) | Crypto | 總獎金 €500,000，每次存入歐元均獲得抽獎資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,600（AI 估） | 2026-12-31 | 待核實 |
-| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
-| [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
-| [Trip.com 玉山信用卡訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 獨立伺服器促銷代碼 15OFFDEDI](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有獨立伺服器永久 85 折（節省 15%）。 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
-| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 RackNerd VPS 的 ctrl 面板一鍵安裝 AdminBolt，可享受 30 天免費試用。 | 約 TWD 4,200（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經核實的學生可獲得 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。Activate Founders 最高 $5,000 USD（起始 $1,000 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | Setapp 所有訂閱方案（Mac、Mac + iOS、Power User）皆提供 7 天免費試用期。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -82,15 +70,22 @@
 | [Notion Free 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供免費方案，價格為每月每席位 $0。包含有限的儲存空間、Notion AI 功能測試、Notion AI 試用、基本表單、公開網頁、基本網 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式，可節省最多 20% 的費用。 | 約 TWD 11,000（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的免費方案，適用於個人或業餘專案。包含快取與易用的 DNS、無限量的 DDoS 防護、CDN、通用 SSL 憑證、免費管理規 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare SASE / Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的免費方案，適用於 50 人以下團隊或企業概念驗證測試。包含最多 50 名使用者、社群論壇與 Discord 支援、標準日誌 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100,000 次請求，每次請求 10 ms CPU 時間。超出後需付費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間，以及 1 TB 網路傳出流量 (N | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100,000 次請求、13,000 GB-s 持續時間、50M 行 SQL 讀取、100K 行 SQL 寫入、5 GB SQL  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 10 分鐘瀏覽器使用時間，並支援 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare SASE / Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的免費方案，適用於 50 人以下團隊或企業概念驗證測試。包含最多 50 名使用者、社群論壇與 Discord 支援、標準日誌 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100,000 次請求，每次請求 10 ms CPU 時間。超出後需付費。 | 約 TWD 44,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間，以及 1 TB 網路傳出流量 (N | 約 TWD 14,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100,000 次請求、13,000 GB-s 持續時間、50M 行 SQL 讀取、100K 行 SQL 寫入、5 GB SQL  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 10 分鐘瀏覽器使用時間，並支援 3 個並行瀏覽器。 | 約 TWD 40,000（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100k 次請求、每次呼叫 10 ms CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月免費 10 GB-month 標準儲存、1 million 標準 Class A 操作、10 million 標準 Class B 操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Pro 年繳促銷](https://claude.com/pricing) | AI 工具 | 月費 $17，需一次性支付 $200（年繳 $20 x 10 個月），相較於月費 $20 節省 $40 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Pro 年繳促銷](https://claude.com/pricing) | AI 工具 | 月費 $17，需一次性支付 $200（年繳 $20 x 10 個月），相較於月費 $20 節省 $40 | 約 TWD 1,310（AI 估） | 長期活動 | 待核實 |
 | [Claude Max 方案內含 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 $100/月方案，額外獲得每月 $100 的 Claude Platform API 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Claude Ultra 方案內含 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 $200/月方案，額外獲得每月 $200 的 Claude Platform API 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供新用戶 $200 雲服務信用額度，試用期限 60 天。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費基礎設施功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含以下免費項目：3 個靜態網站部署；VPC 內及同資料中心跨 VPC 的資料傳輸免費；入站資料傳輸免費；不限 VPC 數量；指派給 Dro | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 分享 $10,000 USDG 獎金池、新加坡 VIP 演唱會套間門票及 Kraken VIP 邀請資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks 兌換促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks 可獲得每月 0.25% 的促銷獎勵，獎勵以 xStocks 支付 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參與 xStocks 交易挑戰，總獎金池最高達 $100,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken F1 周邊贈品活動](https://blog.kraken.com/) | Crypto | 贏取阿斯拉特贊助的威廉姆斯 F1 車隊簽名版複製車 halo | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd Dedicated Servers 15%  lifetime discount](https://www.racknerd.com/specials/) | VPS/雲服務 | Save 15% off for life on all dedicated servers using promo code: 15OFF | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd VPS New Specials Pricing](https://www.racknerd.com/specials/) | VPS/雲服務 | New VPS specials with pricing from $21.99/yr (1GB) up to $119.99/yr (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AdminBolt 30-day free trial](https://www.racknerd.com/specials/) | VPS/雲服務 | AdminBolt hosting control panel can be installed via ctrl in one click | 免費（價值視使用而定） | 長期活動 | 待核實 |
