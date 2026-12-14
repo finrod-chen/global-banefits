@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-14T18:05:16.569Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-14T20:05:18.196Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -20,5 +20,5 @@
 | [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限次代碼自動完成、一定數量的 GitHub AI 額度，以及有限的聊天與代理功能（僅限自動選擇模型功能）。 | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 免費體驗](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號訂閱 DataCamp 時，可享 3 個月免費存取。 | 約 TWD 450（AI 估） | 長期活動 | AI 預審通過 |
 | [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年續約。 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion Free 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供免費方案，價格為每月每席位 $0。包含有限的儲存空間、Notion AI 功能測試、Notion AI 試用、基本表單、公開網頁、基本網 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式，可節省最多 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion Free 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供免費方案，價格為每月每席位 $0。包含有限的儲存空間、Notion AI 功能測試、Notion AI 試用、基本表單、公開網頁、基本網 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式，可節省最多 20% 的費用。 | 約 TWD 11,000（AI 估） | 長期活動 | 待核實 |
