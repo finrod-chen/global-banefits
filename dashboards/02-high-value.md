@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-15T00:05:19.096Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-15T02:05:16.203Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,11 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經核實的學生可獲得 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。Activate Founders 最高 $5,000 USD（起始 $1,000 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | Setapp 所有訂閱方案（Mac、Mac + iOS、Power User）皆提供 7 天免費試用期。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 新戶 AI 額度獎勵](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Setapp Mac 或 Mac + iOS 方案可獲得 1,000 AI 積分；訂閱 Power User 方案可獲得 2,000  | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方式最高可節省 40% 費用。 | 約 TWD 800（AI 估） | 長期活動 | 待核實 |
 | [Wise 大額匯款折扣](https://wise.com/) | 海外銀行/卡 | 匯出超過 20,000 GBP 或等值金額時，Wise 將提供手續費折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Name.com 免費網域優惠](https://education.github.com/pack) | 軟體/數位服務 | 在 Name.com 選擇特定免費網域，支援超過 25 種副檔名（如 .live, .studio, .software, .app, .d | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Microsoft Azure 雲服務與額度優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲服務，並提供 100 美元 Azure 額度。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
@@ -86,6 +81,15 @@
 | [Kraken xStocks 兌換促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks 可獲得每月 0.25% 的促銷獎勵，獎勵以 xStocks 支付 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參與 xStocks 交易挑戰，總獎金池最高達 $100,000 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken F1 周邊贈品活動](https://blog.kraken.com/) | Crypto | 贏取阿斯拉特贊助的威廉姆斯 F1 車隊簽名版複製車 halo | 約 TWD 50,000（AI 估） | 長期活動 | AI 預審通過 |
-| [RackNerd Dedicated Servers 15%  lifetime discount](https://www.racknerd.com/specials/) | VPS/雲服務 | Save 15% off for life on all dedicated servers using promo code: 15OFF | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd Dedicated Servers 15%  lifetime discount](https://www.racknerd.com/specials/) | VPS/雲服務 | Save 15% off for life on all dedicated servers using promo code: 15OFF | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS New Specials Pricing](https://www.racknerd.com/specials/) | VPS/雲服務 | New VPS specials with pricing from $21.99/yr (1GB) up to $119.99/yr (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AdminBolt 30-day free trial](https://www.racknerd.com/specials/) | VPS/雲服務 | AdminBolt hosting control panel can be installed via ctrl in one click | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AdminBolt 30-day free trial](https://www.racknerd.com/specials/) | VPS/雲服務 | AdminBolt hosting control panel can be installed via ctrl in one click | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [ChatGPT 免費方案 (Free Plan)](https://openai.com/chatgpt/pricing/) | AI 工具 | 提供 GPT-6 無限制文字聊天，但上傳訊息、影像建立、語音聊天、深度研究、記憶體與上下文、以及桌面版 Codex 存取皆為有限額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [ChatGPT Pro 方案 API 信用額度](https://openai.com/chatgpt/pricing/) | AI 工具 | Pro 方案包含每月最高額度的 API 信用額度（具體數值在頁面文字中遺失，僅標示為最高），可用於建構應用程式與代理程式。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ChatGPT Pro 方案 Dots 延伸使用量](https://openai.com/chatgpt/pricing/) | AI 工具 | Dots 功能在有限時間內包含延伸使用量（Dots include extended usage for a limited time）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 使用量 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣，截至 12 月 31 日。 | 約 TWD 2,000（AI 估） | 2025-12-31 | 待核實 |
+| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可取得 GitHub Copilot Student 方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元的新創企業額度。其中 Activate Founders 層級最多 5,000 美元（起始為 1,000 美元 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 付費方案免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有月付方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 年繳折扣優惠](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最多可省下 40%（Save up to 40% yearly）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp AI 額度贈點](https://setapp.com/pricing) | 軟體/數位服務 | Mac 或 Mac + iOS 方案提供 1,000 點 AI 額度（1,000 AI credits）；Power User 方案提供 2 | 免費（價值視使用而定） | 長期活動 | 待核實 |
