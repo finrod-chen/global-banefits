@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-14T22:05:19.621Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-15T00:05:19.096Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -78,14 +78,14 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100k 次請求、每次呼叫 10 ms CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月免費 10 GB-month 標準儲存、1 million 標準 Class A 操作、10 million 標準 Class B 操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Claude Pro 年繳促銷](https://claude.com/pricing) | AI 工具 | 月費 $17，需一次性支付 $200（年繳 $20 x 10 個月），相較於月費 $20 節省 $40 | 約 TWD 1,310（AI 估） | 長期活動 | 待核實 |
-| [Claude Max 方案內含 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 $100/月方案，額外獲得每月 $100 的 Claude Platform API 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Ultra 方案內含 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 $200/月方案，額外獲得每月 $200 的 Claude Platform API 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Max 方案內含 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 $100/月方案，額外獲得每月 $100 的 Claude Platform API 額度 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Claude Ultra 方案內含 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 $200/月方案，額外獲得每月 $200 的 Claude Platform API 額度 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供新用戶 $200 雲服務信用額度，試用期限 60 天。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費基礎設施功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含以下免費項目：3 個靜態網站部署；VPC 內及同資料中心跨 VPC 的資料傳輸免費；入站資料傳輸免費；不限 VPC 數量；指派給 Dro | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 分享 $10,000 USDG 獎金池、新加坡 VIP 演唱會套間門票及 Kraken VIP 邀請資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken xStocks 兌換促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks 可獲得每月 0.25% 的促銷獎勵，獎勵以 xStocks 支付 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參與 xStocks 交易挑戰，總獎金池最高達 $100,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken F1 周邊贈品活動](https://blog.kraken.com/) | Crypto | 贏取阿斯拉特贊助的威廉姆斯 F1 車隊簽名版複製車 halo | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 分享 $10,000 USDG 獎金池、新加坡 VIP 演唱會套間門票及 Kraken VIP 邀請資格 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken xStocks 兌換促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks 可獲得每月 0.25% 的促銷獎勵，獎勵以 xStocks 支付 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參與 xStocks 交易挑戰，總獎金池最高達 $100,000 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken F1 周邊贈品活動](https://blog.kraken.com/) | Crypto | 贏取阿斯拉特贊助的威廉姆斯 F1 車隊簽名版複製車 halo | 約 TWD 50,000（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd Dedicated Servers 15%  lifetime discount](https://www.racknerd.com/specials/) | VPS/雲服務 | Save 15% off for life on all dedicated servers using promo code: 15OFF | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd VPS New Specials Pricing](https://www.racknerd.com/specials/) | VPS/雲服務 | New VPS specials with pricing from $21.99/yr (1GB) up to $119.99/yr (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AdminBolt 30-day free trial](https://www.racknerd.com/specials/) | VPS/雲服務 | AdminBolt hosting control panel can be installed via ctrl in one click | 免費（價值視使用而定） | 長期活動 | 待核實 |
