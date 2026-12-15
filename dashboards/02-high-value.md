@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-15T14:05:18.615Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-15T14:27:43.904Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,10 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元的新創企業額度。其中 Activate Founders 層級最多 5,000 美元（起始為 1,000 美元 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
-| [Setapp 付費方案免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有月付方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 年繳折扣優惠](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最多可省下 40%（Save up to 40% yearly）。 | 約 TWD 1,175（AI 估） | 長期活動 | 待核實 |
-| [Setapp AI 額度贈點](https://setapp.com/pricing) | 軟體/數位服務 | Mac 或 Mac + iOS 方案提供 1,000 點 AI 額度（1,000 AI credits）；Power User 方案提供 2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0 方案，包含 100 個專案、每專案每月 100 CU-hrs、1 GB 儲存空間、5 GB 出口流量，以及 5 GB 物件儲存。 | 約 TWD 250（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100,000 的信用額度（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元。包含無限 API 請求、每月 50,000 名活躍用戶 (MAU)、500 MB 資料庫大小、共享 CPU 與 500 MB | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -68,15 +64,16 @@
 | [Kraken 簽名版阿特拉斯 F1 賽車複製品抽獎](https://blog.kraken.com/) | Crypto | 提供贏取簽名版阿特拉斯威廉姆斯 F1 賽車複製品機艙環的資格。 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken xStocks 轉換促銷活動](https://blog.kraken.com/) | Crypto | 將 bStocks 交換為 xStocks，每月可獲得以 xStocks 支付的 0.25% 促銷獎金。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GenLayer (GEN) 上架贈送活動](https://www.kucoin.com/announcement) | Crypto | GenLayer (GEN) 上架贈送活動，總計贈送 1,672,000 GEN | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [KuCoin 內容挖礦獎勵](https://www.kucoin.com/announcement) | Crypto | 2026 年 12 月 7 日至 12 月 13 日期間在 KuCoin Feed 產生的內容挖礦獎勵已完成結算 | 免費（價值視使用而定） | 2026-12-13 | 待核實 |
 | [RackNerd 獨立伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有獨立伺服器 15% 的永久折扣 (Save 15% off for life on all de | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Claude 免費方案](https://www.anthropic.com/pricing) | AI 工具 | 價格為 $0，對所有人免費。包含：每 5 小時及每週的使用額度限制；可在網頁、桌面及手機端進行對話；搜尋網路、建立檔案並執行程式碼；跨對話記 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Claude Pro 年繳折扣](https://www.anthropic.com/pricing) | AI 工具 | Pro 方案年繳月均價格為 $17（總計 $200 先行繳費），月繳價格為 $20。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max API 信用額度](https://www.anthropic.com/pricing) | AI 工具 | Max 方案每月包含 $100 的 API 信用額度，可用於在 Claude 平台上進行開發。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Ultra API 信用額度](https://www.anthropic.com/pricing) | AI 工具 | Ultra 方案每月包含 $200 的 API 信用額度（相較於 Max 方案的 $100 有所增加）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Max API 信用額度](https://www.anthropic.com/pricing) | AI 工具 | Max 方案每月包含 $100 的 API 信用額度，可用於在 Claude 平台上進行開發。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Claude Ultra API 信用額度](https://www.anthropic.com/pricing) | AI 工具 | Ultra 方案每月包含 $200 的 API 信用額度（相較於 Max 方案的 $100 有所增加）。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 YouTube Premium 家庭方案，免額外費用，讓最多 5 位 household  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可包含 YouTube Premium Lite 個人方案，在大部分影片中減少廣告，免額外費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可包含 Google Health Premium，提供由 Gemini 驅動的健康教練、健身與睡眠指導， | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可包含 Google Health Premium，提供由 Gemini 驅動的健康教練、健身與睡眠指 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可包含 YouTube Premium Lite 個人方案，在大部分影片中減少廣告，免額外費用。 | 約 TWD 700（AI 估） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可包含 Google Health Premium，提供由 Gemini 驅動的健康教練、健身與睡眠指導， | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可包含 Google Health Premium，提供由 Gemini 驅動的健康教練、健身與睡眠指 | 約 TWD 408（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可存取 GitHub Copilot 學生方案。 | 約 TWD 1,650（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 美元的 AWS 推廣額度（Credits）。其中「Activate Founders」階層最高 $5,000，「 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 所有付費方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用期，試用期間可獲得 1,000 或 2,000 AI  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp Annual Plan Discount](https://setapp.com/pricing) | 軟體/數位服務 | 年繳方案最高可節省 40% 的費用（'Save up to 40% yearly'）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

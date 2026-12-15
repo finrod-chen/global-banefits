@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-15T14:05:18.615Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-15T14:27:43.904Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -18,4 +18,3 @@
 | [Kraken 簽名版阿特拉斯 F1 賽車複製品抽獎](https://blog.kraken.com/) | Crypto | 提供贏取簽名版阿特拉斯威廉姆斯 F1 賽車複製品機艙環的資格。 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken xStocks 轉換促銷活動](https://blog.kraken.com/) | Crypto | 將 bStocks 交換為 xStocks，每月可獲得以 xStocks 支付的 0.25% 促銷獎金。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GenLayer (GEN) 上架贈送活動](https://www.kucoin.com/announcement) | Crypto | GenLayer (GEN) 上架贈送活動，總計贈送 1,672,000 GEN | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [KuCoin 內容挖礦獎勵](https://www.kucoin.com/announcement) | Crypto | 2026 年 12 月 7 日至 12 月 13 日期間在 KuCoin Feed 產生的內容挖礦獎勵已完成結算 | 免費（價值視使用而定） | 2026-12-13 | 待核實 |

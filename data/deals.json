@@ -2045,227 +2045,6 @@
     }
   },
   {
-    "id": "aws-startups-credits-20261215-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate Credits 新創額度",
-    "category": "vps-cloud",
-    "summary": "提供最多 200,000 美元的新創企業額度。其中 Activate Founders 層級最多 5,000 美元（起始為 1,000 美元）；Activate Portfolio 層級最多 200,000 美元；AI 新創企業邀請制額度可達 200,000 美元以上。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "公司必須成立於過去 10 年內，且為 Pre-series B 或更早階段；AWS 帳戶必須為付費方案；若是 Activate Founders，需為自資或獨立創業；若是 Activate Portfolio，需擁有來自 Accelerator、Angel Investor 或 VC 的 Organization ID (Org ID)；資格限於首次申請或申請額度超過之前接收額度者。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用專業電子郵件建立 AWS Builder ID 並完成個人檔案驗證",
-      "根據資金來源選擇額度層級（自資者選 Activate Founders，有投資背景者選 Activate Portfolio）",
-      "填寫產品、融資階段及公司檔案等詳細資訊以確認資格",
-      "建立或連結 AWS 帳戶至 Builder ID 並提交申請",
-      "等待 5-10 個工作日的審核結果"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-15T02:07:22.878Z",
-    "lastVerified": "2026-12-15",
-    "risks": "額度依據 AWS 促銷額度條款與條件執行；AI 新創企業的高額額度為邀請制，需透過客戶經理洽談。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-15T04:05:18.524Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該方案提供特定階段的企業免費的雲端額度（Promotional Credits）作為補助。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "AWS offers promotional credits based on your startup's funding stage. Apply for the tier that matches your stage. Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Act",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received\n*\n*You must have an Organization ID (Org ID) fro",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400000,
-      "basis": "explicit-amount",
-      "usd": 200000,
-      "quote": "Up to $200,000 USD in Activate Credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "setapp-pricing-20261215-1",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 付費方案免費試用",
-    "category": "software",
-    "summary": "所有月付方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇一個方案（Mac、Mac + iOS 或 Power User）",
-      "點擊 'Start 7-day free trial'",
-      "完成註冊與付款資訊設定以開始試用"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-15T02:07:40.759Z",
-    "lastVerified": "2026-12-15",
-    "risks": "試用後會自動轉為付費訂閱，若未及時取消將按月扣款",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-15T04:05:18.524Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示各月付方案均提供 7 天免費試用期。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Start 7-day free trial 1,000 AI credits",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "setapp-pricing-20261215-2",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 年繳折扣優惠",
-    "category": "software",
-    "summary": "選擇年繳方案最多可省下 40%（Save up to 40% yearly）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在定價頁面選擇年繳方案"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-15T02:07:40.759Z",
-    "lastVerified": "2026-12-15",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-15T04:05:18.524Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面標註「Save up to 40% yearly」，屬於一般付費方案中常態的年繳比月繳便宜的價格結構，而非特定限時的行銷促銷活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save up to 40% yearly",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1175,
-      "basis": "ai-estimate",
-      "note": "基於 Mac 方案月費 $14.99 計算，年繳 12 個月原價 $179.88；節省 40% 即 $71.95 (換算為 NT$ 約 2160)；扣除節省金額後，實際第一年花費約為 $107.93 (換算為 NT$ 約 3300)。此處估算價值定義不明確，若指「節省下的金額價值」，$71.95 ≈ 2220 TWD；若指「實際支付成本」，則約 3300 TWD。考量到通常估算價值是指「優惠帶來的利益」，取節省金額 $71.95 (約 2220 TWD) 似乎過高？不，通常 estimateTWD 是指「保守估算一般使用者第一年能得到的價值」，這通常指該服務的市場價值或節省的金額。若按節省金額",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "setapp-pricing-20261215-3",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp AI 額度贈點",
-    "category": "software",
-    "summary": "Mac 或 Mac + iOS 方案提供 1,000 點 AI 額度（1,000 AI credits）；Power User 方案提供 2,000 點 AI 額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱指定的 Setapp 方案"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-15T02:07:40.759Z",
-    "lastVerified": "2026-12-15",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-15T04:05:18.524Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "付費方案中包含特定數量的 AI 額度（1,000 或 2,000 credits），屬於會員權益或贈點性質。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Mac\n$ 14.99 / mo\n+ tax, billed monthly\nStart 7-day free trial 1,000 AI credits\nSupercharge your beloved Mac with awesome apps.\nFor 1 Mac\nPopular choice\nMac + iOS\n$ 18.99 / mo\n+ tax, billed monthly\nStart 7-day free trial 1,000 AI credits\nIf ",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "neon-pricing-20261215-1",
     "sourceId": "neon-pricing",
     "name": "Neon 免費方案",
@@ -3274,59 +3053,6 @@
     }
   },
   {
-    "id": "kucoin-announce-20261215-2",
-    "sourceId": "kucoin-announce",
-    "name": "KuCoin 內容挖礦獎勵",
-    "category": "crypto",
-    "summary": "2026 年 12 月 7 日至 12 月 13 日期間在 KuCoin Feed 產生的內容挖礦獎勵已完成結算",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-13",
-    "ongoing": false,
-    "steps": [],
-    "officialUrl": "https://www.kucoin.com/announcement",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-15T14:05:43.691Z",
-    "lastVerified": "2026-12-15",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-15T14:05:18.615Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動為特定期間（12月7日至13日）產生的獎勵結算通知，屬於限時的內容挖礦獎勵方案。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "The Content Mining rewards generated on KuCoin Feed from December 7, 2026 to December 13, 2026 have now been successfully settled.",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "December 7, 2026 to December 13, 2026",
-          "found": true
-        }
-      ],
-      "flags": [
-        "expired"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "racknerd-specials-20261215-1",
     "sourceId": "racknerd-specials",
     "name": "RackNerd 獨立伺服器 15% 永久折扣",
@@ -3451,7 +3177,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Anthropic Claude 定價頁」，待人工核實，提取時間 2026-12-15T14:06:52.473Z",
     "lastVerified": "2026-12-15",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T14:27:43.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示的是常態付費方案定價與年繳折扣，非限時優惠活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "anthropic-pricing-20261215-3",
@@ -3480,7 +3228,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Anthropic Claude 定價頁」，待人工核實，提取時間 2026-12-15T14:06:52.473Z",
     "lastVerified": "2026-12-15",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T14:27:43.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此方案將 API 額度直接內建於高階訂閱制中，屬於常態性的高階訂閱權益。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$100 a month in API credits to build on the Claude Platform † New",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Max",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "$100 a month in API credits to build on the Claude Platform † New",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "anthropic-pricing-20261215-4",
@@ -3509,7 +3292,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Anthropic Claude 定價頁」，待人工核實，提取時間 2026-12-15T14:06:52.473Z",
     "lastVerified": "2026-12-15",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T14:27:43.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是一般付費訂閱方案（Ultra）的標準權益說明，屬於常態定價與功能包含內容。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$200 a month in API credits, up from $100 on Max",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "$200 Per month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400,
+      "basis": "explicit-amount",
+      "usd": 200,
+      "quote": "$200 a month in API credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gemini-plans-20261215-1",
@@ -3537,7 +3355,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-15T14:07:11.525Z",
     "lastVerified": "2026-12-15",
     "risks": "YouTube Premium 家庭方案僅在特定國家提供,訂閱即同意條款，隨時可取消",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T14:27:43.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是一個常態付費訂閱方案中附帶的權益，並非限時的免費試用、折扣或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "When you get a Google AI Ultra subscription, you’ll also get a YouTube Premium Family plan for no additional cost — enjoy ad-free YouTube and YouTube Music, offline and in the background for you and up to 5 household members.",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Availability varies by country – see full list of countries for YouTube Premium Lite and YouTube Premium Family .",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gemini-plans-20261215-2",
@@ -3565,7 +3410,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-15T14:07:11.525Z",
     "lastVerified": "2026-12-15",
     "risks": "YouTube Premium Lite 僅在特定國家提供",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T14:27:43.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是 Google AI Pro 付費訂閱方案中包含的常態權益，非限時折扣或免費試用。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "A Google AI Pro subscription comes with YouTube Premium Lite — see fewer ads on most videos, at no extra cost. 7",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "YouTube Premium Lite individual plan is available in select countries — see full list of countries .",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 700,
+      "basis": "ai-estimate",
+      "note": "頁面明確列出 YouTube Premium Lite 個人方案單價為 $8.99/mo，換算成新台幣約 336 元/月，第一年 12 個月價值約 4,032 元，保守扣除匯率波動與稅金等後估算為 700 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gemini-plans-20261215-3",
@@ -3594,7 +3472,46 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-15T14:07:11.525Z",
     "lastVerified": "2026-12-15",
     "risks": "僅在 Google Health Premium 提供的國家可用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T14:27:43.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "訂閱費中免費包含原本單獨付費的 Google Health Premium 服務，屬於訂閱方案內的優惠贈送。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "A Google AI Pro subscription includes Google Health Premium for no extra cost.",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "Requires the Google Health app and a Pixel Watch or Fitbit device (sold separately). Only available with Google AI Pro or Google AI Ultra plans in countries where Google Health Premium is available.",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Only available with Google AI Pro or Google AI Ultra plans in countries where Google Health Premium is available.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "ai-estimate",
+      "usd": 10,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面明確標示 Google Health Premium 的參考價值為 $10/mo，故直接採用此金額換算。",
+      "confidence": "low"
+    }
   },
   {
     "id": "gemini-plans-20261215-4",
@@ -3623,36 +3540,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-15T14:07:11.525Z",
     "lastVerified": "2026-12-15",
     "risks": "僅在 Google Health Premium 提供的國家可用",
-    "status": "pending"
-  },
-  {
-    "id": "copilot-plans-20261215-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot Fusion 30% 折扣",
-    "category": "ai",
-    "summary": "Copilot Fusion 使用量享 30% 折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T14:27:43.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該優惠屬於 Google AI Ultra 訂閱方案的常態包含項目（bundled benefit），並非限時、學生專屬或新戶免費額度。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "A Google AI Ultra or AI Pro subscription includes Google Health Premium for no extra cost. 1\nGoogle Health Premium brings together effortless tracking and a health coach built with Gemini to deliver proactive, personal, and adaptive guidanc",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Requires the Google Health app and a Pixel Watch or Fitbit device (sold separately).",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Only available with Google AI Pro or Google AI Ultra plans in countries where Google Health Premium is available.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
     },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2024-12-31",
-    "ongoing": false,
-    "steps": [
-      "訪置 GitHub Copilot 方案頁面",
-      "點擊「Learn more」連結以了解更多詳情"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-15T14:07:45.789Z",
-    "lastVerified": "2026-12-15",
-    "risks": "活動於 12 月 31 日截止",
-    "status": "pending"
+    "valueEstimate": {
+      "twd": 408,
+      "basis": "ai-estimate",
+      "note": "依據頁面儲值計算器，Google Health Premium 的參考價值設定為 $10/mo (USD)，折算為每年 $120 (USD)。依保守匯率 3.4 TWD/USD 計算，約為 408 TWD。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "copilot-plans-20261215-2",
@@ -3681,6 +3607,126 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-15T14:07:45.789Z",
     "lastVerified": "2026-12-15",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-15T14:27:43.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提及經驗證的學生可存取 GitHub Copilot 學生方案，屬於特定身分的專屬優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1650,
+      "basis": "ai-estimate",
+      "note": "假設學生方案為常態免費權益，其價值約等同於 Pro 方案一個月定價（$10 USD），換算成新台幣約 165 元，但由於未提供明確免費額度細節，僅以 Pro 月費保守估算第一年價值。",
+      "confidence": "low"
+    }
+  },
+  {
+    "id": "aws-startups-credits-20261215-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Credits",
+    "category": "vps-cloud",
+    "summary": "提供最高 $200,000 美元的 AWS 推廣額度（Credits）。其中「Activate Founders」階層最高 $5,000，「Activate Portfolio Pre-Series B」階層最高 $200,000，AI 初創企業額外可獲得 $200,000+ 額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "公司成立於最近 10 年內；Pre-series B 融資階段前；AWS 帳戶必須為 Paid Tier 計劃；或是新申請人，或是請求的額度超過先前收到的額度。Founders 階層需為自資（Bootstrapped）；Portfolio 階層需擁有來自 Accelerator、天使投資人或 VC 機構的 Organization ID (Org ID)。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "建立 AWS Builder ID（使用專業電子郵件）",
+      "根據融資來源選擇信用額度階層（自資選 Founders，獲融資選 Portfolio 並使用提供者 Org ID）",
+      "提供初創產品、融資階段及公司檔案詳細資訊",
+      "建立或連結 AWS 帳戶至 Builder ID 並提交申請"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-15T14:28:26.704Z",
+    "lastVerified": "2026-12-15",
+    "risks": "額度受 AWS Promotional Credit 條款與細則約束；申請後需等待 5-10 個工作日上級通知；All AWS Activate Credits are in USD",
+    "status": "pending"
+  },
+  {
+    "id": "setapp-pricing-20261215-1",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 7-day free trial",
+    "category": "software",
+    "summary": "所有付費方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用期，試用期間可獲得 1,000 或 2,000 AI 積分。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需進行「Secure payment encryption」（安全支付加密），暗示可能需要填寫支付方式資訊。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇方案（Mac、Mac + iOS 或 Power User）",
+      "點擊 'Start 7-day free trial'"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-15T14:28:44.500Z",
+    "lastVerified": "2026-12-15",
+    "risks": "免費試用後將自動轉為付費訂閱，除非在試用期結束前取消。",
+    "status": "pending"
+  },
+  {
+    "id": "setapp-pricing-20261215-2",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp Annual Plan Discount",
+    "category": "software",
+    "summary": "年繳方案最高可節省 40% 的費用（'Save up to 40% yearly'）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "選擇年繳方案。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在定價頁選擇年繳方案",
+      "確認訂閱"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-15T14:28:44.500Z",
+    "lastVerified": "2026-12-15",
+    "risks": "年繳一次性扣款。",
     "status": "pending"
   }
 ]
