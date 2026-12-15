@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-15T08:05:17.445Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-15T10:05:18.388Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -19,8 +19,6 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 10 分鐘瀏覽器使用時間，並支援 3 個並行瀏覽器。 | 約 TWD 40,000（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100k 次請求、每次呼叫 10 ms CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月免費 10 GB-month 標準儲存、1 million 標準 Class A 操作、10 million 標準 Class B 操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供新用戶 $200 雲服務信用額度，試用期限 60 天。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費基礎設施功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含以下免費項目：3 個靜態網站部署；VPC 內及同資料中心跨 VPC 的資料傳輸免費；入站資料傳輸免費；不限 VPC 數量；指派給 Dro | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd Dedicated Servers 15%  lifetime discount](https://www.racknerd.com/specials/) | VPS/雲服務 | Save 15% off for life on all dedicated servers using promo code: 15OFF | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS New Specials Pricing](https://www.racknerd.com/specials/) | VPS/雲服務 | New VPS specials with pricing from $21.99/yr (1GB) up to $119.99/yr (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AdminBolt 30-day free trial](https://www.racknerd.com/specials/) | VPS/雲服務 | AdminBolt hosting control panel can be installed via ctrl in one click | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

@@ -2463,311 +2463,6 @@
     }
   },
   {
-    "id": "claude-pricing-20261214-1",
-    "sourceId": "claude-pricing",
-    "name": "Claude Pro 年繳促銷",
-    "category": "ai",
-    "summary": "月費 $17，需一次性支付 $200（年繳 $20 x 10 個月），相較於月費 $20 節省 $40",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "年繳一次性付款",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇 Pro 方案",
-      "選擇年繳選項",
-      "支付 $200"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-14T20:06:21.344Z",
-    "lastVerified": "2026-12-14",
-    "risks": "年繳費用一次性收取，若中斷服務不退未使用月份費用",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-14T22:05:19.621Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出的是一般常態的定價結構，展示年繳方案比月繳方案便宜的價格比較，並非限時促銷或特殊優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$17\nPer month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "numbers-missing",
-        "quote-missing"
-      ],
-      "numbersMissing": [
-        "40"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 1310,
-      "basis": "ai-estimate",
-      "note": "年繳 $200 相對於月繳 $20 x 12 = $240，節省 $40（約 1310 台幣）。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "claude-pricing-20261214-2",
-    "sourceId": "claude-pricing",
-    "name": "Claude Max 方案內含 API 額度",
-    "category": "ai",
-    "summary": "訂閱 $100/月方案，額外獲得每月 $100 的 Claude Platform API 額度",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Max 方案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Max 方案",
-      "在 Claude Platform 使用 API 額度"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-14T20:06:21.344Z",
-    "lastVerified": "2026-12-14",
-    "risks": "API 額度僅適用於 Claude Platform，過期失效",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-15T00:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "訂閱特定付費方案可獲得額外的 API 使用額度，屬於內含的優惠額度",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$100 a month in API credits to build on the Claude Platform † New",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "需訂閱 Max 方案",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3200,
-      "basis": "explicit-amount",
-      "usd": 100,
-      "quote": "$100 a month in API credits to build on the Claude Platform",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "claude-pricing-20261214-3",
-    "sourceId": "claude-pricing",
-    "name": "Claude Ultra 方案內含 API 額度",
-    "category": "ai",
-    "summary": "訂閱 $200/月方案，額外獲得每月 $200 的 Claude Platform API 額度",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Ultra 方案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Ultra 方案",
-      "在 Claude Platform 使用 API 額度"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-14T20:06:21.344Z",
-    "lastVerified": "2026-12-14",
-    "risks": "API 額度僅適用於 Claude Platform，過期失效",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-15T00:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是訂閱 Ultra 方案（$200/月）所包含的常態權益，而非獨立的限時折扣或新戶優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$200 a month in API credits, up from $100 on Max † New",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Everything in Max, plus:",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400,
-      "basis": "explicit-amount",
-      "usd": 200,
-      "quote": "$200 a month in API credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261214-1",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean 免費試用額度",
-    "category": "vps-cloud",
-    "summary": "提供新用戶 $200 雲服務信用額度，試用期限 60 天。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 DigitalOcean 帳戶"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-14T20:07:13.752Z",
-    "lastVerified": "2026-12-14",
-    "risks": "60 天額度用盡或期限到期後，若未取消訂閱將自動轉為付費帳戶並開始計費。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-15T00:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面主要內容為各種產品的常態定價與免費基礎功能說明，未提及特定額度的免費試用優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "numbers-missing",
-        "quote-missing"
-      ],
-      "numbersMissing": [
-        "200"
-      ]
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261214-2",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean 免費基礎設施功能",
-    "category": "vps-cloud",
-    "summary": "包含以下免費項目：3 個靜態網站部署；VPC 內及同資料中心跨 VPC 的資料傳輸免費；入站資料傳輸免費；不限 VPC 數量；指派給 Droplet 的預留 IP 免費；DNS 管理免費；容器暫存區（1 個 repository 及 500 MiB 儲存空間）免費；雲端防火牆免費；基礎監控指標與警報免費；DigitalOcean Functions 每月 90,000 GiB-seconds 用量免費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "部分項目依賴特定產品（如 Droplet、Functions），需訂閱相關服務。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 DigitalOcean 付費帳戶",
-      "啟用相應的免費功能模組"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-14T20:07:13.752Z",
-    "lastVerified": "2026-12-14",
-    "risks": "超出免費配額或標準（如 Functions 超過 90,000 GiB-seconds，或容器暫存區超過 1 repo/500 MiB）將開始產生費用。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-15T00:05:19.096Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出多項免費基礎設施功能（如免費靜態網站、免費監控、免費儲存額度等），屬於免費額度與獎勵類別。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "All the capabilities you need to build and scale your apps, included at no additional cost.\nBuild and deploy 3 static sites for free\nData transfer within and across VPCs in a data center is free. Ingress data transfer is free. Create as man",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "kraken-blog-20261214-1",
     "sourceId": "kraken-blog",
     "name": "Kraken APAC Trading Challenge",
@@ -3825,6 +3520,56 @@
         {
           "field": "summary",
           "quote": "Pay What You Want\nGet Build a Large Language Model (From Scratch), and more!\n35 Books • $1,688.65 Value\nUltimate AI Agents and Applications Bundle by Manning",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "claude-pricing-20261215-1",
+    "sourceId": "claude-pricing",
+    "name": "Claude 年繳訂閱折扣",
+    "category": "ai",
+    "summary": "Pro 方案年繳每月 $17，總計 $200 預付，相較於月繳 $20 有折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 Pro 年繳方案"
+    ],
+    "officialUrl": "https://claude.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-15T10:06:00.049Z",
+    "lastVerified": "2026-12-15",
+    "risks": "預付全年費用（$200），若中途取消可能不會全額退款",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T10:05:18.388Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是標準的訂閱方案定價，年繳價格低於月繳，屬於常態的定價結構而非限時促銷。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
           "found": true
         }
       ],
