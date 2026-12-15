@@ -2045,804 +2045,6 @@
     }
   },
   {
-    "id": "wise-home-20261214-1",
-    "sourceId": "wise-home",
-    "name": "Wise 大額匯款折扣",
-    "category": "banking",
-    "summary": "匯出超過 20,000 GBP 或等值金額時，Wise 將提供手續費折扣",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "UK"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "進行超過 20,000 GBP 或等值的匯款交易"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-14T14:05:51.462Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-14T16:05:16.825Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "針對特定金額條件提供費用折扣，屬於限時或條件式的優惠方案。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sending over 20,000 GBP or equivalent? We'll discount our fee",
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": "Wise: The international account | Money without borders | Wise United Kingdom",
-          "found": true
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "github-education-20261214-1",
-    "sourceId": "github-education",
-    "name": "Name.com 免費網域優惠",
-    "category": "software",
-    "summary": "在 Name.com 選擇特定免費網域，支援超過 25 種副檔名（如 .live, .studio, .software, .app, .dev）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "Name.com 帳號需包含獨特的電子郵件位址，以免被系統誤判為重複請求。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "簽名加入 GitHub Student Developer Pack",
-      "進入 Name.com 支援頁面申請網域"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T16:05:16.825Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是提供給學生的免費網域註冊優惠，屬於免費方案或額度類型。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Build your project on a select free domain with over 25 domain extensions like .live, .studio, .software, .app, and .dev.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Be sure your Name.com account includes a unique address, otherwise the system may assume your request is a duplicate.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1000,
-      "basis": "ai-estimate",
-      "note": "免費網域註冊第一年的價值約為 10-15 美元，保守估算換算為新台幣約 1000 元（實際價值視網域副檔名不同而異，.live 或 .dev 可能略低，但通常在此區間）。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261214-2",
-    "sourceId": "github-education",
-    "name": "Microsoft Azure 雲服務與額度優惠",
-    "category": "software",
-    "summary": "免費存取 25 項以上 Microsoft Azure 雲服務，並提供 100 美元 Azure 額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "適用於 18 歲以上的學生，無需信用卡。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "簽名加入 GitHub Student Developer Pack",
-      "進入 Microsoft Azure 支援頁面申請服務"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T16:05:16.825Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供免費雲服務存取及固定額度的雲端資源補貼，屬於典型的學生/新戶獎勵與免費額度。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free access to 25+ Microsoft Azure cloud services plus $100 in Azure credit.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Access to Microsoft Azure cloud services and learning resources – no credit card required",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3200,
-      "basis": "explicit-amount",
-      "usd": 100,
-      "quote": "$100 in Azure credit",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "github-education-20261214-3",
-    "sourceId": "github-education",
-    "name": "Namecheap 網域與 SSL 優惠",
-    "category": "software",
-    "summary": "1 年 .me 頂級網域註冊費全免；1 年 SSL 憑證免費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "簽名加入 GitHub Student Developer Pack",
-      "進入 Namecheap 支援頁面申請"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-14T16:05:16.825Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "學生憑藉帳號可免費獲得網域與 SSL 憑證，屬於特定資格的免費方案/額度。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "1 year domain name registration on the .me TLD.\n1 SSL certificate free for 1 year.",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1500,
-      "basis": "ai-estimate",
-      "note": "保守估算：1年 .me 網域註冊費約 $10-15 USD (約 $400-500 TWD)，1年 SSL 憑證市場價值約 $50-100 USD (約 $1500-3000 TWD)，取 SSL 價值下限或加總保守值約 $15 USD (~$450-500 TWD) 至 $30 USD (~$900-1000 TWD)。若僅考量 SSL 標準免費替代品價值為0，但此處為 Namecheap 提供的付費產品免費試用。通常 .me 註冊費約 $10，SSL 約 $50-100。總價值約 $60-110 USD。保守估計 1500 TWD (約 $45 USD) 可能偏低，或 500 TWD。重新",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261214-4",
-    "sourceId": "github-education",
-    "name": ".TECH 免費網域優惠",
-    "category": "software",
-    "summary": "免費獲得 1 年標準 .TECH 網域。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "簽名加入 GitHub Student Developer Pack",
-      "進入 .TECH 支援頁面申請"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T18:05:16.569Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標註「免費獲得 1 年標準 .TECH 網域」，屬於學生或特定活動下的免費額度/獎勵方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "One standard .TECH domain free for 1 year.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1200,
-      "basis": "ai-estimate",
-      "note": ".TECH 網域註冊費用通常在每年 10-20 美元之間，保守估算其市場價值約為 1200 新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261214-5",
-    "sourceId": "github-education",
-    "name": "GitHub Pro 免費方案",
-    "category": "software",
-    "summary": "身為學生期間可免費使用 GitHub Pro。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "簽名加入 GitHub Student Developer Pack"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T18:05:16.569Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "學生可免費獲得 GitHub Pro 方案，屬於針對特定群體的免費方案或額度優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free GitHub Pro while you are a student.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "github-education-20261214-6",
-    "sourceId": "github-education",
-    "name": "Microsoft 365 免費或折扣方案",
-    "category": "software",
-    "summary": "提供免費或折扣的生產力應用程式（內建 AI 助手 Copilot）、1TB 雲端儲存空間以及進階數據與裝置安全性保護。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "學生需立即註冊以解鎖所有福利。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "簽名加入 GitHub Student Developer Pack",
-      "進入 Microsoft 365 支援頁面註冊"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T18:05:16.569Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示提供免費或折扣方案給學生。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Students can now get free or discounted access to our powerful productivity apps with AI built in, 1TB of cloud Storage, and and advanced security for your data and devices.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Sign up today to unlock all your benefits.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5000,
-      "basis": "ai-estimate",
-      "note": "以 1TB 雲端儲存空間及生產力應用軟體（含 AI 功能）的保守市場價值估算，未包含進階安全保護的商業價值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261214-7",
-    "sourceId": "github-education",
-    "name": "Notion 教育方案福利",
-    "category": "software",
-    "summary": "包含 Notion 教育方案的所有功能，並提供額外 AI 回應次數；功能包含 Plus 方案的所有內容、增強的分享與協作功能，以及更長的頁面歷史記錄。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "簽名加入 GitHub Student Developer Pack",
-      "進入 Notion 支援頁面申請"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T18:05:16.569Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "針對學生提供免費的 Notion 教育方案，包含額外 AI 回應及進階功能，屬於學生優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Everything in the Notion Education plan with additional AI responses. Notion Education plan offers everything in our Plus plan + increased sharing & collaboration capabilities and longer page history.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "Notion Plus 方案每月約 $10 USD，學生教育方案通常提供全年或較長時間的免費使用，保守估算一年價值約 $10 USD * 12 * 100 TWD (匯率及保守折扣) = 3000 TWD。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261214-8",
-    "sourceId": "github-education",
-    "name": "Heroku 每月信用額度",
-    "category": "software",
-    "summary": "連續 24 個月，每月提供 13 美元的信用額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "簽名加入 GitHub Student Developer Pack",
-      "進入 Heroku 支援頁面申請"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T18:05:16.569Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供了每月固定金額的信用額度持續 24 個月。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Enjoy a credit of $13 USD per month for 24 months.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 9984,
-      "basis": "ai-estimate",
-      "usd": 312,
-      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "github-education-20261214-9",
-    "sourceId": "github-education",
-    "name": "GitHub Copilot Student 方案",
-    "category": "software",
-    "summary": "提供無限次代碼自動完成、一定數量的 GitHub AI 額度，以及有限的聊天與代理功能（僅限自動選擇模型功能）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為已驗證身份的學生。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "驗證學生身份",
-      "進入 GitHub Copilot 支援頁面啟用"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T18:05:16.569Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是針對已驗證學生的免費方案，提供工具與額度。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "GitHub Copilot Student is available to verified students.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 2500,
-      "basis": "ai-estimate",
-      "note": "GitHub Copilot 個人版市價約每月 $10 USD，一年約 $120 USD (約 $3,600 TWD)。由於包含「有限的」額外功能且針對學生，保守估值約為 $80-100 USD/年。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261214-10",
-    "sourceId": "github-education",
-    "name": "DataCamp 免費體驗",
-    "category": "software",
-    "summary": "使用 GitHub 學生帳號訂閱 DataCamp 時，可享 3 個月免費存取。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需使用 GitHub 學生帳號進行訂閱。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 GitHub 學生帳號註冊 DataCamp 訂閱"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T18:05:16.569Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "針對使用特定學生帳號訂閱的用戶提供限定時限（三個月）的免費存取，屬於新戶獎勵與學生優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "DataCamp has partnered with GitHub Education to offer three months of free access when you sign up for a DataCamp subscription with your GitHub student account.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "when you sign up for a DataCamp subscription with your GitHub student account.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 450,
-      "basis": "ai-estimate",
-      "note": "DataCamp 訂閱制服務，一般月費約 35 美元左右，三個月約 105 美元，保守以約 450 新台幣估算其等值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261214-11",
-    "sourceId": "github-education",
-    "name": "JetBrains 學生免費訂閱",
-    "category": "software",
-    "summary": "提供學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年續約。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需每年進行續約。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "簽名加入 GitHub Student Developer Pack",
-      "進入 JetBrains 支援頁面申請"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-14T14:07:19.005Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-14T18:05:16.569Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供學生免費訂閱，屬於明確的學生優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Professional desktop IDEs: IntelliJ IDEA, PyCharm, and more.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "A free subscription for students, to be renewed annually.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 20000,
-      "basis": "ai-estimate",
-      "note": "JetBrains 專業 IDE（如 IntelliJ IDEA）的訂閱費大約是每年 150-200 美元，保守估算第一年價值約為 5000 美元，換算成新台幣約為 20000 元（依匯率 40 計算，僅供參考）。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "elevenlabs-pricing-20261214-2",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs 年繳方案 2 個月免費優惠",
-    "category": "ai",
-    "summary": "選擇年繳方案（Starter, Creator, Pro, Scale, Business）可享受相等於 2 個月免費的價格折扣。年費分別為 $60, $220, $990, $2,990, $9,900，折算月費比月繳方案便宜。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需選擇年繳 (Yearly billing) 而非月繳",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇年繳方案",
-      "完成付款"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-14T14:07:54.552Z",
-    "lastVerified": "2026-12-14",
-    "risks": "年繳方案一次扣除全年費用，若取消訂閱通常不按比例退還；價格不包含所有稅金。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-14T20:05:18.196Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面顯示年繳方案比月繳方案便宜，等效於兩個月免費，屬於常態定價結構而非限時促銷。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Billed yearly, $60 a year regular price $6 , now $5 /mo\n2 months free",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Monthly billing Monthly billing Yearly billing",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "elevenlabs-pricing-20261214-3",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs 免費重新生成 2 次",
-    "category": "ai",
-    "summary": "在 ElevenLabs 網站端，如果文字、聲音和模型保持不變，在 2 小時內可以免費重新生成 2 次。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "僅限在網站端 (Website) 進行；不適用於 ElevenAPI 或 Enterprise 工作區；必須在 2 小時內且內容未變更。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在網站生成內容後，於 2 小時內使用相同的文字、聲音和模型進行重新生成"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-14T14:07:54.552Z",
-    "lastVerified": "2026-12-14",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-14T20:05:18.196Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是付費訂閱方案中的常態性功能限制與規則，並非獨立的限時促銷、免費額度或新戶獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "On the website, you’re able to get 2 free regenerations within 2 hours if the text, voice, and model stay the same.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "On the website, you’re able to get 2 free regenerations within 2 hours if the text, voice, and model stay the same. This does not apply to ElevenAPI or Enterprise workspaces.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "neon-pricing-20261214-1",
     "sourceId": "neon-pricing",
     "name": "Neon 免費方案",
@@ -4362,70 +3564,6 @@
     }
   },
   {
-    "id": "copilot-plans-20261215-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot Fusion 使用量 30% 折扣",
-    "category": "ai",
-    "summary": "Copilot Fusion 使用量享 30% 折扣，截至 12 月 31 日。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2025-12-31",
-    "ongoing": false,
-    "steps": [
-      "前往頁面了解詳情並啟用 GitHub Copilot"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-15T02:06:47.830Z",
-    "lastVerified": "2026-12-15",
-    "risks": "限時優惠，12 月 31 日後恢復原價",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-15T02:05:16.203Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標明特定時限的折扣活動",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "30% off Copilot Fusion usage until Dec 31",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "until Dec 31",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing",
-        "expired"
-      ],
-      "numbersMissing": [
-        "12"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 2000,
-      "basis": "ai-estimate",
-      "note": "假設Pro月費$10，30%折扣約$3/月，一年$36，約新台幣1,200元；因未指定適用範圍，保守估算為$100，約新台幣2,000元",
-      "confidence": "low"
-    }
-  },
-  {
     "id": "copilot-plans-20261215-2",
     "sourceId": "copilot-plans",
     "name": "GitHub Copilot 學生專屬方案",
@@ -4509,7 +3647,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-15T02:07:22.878Z",
     "lastVerified": "2026-12-15",
     "risks": "額度依據 AWS 促銷額度條款與條件執行；AI 新創企業的高額額度為邀請制，需透過客戶經理洽談。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T04:05:18.524Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案提供特定階段的企業免費的雲端額度（Promotional Credits）作為補助。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "AWS offers promotional credits based on your startup's funding stage. Apply for the tier that matches your stage. Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Act",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received\n*\n*You must have an Organization ID (Org ID) fro",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Up to $200,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "setapp-pricing-20261215-1",
@@ -4539,7 +3712,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-15T02:07:40.759Z",
     "lastVerified": "2026-12-15",
     "risks": "試用後會自動轉為付費訂閱，若未及時取消將按月扣款",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-15T04:05:18.524Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示各月付方案均提供 7 天免費試用期。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "setapp-pricing-20261215-2",
@@ -4567,7 +3760,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-15T02:07:40.759Z",
     "lastVerified": "2026-12-15",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T04:05:18.524Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面標註「Save up to 40% yearly」，屬於一般付費方案中常態的年繳比月繳便宜的價格結構，而非特定限時的行銷促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 40% yearly",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1175,
+      "basis": "ai-estimate",
+      "note": "基於 Mac 方案月費 $14.99 計算，年繳 12 個月原價 $179.88；節省 40% 即 $71.95 (換算為 NT$ 約 2160)；扣除節省金額後，實際第一年花費約為 $107.93 (換算為 NT$ 約 3300)。此處估算價值定義不明確，若指「節省下的金額價值」，$71.95 ≈ 2220 TWD；若指「實際支付成本」，則約 3300 TWD。考量到通常估算價值是指「優惠帶來的利益」，取節省金額 $71.95 (約 2220 TWD) 似乎過高？不，通常 estimateTWD 是指「保守估算一般使用者第一年能得到的價值」，這通常指該服務的市場價值或節省的金額。若按節省金額",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261215-3",
@@ -4595,6 +3816,26 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-15T02:07:40.759Z",
     "lastVerified": "2026-12-15",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-15T04:05:18.524Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "付費方案中包含特定數量的 AI 額度（1,000 或 2,000 credits），屬於會員權益或贈點性質。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Mac\n$ 14.99 / mo\n+ tax, billed monthly\nStart 7-day free trial 1,000 AI credits\nSupercharge your beloved Mac with awesome apps.\nFor 1 Mac\nPopular choice\nMac + iOS\n$ 18.99 / mo\n+ tax, billed monthly\nStart 7-day free trial 1,000 AI credits\nIf ",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   }
 ]

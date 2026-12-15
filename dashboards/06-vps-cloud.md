@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-15T02:05:16.203Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-15T04:05:18.524Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -27,4 +27,4 @@
 | [RackNerd Dedicated Servers 15%  lifetime discount](https://www.racknerd.com/specials/) | VPS/雲服務 | Save 15% off for life on all dedicated servers using promo code: 15OFF | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS New Specials Pricing](https://www.racknerd.com/specials/) | VPS/雲服務 | New VPS specials with pricing from $21.99/yr (1GB) up to $119.99/yr (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AdminBolt 30-day free trial](https://www.racknerd.com/specials/) | VPS/雲服務 | AdminBolt hosting control panel can be installed via ctrl in one click | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元的新創企業額度。其中 Activate Founders 層級最多 5,000 美元（起始為 1,000 美元 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元的新創企業額度。其中 Activate Founders 層級最多 5,000 美元（起始為 1,000 美元 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
