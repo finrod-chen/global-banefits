@@ -1,21 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-15T10:05:18.388Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-15T12:05:20.938Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的免費方案，適用於個人或業餘專案。包含快取與易用的 DNS、無限量的 DDoS 防護、CDN、通用 SSL 憑證、免費管理規 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare SASE / Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的免費方案，適用於 50 人以下團隊或企業概念驗證測試。包含最多 50 名使用者、社群論壇與 Discord 支援、標準日誌 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100,000 次請求，每次請求 10 ms CPU 時間。超出後需付費。 | 約 TWD 44,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間，以及 1 TB 網路傳出流量 (N | 約 TWD 14,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100,000 次請求、13,000 GB-s 持續時間、50M 行 SQL 讀取、100K 行 SQL 寫入、5 GB SQL  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 10 分鐘瀏覽器使用時間，並支援 3 個並行瀏覽器。 | 約 TWD 40,000（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100k 次請求、每次呼叫 10 ms CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月免費 10 GB-month 標準儲存、1 million 標準 Class A 操作、10 million 標準 Class B 操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 分享 $10,000 USDG 獎金池、新加坡 VIP 演唱會套間門票及 Kraken VIP 邀請資格 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken xStocks 兌換促銷](https://blog.kraken.com/) | Crypto | 將 bStocks 兌換為 xStocks 可獲得每月 0.25% 的促銷獎勵，獎勵以 xStocks 支付 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Kraken xStocks Trading Challenge](https://blog.kraken.com/) | Crypto | 在 Kraken Pro 參與 xStocks 交易挑戰，總獎金池最高達 $100,000 | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken F1 周邊贈品活動](https://blog.kraken.com/) | Crypto | 贏取阿斯拉特贊助的威廉姆斯 F1 車隊簽名版複製車 halo | 約 TWD 50,000（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd Dedicated Servers 15%  lifetime discount](https://www.racknerd.com/specials/) | VPS/雲服務 | Save 15% off for life on all dedicated servers using promo code: 15OFF | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS New Specials Pricing](https://www.racknerd.com/specials/) | VPS/雲服務 | New VPS specials with pricing from $21.99/yr (1GB) up to $119.99/yr (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AdminBolt 30-day free trial](https://www.racknerd.com/specials/) | VPS/雲服務 | AdminBolt hosting control panel can be installed via ctrl in one click | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -33,3 +21,15 @@
 | [Humble Bundle 黑五商店優惠 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，包含 Hollow Knight: Silksong (-25%)、Hello Neighbor: Hide and Se | 約 TWD 1,450（AI 估） | 長期活動 | AI 預審通過 |
 | [Humble Bundle Pay What You Want 慈善捆綁包](https://www.humblebundle.com/) | 軟體/數位服務 | 多款捆綁包採用「隨意付現」(Pay What You Want) 模式，例如 Ultimate AI Agents and Applicat | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Claude 年繳訂閱折扣](https://claude.com/pricing) | AI 工具 | Pro 方案年繳每月 $17，總計 $200 預付，相較於月繳 $20 有折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供個人或休閒專案使用的免費方案，費用為 $0/月。包含：無限量 DDoS 防護、CDN、Universal SSL 憑證、WAF 等。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Zero Trust 免費方案 (Teams under 50 users)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 針對 50 人以下團隊或企業概念驗證提供免費服務，價格為 $0 forever。包含社群論壇與 Discord 支援、標準日誌保留期最長 2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 100k 請求、10 ms/request 的 CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路出口流量。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 100,000 請求、13,000 GB-s 持續時間、50M SQL 讀取、100K SQL 寫入、5 GB SQL 儲存數據、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 分鐘瀏覽器運行時間，同時可執行 3 個瀏覽器。 | 約 TWD 225（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 100k 請求、10 ms/調用 CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB 標準儲存空間、100 萬次 Class A 操作、1,000 萬次 Class B 操作。 | 約 TWD 162（AI 估） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 提供新加坡 VIP 演唱會套裝門票、Kraken VIP 邀請，以及總額 $10,000 USDG 作為分享獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Prop 節慶抽獎活動](https://blog.kraken.com/) | Crypto | 提供總額 $50,000 的現金獎品。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken 簽名版阿特拉斯 F1 賽車複製品抽獎](https://blog.kraken.com/) | Crypto | 提供贏取簽名版阿特拉斯威廉姆斯 F1 賽車複製品機艙環的資格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken xStocks 轉換促銷活動](https://blog.kraken.com/) | Crypto | 將 bStocks 交換為 xStocks，每月可獲得以 xStocks 支付的 0.25% 促銷獎金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
