@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-15T04:05:18.524Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-15T06:05:23.783Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,11 +45,6 @@
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 贏取100萬港元 (Win HKD 1m!) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw 返現](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達11%返現 (Up to 11% Rebate) | 約 TWD 830（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank 購物優惠](https://bank.za.group/en/promotions) | 海外銀行/卡 | 買一送一 (Buy 1 Get 1 Free) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費，無需信用卡。包含 100 個專案；每個專案每月 100 CU 小時；每個專案 1 GB 儲存空間；每個專案 5 GB 流量；支援最 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 早期階級新創企業方案](https://neon.com/pricing) | VPS/雲服務 | 提供最高 100,000 美元 (100k) 的點數/信貸 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元，包含無限 API 請求、每月 50,000 名月活躍用戶、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion Free 方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供免費方案，價格為每月每席位 $0。包含有限的儲存空間、Notion AI 功能測試、Notion AI 試用、基本表單、公開網頁、基本網 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式，可節省最多 20% 的費用。 | 約 TWD 11,000（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的免費方案，適用於個人或業餘專案。包含快取與易用的 DNS、無限量的 DDoS 防護、CDN、通用 SSL 憑證、免費管理規 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare SASE / Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的免費方案，適用於 50 人以下團隊或企業概念驗證測試。包含最多 50 名使用者、社群論壇與 Discord 支援、標準日誌 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100,000 次請求，每次請求 10 ms CPU 時間。超出後需付費。 | 約 TWD 44,200（AI 估） | 長期活動 | AI 預審通過 |
@@ -78,3 +73,8 @@
 | [Setapp 付費方案免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有月付方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 年繳折扣優惠](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最多可省下 40%（Save up to 40% yearly）。 | 約 TWD 1,175（AI 估） | 長期活動 | 待核實 |
 | [Setapp AI 額度贈點](https://setapp.com/pricing) | 軟體/數位服務 | Mac 或 Mac + iOS 方案提供 1,000 點 AI 額度（1,000 AI credits）；Power User 方案提供 2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0 方案，包含 100 個專案、每專案每月 100 CU-hrs、1 GB 儲存空間、5 GB 出口流量，以及 5 GB 物件儲存。 | 約 TWD 250（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100,000 的信用額度（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元。包含無限 API 請求、每月 50,000 名活躍用戶 (MAU)、500 MB 資料庫大小、共享 CPU 與 500 MB | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Humble Bundle 黑五商店優惠 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，包含 Hollow Knight: Silksong (-25%)、Hello Neighbor: Hide and Se | 約 TWD 1,450（AI 估） | 長期活動 | AI 預審通過 |
+| [Humble Bundle Pay What You Want 慈善捆綁包](https://www.humblebundle.com/) | 軟體/數位服務 | 多款捆綁包採用「隨意付現」(Pay What You Want) 模式，例如 Ultimate AI Agents and Applicat | 免費（價值視使用而定） | 長期活動 | 待核實 |
