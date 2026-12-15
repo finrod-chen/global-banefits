@@ -1896,155 +1896,6 @@
     }
   },
   {
-    "id": "za-bank-promo-20261203-1",
-    "sourceId": "za-bank-promo",
-    "name": "ZA Bank Millionaire PowerDraw",
-    "category": "banking",
-    "summary": "贏取100萬港元 (Win HKD 1m!)",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://bank.za.group/en/promotions",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-12-03T14:05:43.927Z",
-    "lastVerified": "2026-12-03",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-03T16:05:29.357Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "該活動結合了高額現金獎勵與消費回扣，性質混合且缺乏明確的單一優惠分類定義。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Millionaire PowerDraw: Win HKD 1m! PowerDraw Up to 11% Rebate",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "100"
-      ]
-    }
-  },
-  {
-    "id": "za-bank-promo-20261203-2",
-    "sourceId": "za-bank-promo",
-    "name": "ZA Bank PowerDraw 返現",
-    "category": "banking",
-    "summary": "高達11%返現 (Up to 11% Rebate)",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://bank.za.group/en/promotions",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-12-03T14:05:43.927Z",
-    "lastVerified": "2026-12-03",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-03T16:05:29.357Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面文字明確標示該項為 Special Offers 下的限時促銷活動，提供最高 11% 的回扣（Rebate）。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "PowerDraw Up to 11% Rebate",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 830,
-      "basis": "ai-estimate",
-      "note": "僅知有 11% 回扣率，無基礎金額。保守估算以一般港幣 10,000 元（約 430 台幣）交易額計算，11% 約為 47 台幣，若為年度累計或更高額度則可能達 830 台幣，此為基於常見消費額度的極保守估計。",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "za-bank-promo-20261203-3",
-    "sourceId": "za-bank-promo",
-    "name": "ZA Bank 購物優惠",
-    "category": "banking",
-    "summary": "買一送一 (Buy 1 Get 1 Free)",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://bank.za.group/en/promotions",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-12-03T14:05:43.927Z",
-    "lastVerified": "2026-12-03",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-03T16:05:29.357Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出「Buy 1 Get 1 Free」屬於購物類別的限時或特定優惠方案，而非常態定價。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Buy 1 Get 1 Free",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "neon-pricing-20261215-1",
     "sourceId": "neon-pricing",
     "name": "Neon 免費方案",
@@ -3669,7 +3520,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-15T14:28:26.704Z",
     "lastVerified": "2026-12-15",
     "risks": "額度受 AWS Promotional Credit 條款與細則約束；申請後需等待 5-10 個工作日上級通知；All AWS Activate Credits are in USD",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-15T16:05:20.903Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面提供針對初創企業的新戶獎勵額度（Credits）",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "setapp-pricing-20261215-1",
@@ -3698,7 +3574,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-15T14:28:44.500Z",
     "lastVerified": "2026-12-15",
     "risks": "免費試用後將自動轉為付費訂閱，除非在試用期結束前取消。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-15T16:05:20.903Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出所有方案均提供 7 天免費試用及 AI 積分，屬於典型的試用與額度優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Secure payment encryption",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 180,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者選擇最基礎的 Mac 方案 ($14.99/月) 進行 7 天試用，保守估算其約 1 周的使用價值或避開的潛在訂閱成本約為 180 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261215-2",
@@ -3727,6 +3634,200 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-15T14:28:44.500Z",
     "lastVerified": "2026-12-15",
     "risks": "年繳一次性扣款。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T16:05:20.903Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是一般付費方案的定價結構，說明年繳比月繳便宜的比例，屬於常態定價機制而非限時優惠活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 40% yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1200,
+      "basis": "ai-estimate",
+      "note": "以最低價的年繳方案 $14.99/mo 計算，一年總額約 $179.88。一般月繳價通常為 $19.99/mo (因為節省40%的說法通常基於月繳轉年繳的常見定價邏輯，或推斷其月繳基準價約 $19.99)，差異約 $60。但由於頁面未直接給出月繳對照價，此處採用保守估算：假設月繳價為 $19.99，年繳節省約 $60 USD，換算台幣約 1800-1900。若以更保守角度，僅計算明確列出的年繳價與常見月繳價之差，約為 60 USD x 30 = 1800 TWD。然而題目要求保守估算，且未提供月繳價格，僅知年繳價。若無月繳價格，無法精確計算節省金額。但「Save up to 40% yearl",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "za-bank-promo-20261215-1",
+    "sourceId": "za-bank-promo",
+    "name": "ZA Bank Millionaire PowerDraw",
+    "category": "banking",
+    "summary": "機會抽中 HKD 1,000,000 大獎",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "Hong Kong"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "登入 ZA Bank",
+      "參與 Millionaire PowerDraw 活動"
+    ],
+    "officialUrl": "https://bank.za.group/en/promotions",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-12-15T16:05:45.991Z",
+    "lastVerified": "2026-12-15",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-15T16:05:20.903Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出「Millionaire PowerDraw」作為特別優惠（Special Offers），提供中獎機會，屬於促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Millionaire PowerDraw: Win HKD 1m!",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Hong Kong’s No.1 Digital Bank",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "1000000"
+      ]
+    }
+  },
+  {
+    "id": "za-bank-promo-20261215-2",
+    "sourceId": "za-bank-promo",
+    "name": "ZA Bank PowerDraw Rebate",
+    "category": "banking",
+    "summary": "高達 11% 回饋 (Up to 11% Rebate)",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "Hong Kong"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 PowerDraw 活動"
+    ],
+    "officialUrl": "https://bank.za.group/en/promotions",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「ZA Bank 優惠頁」，待人工核實，提取時間 2026-12-15T16:05:45.991Z",
+    "lastVerified": "2026-12-15",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-15T16:05:20.903Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示為限時活動（PowerDraw）並提供高達11%的消費回饋，屬於限時折扣或促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "PowerDraw Up to 11% Rebate",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Hong Kong’s No.1 Digital Bank",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261215-1",
+    "sourceId": "wise-home",
+    "name": "Wise 免費帳戶",
+    "category": "banking",
+    "summary": "免費開立個人現鈔帳戶（Open a free account）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Open a free account」或「Sign up」",
+      "完成註冊流程"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-15T16:06:03.215Z",
+    "lastVerified": "2026-12-15",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-15T16:05:20.903Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供免費開立帳戶的服務。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open a free account",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   }
 ]
