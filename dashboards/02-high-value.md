@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T12:05:28.378Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T14:05:23.605Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -79,11 +79,5 @@
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 個人使用者可使用免費方案（$0/席/月），包含有限儲存空間、Notion AI 試用、基礎表單、資料庫等功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion AI 試用](https://www.notion.com/pricing) | 軟體/數位服務 | Plus 及以上方案包含 Notion AI 試用，可使用 AI 生成文件或自動填充資料庫等功能。 | 約 TWD 14,400（AI 估） | 長期活動 | 待核實 |
 | [Gate 新用戶註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Launchpool #389 XAUT 質押空投](https://www.gate.com/announcements) | Crypto | 質押 BTC、ETH 或 XAUT 以獲取空投機會 | 免費（價值視使用而定） | 2026-12-10 | 待核實 |
-| [Gate Prediction Markets 挑戰賽](https://www.gate.com/announcements) | Crypto | 完成 100 USDT 挑戰任務 | 約 TWD 3,200（AI 估） | 2026-12-04 | 待核實 |
-| [Gate BTC/ETH 質押利率提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年利率提升至最高 5.50% | 免費（價值視使用而定） | 2026-11-24 | 待核實 |
-| [Gate 半導體交易挑戰賽](https://www.gate.com/announcements) | Crypto | 交易 SOXL 與 SOXS 並分享 65,000 USDT 獎金池 | 約 TWD 2,080,000（AI 估） | 2026-12-11 | 待核實 |
-| [Gate CFD 黃金季節活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎勵池，最高可賺取 81,200 USDT | 免費（價值視使用而定） | 2026-12-09 | 待核實 |
-| [Gate Earn 限時利率提升節](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻可賺取最高 10% APR | 免費（價值視使用而定） | 2026-12-07 | 待核實 |
-| [Gate VIP 歡迎計劃第 11 輪](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試用水金等獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate VIP 歡迎計劃第 11 輪](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試用水金等獎勵 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate P2P 星空冬夜盛典](https://www.gate.com/announcements) | Crypto | 交易並慶祝以贏取 AirPods 和 USDT 獎金 | 免費（價值視使用而定） | 長期活動 | 待核實 |

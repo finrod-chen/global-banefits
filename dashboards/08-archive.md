@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T12:05:28.378Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T14:05:23.605Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -162,3 +162,9 @@
 | [KuCoin 內容挖礦獎勵](https://www.kucoin.com/announcement) | Crypto | endDate passed | 2026-12-15T14:27:43.904Z |
 | [GitHub Copilot Fusion 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-15T14:27:43.904Z |
 | [GitHub Copilot Fusion 使用量限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-16T04:05:16.463Z |
+| [Gate Launchpool #389 XAUT 質押空投](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-16T14:05:23.605Z |
+| [Gate Prediction Markets 挑戰賽](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-16T14:05:23.605Z |
+| [Gate BTC/ETH 質押利率提升](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-16T14:05:23.605Z |
+| [Gate 半導體交易挑戰賽](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-16T14:05:23.605Z |
+| [Gate CFD 黃金季節活動](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-16T14:05:23.605Z |
+| [Gate Earn 限時利率提升節](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-16T14:05:23.605Z |
