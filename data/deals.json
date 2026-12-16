@@ -2007,800 +2007,6 @@
     }
   },
   {
-    "id": "claude-pricing-20261216-1",
-    "sourceId": "claude-pricing",
-    "name": "Claude 年繳折扣",
-    "category": "ai",
-    "summary": "Pro 方案選擇年繳可享受折扣，價格為每個月 $17（年繳總計 $200 一次性付款），相較於月繳 $20 便宜 3 美元。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "進入 Claude 定價頁面",
-      "選擇 Pro 方案",
-      "選擇年繳（Annual）選項進行訂閱"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-16T00:05:58.264Z",
-    "lastVerified": "2026-12-16",
-    "risks": "需一次性支付全年年費（$200）",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T00:05:17.205Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是 Claude Pro 方案的標準定價結構，展示年繳方案相比月繳方案的價格差異，屬於常態定價機制。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Pro\nFor everyday work\n$17\nPer month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "3"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 115,
-      "basis": "ai-estimate",
-      "note": "每月節省 3 美元，一年節省 36 美元。按保守匯率 3.2 TWD/USD 換算，約為 115 新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "claude-pricing-20261216-2",
-    "sourceId": "claude-pricing",
-    "name": "Claude Max 方案 API 額度",
-    "category": "ai",
-    "summary": "訂閱 Max 方案（$100/月）可獲得每月 $100 的 API credits，用於在 Claude Platform 上構建應用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Max 方案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Claude Max 方案"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-16T00:05:58.264Z",
-    "lastVerified": "2026-12-16",
-    "risks": "需支付 Max 方案月費 $100",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T00:05:17.205Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是常態付費方案中內含的API額度，並非限時折扣、免費試用或新戶獎勵等促銷活動。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$100 a month in API credits to build on the Claude Platform † New",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Max For all-day work $100 Per month Try Claude Everything in Pro, plus: 5x Pro usage every 5 hours and every week* Fable included, up to half your weekly limit New $100 a month in API credits to build on the Claude Platform † New Early acce",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3200,
-      "basis": "explicit-amount",
-      "usd": 100,
-      "quote": "$100 a month in API credits to build on the Claude Platform † New",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "claude-pricing-20261216-3",
-    "sourceId": "claude-pricing",
-    "name": "Claude Ultra 方案 API 額度",
-    "category": "ai",
-    "summary": "訂閱 Ultra 方案（$200/月）可獲得每月 $200 的 API credits（較 Max 方案的 $100 提升），用於在 Claude Platform 上構建應用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Ultra 方案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Claude Ultra 方案"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-16T00:05:58.264Z",
-    "lastVerified": "2026-12-16",
-    "risks": "需支付 Ultra 方案月費 $200",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T00:05:17.205Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是一般付費訂閱方案中包含的常態權益，並非限時或專屬折扣優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$200\nPer month\nTry Claude\nEverything in Max, plus:\nNo 5-hour limit ‡\n10x Pro usage every week*\n$200 a month in API credits, up from $100 on Max † New",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Try Claude",
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400,
-      "basis": "explicit-amount",
-      "usd": 200,
-      "quote": "$200 a month in API credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "gate-announce-20261216-1",
-    "sourceId": "gate-announce",
-    "name": "Gate Sign up to claim 10,000+ USDT rewards",
-    "category": "crypto",
-    "summary": "註冊即可領取 10,000+ USDT 獎勵。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊帳戶"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-16T00:05:17.205Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標題明確指出註冊後可領取超過10,000 USDT的獎勵，符合新戶獎勵的定義。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sign up to claim 10,000+ USDT rewards",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 320000,
-      "basis": "explicit-amount",
-      "usd": 10000,
-      "quote": "10,000+ USDT rewards",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "gate-announce-20261216-2",
-    "sourceId": "gate-announce",
-    "name": "Gate Launchpool Project #389: XAUT (Tether Gold)",
-    "category": "crypto",
-    "summary": "Stake BTC, ETH, 或 XAUT 以獲取空投。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-10",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "Stake BTC, ETH, 或 XAUT"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-16T00:05:17.205Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動提供空投獎勵，符合免費方案或額度、試用、限時折扣、新戶獎勵、空投積分等定義",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Gate Launchpool Project #389: XAUT (Tether Gold). Stake BTC, ETH, or XAUT to Claim Airdrops",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gate-announce-20261216-3",
-    "sourceId": "gate-announce",
-    "name": "Gate Prediction Markets × Event Contracts: 100 USDT Challenge",
-    "category": "crypto",
-    "summary": "100 USDT 挑戰活動。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-04",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "參與 100 USDT 挑戰"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-16T00:05:17.205Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動為特定挑戰，提供參與者賺取獎勵的機會，屬於限時活動與獎勵類別。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Gate Prediction Markets × Event Contracts: 100 USDT Challenge",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3200,
-      "basis": "explicit-amount",
-      "usd": 100,
-      "quote": "100 USDT",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "gate-announce-20261216-4",
-    "sourceId": "gate-announce",
-    "name": "Gate Earn Limited-Time Rate-Up Fest",
-    "category": "crypto",
-    "summary": "達到淨存款門檻可賺取最高 10% APR。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須達到淨存款門檻。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-07",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "達到淨存款門檻",
-      "賺取最高 10% APR"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-16T00:05:17.205Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動標示為限時利率上調，且包含特定淨存款門檻要求。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Gate Earn Limited-Time Rate-Up Fest: Meet the Net Deposit Threshold to Earn Up to 10% APR",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Meet the Net Deposit Threshold",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gate-announce-20261216-5",
-    "sourceId": "gate-announce",
-    "name": "VIP Welcome Program, Round 11",
-    "category": "crypto",
-    "summary": "首次達到 VIP 5 級別即可領取 DJI Pocket 4、試點資金等獎勵。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "首次達到 VIP 5 級別。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "首次達到 VIP 5 級別",
-      "領取 DJI Pocket 4、試點資金"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-16T00:05:17.205Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是一個針對特定等級達標用戶的限時獎勵活動（Round 11）。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "VIP Welcome Program, Round 11: Reach VIP 5 for the First Time and Claim a DJI Pocket 4, Trial Funds,...",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Reach VIP 5 for the First Time",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gate-announce-20261216-6",
-    "sourceId": "gate-announce",
-    "name": "Gate Social Growth Points Grand Draw Round 28",
-    "category": "crypto",
-    "summary": "抽獎 5,000 USDT 及其他獎勵。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "參與 Social Growth Points 抽獎"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-16T02:05:24.450Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動涉及抽獎空投與積分獎勵，符合空投積分類別定義。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Gate Social Growth Points Grand Draw Round 28: Draw 5,000 USDT and More",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 160000,
-      "basis": "explicit-amount",
-      "usd": 5000,
-      "quote": "Gate Social Growth Points Grand Draw Round 28: Draw 5,000 USDT and More",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "gate-announce-20261216-7",
-    "sourceId": "gate-announce",
-    "name": "Gate Initial Listing: Genlayer (GEN)",
-    "category": "crypto",
-    "summary": "上線 Genlayer (GEN) 現貨交易、Convert 交易及 Launchpool。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "交易 Genlayer (GEN)"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-16T02:05:24.450Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該優惠為新幣種上線並提供 Launchpool 空投參與機會，屬於新幣激勵活動。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Initial Listing: Gate to List Genlayer (GEN) Spot Trading, Convert Trading and Launch Launchpool",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gate-announce-20261216-8",
-    "sourceId": "gate-announce",
-    "name": "CandyDrop 196th: CandyDrop x Extended (XTEN)",
-    "category": "crypto",
-    "summary": "交易並邀請朋友分享 354,426 XTEN。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需要交易並邀請朋友。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "交易",
-      "邀請朋友分享 354,426 XTEN"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T02:05:24.450Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提及「CandyDrop」活動，為收集糖果以獲得空投（空投積分類促銷活動）。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "numbers-missing",
-        "quote-missing"
-      ],
-      "numbersMissing": [
-        "354426"
-      ]
-    }
-  },
-  {
-    "id": "gate-announce-20261216-9",
-    "sourceId": "gate-announce",
-    "name": "Gate Web3 Perp Trading Promotion Challenge",
-    "category": "crypto",
-    "summary": "交易並分享可分得 4,500 USDT。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需要交易並分享。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "交易",
-      "分享以分得 4,500 USDT"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T02:05:24.450Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面內容僅為導覽選單與公告列表標題，未包含「Gate Web3 Perp Trading Promotion Challenge」活動的具體規則、獎勵額度或參與條件，無法判斷為有效優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "numbers-missing",
-        "quote-missing"
-      ],
-      "numbersMissing": [
-        "4500"
-      ]
-    }
-  },
-  {
-    "id": "gate-announce-20261216-10",
-    "sourceId": "gate-announce",
-    "name": "Staking New User Rewards Phase 10",
-    "category": "crypto",
-    "summary": "USDT 可享受 100% APR。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "僅限新用戶。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "作為新用戶參與 Staking"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T02:05:24.450Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面未提供與「Staking New User Rewards Phase 10」或「100% APR」相關的內容，無法確認優惠類型。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gate-announce-20261216-11",
-    "sourceId": "gate-announce",
-    "name": "Gate ETF Welcome Back Rewards",
-    "category": "crypto",
-    "summary": "再次交易可賺取最高 120 USDT。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需要再次交易。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "再次交易以賺取最高 120 USDT"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T00:06:34.989Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T02:05:24.450Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面內容為 Gate 公告首頁，僅列出活動連結與標題，未包含特定優惠活動的詳細條款、金額或資格要求，無法確認該草稿描述的優惠性質。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "numbers-missing",
-        "quote-missing"
-      ],
-      "numbersMissing": [
-        "120"
-      ]
-    }
-  },
-  {
     "id": "copilot-plans-20261216-2",
     "sourceId": "copilot-plans",
     "name": "GitHub Copilot 學生方案",
@@ -4613,7 +3819,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-16T10:05:55.996Z",
     "lastVerified": "2026-12-16",
     "risks": "年繳通常需一次性支付全年費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T12:05:28.378Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面說明年繳比月繳節省高達 20% 屬於常態的支付模式價格結構，而非限時或特別活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261216-2",
@@ -4641,7 +3880,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-16T10:05:55.996Z",
     "lastVerified": "2026-12-16",
     "risks": "檔案上傳大小限制為 5 MB，總檔案儲存空間限制為 512 MB",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-16T12:05:28.378Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目屬於 Notion 針對個人使用者的免費方案，提供基本功能供無償使用。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$0 per seat / month\nFor individuals to organize personal projects and life.\nSign up",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261216-3",
@@ -4670,6 +3929,480 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-16T10:05:55.996Z",
     "lastVerified": "2026-12-16",
     "risks": "AI 使用量可能受每月標準信用點（Standard credits）或選擇信用點（Select credits）限制",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T12:05:28.378Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示的「Notion AI 試用」是付費方案（Plus 及以上）中的常態功能，而非限時優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Trial AI capabilities like generating docs, or autofilling databases",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "$10 per seat / month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 14400,
+      "basis": "ai-estimate",
+      "note": "估算 Plus 方案的月費為 10 美元，換算新台幣約 320 元，一年總計約 3840 元，扣除 30% 稅金約 5000 元。但此處為保守估算該「功能」本身的價值，若無獨立定價，僅估算訂閱該方案所需的成本作為參考，故依保守原則給予訂閱費用估算。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "gate-announce-20261216-1",
+    "sourceId": "gate-announce",
+    "name": "Gate 新用戶註冊獎勵",
+    "category": "crypto",
+    "summary": "註冊即可領取 10,000+ USDT 獎勵",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "註冊帳戶",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊頁面的 Sign up to claim 10,000+ USDT rewards"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T12:07:02.443Z",
+    "lastVerified": "2026-12-16",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-16T12:05:28.378Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面內容明確指出註冊帳戶即可領取超過 10,000 的 USDT 獎勵，屬於典型的新用戶註冊獎勵活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sign up to claim 10,000+ USDT rewards",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sign up to claim 10,000+ USDT rewards",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320000,
+      "basis": "explicit-amount",
+      "usd": 10000,
+      "quote": "Sign up to claim 10,000+ USDT rewards",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "gate-announce-20261216-2",
+    "sourceId": "gate-announce",
+    "name": "Gate Launchpool #389 XAUT 質押空投",
+    "category": "crypto",
+    "summary": "質押 BTC、ETH 或 XAUT 以獲取空投機會",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "持有並質押 BTC、ETH 或 XAUT",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-10",
+    "ongoing": false,
+    "steps": [
+      "參與 Gate Launchpool Project #389",
+      "質押指定的代幣 (BTC, ETH, XAUT)"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T12:07:02.443Z",
+    "lastVerified": "2026-12-16",
+    "risks": "質押期間可能面臨市場價格波動風險",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T12:05:28.378Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動透過質押代幣來獲取空投獎勵，屬於典型的新幣空投或積分獎勵機制。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Launchpool Project #389: XAUT (Tether Gold). Stake BTC, ETH, or XAUT to Claim Airdrops",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Stake BTC, ETH, or XAUT to Claim Airdrops",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "expired",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "gate-announce-20261216-3",
+    "sourceId": "gate-announce",
+    "name": "Gate Prediction Markets 挑戰賽",
+    "category": "crypto",
+    "summary": "完成 100 USDT 挑戰任務",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需完成特定交易挑戰（100 USDT）",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-04",
+    "ongoing": false,
+    "steps": [
+      "參與 Gate Prediction Markets 活動",
+      "完成 Event Contracts 交易挑戰"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T12:07:02.443Z",
+    "lastVerified": "2026-12-16",
+    "risks": "預測市場存在價格走勢判斷錯誤的風險",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T12:05:28.378Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "標題明確標示為 Challenge（挑戰賽），屬於參與活動可獲獎勵的行銷優惠類型。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Prediction Markets × Event Contracts: 100 USDT Challenge",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Gate Prediction Markets × Event Contracts: 100 USDT Challenge",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "2026-12-04",
+          "found": false
+        }
+      ],
+      "flags": [
+        "expired",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "Gate Prediction Markets × Event Contracts: 100 USDT Challenge",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "gate-announce-20261216-4",
+    "sourceId": "gate-announce",
+    "name": "Gate BTC/ETH 質押利率提升",
+    "category": "crypto",
+    "summary": "BTC 和 ETH 質押年利率提升至最高 5.50%",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "持有並質押 BTC 或 ETH",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-11-24",
+    "ongoing": false,
+    "steps": [
+      "將 BTC 或 ETH 存入 Earn 質押產品"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T12:07:02.443Z",
+    "lastVerified": "2026-12-16",
+    "risks": "資產價格波動風險及鎖定期限制",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T12:05:28.378Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅列出利率資訊，未明確說明是否為限時優惠或一般常態服務。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Raises BTC and ETH Staking APRs: Up to 5.50%",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Stake BTC, ETH, or XAUT to Claim Airdrops",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "2026-11-24",
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "expired",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "gate-announce-20261216-5",
+    "sourceId": "gate-announce",
+    "name": "Gate 半導體交易挑戰賽",
+    "category": "crypto",
+    "summary": "交易 SOXL 與 SOXS 並分享 65,000 USDT 獎金池",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "交易 SOXL 和 SOXS 標的",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-11",
+    "ongoing": false,
+    "steps": [
+      "在 Gate 交易 SOXL 或 SOXS 相關合約或現貨",
+      "累積交易量以分得獎金"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T12:07:02.443Z",
+    "lastVerified": "2026-12-16",
+    "risks": "槓桿交易的高風險及市場波動",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T12:05:28.378Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個有明確獎金池的限時交易挑戰活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Semiconductor Trading Challenge: Trade SOXL & SOXS to Share 65,000 USDT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Trade SOXL & SOXS",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "2026-12-11",
+          "found": false
+        }
+      ],
+      "flags": [
+        "expired",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2080000,
+      "basis": "explicit-amount",
+      "usd": 65000,
+      "quote": "65,000 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "gate-announce-20261216-6",
+    "sourceId": "gate-announce",
+    "name": "Gate CFD 黃金季節活動",
+    "category": "crypto",
+    "summary": "解鎖 500,000 USDT 獎勵池，最高可賺取 81,200 USDT",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "參與 CFD 交易活動",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-09",
+    "ongoing": false,
+    "steps": [
+      "交易 CFD 產品以累積活動分數或交易量",
+      "達成目標以解鎖獎勵"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T12:07:02.443Z",
+    "lastVerified": "2026-12-16",
+    "risks": "CFD 槓桿交易的高風險",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261216-7",
+    "sourceId": "gate-announce",
+    "name": "Gate Earn 限時利率提升節",
+    "category": "crypto",
+    "summary": "達到淨存款門檻可賺取最高 10% APR",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "滿足淨存款門檻",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-07",
+    "ongoing": false,
+    "steps": [
+      "將資金存入 Gate Earn 指定產品",
+      "確保淨存款額達到活動要求的門檻"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T12:07:02.443Z",
+    "lastVerified": "2026-12-16",
+    "risks": "未達門檻可能無法享受高利率，資產價格波動風險",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261216-8",
+    "sourceId": "gate-announce",
+    "name": "Gate VIP 歡迎計劃第 11 輪",
+    "category": "crypto",
+    "summary": "首次達到 VIP 5 等級可領取 DJI Pocket 4、試用水金等獎勵",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "首次達到 VIP 5 等級",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "提升交易等級至 VIP 5",
+      "領取對應的實物與數字獎勵"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T12:07:02.443Z",
+    "lastVerified": "2026-12-16",
+    "risks": "VIP 等級評估可能涉及歷史交易量與資產價值，存在波動導致等級變動的風險",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261216-9",
+    "sourceId": "gate-announce",
+    "name": "Gate P2P 星空冬夜盛典",
+    "category": "crypto",
+    "summary": "交易並慶祝以贏取 AirPods 和 USDT 獎金",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "參與 P2P 交易",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 Gate P2P 市場進行交易",
+      "根據活動規則參與抽獎或排名以贏取獎品"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-16T12:07:02.443Z",
+    "lastVerified": "2026-12-16",
+    "risks": "P2P 交易涉及對方信用風險及資金掛起風險",
     "status": "pending"
   }
 ]

@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T10:05:24.958Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T12:05:28.378Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -44,20 +44,6 @@
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會抽中 HKD 1,000,000 大獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達 11% 回饋 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Claude 年繳折扣](https://claude.com/pricing) | AI 工具 | Pro 方案選擇年繳可享受折扣，價格為每個月 $17（年繳總計 $200 一次性付款），相較於月繳 $20 便宜 3 美元。 | 約 TWD 115（AI 估） | 長期活動 | 待核實 |
-| [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲得每月 $100 的 API credits，用於在 Claude Platform 上構建應用。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲得每月 $200 的 API credits（較 Max 方案的 $100 提升），用於在 Cla | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
-| [Gate Sign up to claim 10,000+ USDT rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Launchpool Project #389: XAUT (Tether Gold)](https://www.gate.com/announcements) | Crypto | Stake BTC, ETH, 或 XAUT 以獲取空投。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Prediction Markets × Event Contracts: 100 USDT Challenge](https://www.gate.com/announcements) | Crypto | 100 USDT 挑戰活動。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Earn Limited-Time Rate-Up Fest](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻可賺取最高 10% APR。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [VIP Welcome Program, Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 級別即可領取 DJI Pocket 4、試點資金等獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Social Growth Points Grand Draw Round 28](https://www.gate.com/announcements) | Crypto | 抽獎 5,000 USDT 及其他獎勵。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Initial Listing: Genlayer (GEN)](https://www.gate.com/announcements) | Crypto | 上線 Genlayer (GEN) 現貨交易、Convert 交易及 Launchpool。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [CandyDrop 196th: CandyDrop x Extended (XTEN)](https://www.gate.com/announcements) | Crypto | 交易並邀請朋友分享 354,426 XTEN。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Web3 Perp Trading Promotion Challenge](https://www.gate.com/announcements) | Crypto | 交易並分享可分得 4,500 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Staking New User Rewards Phase 10](https://www.gate.com/announcements) | Crypto | USDT 可享受 100% APR。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate ETF Welcome Back Rewards](https://www.gate.com/announcements) | Crypto | 再次交易可賺取最高 120 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供免費的 Network & CDN 服務，價格為 $0/月，包含無限 DDoS 防護、CDN、Universal SSL 憑證、免費管理 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | Zero Trust 服務提供免費方案，適用於 50 人以下團隊或企業概念驗證測試，價格為 $0 forever（永久免費），包含最多 50 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -90,5 +76,14 @@
 | [Humble Bundle 黑色星期五促銷 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如：Hollow Knight Silksong 75% 折扣 ($14.99)、Rogue Legacy 2 60%  | 約 TWD 225（AI 估） | 長期活動 | 待核實 |
 | [Humble Choice 會員年繳優惠](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員月費 $14.99，選擇年繳方案每月費用低於 $13 USD。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳 8 折優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳支付模式，可節省高達 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 個人使用者可使用免費方案（$0/席/月），包含有限儲存空間、Notion AI 試用、基礎表單、資料庫等功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion AI 試用](https://www.notion.com/pricing) | 軟體/數位服務 | Plus 及以上方案包含 Notion AI 試用，可使用 AI 生成文件或自動填充資料庫等功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 個人使用者可使用免費方案（$0/席/月），包含有限儲存空間、Notion AI 試用、基礎表單、資料庫等功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Notion AI 試用](https://www.notion.com/pricing) | 軟體/數位服務 | Plus 及以上方案包含 Notion AI 試用，可使用 AI 生成文件或自動填充資料庫等功能。 | 約 TWD 14,400（AI 估） | 長期活動 | 待核實 |
+| [Gate 新用戶註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Launchpool #389 XAUT 質押空投](https://www.gate.com/announcements) | Crypto | 質押 BTC、ETH 或 XAUT 以獲取空投機會 | 免費（價值視使用而定） | 2026-12-10 | 待核實 |
+| [Gate Prediction Markets 挑戰賽](https://www.gate.com/announcements) | Crypto | 完成 100 USDT 挑戰任務 | 約 TWD 3,200（AI 估） | 2026-12-04 | 待核實 |
+| [Gate BTC/ETH 質押利率提升](https://www.gate.com/announcements) | Crypto | BTC 和 ETH 質押年利率提升至最高 5.50% | 免費（價值視使用而定） | 2026-11-24 | 待核實 |
+| [Gate 半導體交易挑戰賽](https://www.gate.com/announcements) | Crypto | 交易 SOXL 與 SOXS 並分享 65,000 USDT 獎金池 | 約 TWD 2,080,000（AI 估） | 2026-12-11 | 待核實 |
+| [Gate CFD 黃金季節活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎勵池，最高可賺取 81,200 USDT | 免費（價值視使用而定） | 2026-12-09 | 待核實 |
+| [Gate Earn 限時利率提升節](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻可賺取最高 10% APR | 免費（價值視使用而定） | 2026-12-07 | 待核實 |
+| [Gate VIP 歡迎計劃第 11 輪](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試用水金等獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate P2P 星空冬夜盛典](https://www.gate.com/announcements) | Crypto | 交易並慶祝以贏取 AirPods 和 USDT 獎金 | 免費（價值視使用而定） | 長期活動 | 待核實 |
