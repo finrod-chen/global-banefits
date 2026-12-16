@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T02:05:24.450Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T04:05:16.463Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -161,3 +161,4 @@
 | [GitHub Copilot Fusion 使用量 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-15T04:05:18.524Z |
 | [KuCoin 內容挖礦獎勵](https://www.kucoin.com/announcement) | Crypto | endDate passed | 2026-12-15T14:27:43.904Z |
 | [GitHub Copilot Fusion 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-15T14:27:43.904Z |
+| [GitHub Copilot Fusion 使用量限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-16T04:05:16.463Z |

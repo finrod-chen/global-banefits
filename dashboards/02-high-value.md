@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T02:05:24.450Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T04:05:16.463Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,12 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 提供新加坡 VIP 演唱會套裝門票、Kraken VIP 邀請，以及總額 $10,000 USDG 作為分享獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken Prop 節慶抽獎活動](https://blog.kraken.com/) | Crypto | 提供總額 $50,000 的現金獎品。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken 簽名版阿特拉斯 F1 賽車複製品抽獎](https://blog.kraken.com/) | Crypto | 提供贏取簽名版阿特拉斯威廉姆斯 F1 賽車複製品機艙環的資格。 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Kraken xStocks 轉換促銷活動](https://blog.kraken.com/) | Crypto | 將 bStocks 交換為 xStocks，每月可獲得以 xStocks 支付的 0.25% 促銷獎金。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GenLayer (GEN) 上架贈送活動](https://www.kucoin.com/announcement) | Crypto | GenLayer (GEN) 上架贈送活動，總計贈送 1,672,000 GEN | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [RackNerd 獨立伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有獨立伺服器 15% 的永久折扣 (Save 15% off for life on all de | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 美元的 AWS 推廣額度（Credits）。其中「Activate Founders」階層最高 $5,000，「 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 所有付費方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用期，試用期間可獲得 1,000 或 2,000 AI  | 約 TWD 180（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp Annual Plan Discount](https://setapp.com/pricing) | 軟體/數位服務 | 年繳方案最高可節省 40% 的費用（'Save up to 40% yearly'）。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
@@ -77,13 +71,15 @@
 | [Gate Web3 Perp Trading Promotion Challenge](https://www.gate.com/announcements) | Crypto | 交易並分享可分得 4,500 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Staking New User Rewards Phase 10](https://www.gate.com/announcements) | Crypto | USDT 可享受 100% APR。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate ETF Welcome Back Rewards](https://www.gate.com/announcements) | Crypto | 再次交易可賺取最高 120 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 使用量限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣，持續至 12 月 31 日。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供免費的 Network & CDN 服務，價格為 $0/月，包含無限 DDoS 防護、CDN、Universal SSL 憑證、免費管理 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | Zero Trust 服務提供免費方案，適用於 50 人以下團隊或企業概念驗證測試，價格為 $0 forever（永久免費），包含最多 50 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 服務提供免費額度：每日 100,000 次請求（requests）及每請求 10 ms CPU 時間，超出部分按用量付費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Containers 服務提供免費額度：每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Durable Objects 提供免費額度：每日 100,000 次請求、每日 13,000 GB-s 持續時間、每日 50M SQL 讀 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存提供免費額度：每月 10 GB Standard Storage、每月 100 萬次 Class A 操作、每月 1000 萬 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | Zero Trust 服務提供免費方案，適用於 50 人以下團隊或企業概念驗證測試，價格為 $0 forever（永久免費），包含最多 50 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 服務提供免費額度：每日 100,000 次請求（requests）及每請求 10 ms CPU 時間，超出部分按用量付費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Containers 服務提供免費額度：每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Durable Objects 提供免費額度：每日 100,000 次請求、每日 13,000 GB-s 持續時間、每日 50M SQL 讀 | 約 TWD 18,500（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存提供免費額度：每月 10 GB Standard Storage、每月 100 萬次 Class A 操作、每月 1000 萬 | 約 TWD 8,850（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 提供免費額度：每日 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 提供免費額度：每日 100,000 次請求、每次調用 10 ms CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GenLayer (GEN) Listing Campaign — 1,672,000 GEN Giveaway](https://www.kucoin.com/announcement) | Crypto | GenLayer (GEN) 上幣活動，包含 1,672,000 GEN 贈送活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 提供新加坡 VIP 音樂會 VIP 包廂門票、Kraken VIP 邀請，以及 10,000 USDG 獎金池共享。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 參與節日抽獎活動，總獎金池為 50,000 美元現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
