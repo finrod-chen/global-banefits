@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T04:05:16.463Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T06:05:17.013Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,6 +24,6 @@
 | [Gate Web3 Perp Trading Promotion Challenge](https://www.gate.com/announcements) | Crypto | 交易並分享可分得 4,500 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Staking New User Rewards Phase 10](https://www.gate.com/announcements) | Crypto | USDT 可享受 100% APR。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate ETF Welcome Back Rewards](https://www.gate.com/announcements) | Crypto | 再次交易可賺取最高 120 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GenLayer (GEN) Listing Campaign — 1,672,000 GEN Giveaway](https://www.kucoin.com/announcement) | Crypto | GenLayer (GEN) 上幣活動，包含 1,672,000 GEN 贈送活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 提供新加坡 VIP 音樂會 VIP 包廂門票、Kraken VIP 邀請，以及 10,000 USDG 獎金池共享。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 參與節日抽獎活動，總獎金池為 50,000 美元現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GenLayer (GEN) Listing Campaign — 1,672,000 GEN Giveaway](https://www.kucoin.com/announcement) | Crypto | GenLayer (GEN) 上幣活動，包含 1,672,000 GEN 贈送活動 | 約 TWD 500,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 提供新加坡 VIP 音樂會 VIP 包廂門票、Kraken VIP 邀請，以及 10,000 USDG 獎金池共享。 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 參與節日抽獎活動，總獎金池為 50,000 美元現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |

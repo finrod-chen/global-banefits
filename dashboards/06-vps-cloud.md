@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T04:05:16.463Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T06:05:17.013Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 美元的 AWS 推廣額度（Credits）。其中「Activate Founders」階層最高 $5,000，「 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活躍使用者 (MAUs)、500 MB 資料庫大小、5 GB egress、1 GB 檔案儲存、500, | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算金贈額](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro, Team, Enterprise) 每月包含 $10 的計算金贈額 (compute credits)，可用於抵銷一個 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個計算實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個計算實例 (如 Micro 實例) 免費，其他實例或更高階規格需付費。 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
@@ -24,5 +23,6 @@
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Containers 服務提供免費額度：每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Durable Objects 提供免費額度：每日 100,000 次請求、每日 13,000 GB-s 持續時間、每日 50M SQL 讀 | 約 TWD 18,500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存提供免費額度：每月 10 GB Standard Storage、每月 100 萬次 Class A 操作、每月 1000 萬 | 約 TWD 8,850（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 提供免費額度：每日 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 提供免費額度：每日 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 提供免費額度：每日 100,000 次請求、每次調用 10 ms CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 創投額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（USD）的 AWS 促銷積分。針對不同階段的新創企業：自資（Activate Founders）最高可獲 5 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |

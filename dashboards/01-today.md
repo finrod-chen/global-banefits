@@ -1,15 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T04:05:16.463Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T06:05:17.013Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 美元的 AWS 推廣額度（Credits）。其中「Activate Founders」階層最高 $5,000，「 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 所有付費方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用期，試用期間可獲得 1,000 或 2,000 AI  | 約 TWD 180（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp Annual Plan Discount](https://setapp.com/pricing) | 軟體/數位服務 | 年繳方案最高可節省 40% 的費用（'Save up to 40% yearly'）。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會抽中 HKD 1,000,000 大獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達 11% 回饋 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開立個人現鈔帳戶（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活躍使用者 (MAUs)、500 MB 資料庫大小、5 GB egress、1 GB 檔案儲存、500, | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算金贈額](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro, Team, Enterprise) 每月包含 $10 的計算金贈額 (compute credits)，可用於抵銷一個 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個計算實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個計算實例 (如 Micro 實例) 免費，其他實例或更高階規格需付費。 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
@@ -40,8 +36,12 @@
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Containers 服務提供免費額度：每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Durable Objects 提供免費額度：每日 100,000 次請求、每日 13,000 GB-s 持續時間、每日 50M SQL 讀 | 約 TWD 18,500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存提供免費額度：每月 10 GB Standard Storage、每月 100 萬次 Class A 操作、每月 1000 萬 | 約 TWD 8,850（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 提供免費額度：每日 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 提供免費額度：每日 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 提供免費額度：每日 100,000 次請求、每次調用 10 ms CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GenLayer (GEN) Listing Campaign — 1,672,000 GEN Giveaway](https://www.kucoin.com/announcement) | Crypto | GenLayer (GEN) 上幣活動，包含 1,672,000 GEN 贈送活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 提供新加坡 VIP 音樂會 VIP 包廂門票、Kraken VIP 邀請，以及 10,000 USDG 獎金池共享。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 參與節日抽獎活動，總獎金池為 50,000 美元現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GenLayer (GEN) Listing Campaign — 1,672,000 GEN Giveaway](https://www.kucoin.com/announcement) | Crypto | GenLayer (GEN) 上幣活動，包含 1,672,000 GEN 贈送活動 | 約 TWD 500,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Kraken APAC Trading Challenge](https://blog.kraken.com/) | Crypto | 提供新加坡 VIP 音樂會 VIP 包廂門票、Kraken VIP 邀請，以及 10,000 USDG 獎金池共享。 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
+| [Kraken Prop Holiday Sweepstakes](https://blog.kraken.com/) | Crypto | 參與節日抽獎活動，總獎金池為 50,000 美元現金。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits 創投額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（USD）的 AWS 促銷積分。針對不同階段的新創企業：自資（Activate Founders）最高可獲 5 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp Mac 方案 7 天免費試用與 1,000 AI 額度](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac 方案（月費 $14.99）可享 7 天免費試用，並獲得 1,000 點 AI 額度。年繳可節省最高 40%。 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
+| [Setapp Mac + iOS 方案 7 天免費試用與 1,000 AI 額度](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac + iOS 方案（月費 $18.99）可享 7 天免費試用，並獲得 1,000 點 AI 額度。年繳可節省最高 40%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp Power User 方案 7 天免費試用與 2,000 AI 額度](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Power User 方案（月費 $22.99）可享 7 天免費試用，並獲得 2,000 點 AI 額度。年繳可節省最高 40%。 | 約 TWD 736（AI 估） | 長期活動 | AI 預審通過 |
