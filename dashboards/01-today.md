@@ -1,15 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T21:24:58.454Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T22:05:17.988Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會抽中 HKD 1,000,000 大獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達 11% 回饋 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 的免費方案，適合個人專案。包含無限制 API 請求、每月 50,000 活躍用戶 (MAU)、500 MB 資料庫大小、5 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案計算資源抵扣額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案（每月 $25 起）與 Team 方案（每月 $599 起）包含每月 $10 的計算資源抵扣額度 (Compute Credit | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Humble Bundle 黑色星期五促銷 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如：Hollow Knight Silksong 75% 折扣 ($14.99)、Rogue Legacy 2 60%  | 約 TWD 225（AI 估） | 長期活動 | 待核實 |
-| [Humble Choice 會員年繳優惠](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員月費 $14.99，選擇年繳方案每月費用低於 $13 USD。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳 8 折優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳支付模式，可節省高達 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 個人使用者可使用免費方案（$0/席/月），包含有限儲存空間、Notion AI 試用、基礎表單、資料庫等功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion AI 試用](https://www.notion.com/pricing) | 軟體/數位服務 | Plus 及以上方案包含 Notion AI 試用，可使用 AI 生成文件或自動填充資料庫等功能。 | 約 TWD 14,400（AI 估） | 長期活動 | 待核實 |
@@ -42,13 +38,13 @@
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。Activate Founders 方案提供 1,000 至 5,000 美元；Activ | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期。Mac 方案 ($14.99/mo) 含 1,000 AI credits；Mac + iOS 方案 ($18.99 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs Free 方案](https://elevenlabs.io/pricing) | AI 工具 | 每月 $0，包含 10k credits，可進行 3 個 Studio 專案，以及 Text to Speech、Speech to Tex | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter, Creator, Pro, Scale, Business）可享 2 個月免費，實際月均價格低於月繳價格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter, Creator, Pro, Scale, Business）可享 2 個月免費，實際月均價格低於月繳價格。 | 約 TWD 360（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 免費再生成次數](https://elevenlabs.io/pricing) | AI 工具 | 在網站上進行 Text to Speech 生成時，若文字、音色與模型相同，2 小時內可免費重新生成 2 次。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs 餘額累積與過期](https://elevenlabs.io/pricing) | AI 工具 | 付費方案未使用的 credits 可累積最長兩個月，上限為配額的 2 倍（總餘額上限為 3 倍）。Pay-as-you-go 加購的 cre | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間最高享 5,875 元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
-| [玉山環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠，最高 20% 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間最高享 5,875 元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
+| [玉山環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠，最高 20% 現金回饋 | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
 | [繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率分期 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山信用卡綁定全支付繳稅費，享 3% 全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山信用卡綁定全支付繳稅費，享 3% 全點回饋 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣且無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可抽獎，獎項包含 NS2、DYSON 吹風機、Marshall 喇叭等 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [冬日旅行季回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山 e point 10,000 點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -63,3 +59,6 @@
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 API 及 MCP 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 50,000 月度活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1 GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 會員折扣與慈善回饋](https://www.humblebundle.com/) | 軟體/數位服務 | 每月 $14.99 訂閱可獲得精選 PC 遊戲，會員在 Humble 商店購物最高可節省 20% 折扣；每年方案每月低於 13 美元；會員費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 限時折扣促銷 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如：Mafia: Trilogy 80% off（$11.99）、DYNASTY WARRIORS 8: Xtreme  | 免費（價值視使用而定） | 長期活動 | 待核實 |

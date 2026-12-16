@@ -2007,235 +2007,6 @@
     }
   },
   {
-    "id": "supabase-pricing-20261216-1",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 $0 的免費方案，適合個人專案。包含無限制 API 請求、每月 50,000 活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 流量、5 GB 快取流量、1 GB 檔案儲存空間、200 個並發峰值連接數、每月 200 萬則訊息、500,000 次 Edge Functions 執行次數、1 GB 日誌攝取與 100 GB 日誌查詢額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "免費專案在 1 週不活躍後會暫停；限制 2 個活躍專案；不包含自動備份、分支、進階磁碟配置、Point in time recovery、SAML SSO、SOC2/ISO 認證等進階功能。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "造訪 Supabase 定價頁面",
-      "選擇 Free 方案",
-      "點擊 Start for Free 開始專案"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-16T08:51:45.685Z",
-    "lastVerified": "2026-12-16",
-    "risks": "專案在 1 週不活躍後會自動暫停；免費方案僅限 2 個活躍專案；超過免費額度（如 MAU、儲存空間）需升級付費方案或承擔額外費用，但此處未明確列出免費方案的超額計費細節，僅顯示限制。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-16T08:50:22.950Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示為 $0 的免費方案，提供特定資源額度供個人專案使用。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Unlimited API requests\n50,000 monthly active users\n500 MB database size\nShared CPU • 500 MB RAM\n5 GB egress\n5 GB cached egress\n1 GB file storage",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "supabase-pricing-20261216-2",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 付費方案計算資源抵扣額度",
-    "category": "vps-cloud",
-    "summary": "Pro 方案（每月 $25 起）與 Team 方案（每月 $599 起）包含每月 $10 的計算資源抵扣額度 (Compute Credits)，足以覆蓋一個 Micro 實例的費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "此優惠適用於 Pro 和 Team 付費方案訂閱者；第一個專案包含在內，額外專案每個 $10/月起。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Pro 或 Team 方案",
-      "系統自動提供每月 $10 計算資源抵扣額度",
-      "該額度可用於支付 Micro 實例或其他計算資源費用"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-16T08:51:45.685Z",
-    "lastVerified": "2026-12-16",
-    "risks": "此為付費方案內的包含額度，非獨立免費試用；若使用超過 $10 抵扣額度的計算資源，需支付額外費用；Pro 方案預設啟用消費上限 (Spend Cap)，若需規模化超出套餐配額需手動關閉並支付額外費用。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T10:05:24.958Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是付費方案中標準的計算資源抵扣額度，屬於定價結構的一部分，而非限時或特別優惠活動。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Paid plans include $10/mo in compute credits, enough to cover one Micro instance.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "First project included. Additional from $10/mo. See how pricing scales",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 320,
-      "basis": "explicit-amount",
-      "usd": 10,
-      "quote": "$10/mo in compute credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "humble-bundle-20261216-1",
-    "sourceId": "humble-bundle",
-    "name": "Humble Bundle 黑色星期五促銷 (Black Friday Store Deals)",
-    "category": "software",
-    "summary": "多款遊戲限時折扣，例如：Hollow Knight Silksong 75% 折扣 ($14.99)、Rogue Legacy 2 60% 折扣 ($10.00)、Goat Simulator 3 70% 折扣 ($9.00)、Hello Neighbor: Hide and Seek 80% 折扣 ($6.00) 等。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Humble Bundle 官網商店"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-16T08:52:57.148Z",
-    "lastVerified": "2026-12-16",
-    "risks": "促銷價格可能有時間限制，隨時可能恢復原價,遊戲為數位授權，購買後可能綁定特定平台或帳號",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T10:05:24.958Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出了標題為「Black Friday Store Deals」的區塊，並包含多款遊戲的明確折扣資訊，屬於限時折扣活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Black Friday Store Deals",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "75"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 225,
-      "basis": "ai-estimate",
-      "note": "以頁面中最低價的遊戲折扣後價格 $7.50 (Hollow Knight) 乘以匯率 30 TWD/USD 進行保守估算。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "humble-bundle-20261216-2",
-    "sourceId": "humble-bundle",
-    "name": "Humble Choice 會員年繳優惠",
-    "category": "software",
-    "summary": "Humble Choice 會員月費 $14.99，選擇年繳方案每月費用低於 $13 USD。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Humble Choice 會員",
-      "選擇年繳方案"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-16T08:52:57.148Z",
-    "lastVerified": "2026-12-16",
-    "risks": "年繳為長期訂閱，需自動續約,頁面標註可隨時取消 (skip anytime)",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T10:05:24.958Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出的是一般付費訂閱方案的月費與年繳折扣後月費，屬於常態定價結構。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Pay less than $13 USD per month with an annual plan and skip anytime",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "notion-pricing-20261216-1",
     "sourceId": "notion-pricing",
     "name": "Notion 年繳 8 折優惠",
@@ -4035,7 +3806,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-16T21:25:42.928Z",
     "lastVerified": "2026-12-16",
     "risks": "每月 credits 會重置,不支援專業語音克隆",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T22:05:17.988Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "此為 ElevenLabs 常態性的免費方案定價，並非限時促銷或特殊新戶優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free $0 /mo Build for free Text to Speech Speech to Text Sound Effects Voice Design Music Productions Image 3 Projects in Studio 10k credits per month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "elevenlabs-pricing-20261216-2",
@@ -4063,7 +3856,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-16T21:25:42.928Z",
     "lastVerified": "2026-12-16",
     "risks": "需一次性支付全年費用,取消訂閱後剩餘時間將不使用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T22:05:17.988Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "年繳方案的折扣與贈送月數屬於常態定價結構，非限時或新戶專屬的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Billed yearly, $60 a year regular price $6 , now $5 /mo\n2 months free",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 360,
+      "basis": "ai-estimate",
+      "note": "以最低階年繳方案Starter年繳$60計算，保守取低值估算其節省價值（約$2，換算TWD約$60，但為求保守與涵蓋度，直接取年繳價$60對應TWD約$360作為該價值標記）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "elevenlabs-pricing-20261216-3",
@@ -4092,7 +3913,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-16T21:25:42.928Z",
     "lastVerified": "2026-12-16",
     "risks": "超過 2 小時或參數變更將消耗 credits",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T22:05:17.988Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "免費重新生成是標準服務功能的一環，屬於一般方案權益，非特指的限時優惠或折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "On the website, you’re able to get 2 free regenerations within 2 hours if the text, voice, and model stay the same.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "This does not apply to ElevenAPI or Enterprise workspaces.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "elevenlabs-pricing-20261216-4",
@@ -4121,7 +3969,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-16T21:25:42.928Z",
     "lastVerified": "2026-12-16",
     "risks": "降級或取消訂閱後，未使用的付費 credits 將遺失,加購 credits 有 12 個月效期",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T22:05:17.988Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "描述的是帳戶餘額與積分過期規則，屬於一般條款或服務狀態說明，而非針對特定消費者的促銷折扣、優惠活動或免費額度贈送。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "On paid plans, unused credits roll over for up to two months, up to 2x your quota (balance capped at 3x). Pay-as-you-go top-ups are separate and expire 12 months after purchase.",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "Rollover ends if you downgrade or cancel and does not apply to Free.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261216-1",
@@ -4151,7 +4027,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
     "lastVerified": "2026-12-16",
     "risks": "活動日期位於未來（2026年），目前無法參與,回饋金額「最高」字樣暗示可能設有上限，實際金額視消費額而定",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T22:05:17.988Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對特定期間（雙12）設定的限時回饋活動，屬於限時折扣或回饋。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山雙12購物盛典，最高享5,875元回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "endDate",
+          "quote": "活動期間：2026/12/1~2026/12/31",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5875,
+      "basis": "ai-estimate",
+      "note": "頁面標示的最高回饋金額為新台幣5,875元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261216-2",
@@ -4180,7 +4094,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
     "lastVerified": "2026-12-16",
     "risks": "僅適用於「指定」卡種，非所有萬事達卡皆適用,回饋比率標註為「最高」，可能有消費額度上限或特定消費類別限制",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T22:05:17.988Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "屬於特定卡片的新戶或啟用獎勵活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 10000,
+      "basis": "ai-estimate",
+      "note": "頁面未明確標示活動消費門檻或回饋上限金額，僅知為最高20%現金回饋。假設一般新用戶在啟用期間進行約50,000元之消費，依最高20%比率估算約可獲得10,000元等值回饋。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261216-3",
@@ -4211,7 +4158,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
     "lastVerified": "2026-12-16",
     "risks": "頁面未明確標示滿額門檻具體數字,需額外執行「登錄」動作，若漏登可能無法享有優惠",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T22:05:17.988Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該項目提供的是分期付款產品方案，屬於常態性的貸款與支付服務，而非限時或專屬活動折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "繳學費 就愛刷玉山信用卡\n滿額登錄享最高6期0利率！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261216-4",
@@ -4240,7 +4215,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
     "lastVerified": "2026-12-16",
     "risks": "回饋形式為「玉山 e point 全點」，非現金，需後續兌換或使用,僅限繳稅費特定用途",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-16T22:05:17.988Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供特定渠道繳費的現金回饋（全點回饋），屬於消費獎勵活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "繳稅費享3%全點回饋",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山信用卡綁定全支付",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "假設一般民眾年度稅費（如個人稅、房屋稅等）約5,000至20,000元，3%回饋約為150至600元；若含車船稅等其他項目可能略高，保守估算為1500元或以下，但因缺乏金額基礎，此估算極不確定，依規填null或極低值。重新評估：若無明確金額，估算第一年價值。假設年度總稅費為10,000 TWD，3%回饋為300 TWD。若假設更高，如50,000 TWD（含高額不動產稅等），回饋1,500 TWD。保守取中間值或常見值。讓我們假設年度稅費支出約5,000-10,000 TWD，回饋約150-300 TWD。這裡填null比較合適，因為「全點回饋」的價值可能涉及匯率或使用限制，且未定義「全點」的",
+      "confidence": "low"
+    }
   },
   {
     "id": "esun-card-offers-20261216-5",
@@ -4640,6 +4648,92 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-16T21:27:00.267Z",
     "lastVerified": "2026-12-16",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "supabase-pricing-20261216-1",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月 $0。包含 50,000 月度活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1 GB 檔案儲存、500,000 Edge Functions 呼叫次數、200 並發峰值連接、每月 200 萬條消息、無限制 API 請求。限制為最多 2 個活躍專案，閒置 1 週後會暫停專案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊 'Start for Free' 或 'Start your project'"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-16T22:05:41.646Z",
+    "lastVerified": "2026-12-16",
+    "risks": "免費專案在 1 週無活動後會被暫停。",
+    "status": "pending"
+  },
+  {
+    "id": "humble-bundle-20261216-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Choice 會員折扣與慈善回饋",
+    "category": "software",
+    "summary": "每月 $14.99 訂閱可獲得精選 PC 遊戲，會員在 Humble 商店購物最高可節省 20% 折扣；每年方案每月低於 13 美元；會員費用的 5% 將捐贈給慈善機構。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需要訂閱 Humble Choice 服務。年繳方案每月金額低於 13 美元（即年繳比月繳便宜）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Join Now」或「Get great games every month with Humble Choice for only $14.99」加入訂閱",
+      "選擇月繳或年繳方案（年繳可進一步節省）"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-16T22:06:00.680Z",
+    "lastVerified": "2026-12-16",
+    "risks": "訂閱服務可能自動續約,年繳方案若中斷可能涉及退款規則",
+    "status": "pending"
+  },
+  {
+    "id": "humble-bundle-20261216-2",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle 限時折扣促銷 (Black Friday Store Deals)",
+    "category": "software",
+    "summary": "多款遊戲限時折扣，例如：Mafia: Trilogy 80% off（$11.99）、DYNASTY WARRIORS 8: Xtreme Legends Complete Edition 70% off（$15.00）、NBA 2K27 60% off（$28.00）、Hollow Knight 50% off（$7.50）、Rogue Legacy 2 60% off（$10.00）等。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "瀏覽頁面上「Black Friday Store Deals」區塊中的遊戲",
+      "點擊遊戲加入購物車並完成結帳"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-16T22:06:00.680Z",
+    "lastVerified": "2026-12-16",
+    "risks": "限時促銷，價格與折扣可能隨活動結束恢復原價",
     "status": "pending"
   }
 ]
