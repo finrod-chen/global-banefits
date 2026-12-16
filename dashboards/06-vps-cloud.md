@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T20:05:18.187Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T21:24:58.454Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,10 +13,6 @@
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 的免費方案，適合個人專案。包含無限制 API 請求、每月 50,000 活躍用戶 (MAU)、500 MB 資料庫大小、5 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算資源抵扣額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案（每月 $25 起）與 Team 方案（每月 $599 起）包含每月 $10 的計算資源抵扣額度 (Compute Credit | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0 美元，包含 100 個專案、每個專案 100 CU-hrs 計算量、1 GB 儲存空間、5 GB 出站流量，支援最多 2 CU（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 10 萬美元（$100k）的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 開放源碼計劃](https://neon.com/pricing) | VPS/雲服務 | 為維護的開放源碼項目提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 應用程式生成平台計劃](https://neon.com/pricing) | VPS/雲服務 | 為應用程式生成平台提供自訂費率與限制（Custom rates and limits），支援數千個資料庫。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含不計量 DDoS 保護、CDN、通用 SSL 憑證、免費管理規則集、WAF、單點登入支援等。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE/Zero Trust 免費團隊方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 50 人以下團隊永久免費（$0 forever），包含社群論壇與 Discord 支援，標準日誌保留最多 24 小時。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 10 萬次請求、每請求 10ms CPU 時間。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -26,4 +22,15 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 10 萬次請求、每次調用 10ms CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每月 10 GB 標準儲存、100 萬次 Class A 操作、1000 萬次 Class B 操作。無網路輸出費用。 | 約 TWD 150（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 獨佔伺服器優惠](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有獨佔伺服器（dedicated servers）永久 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。Activate Founders 方案提供 1,000 至 5,000 美元；Activ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。Activate Founders 方案提供 1,000 至 5,000 美元；Activ | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度包括每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，以及 5 GB | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100k 的信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun .ac 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ac 網域註冊首年售價 $26.06，原價 $46.65。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun .academy 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .academy 網域註冊首年售價 $11.84，原價 $43.77。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun .au 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域註冊與續約特價 $7.74（原價 $12.67）；轉入免費（$0.00）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun .ca 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ca 網域註冊特價 $8.54（原價 $11.12），續約特價 $9.03（原價 $11.62），轉入特價 $8.97（原價 $11.56 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 API 及 MCP 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
