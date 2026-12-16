@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T00:05:17.205Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T02:05:24.450Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,15 +24,8 @@
 | [v0 免費方案](https://v0.app/pricing) | AI 工具 | 每月 $0，包含 v0 免費存取、部署應用程式到 Vercel、使用 Design Mode 視覺編輯、與 GitHub 同步，限制為每日  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Claude 免費方案](https://www.anthropic.com/pricing) | AI 工具 | 價格為 $0，對所有人免費。包含：每 5 小時及每週的使用額度限制；可在網頁、桌面及手機端進行對話；搜尋網路、建立檔案並執行程式碼；跨對話記 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Claude Pro 年繳折扣](https://www.anthropic.com/pricing) | AI 工具 | Pro 方案年繳月均價格為 $17（總計 $200 先行繳費），月繳價格為 $20。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max API 信用額度](https://www.anthropic.com/pricing) | AI 工具 | Max 方案每月包含 $100 的 API 信用額度，可用於在 Claude 平台上進行開發。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude Ultra API 信用額度](https://www.anthropic.com/pricing) | AI 工具 | Ultra 方案每月包含 $200 的 API 信用額度（相較於 Max 方案的 $100 有所增加）。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可免費獲得 YouTube Premium 家庭方案，免額外費用，讓最多 5 位 household  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可包含 YouTube Premium Lite 個人方案，在大部分影片中減少廣告，免額外費用。 | 約 TWD 700（AI 估） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 可包含 Google Health Premium，提供由 Gemini 驅動的健康教練、健身與睡眠指導， | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 可包含 Google Health Premium，提供由 Gemini 驅動的健康教練、健身與睡眠指 | 約 TWD 408（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經過驗證的學生可存取 GitHub Copilot 學生方案。 | 約 TWD 1,650（AI 估） | 長期活動 | AI 預審通過 |
 | [Claude 年繳折扣](https://claude.com/pricing) | AI 工具 | Pro 方案選擇年繳可享受折扣，價格為每個月 $17（年繳總計 $200 一次性付款），相較於月繳 $20 便宜 3 美元。 | 約 TWD 115（AI 估） | 長期活動 | 待核實 |
 | [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲得每月 $100 的 API credits，用於在 Claude Platform 上構建應用。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲得每月 $200 的 API credits（較 Max 方案的 $100 提升），用於在 Cla | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 使用量限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣，持續至 12 月 31 日。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
