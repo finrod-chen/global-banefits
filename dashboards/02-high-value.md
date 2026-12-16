@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T18:05:39.904Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T20:05:18.187Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -44,7 +44,6 @@
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會抽中 HKD 1,000,000 大獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達 11% 回饋 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 創投額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（USD）的 AWS 促銷積分。針對不同階段的新創企業：自資（Activate Founders）最高可獲 5 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp Mac 方案 7 天免費試用與 1,000 AI 額度](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac 方案（月費 $14.99）可享 7 天免費試用，並獲得 1,000 點 AI 額度。年繳可節省最高 40%。 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
 | [Setapp Mac + iOS 方案 7 天免費試用與 1,000 AI 額度](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Mac + iOS 方案（月費 $18.99）可享 7 天免費試用，並獲得 1,000 點 AI 額度。年繳可節省最高 40%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp Power User 方案 7 天免費試用與 2,000 AI 額度](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱 Power User 方案（月費 $22.99）可享 7 天免費試用，並獲得 2,000 點 AI 額度。年繳可節省最高 40%。 | 約 TWD 736（AI 估） | 長期活動 | AI 預審通過 |
@@ -79,3 +78,17 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 10 萬次請求、每次調用 10ms CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每月 10 GB 標準儲存、100 萬次 Class A 操作、1000 萬次 Class B 操作。無網路輸出費用。 | 約 TWD 150（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 獨佔伺服器優惠](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有獨佔伺服器（dedicated servers）永久 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 開戶費折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 英鎊或等值貨幣時，會折扣其費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 存款收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 後，日常餘額可獲得 3.47% 的變動利率收益（基於 2026 年 10 月 11 日過去 7 天績效）。 | 約 TWD 35,000（AI 估） | 長期活動 | 待核實 |
+| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 提供超過25種網域擴充字（如 .live, .studio, .software, .app, .dev）的免費網域註冊 | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft Azure 雲端服務與點數](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲端服務，並提供 100 美元 Azure 點數 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap .me 網域註冊](https://education.github.com/pack) | 軟體/數位服務 | 免費註冊 .me 網域名稱一年 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap 免費 SSL 憑證](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得一份 SSL 憑證一年 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費註冊一個標準 .TECH 網域一年 | 約 TWD 350（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft 365 學生優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣價存取內建 AI 的生產力應用程式、1TB 雲端儲存空間以及進階安全性保護 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 教育版](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion 教育版方案，包含 Plus 方案的所有功能、額外 AI 回應、增強的共享與協作功能以及更長的頁面歷史記錄 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 每月點數](https://education.github.com/pack) | 軟體/數位服務 | 每月提供 13 美元點數，持續 24 個月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供無限制代碼補全、GitHub AI 點數額度，以及透過自動模型選擇的限制性聊天與代理功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DataCamp 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶註冊 DataCamp 訂閱時，獲得 3 個月免費存取權 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。Activate Founders 方案提供 1,000 至 5,000 美元；Activ | 免費（價值視使用而定） | 長期活動 | 待核實 |
