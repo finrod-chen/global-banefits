@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T06:05:17.013Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T08:50:22.950Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,12 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月活躍使用者 (MAUs)、500 MB 資料庫大小、5 GB egress、1 GB 檔案儲存、500, | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案計算金贈額](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro, Team, Enterprise) 每月包含 $10 的計算金贈額 (compute credits)，可用於抵銷一個 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Supabase 付費方案首個計算實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個計算實例 (如 Micro 實例) 免費，其他實例或更高階規格需付費。 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案 (Free)](https://neon.com/pricing) | VPS/雲服務 | $0 月費，無時間限制且無需信用卡。包含 100 個專案、每個專案每月 100 CU-hrs、每個專案 1 GB 儲存空間、每個專案 5 G | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供早期新創企業最高 10 萬美元 (up to $100k) 的額度 (credits) 以加速產品發布。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 開源計畫 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供免費的 Network & CDN 服務，價格為 $0/月，包含無限 DDoS 防護、CDN、Universal SSL 憑證、免費管理 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | Zero Trust 服務提供免費方案，適用於 50 人以下團隊或企業概念驗證測試，價格為 $0 forever（永久免費），包含最多 50 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 服務提供免費額度：每日 100,000 次請求（requests）及每請求 10 ms CPU 時間，超出部分按用量付費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -26,3 +20,9 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 提供免費額度：每日 10 分鐘瀏覽器時數及 3 個並行瀏覽器。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 提供免費額度：每日 100,000 次請求、每次調用 10 ms CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits 創投額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（USD）的 AWS 促銷積分。針對不同階段的新創企業：自資（Activate Founders）最高可獲 5 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 的免費方案，適合個人專案。包含無限制 API 請求、每月 50,000 活躍用戶 (MAU)、500 MB 資料庫大小、5 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算資源抵扣額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案（每月 $25 起）與 Team 方案（每月 $599 起）包含每月 $10 的計算資源抵扣額度 (Compute Credit | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0 美元，包含 100 個專案、每個專案 100 CU-hrs 計算量、1 GB 儲存空間、5 GB 出站流量，支援最多 2 CU（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 10 萬美元（$100k）的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開放源碼計劃](https://neon.com/pricing) | VPS/雲服務 | 為維護的開放源碼項目提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 應用程式生成平台計劃](https://neon.com/pricing) | VPS/雲服務 | 為應用程式生成平台提供自訂費率與限制（Custom rates and limits），支援數千個資料庫。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
