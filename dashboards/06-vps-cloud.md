@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T16:05:24.805Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T18:05:39.904Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -25,4 +25,5 @@
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 10 萬次請求、每日 13,000 GB-s 持續時間、每日 5000 萬次 SQL 讀取、每日 10 萬次 SQL 寫入、5 | 約 TWD 85,000（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 10 分鐘瀏覽器小時、3 個並行瀏覽器。 | 約 TWD 1,800（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 10 萬次請求、每次調用 10ms CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每月 10 GB 標準儲存、100 萬次 Class A 操作、1000 萬次 Class B 操作。無網路輸出費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每月 10 GB 標準儲存、100 萬次 Class A 操作、1000 萬次 Class B 操作。無網路輸出費用。 | 約 TWD 150（AI 估） | 長期活動 | 待核實 |
+| [RackNerd 獨佔伺服器優惠](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有獨佔伺服器（dedicated servers）永久 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

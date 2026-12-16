@@ -7138,5 +7138,73 @@
     "status": "expired",
     "archivedAt": "2026-12-16T14:05:23.605Z",
     "archiveReason": "endDate passed"
+  },
+  {
+    "id": "copilot-plans-20261216-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 限時折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量享有 30% 折扣，截至 12 月 31 日。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2023-12-31",
+    "ongoing": false,
+    "steps": [
+      "前往 GitHub Copilot 官方頁面",
+      "點擊「Learn more」了解詳情並啟用折扣"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-16T16:06:57.904Z",
+    "lastVerified": "2026-12-16",
+    "risks": "折扣結束後將恢復原價，請注意期限。",
+    "status": "expired",
+    "review": {
+      "at": "2026-12-16T16:05:24.805Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題明確提及特定活動期間內的折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "until Dec 31.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "expired"
+      ],
+      "numbersMissing": [
+        "12"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 10,
+      "basis": "ai-estimate",
+      "usd": 0.3,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；折扣適用於 Copilot Fusion 使用量，但未提供基準價格或用量以計算具体金額。",
+      "confidence": "low"
+    },
+    "archivedAt": "2026-12-16T18:05:39.904Z",
+    "archiveReason": "endDate passed"
   }
 ]
