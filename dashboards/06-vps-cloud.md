@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T08:50:22.950Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T10:05:24.958Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,8 +21,8 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 提供免費額度：每日 100,000 次請求、每次調用 10 ms CPU 時間及 1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits 創投額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（USD）的 AWS 促銷積分。針對不同階段的新創企業：自資（Activate Founders）最高可獲 5 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 的免費方案，適合個人專案。包含無限制 API 請求、每月 50,000 活躍用戶 (MAU)、500 MB 資料庫大小、5 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案計算資源抵扣額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案（每月 $25 起）與 Team 方案（每月 $599 起）包含每月 $10 的計算資源抵扣額度 (Compute Credit | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算資源抵扣額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案（每月 $25 起）與 Team 方案（每月 $599 起）包含每月 $10 的計算資源抵扣額度 (Compute Credit | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0 美元，包含 100 個專案、每個專案 100 CU-hrs 計算量、1 GB 儲存空間、5 GB 出站流量，支援最多 2 CU（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 10 萬美元（$100k）的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開放源碼計劃](https://neon.com/pricing) | VPS/雲服務 | 為維護的開放源碼項目提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 10 萬美元（$100k）的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 開放源碼計劃](https://neon.com/pricing) | VPS/雲服務 | 為維護的開放源碼項目提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 應用程式生成平台計劃](https://neon.com/pricing) | VPS/雲服務 | 為應用程式生成平台提供自訂費率與限制（Custom rates and limits），支援數千個資料庫。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

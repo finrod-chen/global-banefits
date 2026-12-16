@@ -1,14 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T08:50:22.950Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-16T10:05:24.958Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會抽中 HKD 1,000,000 大獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達 11% 回饋 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式可節省最多 20% 的費用。 | 約 TWD 5,184（AI 估） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供免費方案（$0 每月每人），適合個人整理項目，包含有限儲存空間、Notion AI 試用功能、基礎表單、發布網頁、基礎站點、日曆連結及資 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion AI 免費試用額度](https://www.notion.com/pricing) | 軟體/數位服務 | 免費及 Plus 方案使用者可試用 Notion AI 功能（如生成文件、自動填寫資料庫），標準額度與精選額度為 'Limited Tria | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Claude 年繳折扣](https://claude.com/pricing) | AI 工具 | Pro 方案選擇年繳可享受折扣，價格為每個月 $17（年繳總計 $200 一次性付款），相較於月繳 $20 便宜 3 美元。 | 約 TWD 115（AI 估） | 長期活動 | 待核實 |
 | [Claude Max 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）可獲得每月 $100 的 API credits，用於在 Claude Platform 上構建應用。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Claude Ultra 方案 API 額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）可獲得每月 $200 的 API credits（較 Max 方案的 $100 提升），用於在 Cla | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
@@ -47,10 +44,13 @@
 | [玉山信用卡 Trip.com 訂房折扣活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山 JCB 卡訂日本飯店最高享 14% 折扣；使用玉山 Visa 卡訂房享 8% 折扣且無上限 | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
 | [玉山信用卡百貨週年慶專屬回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 於百貨週年慶期間刷卡，解鎖專屬回饋或獲得好禮 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 的免費方案，適合個人專案。包含無限制 API 請求、每月 50,000 活躍用戶 (MAU)、500 MB 資料庫大小、5 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案計算資源抵扣額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案（每月 $25 起）與 Team 方案（每月 $599 起）包含每月 $10 的計算資源抵扣額度 (Compute Credit | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算資源抵扣額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案（每月 $25 起）與 Team 方案（每月 $599 起）包含每月 $10 的計算資源抵扣額度 (Compute Credit | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0 美元，包含 100 個專案、每個專案 100 CU-hrs 計算量、1 GB 儲存空間、5 GB 出站流量，支援最多 2 CU（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 10 萬美元（$100k）的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開放源碼計劃](https://neon.com/pricing) | VPS/雲服務 | 為維護的開放源碼項目提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 10 萬美元（$100k）的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 開放源碼計劃](https://neon.com/pricing) | VPS/雲服務 | 為維護的開放源碼項目提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 應用程式生成平台計劃](https://neon.com/pricing) | VPS/雲服務 | 為應用程式生成平台提供自訂費率與限制（Custom rates and limits），支援數千個資料庫。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle 黑色星期五促銷 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如：Hollow Knight Silksong 75% 折扣 ($14.99)、Rogue Legacy 2 60%  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 黑色星期五促銷 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如：Hollow Knight Silksong 75% 折扣 ($14.99)、Rogue Legacy 2 60%  | 約 TWD 225（AI 估） | 長期活動 | 待核實 |
 | [Humble Choice 會員年繳優惠](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員月費 $14.99，選擇年繳方案每月費用低於 $13 USD。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳 8 折優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳支付模式，可節省高達 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 個人使用者可使用免費方案（$0/席/月），包含有限儲存空間、Notion AI 試用、基礎表單、資料庫等功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion AI 試用](https://www.notion.com/pricing) | 軟體/數位服務 | Plus 及以上方案包含 Notion AI 試用，可使用 AI 生成文件或自動填充資料庫等功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
