@@ -4449,7 +4449,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-17T16:06:52.904Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T18:05:18.292Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為限時活動，透過參與競賽分享獎金池，屬於新戶或用戶獎勵性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate ETF Christmas Trading Challenge: Climb the Leaderboard, Draw Daily & Share Up to 80,000 USDT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Gate ETF Christmas Trading Challenge: Climb the Leaderboard, Draw Daily & Share Up to 80,000 USDT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2560000,
+      "basis": "explicit-amount",
+      "usd": 80000,
+      "quote": "Share Up to 80,000 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261217-10",
@@ -4477,7 +4510,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-17T16:06:52.904Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-17T18:05:18.292Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "透過參與特定挑戰賽以獲得獎勵金，屬於限時活動/競賽性質的優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Stock Triple Leaderboard Challenge: Compete Across Three Leaderboards for Up to 450 USDT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 14400,
+      "basis": "explicit-amount",
+      "usd": 450,
+      "quote": "Up to 450 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261217-11",
@@ -4506,6 +4574,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-17T16:06:52.904Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T18:05:18.292Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "透過完成特定任務（註冊與發文）獲得代金券與獎池分享，屬於新戶或活動獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Square Earn Rate-Up Week: Register for a 10 USDT Voucher and Post for a Share of 10,000 USDT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Gate Square Earn Rate-Up Week: Register for a 10 USDT Voucher and Post for a Share of 10,000 USDT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "10 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   }
 ]

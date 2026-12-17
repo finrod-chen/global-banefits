@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T16:05:17.422Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T18:05:18.292Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -88,6 +88,6 @@
 | [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺取 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | 待核實 |
 | [Gate Earn Limited-Time Rate-Up Fest](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試玩資金等獎勵 | 約 TWD 25,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate ETF Christmas Trading Challenge](https://www.gate.com/announcements) | Crypto | 參與排行榜競賽，分享最高 80,000 USDT 獎池並可抽每日獎項 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Stock Triple Leaderboard Challenge](https://www.gate.com/announcements) | Crypto | 跨三個排行榜競賽，最高可獲得 450 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Square Earn Rate-Up Week](https://www.gate.com/announcements) | Crypto | 註冊可獲 10 USDT 代金券，發文可分享 10,000 USDT 獎池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate ETF Christmas Trading Challenge](https://www.gate.com/announcements) | Crypto | 參與排行榜競賽，分享最高 80,000 USDT 獎池並可抽每日獎項 | 約 TWD 2,560,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Stock Triple Leaderboard Challenge](https://www.gate.com/announcements) | Crypto | 跨三個排行榜競賽，最高可獲得 450 USDT | 約 TWD 14,400（AI 估） | 長期活動 | 待核實 |
+| [Gate Square Earn Rate-Up Week](https://www.gate.com/announcements) | Crypto | 註冊可獲 10 USDT 代金券，發文可分享 10,000 USDT 獎池 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
