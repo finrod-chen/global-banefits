@@ -1,14 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T10:05:19.134Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T12:05:20.256Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會抽中 HKD 1,000,000 大獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ZA Bank PowerDraw Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達 11% 回饋 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期。Mac 方案 ($14.99/mo) 含 1,000 AI credits；Mac + iOS 方案 ($18.99 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice 會員折扣與慈善回饋](https://www.humblebundle.com/) | 軟體/數位服務 | 每月 $14.99 訂閱可獲得精選 PC 遊戲，會員在 Humble 商店購物最高可節省 20% 折扣；每年方案每月低於 13 美元；會員費 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
-| [Humble Bundle 限時折扣促銷 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如：Mafia: Trilogy 80% off（$11.99）、DYNASTY WARRIORS 8: Xtreme  | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Sign up to claim 10,000+ USDT rewards](https://www.gate.com/announcements) | Crypto | Sign up to claim 10,000+ USDT rewards | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate VIP Welcome Program, Round 11](https://www.gate.com/announcements) | Crypto | Reach VIP 5 for the First Time and Claim a DJI Pocket 4, Trial Funds | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Droplets 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 每月包含 500 GiB 的免費出站數據傳輸（free outbound data transfer）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -46,12 +41,16 @@
 | [玉山信用卡繳學費分期0利率](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率分期 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 綁定全支付繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山JCB卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣 | 約 TWD 12,600（AI 估） | 長期活動 | AI 預審通過 |
-| [玉山Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 費用，包含 50,000 個月活躍使用者、500 MB 資料庫大小、5 GB 外發流量、5 GB 快取外發流量、1 GB 檔案儲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算信用額度](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro、Team、Enterprise）每月包含 $10 的計算信用額度（Compute Credits），足以覆蓋一個 Micr | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，包含 100 個專案、每個專案 100 CU-hrs、1 GB 儲存空間、5 GB 出站流量、最大 2 CU (8 GB RAM | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最高 $100,000 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山Visa卡訂房享8%折扣無上限 | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0 費用，包含 50,000 個月活躍使用者、500 MB 資料庫大小、5 GB 外發流量、5 GB 快取外發流量、1 GB 檔案儲 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算信用額度](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro、Team、Enterprise）每月包含 $10 的計算信用額度（Compute Credits），足以覆蓋一個 Micr | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，包含 100 個專案、每個專案 100 CU-hrs、1 GB 儲存空間、5 GB 出站流量、最大 2 CU (8 GB RAM | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最高 $100,000 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 API 與 MCP 存取](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle Humble Choice 會員方案](https://www.humblebundle.com/) | 軟體/數位服務 | 每月 $14.99 可獲得精選 PC 遊戲；會員在商店購買可享最高 20% 折扣；年繳方案每月低於 $13 美元；5% 訂閱費支持慈善。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 會員7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 Mac、Mac + iOS 及 Power User 三種方案的 7 天免費試用。Mac 方案含 1,000 AI 積分；Mac +  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $0，可上傳檔案最大 5MB，總檔案儲存空間 512MB，頁面歷史記錄保留 7 天，限制儲存空間，可試用 Notion AI 功 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式，最高可節省 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
