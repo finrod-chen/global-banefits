@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T08:05:22.482Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T10:05:19.134Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,11 +24,8 @@
 | [v0 免費方案](https://v0.app/pricing) | AI 工具 | 每月 $0，包含 v0 免費存取、部署應用程式到 Vercel、使用 Design Mode 視覺編輯、與 GitHub 同步，限制為每日  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [ElevenLabs Free 方案](https://elevenlabs.io/pricing) | AI 工具 | 每月 $0，包含 10k credits，可進行 3 個 Studio 專案，以及 Text to Speech、Speech to Tex | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter, Creator, Pro, Scale, Business）可享 2 個月免費，實際月均價格低於月繳價格。 | 約 TWD 360（AI 估） | 長期活動 | 待核實 |
-| [ElevenLabs 免費再生成次數](https://elevenlabs.io/pricing) | AI 工具 | 在網站上進行 Text to Speech 生成時，若文字、音色與模型相同，2 小時內可免費重新生成 2 次。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 餘額累積與過期](https://elevenlabs.io/pricing) | AI 工具 | 付費方案未使用的 credits 可累積最長兩個月，上限為配額的 2 倍（總餘額上限為 3 倍）。Pay-as-you-go 加購的 cre | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案（包含 YouTube 與 YouTube M | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案（包含 YouTube 與 YouTube M | 約 TWD 864（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案（在大多數影片中看到較少的廣告），無需額 | 約 TWD 2,715（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Pro/Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium（包含 Ge | 約 TWD 2,160（AI 估） | 長期活動 | AI 預審通過 |
+| [ElevenLabs 年繳方案 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter 至 Business）可享有 2 個月免費。例如 Starter 年繳總價 $60（原價每月 $6，現折後 $ | 約 TWD 7,200（AI 估） | 長期活動 | AI 預審通過 |

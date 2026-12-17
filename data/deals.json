@@ -2058,1302 +2058,6 @@
     }
   },
   {
-    "id": "elevenlabs-pricing-20261216-1",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs Free 方案",
-    "category": "ai",
-    "summary": "每月 $0，包含 10k credits，可進行 3 個 Studio 專案，以及 Text to Speech、Speech to Text、Sound Effects、Voice Design、Music 等功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Free 方案"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-16T21:25:42.928Z",
-    "lastVerified": "2026-12-16",
-    "risks": "每月 credits 會重置,不支援專業語音克隆",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T22:05:17.988Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "此為 ElevenLabs 常態性的免費方案定價，並非限時促銷或特殊新戶優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free $0 /mo Build for free Text to Speech Speech to Text Sound Effects Voice Design Music Productions Image 3 Projects in Studio 10k credits per month",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "elevenlabs-pricing-20261216-2",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs 年繳方案 2 個月免費",
-    "category": "ai",
-    "summary": "選擇年繳方案（Starter, Creator, Pro, Scale, Business）可享 2 個月免費，實際月均價格低於月繳價格。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇年繳計費方式"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-16T21:25:42.928Z",
-    "lastVerified": "2026-12-16",
-    "risks": "需一次性支付全年費用,取消訂閱後剩餘時間將不使用",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T22:05:17.988Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "年繳方案的折扣與贈送月數屬於常態定價結構，非限時或新戶專屬的促銷活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Billed yearly, $60 a year regular price $6 , now $5 /mo\n2 months free",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 360,
-      "basis": "ai-estimate",
-      "note": "以最低階年繳方案Starter年繳$60計算，保守取低值估算其節省價值（約$2，換算TWD約$60，但為求保守與涵蓋度，直接取年繳價$60對應TWD約$360作為該價值標記）。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "elevenlabs-pricing-20261216-3",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs 免費再生成次數",
-    "category": "ai",
-    "summary": "在網站上進行 Text to Speech 生成時，若文字、音色與模型相同，2 小時內可免費重新生成 2 次。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "不適用於 ElevenAPI 或 Enterprise 工作區",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在網站上進行生成",
-      "在 2 小時內使用相同參數重新生成"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-16T21:25:42.928Z",
-    "lastVerified": "2026-12-16",
-    "risks": "超過 2 小時或參數變更將消耗 credits",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T22:05:17.988Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "免費重新生成是標準服務功能的一環，屬於一般方案權益，非特指的限時優惠或折扣。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "On the website, you’re able to get 2 free regenerations within 2 hours if the text, voice, and model stay the same.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "This does not apply to ElevenAPI or Enterprise workspaces.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "elevenlabs-pricing-20261216-4",
-    "sourceId": "elevenlabs-pricing",
-    "name": "ElevenLabs 餘額累積與過期",
-    "category": "ai",
-    "summary": "付費方案未使用的 credits 可累積最長兩個月，上限為配額的 2 倍（總餘額上限為 3 倍）。Pay-as-you-go 加購的 credits 於購買後 12 個月過期。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "不適用於 Free 方案；降級或取消訂閱後累積額度失效",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱付費方案",
-      "未使用 credits 將自動累積"
-    ],
-    "officialUrl": "https://elevenlabs.io/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-16T21:25:42.928Z",
-    "lastVerified": "2026-12-16",
-    "risks": "降級或取消訂閱後，未使用的付費 credits 將遺失,加購 credits 有 12 個月效期",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T22:05:17.988Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "描述的是帳戶餘額與積分過期規則，屬於一般條款或服務狀態說明，而非針對特定消費者的促銷折扣、優惠活動或免費額度贈送。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "On paid plans, unused credits roll over for up to two months, up to 2x your quota (balance capped at 3x). Pay-as-you-go top-ups are separate and expire 12 months after purchase.",
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": "Rollover ends if you downgrade or cancel and does not apply to Free.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "esun-card-offers-20261216-1",
-    "sourceId": "esun-card-offers",
-    "name": "玉山雙12購物盛典回饋",
-    "category": "banking",
-    "summary": "活動期間最高享 5,875 元回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需於活動期間內消費（具體門禁或綁定條件頁面未詳細列出，僅顯示概況）",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-31",
-    "ongoing": false,
-    "steps": [
-      "於活動期間使用玉山信用卡消費",
-      "完成指定消費後登錄活動",
-      "等待回饋入帳"
-    ],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
-    "lastVerified": "2026-12-16",
-    "risks": "活動日期位於未來（2026年），目前無法參與,回饋金額「最高」字樣暗示可能設有上限，實際金額視消費額而定",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T22:05:17.988Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是針對特定期間（雙12）設定的限時回饋活動，屬於限時折扣或回饋。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "玉山雙12購物盛典，最高享5,875元回饋",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "endDate",
-          "quote": "活動期間：2026/12/1~2026/12/31",
-          "found": true
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5875,
-      "basis": "ai-estimate",
-      "note": "頁面標示的最高回饋金額為新台幣5,875元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261216-2",
-    "sourceId": "esun-card-offers",
-    "name": "玉山環球賞啟用優惠",
-    "category": "banking",
-    "summary": "玉山指定萬事達卡啟用優惠，最高 20% 現金回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "須持有或申請「指定」的玉山萬事達卡，且需完成啟用",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "申請或持有符合資格的玉山指定萬事達卡",
-      "完成信用卡啟用程序"
-    ],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
-    "lastVerified": "2026-12-16",
-    "risks": "僅適用於「指定」卡種，非所有萬事達卡皆適用,回饋比率標註為「最高」，可能有消費額度上限或特定消費類別限制",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T22:05:17.988Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "屬於特定卡片的新戶或啟用獎勵活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 10000,
-      "basis": "ai-estimate",
-      "note": "頁面未明確標示活動消費門檻或回饋上限金額，僅知為最高20%現金回饋。假設一般新用戶在啟用期間進行約50,000元之消費，依最高20%比率估算約可獲得10,000元等值回饋。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261216-3",
-    "sourceId": "esun-card-offers",
-    "name": "繳學費分期優惠",
-    "category": "banking",
-    "summary": "滿額登錄享最高 6 期 0 利率分期",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "須使用玉山信用卡繳納學費，且消費金額需達到「滿額」標準（頁面未指明具體門檻金額），並需進行活動登錄",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用玉山信用卡繳交學費",
-      "確認消費金額滿足門檻",
-      "進行活動登錄",
-      "申請 0 利率分期"
-    ],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
-    "lastVerified": "2026-12-16",
-    "risks": "頁面未明確標示滿額門檻具體數字,需額外執行「登錄」動作，若漏登可能無法享有優惠",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T22:05:17.988Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "該項目提供的是分期付款產品方案，屬於常態性的貸款與支付服務，而非限時或專屬活動折扣。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "繳學費 就愛刷玉山信用卡\n滿額登錄享最高6期0利率！",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "esun-card-offers-20261216-4",
-    "sourceId": "esun-card-offers",
-    "name": "玉山信用卡綁定全支付繳稅費回饋",
-    "category": "banking",
-    "summary": "使用玉山信用卡綁定全支付繳稅費，享 3% 全點回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須使用「玉山信用卡」綁定「全支付」進行繳費",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "將玉山信用卡綁定至全支付平台",
-      "使用全支付繳納稅費"
-    ],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
-    "lastVerified": "2026-12-16",
-    "risks": "回饋形式為「玉山 e point 全點」，非現金，需後續兌換或使用,僅限繳稅費特定用途",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-16T22:05:17.988Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供特定渠道繳費的現金回饋（全點回饋），屬於消費獎勵活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "繳稅費享3%全點回饋",
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": "玉山信用卡綁定全支付",
-          "found": true
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1500,
-      "basis": "ai-estimate",
-      "note": "假設一般民眾年度稅費（如個人稅、房屋稅等）約5,000至20,000元，3%回饋約為150至600元；若含車船稅等其他項目可能略高，保守估算為1500元或以下，但因缺乏金額基礎，此估算極不確定，依規填null或極低值。重新評估：若無明確金額，估算第一年價值。假設年度總稅費為10,000 TWD，3%回饋為300 TWD。若假設更高，如50,000 TWD（含高額不動產稅等），回饋1,500 TWD。保守取中間值或常見值。讓我們假設年度稅費支出約5,000-10,000 TWD，回饋約150-300 TWD。這裡填null比較合適，因為「全點回饋」的價值可能涉及匯率或使用限制，且未定義「全點」的",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261216-5",
-    "sourceId": "esun-card-offers",
-    "name": "Trip.com 訂房折扣",
-    "category": "banking",
-    "summary": "玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣且無上限",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需持有對應卡種：JCB 卡限日本飯店，Visa 卡限一般訂房；Visa 卡折扣無上限，JCB 卡標註為「最高」",
-    "regions": [
-      "日本（限 JCB 卡）",
-      "未限定地區（Visa 卡）"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用對應卡種（JCB 或 Visa）於 Trip.com 訂房",
-      "結帳時選擇對應信用卡付款"
-    ],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
-    "lastVerified": "2026-12-16",
-    "risks": "JCB 卡優惠僅限「日本」飯店,不同卡種折扣率不同，需確認持有卡種",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T00:05:15.949Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "針對特定合作商家（Trip.com）與特定信用卡種提供的訂房折扣優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Trip.com\n玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限！",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Trip.com\n玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限！",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "Trip.com\n玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限！",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "假設用戶每年透過Trip.com消費一筆約40,000元的訂房，以Visa卡最高8%折扣計算，約可節省3,200元，保守取整為3,000元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261216-6",
-    "sourceId": "esun-card-offers",
-    "name": "歲末迎新玉番賞抽獎活動",
-    "category": "banking",
-    "summary": "登錄任刷玉山卡即可抽獎，獎項包含 NS2、DYSON 吹風機、Marshall 喇叭等",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需使用玉山卡進行任意消費（任刷），並完成活動登錄",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用玉山信用卡進行任意消費",
-      "進行活動登錄"
-    ],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
-    "lastVerified": "2026-12-16",
-    "risks": "為抽獎活動，中獎機率未明,需主動登錄，若未登錄可能無法參加",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-17T00:05:15.949Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "此為結合消費登錄的抽獎活動，屬於限時行銷獎勵機制。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "登錄任刷玉山卡就抽，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "登錄任刷玉山卡就抽",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 2000,
-      "basis": "ai-estimate",
-      "note": "基於獎項包含NS2、DYSON吹風機及Marshall喇叭等高價電子產品，依期望值與中獎機率保守估算。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261216-7",
-    "sourceId": "esun-card-offers",
-    "name": "冬日旅行季回饋",
-    "category": "banking",
-    "summary": "海外實體消費刷玉山信用卡，最高再享玉山 e point 10,000 點",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "須為「海外」的「實體」消費，並使用玉山信用卡",
-    "regions": [
-      "海外"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在海外進行實體消費",
-      "使用玉山信用卡付款"
-    ],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-16T21:26:05.039Z",
-    "lastVerified": "2026-12-16",
-    "risks": "回饋有上限（10,000 點）,僅限實體消費，線上購物可能不適用,僅限海外地区",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-17T00:05:15.949Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供特定條件下的點數回饋獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點！",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "海外實體消費刷玉山信用卡",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "海外實體消費",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5000,
-      "basis": "ai-estimate",
-      "note": "依據玉山e point通常1點抵1元的市價，10,000點約當價值5,000至10,000元，保守估算取中間偏下值5,000元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261216-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案",
-    "category": "vps-cloud",
-    "summary": "免費額度包括每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，以及 5 GB Object Storage。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無時間限制，不需要信用卡。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Neon 帳戶並開始使用免費方案。"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-16T21:26:40.209Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T00:05:15.949Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供免費方案，包含免費的資源額度與功能，無需信用卡。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\n$0\nBuild and learn free with no time limits and no credit card required.\nTry Neon\nLakebase Postgres\n100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nUnlimite",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Build and learn free with no time limits and no credit card required.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 600,
-      "basis": "ai-estimate",
-      "note": "保守估算一般使用者（如建立單一專案）每月使用100 CU-hrs與1GB儲存的價值。以Launch方案價格計算，100 CU-hrs約為$10.6，1GB儲存約為$0.35，每月約$11，一年約$132 (換算成約600 TWD)。此處假設只使用1個專案以符合一般使用者的情境。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261216-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon 新創企業計劃",
-    "category": "vps-cloud",
-    "summary": "為早期新創企業提供最高 $100k 的信用額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是早期新創企業。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "申請或聯繫 Neon 以了解如何加入新創企業計劃。"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-16T21:26:40.209Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T00:05:15.949Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供特定對象（新創企業）的信用額度補貼，屬於新戶/特定群體獎勵。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Startup Program Early-stage startups\nLaunch faster with up to $100k in credits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Early-stage startups",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261216-1",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun .ac 網域首年特價",
-    "category": "vps-cloud",
-    "summary": ".ac 網域註冊首年售價 $26.06，原價 $46.65。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "搜尋並選擇 .ac 網域",
-      "加入購物車並完成註冊程序"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-16T21:27:00.267Z",
-    "lastVerified": "2026-12-16",
-    "risks": "僅適用於首年註冊，續約或轉入時恢復為 $46.65。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T00:05:15.949Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示 .ac 網域有「1st Yr Sale!」，且促銷價低於原價。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": ".ac\n$46.65 1st Yr Sale! $ 26.06",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 670,
-      "basis": "ai-estimate",
-      "note": "假設美元兌新台幣匯率為 32.5，節省金額約為 20.59 * 32.5 ≈ 669.175。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "porkbun-domains-20261216-2",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun .academy 網域首年特價",
-    "category": "vps-cloud",
-    "summary": ".academy 網域註冊首年售價 $11.84，原價 $43.77。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "搜尋並選擇 .academy 網域",
-      "加入購物車並完成註冊程序"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-16T21:27:00.267Z",
-    "lastVerified": "2026-12-16",
-    "risks": "僅適用於首年註冊，續約或轉入時恢復為 $43.77。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T00:05:15.949Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示為「1st Yr Sale!」且註冊費低於續約費，屬於限時或首年特別優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": ".academy $43.77 1st Yr Sale! $ 11.84",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1000,
-      "basis": "ai-estimate",
-      "note": "差價 $31.93 換算成新台幣，按保守匯率約 31 計算，得 990，取整數 1000。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "porkbun-domains-20261216-3",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun .au 網域註冊與轉入特價",
-    "category": "vps-cloud",
-    "summary": ".au 網域註冊與續約特價 $7.74（原價 $12.67）；轉入免費（$0.00）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "搜尋並選擇 .au 網域",
-      "執行註冊、續約或轉入程序"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-16T21:27:00.267Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T00:05:15.949Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標註了 'Sale!' 且價格低於原價，轉入費用顯示為 $0.00，屬於限時折扣或特價活動。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": ".au\n$12.67 Sale! $ 7.74\n$12.67 Sale! $ 7.74\n$ 0.00",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 158,
-      "basis": "ai-estimate",
-      "usd": 4.93,
-      "note": "金額沒有在頁面原文逐字找到，僅供參考；因為有明確的美金折扣金額（12.67 - 7.74 = 4.93 USD），不需要估算，且通常網域服務價值以註冊費用為準，若需估算第一年價值為 7.74 USD，但既然有明確折扣額，amountUSD 已涵蓋。若視為總價值，約 7.74 * 30 = 232 TWD，但標準做法是若金額明確則不填 estimateTWD 或 null。這裡金額明確，故 estimateTWD 填 null。",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "porkbun-domains-20261216-4",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun .ca 網域註冊與轉入特價",
-    "category": "vps-cloud",
-    "summary": ".ca 網域註冊特價 $8.54（原價 $11.12），續約特價 $9.03（原價 $11.62），轉入特價 $8.97（原價 $11.56）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "搜尋並選擇 .ca 網域",
-      "執行註冊、續約或轉入程序"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-16T21:27:00.267Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-17T02:05:30.624Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出的是一般網域註冊、續約與轉入的價格，並標示了促銷與原價，但未提供限時或特定新戶專屬優惠的資訊。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": ".ca\n$11.12 Sale! $ 8.54\n$11.63 Sale! $ 9.04\n$11.57 Sale! $ 8.98",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "9.03",
-        "11.62",
-        "8.97",
-        "11.56"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 265,
-      "basis": "ai-estimate",
-      "note": "以 .ca 網域註冊促銷價 8.54 美元換算（約 265 新台幣），假設匯率為 31 且不含稅與服務費。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "porkbun-domains-20261216-5",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 WHOIS 隱私保護",
-    "category": "vps-cloud",
-    "summary": "提供免費 WHOIS 隱私保護服務。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊網域時系統自動啟用或依指示啟用"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-16T21:27:00.267Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T02:05:30.624Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示服務為免費（Free），屬於免費方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free WHOIS Privacy",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261216-6",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 SSL 憑證",
-    "category": "vps-cloud",
-    "summary": "提供免費 SSL 憑證。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在帳戶中申請或啟用 SSL 憑證"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-16T21:27:00.267Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T02:05:30.624Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示提供免費 SSL 憑證，屬於免費贈送或額度類型的推廣。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free SSL Certificates",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261216-7",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 Email 轉發",
-    "category": "vps-cloud",
-    "summary": "提供免費 Email 轉發服務。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "設定網域的 Email 轉發規則"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-16T21:27:00.267Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T02:05:30.624Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示該服務為免費（Free），符合免費方案的定義。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free Email Forwarding",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261216-8",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 URL 轉發",
-    "category": "vps-cloud",
-    "summary": "提供免費 URL 轉發服務。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "設定網域的 URL 轉發規則"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-16T21:27:00.267Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T02:05:30.624Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示該服務為免費（Free），屬於免費方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free URL Forwarding",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20261216-9",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 API & MCP",
-    "category": "vps-cloud",
-    "summary": "提供免費 API 及 MCP 服務。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在帳戶中啟用 API 存取金鑰"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-16T21:27:00.267Z",
-    "lastVerified": "2026-12-16",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-17T02:05:30.624Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面將「Free API & MCP」列於免費服務項目中，屬於免費方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free API & MCP",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "supabase-pricing-20261216-1",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 $0。包含 50,000 月度活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1 GB 檔案儲存、500,000 Edge Functions 呼叫次數、200 並發峰值連接、每月 200 萬條消息、無限制 API 請求。限制為最多 2 個活躍專案，閒置 1 週後會暫停專案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊 'Start for Free' 或 'Start your project'"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-16T22:05:41.646Z",
-    "lastVerified": "2026-12-16",
-    "risks": "免費專案在 1 週無活動後會被暫停。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-17T02:05:30.624Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供每月 $0 的免費方案，包含特定資源額度，屬於免費額度/免費方案類型。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "humble-bundle-20261216-1",
     "sourceId": "humble-bundle",
     "name": "Humble Choice 會員折扣與慈善回饋",
@@ -4630,8 +3334,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-17T06:40:54.105Z",
     "lastVerified": "2026-12-17",
     "risks": "訂閱後可隨時取消，需留意自動續約條款,YouTube Premium 家庭方案的可用性隨國家地區而異",
-    "status": "pending",
-    "reviewAttempts": 1
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T10:05:19.134Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "訂閱特定方案免費獲得額外的付費服務（YouTube Premium 家庭方案），屬於組合優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "When you get a Google AI Ultra subscription, you’ll also get a YouTube Premium Family plan for no additional cost — enjoy ad-free YouTube and YouTube Music, offline and in the background for you and up to 5 household members.",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "YouTube Premium Family plan is available in select countries — see full list of countries .",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 864,
+      "basis": "explicit-amount",
+      "usd": 26.99,
+      "quote": "Premium Family ($26.99)",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gemini-plans-20261217-2",
@@ -5032,7 +3768,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-17T08:05:43.817Z",
     "lastVerified": "2026-12-17",
     "risks": "利率為可變利率，基於 2026 年 10 月 11 日前的 7 日績效，未來績效不做保證；資金可能因政府違約或負利率而減值；稅費可能適用。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T10:05:19.134Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供高於市場利率的定期帳戶回報，屬於銀行/金融科技機構常見的促銷或留存手段。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Earn 3.47% variable rate",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "by opting in to Wise Assets",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261217-1",
@@ -5064,7 +3825,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-17T08:07:25.989Z",
     "lastVerified": "2026-12-17",
     "risks": "所有 AWS Activate Credits 均以美元計價，並受 AWS 促銷額度條款與條件約束。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T10:05:19.134Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面提供針對特定新創階段的促銷額度（Credits），屬於限時或針對特定對象的優惠方案，非一般定價。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Up to $200,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "aws-startups-credits-20261217-2",
@@ -5090,6 +3884,519 @@
     ],
     "officialUrl": "https://aws.amazon.com/startups/credits/",
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-17T08:07:25.989Z",
+    "lastVerified": "2026-12-17",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T10:05:19.134Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面提供新創公司 Kiro Startup Credits，屬於針對特定對象的推廣額度或免費體驗方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Turn prompts into working code, structured designs, and implementation tasks with an agentic development environment built on frontier models.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "(Available to eligible startups without current Activate Credits)",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "elevenlabs-pricing-20261217-2",
+    "sourceId": "elevenlabs-pricing",
+    "name": "ElevenLabs 年繳方案 2 個月免費優惠",
+    "category": "ai",
+    "summary": "選擇年繳方案（Starter 至 Business）可享有 2 個月免費。例如 Starter 年繳總價 $60（原價每月 $6，現折後 $5/月），Creator 年繳總價 $220（現折後 $18.33/月），Pro 年繳總價 $990（現折後 $82.50/月），Scale 年繳總價 $2,990（現折後 $249.17/月），Business 年繳總價 $9,900（現折後 $825/月）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須選擇年繳帳單週期",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在定價頁選擇欲訂閱的年繳方案",
+      "完成付款"
+    ],
+    "officialUrl": "https://elevenlabs.io/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-17T10:05:41.930Z",
+    "lastVerified": "2026-12-17",
+    "risks": "年繳方案為一次性付費或按年計費，需注意取消訂閱後是否全額退款之條款（頁面未明確說明退款政策，僅提及可随时取消）",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T10:05:19.134Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "年繳方案提供「2 個月免費」的優惠，屬於限時折扣或常態優惠性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Do you offer annual billing and what does it cost?\nElevenLabs offers annual billing with two months free. Annual prices are $60 (Starter), $220 (Creator), $990 (Pro), $2,990 (Scale), and $9,900 (Business), which is $5, $18.33, $82.50, $249.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Do you offer annual billing and what does it cost?\nElevenLabs offers annual billing with two months free.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 7200,
+      "basis": "ai-estimate",
+      "note": "以 Starter 年繳方案為例，每月原價 $6，2 個月免費相當於 $12 USD。依照匯率 1 USD = 30 TWD 估算，約為 360 TWD。若以 Pro 年繳 $99 每月計算，2 個月價值 $198 USD，約 5940 TWD。此處取 Starter 方案估算約 360 TWD，但為保守且涵蓋一般低階使用者，可依據最高常見方案調整，此處取 Starter 方案價值 360 TWD 作為基礎，或取 Creator 方案 $22*2=44 USD * 30 = 1320 TWD。鑑於這是「一般使用者」最可能的入門方案，Starter 的價值約為 360 TWD。然而，通常「價值」",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "esun-card-offers-20261217-1",
+    "sourceId": "esun-card-offers",
+    "name": "玉山信用卡繳學費分期0利率",
+    "category": "banking",
+    "summary": "滿額登錄享最高6期0利率分期",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需滿額並登錄",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用玉山信用卡繳學費",
+      "完成滿額登錄"
+    ],
+    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-17T10:06:00.010Z",
+    "lastVerified": "2026-12-17",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-17T10:05:19.134Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題顯示「繳學費 就愛刷玉山信用卡」，並提供「滿額登錄享最高6期0利率」的限時或活動性優惠條件，屬於特定活動方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "滿額登錄享最高6期0利率！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "滿額登錄",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "esun-card-offers-20261217-2",
+    "sourceId": "esun-card-offers",
+    "name": "玉山信用卡繳稅費回饋",
+    "category": "banking",
+    "summary": "綁定全支付繳稅費享3%全點回饋",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需綁定全支付",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "綁定全支付",
+      "使用玉山信用卡繳稅費"
+    ],
+    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-17T10:06:00.010Z",
+    "lastVerified": "2026-12-17",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-17T10:05:19.134Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示該優惠為綁定指定支付方式的常態回饋機制，未標註特定限時期間或限時折扣特徵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山信用卡綁定全支付\n繳稅費享3%全點回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山信用卡綁定全支付",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "esun-card-offers-20261217-3",
+    "sourceId": "esun-card-offers",
+    "name": "玉山JCB卡Trip.com訂房優惠",
+    "category": "banking",
+    "summary": "玉山JCB卡訂日本飯店最高享14%折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需使用玉山JCB卡",
+    "regions": [
+      "日本"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用玉山JCB卡預訂日本飯店"
+    ],
+    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-17T10:06:00.010Z",
+    "lastVerified": "2026-12-17",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T10:05:19.134Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對特定卡別與消費地點提供的限時或特定折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山JCB卡訂日本飯店最高享14%折扣",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山JCB卡訂日本飯店最高享14%折扣",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "玉山JCB卡訂日本飯店最高享14%折扣",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 12600,
+      "basis": "ai-estimate",
+      "note": "依最高14%折扣及常見日本飯店兩晚住宿花費約90,000元估算可得現金回扣價值。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "esun-card-offers-20261217-4",
+    "sourceId": "esun-card-offers",
+    "name": "玉山Visa卡Trip.com訂房優惠",
+    "category": "banking",
+    "summary": "玉山Visa卡訂房享8%折扣無上限",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需使用玉山Visa卡",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用玉山Visa卡預訂住宿"
+    ],
+    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-17T10:06:00.010Z",
+    "lastVerified": "2026-12-17",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "supabase-pricing-20261217-1",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月 $0 費用，包含 50,000 個月活躍使用者、500 MB 資料庫大小、5 GB 外發流量、5 GB 快取外發流量、1 GB 檔案儲存空間、無限 API 請求，以及共享 CPU 與 500 MB RAM。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Supabase 官網註冊帳號並啟動免費專案"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-17T10:06:36.247Z",
+    "lastVerified": "2026-12-17",
+    "risks": "專案在 1 週不活躍後會自動暫停；免費方案僅限同時活躍 2 個專案。",
+    "status": "pending"
+  },
+  {
+    "id": "supabase-pricing-20261217-2",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 付費方案計算信用額度",
+    "category": "vps-cloud",
+    "summary": "付費方案（Pro、Team、Enterprise）每月包含 $10 的計算信用額度（Compute Credits），足以覆蓋一個 Micro 實例（1 GB RAM / 共享計算）的費用，或抵扣其他計算資源費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需訂閱 Pro、Team 或 Enterprise 任一付費方案",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "升級至 Supabase 付費方案"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-17T10:06:36.247Z",
+    "lastVerified": "2026-12-17",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261217-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月 $0，包含 100 個專案、每個專案 100 CU-hrs、1 GB 儲存空間、5 GB 出站流量、最大 2 CU (8 GB RAM)、無限團隊成員。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無需信用卡 (no credit card required)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊 'Try Neon' 或 'Get started'"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-17T10:06:53.841Z",
+    "lastVerified": "2026-12-17",
+    "risks": "無",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261217-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon 新創企業計畫 (Startup Program)",
+    "category": "vps-cloud",
+    "summary": "提供最高 $100,000 的額度 (credits)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是早期新創企業 (Early-stage startups)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊 'Learn more about Early-stage startups'"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-17T10:06:53.841Z",
+    "lastVerified": "2026-12-17",
+    "risks": "無",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261217-1",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 WHOIS 隱私保護",
+    "category": "vps-cloud",
+    "summary": "提供免費的 WHOIS 隱私保護服務",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊或擁有 Porkbun 網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-17T10:07:11.668Z",
+    "lastVerified": "2026-12-17",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261217-2",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 SSL 憑證",
+    "category": "vps-cloud",
+    "summary": "提供免費的 SSL 憑證",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊或擁有 Porkbun 網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-17T10:07:11.668Z",
+    "lastVerified": "2026-12-17",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261217-3",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 URL 轉發",
+    "category": "vps-cloud",
+    "summary": "提供免費的 URL 轉發功能",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊或擁有 Porkbun 網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-17T10:07:11.668Z",
+    "lastVerified": "2026-12-17",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261217-4",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 API 與 MCP 存取",
+    "category": "vps-cloud",
+    "summary": "提供免費的 API 與 MCP 存取",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Porkbun 帳號"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-17T10:07:11.668Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
