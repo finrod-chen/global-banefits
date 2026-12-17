@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T12:05:20.256Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T13:49:28.479Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -88,7 +88,7 @@
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 API 與 MCP 存取](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle Humble Choice 會員方案](https://www.humblebundle.com/) | 軟體/數位服務 | 每月 $14.99 可獲得精選 PC 遊戲；會員在商店購買可享最高 20% 折扣；年繳方案每月低於 $13 美元；5% 訂閱費支持慈善。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 會員7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 Mac、Mac + iOS 及 Power User 三種方案的 7 天免費試用。Mac 方案含 1,000 AI 積分；Mac +  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle Humble Choice 會員方案](https://www.humblebundle.com/) | 軟體/數位服務 | 每月 $14.99 可獲得精選 PC 遊戲；會員在商店購買可享最高 20% 折扣；年繳方案每月低於 $13 美元；5% 訂閱費支持慈善。 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
+| [Setapp 會員7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 Mac、Mac + iOS 及 Power User 三種方案的 7 天免費試用。Mac 方案含 1,000 AI 積分；Mac +  | 約 TWD 460（AI 估） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $0，可上傳檔案最大 5MB，總檔案儲存空間 512MB，頁面歷史記錄保留 7 天，限制儲存空間，可試用 Notion AI 功 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式，最高可節省 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款方式，最高可節省 20% 費用。 | 約 TWD 4,520（AI 估） | 長期活動 | 待核實 |

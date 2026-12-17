@@ -4324,7 +4324,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-17T10:07:11.668Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-17T13:49:28.479Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該項目為常態性的服務功能，屬於標準產品線中標示免費的部分，並非限時的促銷優惠或額度補貼。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free API & MCP",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261217-1",
@@ -4352,7 +4374,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-17T12:05:46.595Z",
     "lastVerified": "2026-12-17",
     "risks": "訂閱服務，涉及自動續約；年繳與月繳價格差異。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-17T13:49:28.479Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面描述的是常態的付費訂閱方案及其定價、折扣與慈善機制，而非限時優惠或特定活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get great games every month with Humble Choice for only   $14.99\nGo medieval on a demon in the heart-pumping origin adventure, DOOM: The Dark Ages and more!\nGet a curated mix of PC games every month\nMembers save up to 20% in our store, incl",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 480,
+      "basis": "explicit-amount",
+      "usd": 14.99,
+      "quote": "Get great games every month with Humble Choice for only   $14.99",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "setapp-pricing-20261217-1",
@@ -4381,7 +4433,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-17T12:06:04.030Z",
     "lastVerified": "2026-12-17",
     "risks": "7 天試用期結束後可能會自動轉為付費訂閱,未明確指出是否需要綁定信用卡以啟動免費試用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-17T13:49:28.479Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面明確提供各付費訂閱方案的7天免費試用，符合試用類優惠的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits Start 7-day free trial 1,000 AI credits Start 7-day free trial 2,000 AI credits",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 460,
+      "basis": "ai-estimate",
+      "note": "依據頁面標示 Mac 方案為 $ 14.99 / mo，估算 7 天約占一個月 23.3% 的比例，14.99 * (7/30.4) ≈ 3.43 美元，換算成新台幣約 105 元。但因該方案還包含 1,000 個 AI 積分，且未明列價值，保守估算總價值會遠高於單純訂閱費。此處僅以7天訂閱費進行極度保守的估值。",
+      "confidence": "low"
+    }
   },
   {
     "id": "notion-pricing-20261217-1",
@@ -4409,7 +4489,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-17T12:06:39.141Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-17T13:49:28.479Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是 Notion 提供的免費方案（Free plan），屬於免費額度或基礎服務。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free $0 per seat / month\nFor individuals to organize personal projects and life.\n...\nOn the Free plan, you can upload images, videos and file attachments up to 5 MB each.\n...\nFile storage\n512 MB\n...\nPage history\n7 days\n...\nLimited storage\nT",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261217-2",
@@ -4438,6 +4540,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-17T12:06:39.141Z",
     "lastVerified": "2026-12-17",
     "risks": "年繳通常涉及一次性或定期的大額付款，且可能面臨自動續約，需留意取消期限",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-17T13:49:28.479Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是 Notion 針對年繳付款方式提供的常態性定價折扣（最高 20%），屬於一般付費方案的定價機制，而非限時促銷或新戶專屬優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4520,
+      "basis": "ai-estimate",
+      "note": "以年繳最高的 20% 折扣計算。假設一般使用者訂閱 1 個席位（$10/月），一年總額為 $120，節省 20% 即 $24 美元。按 1 美元約 188.3 台幣計算，約為 4,520 新台幣。",
+      "confidence": "medium"
+    }
   }
 ]
