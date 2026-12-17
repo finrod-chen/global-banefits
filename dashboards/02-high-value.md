@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T18:05:18.292Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T20:05:23.337Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,8 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [OKX 2026 年尾禮](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 提供 2026 年尾禮。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Azure 免費帳戶 Cloud Shell 5GB 免費儲存空間](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 5 GB 的 Azure Files 免費儲存空間，期限為 12 個月。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供給 50 人以下的團隊或企業概念驗證測試，費用為 $0/永久。包含最多 24 小時的標準日誌留存、社群論壇及 Discord 支援。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次請求 10 毫秒 CPU 時間。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
@@ -52,15 +50,9 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器使用時間，最多 3 個並行瀏覽器。 | 約 TWD 22,136（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次調用 10 毫秒 CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間，100 萬次 A 類操作，1000 萬次 B 類操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案（包含 YouTube 與 YouTube M | 約 TWD 864（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案（在大多數影片中看到較少的廣告），無需額 | 約 TWD 2,715（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Pro/Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium（包含 Ge | 約 TWD 2,160（AI 估） | 長期活動 | AI 預審通過 |
 | [KuCoin VIP Premier+ Annual Carnival](https://www.kucoin.com/announcement) | Crypto | 參與活動可獲得專享愛馬仕（Hermès）禮物、Apple 高級獎勵，以及瓜分 600,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [KuCoin Earn Wednesday Week 142](https://www.kucoin.com/announcement) | Crypto | 儲存 USDT、BTC 或 DOT 可獲得最高 38% 的年化收益率（APR）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享受所有專用伺服器 15% 的終身折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開立個人帳戶 (Open a free account) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 高額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值金額時，將減免費用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise Assets 利息收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 可賺取 3.47% 的可變年利率收益 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供新創公司最高 200,000 美元的 AWS 促銷額度。自我資助（Activate Founders）最高 5,000 美元，從 1,0 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供符合資格的新創公司 Kiro Startup Credits，可用於使用基於前沿模型的代理開發環境（agentic developmen | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [ElevenLabs 年繳方案 2 個月免費優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter 至 Business）可享有 2 個月免費。例如 Starter 年繳總價 $60（原價每月 $6，現折後 $ | 約 TWD 7,200（AI 估） | 長期活動 | AI 預審通過 |
@@ -91,3 +83,8 @@
 | [Gate ETF Christmas Trading Challenge](https://www.gate.com/announcements) | Crypto | 參與排行榜競賽，分享最高 80,000 USDT 獎池並可抽每日獎項 | 約 TWD 2,560,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Stock Triple Leaderboard Challenge](https://www.gate.com/announcements) | Crypto | 跨三個排行榜競賽，最高可獲得 450 USDT | 約 TWD 14,400（AI 估） | 長期活動 | 待核實 |
 | [Gate Square Earn Rate-Up Week](https://www.gate.com/announcements) | Crypto | 註冊可獲 10 USDT 代金券，發文可分享 10,000 USDT 獎池 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
+| [Gemini agent 免費使用](https://one.google.com/about/google-ai-plans/) | AI 工具 | Gemini agent 對符合資格的用戶免費提供。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Fusion 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用費享 30% 折扣 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [OKX 2026 年度年末禮物活動](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面僅列出自「2026 Year-End Gift Announcement」，未提供具體贈品內容、金額或領取門檻。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 高額轉帳費用折扣](https://wise.com/) | 海外銀行/卡 | 發送超過 20,000 GBP 或等額貨幣時，Wise 將折扣其服務費。 | 約 TWD 1,350（AI 估） | 長期活動 | AI 預審通過 |
+| [Wise Assets 投資收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 後，日常餘額可賺取 3.47% 的可變利率。 | 約 TWD 4,550（AI 估） | 長期活動 | 待核實 |
