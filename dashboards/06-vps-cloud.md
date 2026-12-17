@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T14:05:17.034Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T16:05:17.422Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,16 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [DigitalOcean Droplets 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 每月包含 500 GiB 的免費出站數據傳輸（free outbound data transfer）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月免費提供 90,000 GiB-seconds 的使用量，且不收取函式呼叫費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean VPC 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立不限數量的 VPC 無需額外費用；資料中心內的 VPC 內部流量、VPC 進入流量（Ingress）以及資料中心內的 VPC 對等連接（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Kubernetes 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 集群的控制平面（Control Plane）免費，且包含免費頻寬配額。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Container Registry 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 容器註冊表包含 1 個儲存庫與 500 MiB 的免費儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Action Gateway 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 工具搜尋功能完全免費（Tool search included at no charge）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 免費靜態網站](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建置與部署 3 個靜態網站。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的日誌與追蹤（Logs and Traces）配額。平台指標（儀表板與警報）無需額外費用即可使用。 | 約 TWD 13,500（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean Uptime 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime 檢查。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month 當量與 100,000 次成功檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Azure 免費帳戶 Cloud Shell 5GB 免費儲存空間](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 5 GB 的 Azure Files 免費儲存空間，期限為 12 個月。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供給 50 人以下的團隊或企業概念驗證測試，費用為 $0/永久。包含最多 24 小時的標準日誌留存、社群論壇及 Discord 支援。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次請求 10 毫秒 CPU 時間。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
