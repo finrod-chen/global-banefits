@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T02:05:30.624Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T04:05:18.029Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -55,14 +55,14 @@
 | [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 API 及 MCP 服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 50,000 月度活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1 GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Choice 會員折扣與慈善回饋](https://www.humblebundle.com/) | 軟體/數位服務 | 每月 $14.99 訂閱可獲得精選 PC 遊戲，會員在 Humble 商店購物最高可節省 20% 折扣；每年方案每月低於 13 美元；會員費 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
-| [Humble Bundle 限時折扣促銷 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如：Mafia: Trilogy 80% off（$11.99）、DYNASTY WARRIORS 8: Xtreme  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Sign up to claim 10,000+ USDT rewards](https://www.gate.com/announcements) | Crypto | Sign up to claim 10,000+ USDT rewards | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate VIP Welcome Program, Round 11](https://www.gate.com/announcements) | Crypto | Reach VIP 5 for the First Time and Claim a DJI Pocket 4, Trial Funds | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Droplets 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 每月包含 500 GiB 的免費出站數據傳輸（free outbound data transfer）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月免費提供 90,000 GiB-seconds 的使用量，且不收取函式呼叫費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 限時折扣促銷 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如：Mafia: Trilogy 80% off（$11.99）、DYNASTY WARRIORS 8: Xtreme  | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Sign up to claim 10,000+ USDT rewards](https://www.gate.com/announcements) | Crypto | Sign up to claim 10,000+ USDT rewards | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate VIP Welcome Program, Round 11](https://www.gate.com/announcements) | Crypto | Reach VIP 5 for the First Time and Claim a DJI Pocket 4, Trial Funds | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Droplets 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 每月包含 500 GiB 的免費出站數據傳輸（free outbound data transfer）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月免費提供 90,000 GiB-seconds 的使用量，且不收取函式呼叫費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean VPC 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立不限數量的 VPC 無需額外費用；資料中心內的 VPC 內部流量、VPC 進入流量（Ingress）以及資料中心內的 VPC 對等連接（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Kubernetes 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 集群的控制平面（Control Plane）免費，且包含免費頻寬配額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Container Registry 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 容器註冊表包含 1 個儲存庫與 500 MiB 的免費儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Kubernetes 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 集群的控制平面（Control Plane）免費，且包含免費頻寬配額。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Container Registry 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 容器註冊表包含 1 個儲存庫與 500 MiB 的免費儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Action Gateway 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 工具搜尋功能完全免費（Tool search included at no charge）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費靜態網站](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建置與部署 3 個靜態網站。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的日誌與追蹤（Logs and Traces）配額。平台指標（儀表板與警報）無需額外費用即可使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

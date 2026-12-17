@@ -4818,7 +4818,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-16T22:06:00.680Z",
     "lastVerified": "2026-12-16",
     "risks": "限時促銷，價格與折扣可能隨活動結束恢復原價",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T04:05:18.029Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題為「Humble Holidays Sale」，並列出多款遊戲的限時折扣價格。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Mafia: Trilogy\n-80%\n$11.99",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1000,
+      "basis": "ai-estimate",
+      "note": "假設使用者購買頁面中折扣後最便宜的遊戲之一（如 Legend of Grimrock 2，約 4.8 美元），換算成新台幣約 1000 元作為保守估計。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20261217-1",
@@ -4846,7 +4872,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-17T02:06:59.332Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T04:05:18.029Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "註冊即可領取 USDT 獎勵，屬於新戶獎勵或空投。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sign up to claim 10,000+ USDT rewards",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320000,
+      "basis": "explicit-amount",
+      "usd": 10000,
+      "quote": "10,000+ USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261217-2",
@@ -4872,7 +4926,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-17T02:06:59.332Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T04:05:18.029Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "新達到特定VIP等級的會員可領取實體禮品及交易資金獎勵",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "VIP Welcome Program, Round 11: Reach VIP 5 for the First Time and Claim a DJI Pocket 4, Trial Funds,...",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5000,
+      "basis": "ai-estimate",
+      "note": "頁面僅提及DJI Pocket 4及Trial Funds，未明確標示金額。保守估算DJI Pocket 4價值約4,000台幣，加少量試用於總數約5,000台幣",
+      "confidence": "low"
+    }
   },
   {
     "id": "digitalocean-pricing-20261217-1",
@@ -4900,7 +4980,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-17T02:07:19.605Z",
     "lastVerified": "2026-12-17",
     "risks": "超過 500 GiB 後，超出部分每 GiB 需支付 0.01 美元",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T04:05:18.029Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目提供每月的免費數據傳輸額度，屬於免費方案或額度類別。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Industry leading bandwidth pricing, Droplets include free outbound data transfer, starting at 500 GiB / mo",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261217-2",
@@ -4928,7 +5028,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-17T02:07:19.605Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T04:05:18.029Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供每月固定的免費資源額度（90,000 GiB-seconds）且不收取呼叫次數費用，屬於常態性的免費方案額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Use 90,000 GiB-seconds per month for free with DigitalOcean Functions. There are no additional charges for function invocations",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261217-3",
@@ -4956,7 +5076,30 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-17T02:07:19.605Z",
     "lastVerified": "2026-12-17",
     "risks": "VPC 對等連接跨資料中心（Inter-datacenter）每 GiB 收取 0.01 美元,VPC NAT Gateway 每個節點 40 美元，包含 100 GiB 頻寬，超出部分每 GiB 0.01 美元",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-17T04:05:18.029Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "VPC 免費額度包含在標準定價方案中，屬於一般基礎功能（Platform benefits included at no additional cost），並非特定時間的限時優惠或新戶專屬試用。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Create unlimited VPCs at no additional cost. Ingress data transfer to VPCs is free. ... Intra-datacenter VPC peering is free.",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261217-4",
@@ -4984,7 +5127,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-17T02:07:19.605Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T04:05:18.029Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "草稿主張包含免費的控制平面與頻寬配額，屬於平台提供的免費權益方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Simple, managed Kubernetes built for scale\nFree control plane, free bandwidth allowance, and more",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261217-5",
@@ -5012,7 +5175,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-17T02:07:19.605Z",
     "lastVerified": "2026-12-17",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-17T04:05:18.029Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示容器註冊表提供 1 個儲存庫與 500 MiB 的免費額度，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free container registry with 1 repository and 500 MiB storage",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261217-6",
