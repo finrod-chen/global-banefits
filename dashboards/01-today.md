@@ -1,20 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T04:05:18.029Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T06:05:21.831Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會抽中 HKD 1,000,000 大獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達 11% 回饋 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費獲得 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含不計量 DDoS 保護、CDN、通用 SSL 憑證、免費管理規則集、WAF、單點登入支援等。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare SASE/Zero Trust 免費團隊方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 50 人以下團隊永久免費（$0 forever），包含社群論壇與 Discord 支援，標準日誌保留最多 24 小時。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 10 萬次請求、每請求 10ms CPU 時間。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每月 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路輸出（北美/歐洲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 10 萬次請求、每日 13,000 GB-s 持續時間、每日 5000 萬次 SQL 讀取、每日 10 萬次 SQL 寫入、5 | 約 TWD 85,000（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 10 分鐘瀏覽器小時、3 個並行瀏覽器。 | 約 TWD 1,800（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每日 10 萬次請求、每次調用 10ms CPU 時間、1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每月 10 GB 標準儲存、100 萬次 Class A 操作、1000 萬次 Class B 操作。無網路輸出費用。 | 約 TWD 150（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 獨佔伺服器優惠](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有獨佔伺服器（dedicated servers）永久 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 開戶費折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 英鎊或等值貨幣時，會折扣其費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 存款收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 後，日常餘額可獲得 3.47% 的變動利率收益（基於 2026 年 10 月 11 日過去 7 天績效）。 | 約 TWD 35,000（AI 估） | 長期活動 | 待核實 |
@@ -63,8 +54,19 @@
 | [DigitalOcean VPC 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立不限數量的 VPC 無需額外費用；資料中心內的 VPC 內部流量、VPC 進入流量（Ingress）以及資料中心內的 VPC 對等連接（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 集群的控制平面（Control Plane）免費，且包含免費頻寬配額。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Container Registry 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 容器註冊表包含 1 個儲存庫與 500 MiB 的免費儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Action Gateway 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 工具搜尋功能完全免費（Tool search included at no charge）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Action Gateway 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 工具搜尋功能完全免費（Tool search included at no charge）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 免費靜態網站](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建置與部署 3 個靜態網站。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的日誌與追蹤（Logs and Traces）配額。平台指標（儀表板與警報）無需額外費用即可使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Uptime 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime 檢查。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的日誌與追蹤（Logs and Traces）配額。平台指標（儀表板與警報）無需額外費用即可使用。 | 約 TWD 13,500（AI 估） | 長期活動 | 待核實 |
+| [DigitalOcean Uptime 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime 檢查。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month 當量與 100,000 次成功檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 30% 折扣促銷](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 折扣，持續至 12 月 31 日 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [OKX 2026 年尾禮](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 提供 2026 年尾禮。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Azure 免費帳戶 Cloud Shell 5GB 免費儲存空間](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 5 GB 的 Azure Files 免費儲存空間，期限為 12 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare SASE 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供給 50 人以下的團隊或企業概念驗證測試，費用為 $0/永久。包含最多 24 小時的標準日誌留存、社群論壇及 Discord 支援。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次請求 10 毫秒 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路出口流量（北美/歐洲）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、13,000 GB-s 持續時間、5000 萬行 SQL 讀取、10 萬行 SQL 寫入、5 GB SQL 儲存資料、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器使用時間，最多 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次調用 10 毫秒 CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間，100 萬次 A 類操作，1000 萬次 B 類操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
