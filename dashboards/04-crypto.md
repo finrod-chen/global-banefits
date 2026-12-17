@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T00:05:15.949Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T02:05:30.624Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,6 +13,5 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [Gate 新用戶註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate VIP 歡迎計劃第 11 輪](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試用水金等獎勵 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate P2P 星空冬夜盛典](https://www.gate.com/announcements) | Crypto | 交易並慶祝以贏取 AirPods 和 USDT 獎金 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Sign up to claim 10,000+ USDT rewards](https://www.gate.com/announcements) | Crypto | Sign up to claim 10,000+ USDT rewards | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate VIP Welcome Program, Round 11](https://www.gate.com/announcements) | Crypto | Reach VIP 5 for the First Time and Claim a DJI Pocket 4, Trial Funds | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -1,14 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T00:05:15.949Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T02:05:30.624Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會抽中 HKD 1,000,000 大獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達 11% 回饋 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate 新用戶註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate VIP 歡迎計劃第 11 輪](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試用水金等獎勵 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate P2P 星空冬夜盛典](https://www.gate.com/announcements) | Crypto | 交易並慶祝以贏取 AirPods 和 USDT 獎金 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費獲得 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含不計量 DDoS 保護、CDN、通用 SSL 憑證、免費管理規則集、WAF、單點登入支援等。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE/Zero Trust 免費團隊方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 50 人以下團隊永久免費（$0 forever），包含社群論壇與 Discord 支援，標準日誌保留最多 24 小時。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -50,12 +47,24 @@
 | [Porkbun .ac 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ac 網域註冊首年售價 $26.06，原價 $46.65。 | 約 TWD 670（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun .academy 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .academy 網域註冊首年售價 $11.84，原價 $43.77。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun .au 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域註冊與續約特價 $7.74（原價 $12.67）；轉入免費（$0.00）。 | 約 TWD 158（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun .ca 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ca 網域註冊特價 $8.54（原價 $11.12），續約特價 $9.03（原價 $11.62），轉入特價 $8.97（原價 $11.56 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 API 及 MCP 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun .ca 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ca 網域註冊特價 $8.54（原價 $11.12），續約特價 $9.03（原價 $11.62），轉入特價 $8.97（原價 $11.56 | 約 TWD 265（AI 估） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email 轉發服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 API 及 MCP 服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 50,000 月度活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1 GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice 會員折扣與慈善回饋](https://www.humblebundle.com/) | 軟體/數位服務 | 每月 $14.99 訂閱可獲得精選 PC 遊戲，會員在 Humble 商店購物最高可節省 20% 折扣；每年方案每月低於 13 美元；會員費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 會員折扣與慈善回饋](https://www.humblebundle.com/) | 軟體/數位服務 | 每月 $14.99 訂閱可獲得精選 PC 遊戲，會員在 Humble 商店購物最高可節省 20% 折扣；每年方案每月低於 13 美元；會員費 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
 | [Humble Bundle 限時折扣促銷 (Black Friday Store Deals)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如：Mafia: Trilogy 80% off（$11.99）、DYNASTY WARRIORS 8: Xtreme  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Sign up to claim 10,000+ USDT rewards](https://www.gate.com/announcements) | Crypto | Sign up to claim 10,000+ USDT rewards | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate VIP Welcome Program, Round 11](https://www.gate.com/announcements) | Crypto | Reach VIP 5 for the First Time and Claim a DJI Pocket 4, Trial Funds | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Droplets 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 每月包含 500 GiB 的免費出站數據傳輸（free outbound data transfer）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月免費提供 90,000 GiB-seconds 的使用量，且不收取函式呼叫費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean VPC 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立不限數量的 VPC 無需額外費用；資料中心內的 VPC 內部流量、VPC 進入流量（Ingress）以及資料中心內的 VPC 對等連接（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Kubernetes 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 集群的控制平面（Control Plane）免費，且包含免費頻寬配額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Container Registry 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 容器註冊表包含 1 個儲存庫與 500 MiB 的免費儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Action Gateway 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 工具搜尋功能完全免費（Tool search included at no charge）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費靜態網站](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建置與部署 3 個靜態網站。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的日誌與追蹤（Logs and Traces）配額。平台指標（儀表板與警報）無需額外費用即可使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Uptime 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime 檢查。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month 當量與 100,000 次成功檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
