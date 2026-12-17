@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T22:05:17.988Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T00:05:15.949Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,11 +21,11 @@
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費包含每月 10 GB 標準儲存、100 萬次 Class A 操作、1000 萬次 Class B 操作。無網路輸出費用。 | 約 TWD 150（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 獨佔伺服器優惠](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有獨佔伺服器（dedicated servers）永久 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。Activate Founders 方案提供 1,000 至 5,000 美元；Activ | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度包括每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，以及 5 GB | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100k 的信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .ac 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ac 網域註冊首年售價 $26.06，原價 $46.65。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .academy 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .academy 網域註冊首年售價 $11.84，原價 $43.77。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .au 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域註冊與續約特價 $7.74（原價 $12.67）；轉入免費（$0.00）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度包括每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，以及 5 GB | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100k 的信用額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun .ac 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ac 網域註冊首年售價 $26.06，原價 $46.65。 | 約 TWD 670（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun .academy 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .academy 網域註冊首年售價 $11.84，原價 $43.77。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun .au 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域註冊與續約特價 $7.74（原價 $12.67）；轉入免費（$0.00）。 | 約 TWD 158（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun .ca 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ca 網域註冊特價 $8.54（原價 $11.12），續約特價 $9.03（原價 $11.62），轉入特價 $8.97（原價 $11.56 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

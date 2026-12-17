@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-16T22:05:17.988Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T00:05:15.949Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -44,9 +44,6 @@
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會抽中 HKD 1,000,000 大獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達 11% 回饋 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳 8 折優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳支付模式，可節省高達 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 個人使用者可使用免費方案（$0/席/月），包含有限儲存空間、Notion AI 試用、基礎表單、資料庫等功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion AI 試用](https://www.notion.com/pricing) | 軟體/數位服務 | Plus 及以上方案包含 Notion AI 試用，可使用 AI 生成文件或自動填充資料庫等功能。 | 約 TWD 14,400（AI 估） | 長期活動 | 待核實 |
 | [Gate 新用戶註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate VIP 歡迎計劃第 11 輪](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試用水金等獎勵 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate P2P 星空冬夜盛典](https://www.gate.com/announcements) | Crypto | 交易並慶祝以贏取 AirPods 和 USDT 獎金 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -83,14 +80,14 @@
 | [玉山環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠，最高 20% 現金回饋 | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
 | [繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率分期 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山信用卡綁定全支付繳稅費，享 3% 全點回饋 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
-| [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣且無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可抽獎，獎項包含 NS2、DYSON 吹風機、Marshall 喇叭等 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [冬日旅行季回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山 e point 10,000 點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度包括每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，以及 5 GB | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100k 的信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .ac 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ac 網域註冊首年售價 $26.06，原價 $46.65。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .academy 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .academy 網域註冊首年售價 $11.84，原價 $43.77。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .au 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域註冊與續約特價 $7.74（原價 $12.67）；轉入免費（$0.00）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣且無上限 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
+| [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可抽獎，獎項包含 NS2、DYSON 吹風機、Marshall 喇叭等 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
+| [冬日旅行季回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山 e point 10,000 點 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度包括每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，以及 5 GB | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 $100k 的信用額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun .ac 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ac 網域註冊首年售價 $26.06，原價 $46.65。 | 約 TWD 670（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun .academy 網域首年特價](https://porkbun.com/products/domains) | VPS/雲服務 | .academy 網域註冊首年售價 $11.84，原價 $43.77。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun .au 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域註冊與續約特價 $7.74（原價 $12.67）；轉入免費（$0.00）。 | 約 TWD 158（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun .ca 網域註冊與轉入特價](https://porkbun.com/products/domains) | VPS/雲服務 | .ca 網域註冊特價 $8.54（原價 $11.12），續約特價 $9.03（原價 $11.62），轉入特價 $8.97（原價 $11.56 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
