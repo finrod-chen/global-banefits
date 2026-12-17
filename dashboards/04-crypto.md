@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T06:40:28.492Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T08:05:22.482Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -16,5 +16,5 @@
 | [Gate Sign up to claim 10,000+ USDT rewards](https://www.gate.com/announcements) | Crypto | Sign up to claim 10,000+ USDT rewards | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate VIP Welcome Program, Round 11](https://www.gate.com/announcements) | Crypto | Reach VIP 5 for the First Time and Claim a DJI Pocket 4, Trial Funds | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [OKX 2026 年尾禮](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 提供 2026 年尾禮。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin VIP Premier+ Annual Carnival](https://www.kucoin.com/announcement) | Crypto | 參與活動可獲得專享愛馬仕（Hermès）禮物、Apple 高級獎勵，以及瓜分 600,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin Earn Wednesday Week 142](https://www.kucoin.com/announcement) | Crypto | 儲存 USDT、BTC 或 DOT 可獲得最高 38% 的年化收益率（APR）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin VIP Premier+ Annual Carnival](https://www.kucoin.com/announcement) | Crypto | 參與活動可獲得專享愛馬仕（Hermès）禮物、Apple 高級獎勵，以及瓜分 600,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [KuCoin Earn Wednesday Week 142](https://www.kucoin.com/announcement) | Crypto | 儲存 USDT、BTC 或 DOT 可獲得最高 38% 的年化收益率（APR）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

@@ -1,25 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T06:40:28.492Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-17T08:05:22.482Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [ZA Bank Millionaire PowerDraw](https://bank.za.group/en/promotions) | 海外銀行/卡 | 機會抽中 HKD 1,000,000 大獎 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ZA Bank PowerDraw Rebate](https://bank.za.group/en/promotions) | 海外銀行/卡 | 高達 11% 回饋 (Up to 11% Rebate) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 開戶費折扣](https://wise.com/) | 海外銀行/卡 | 匯款金額超過 20,000 英鎊或等值貨幣時，會折扣其費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 存款收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 後，日常餘額可獲得 3.47% 的變動利率收益（基於 2026 年 10 月 11 日過去 7 天績效）。 | 約 TWD 35,000（AI 估） | 長期活動 | 待核實 |
-| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 提供超過25種網域擴充字（如 .live, .studio, .software, .app, .dev）的免費網域註冊 | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft Azure 雲端服務與點數](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 項以上 Microsoft Azure 雲端服務，並提供 100 美元 Azure 點數 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap .me 網域註冊](https://education.github.com/pack) | 軟體/數位服務 | 免費註冊 .me 網域名稱一年 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap 免費 SSL 憑證](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得一份 SSL 憑證一年 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
-| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費註冊一個標準 .TECH 網域一年 | 約 TWD 350（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro | 約 TWD 6,300（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft 365 學生優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣價存取內建 AI 的生產力應用程式、1TB 雲端儲存空間以及進階安全性保護 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 教育版](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion 教育版方案，包含 Plus 方案的所有功能、額外 AI 回應、增強的共享與協作功能以及更長的頁面歷史記錄 | 約 TWD 2,400（AI 估） | 長期活動 | 待核實 |
-| [Heroku 每月點數](https://education.github.com/pack) | 軟體/數位服務 | 每月提供 13 美元點數，持續 24 個月 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供無限制代碼補全、GitHub AI 點數額度，以及透過自動模型選擇的限制性聊天與代理功能 | 約 TWD 4,380（AI 估） | 長期活動 | AI 預審通過 |
-| [DataCamp 免費會員](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶註冊 DataCamp 訂閱時，獲得 3 個月免費存取權 | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元 AWS 促銷額度。Activate Founders 方案提供 1,000 至 5,000 美元；Activ | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期。Mac 方案 ($14.99/mo) 含 1,000 AI credits；Mac + iOS 方案 ($18.99 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs Free 方案](https://elevenlabs.io/pricing) | AI 工具 | 每月 $0，包含 10k credits，可進行 3 個 Studio 專案，以及 Text to Speech、Speech to Tex | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案（Starter, Creator, Pro, Scale, Business）可享 2 個月免費，實際月均價格低於月繳價格。 | 約 TWD 360（AI 估） | 長期活動 | 待核實 |
@@ -69,8 +55,13 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次調用 10 毫秒 CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間，100 萬次 A 類操作，1000 萬次 B 類操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案（包含 YouTube 與 YouTube M | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案（在大多數影片中看到較少的廣告），無需額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro/Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium（包含 Ge | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin VIP Premier+ Annual Carnival](https://www.kucoin.com/announcement) | Crypto | 參與活動可獲得專享愛馬仕（Hermès）禮物、Apple 高級獎勵，以及瓜分 600,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin Earn Wednesday Week 142](https://www.kucoin.com/announcement) | Crypto | 儲存 USDT、BTC 或 DOT 可獲得最高 38% 的年化收益率（APR）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享受所有專用伺服器 15% 的終身折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案（在大多數影片中看到較少的廣告），無需額 | 約 TWD 2,715（AI 估） | 長期活動 | AI 預審通過 |
+| [Google AI Pro/Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案可免費獲得 Google Health Premium（包含 Ge | 約 TWD 2,160（AI 估） | 長期活動 | AI 預審通過 |
+| [KuCoin VIP Premier+ Annual Carnival](https://www.kucoin.com/announcement) | Crypto | 參與活動可獲得專享愛馬仕（Hermès）禮物、Apple 高級獎勵，以及瓜分 600,000 USDT 的獎勵池。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [KuCoin Earn Wednesday Week 142](https://www.kucoin.com/announcement) | Crypto | 儲存 USDT、BTC 或 DOT 可獲得最高 38% 的年化收益率（APR）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享受所有專用伺服器 15% 的終身折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開立個人帳戶 (Open a free account) | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 高額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值金額時，將減免費用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise Assets 利息收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 可賺取 3.47% 的可變年利率收益 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供新創公司最高 200,000 美元的 AWS 促銷額度。自我資助（Activate Founders）最高 5,000 美元，從 1,0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Kiro Startup Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供符合資格的新創公司 Kiro Startup Credits，可用於使用基於前沿模型的代理開發環境（agentic developmen | 免費（價值視使用而定） | 長期活動 | 待核實 |
