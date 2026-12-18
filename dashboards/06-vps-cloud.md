@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T18:05:24.736Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T22:27:55.624Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -33,8 +33,8 @@
 | [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月提供 90,000 GiB-seconds 的免費執行時間，且函式調用（invocations）不額外收費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Kubernetes 免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案包含免費的控制平面（Control Plane）和免費的頻寬額度（bandwidth allowance）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Managed Databases 免費備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | 管理型資料庫服務包含免費的每日備份（free daily backups）。 | 約 TWD 6,000（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean 免費容器登錄](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的容器登錄服務（Container Registry），包含 1 個倉庫和 500 MiB 的儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費雲防火牆與 DNS](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的雲防火牆（Cloud Firewalls）和免費的 DNS 管理服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費容器登錄](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的容器登錄服務（Container Registry），包含 1 個倉庫和 500 MiB 的儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean 免費雲防火牆與 DNS](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的雲防火牆（Cloud Firewalls）和免費的 DNS 管理服務。 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的日誌與追蹤（Logs and Traces）配額，平台指標（儀表板與警報）使用無需額外付費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month equivalents 和 100K 次成功檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month equivalents 和 100K 次成功檢索請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

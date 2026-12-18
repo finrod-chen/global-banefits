@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T18:05:24.736Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T22:27:55.624Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,10 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Google Gemini Agent 免費試用](https://one.google.com/about/google-ai-plans/) | AI 工具 | 提供個人、主動且強大的連續對話 Gemini Agent 功能，對符合資格的用戶免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案者，無額外費用即可享受 YouTube Premium 家庭方案，包括無廣告 YouTube、Yo | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案者，無額外費用即可享受 YouTube Premium Lite 個人方案，減少大多數影片的廣告。 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Pro/Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案者，無額外費用即可享受 Google Health Premium | 約 TWD 4,320（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，提供 Fast DNS、Unmetered DDoS Protection、CDN、Universal SSL Certific | 約 TWD 240,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費，支援 50 名以內的使用者，包含社群論壇與 Discord 支援，標準日誌保留最長 24 小時。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求免費；每次請求 10 ms CPU 時間免費。 | 約 TWD 500,000（AI 估） | 長期活動 | 待核實 |
@@ -86,8 +82,10 @@
 | [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月提供 90,000 GiB-seconds 的免費執行時間，且函式調用（invocations）不額外收費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Kubernetes 免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案包含免費的控制平面（Control Plane）和免費的頻寬額度（bandwidth allowance）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Managed Databases 免費備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | 管理型資料庫服務包含免費的每日備份（free daily backups）。 | 約 TWD 6,000（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean 免費容器登錄](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的容器登錄服務（Container Registry），包含 1 個倉庫和 500 MiB 的儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費雲防火牆與 DNS](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的雲防火牆（Cloud Firewalls）和免費的 DNS 管理服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費容器登錄](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的容器登錄服務（Container Registry），包含 1 個倉庫和 500 MiB 的儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean 免費雲防火牆與 DNS](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的雲防火牆（Cloud Firewalls）和免費的 DNS 管理服務。 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的日誌與追蹤（Logs and Traces）配額，平台指標（儀表板與警報）使用無需額外付費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month equivalents 和 100K 次成功檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month equivalents 和 100K 次成功檢索請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量 30% 折扣 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [GitHub Copilot 學生教育優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
