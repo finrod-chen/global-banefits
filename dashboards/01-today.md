@@ -1,20 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T02:05:19.320Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T04:05:37.255Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Gate 註冊優惠 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Rewards 10% APR](https://www.gate.com/announcements) | Crypto | 賺取 10% APR 報酬 | 約 TWD 125,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Collectibles Launch Rewards](https://www.gate.com/announcements) | Crypto | 購買第一個 Digital Pack 可獲得最高 1,000 USDT 現金獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Spot Trading Update Zero Fees](https://www.gate.com/announcements) | Crypto | 18 個穩定貨幣交易對享受零手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Prediction Markets Challenge](https://www.gate.com/announcements) | Crypto | 100 USDT 挑戰活動 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺取 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | 待核實 |
-| [Gate Earn Limited-Time Rate-Up Fest](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試玩資金等獎勵 | 約 TWD 25,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate ETF Christmas Trading Challenge](https://www.gate.com/announcements) | Crypto | 參與排行榜競賽，分享最高 80,000 USDT 獎池並可抽每日獎項 | 約 TWD 2,560,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Stock Triple Leaderboard Challenge](https://www.gate.com/announcements) | Crypto | 跨三個排行榜競賽，最高可獲得 450 USDT | 約 TWD 14,400（AI 估） | 長期活動 | 待核實 |
-| [Gate Square Earn Rate-Up Week](https://www.gate.com/announcements) | Crypto | 註冊可獲 10 USDT 代金券，發文可分享 10,000 USDT 獎池 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
 | [Gemini agent 免費使用](https://one.google.com/about/google-ai-plans/) | AI 工具 | Gemini agent 對符合資格的用戶免費提供。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [OKX 2026 年度年末禮物活動](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面僅列出自「2026 Year-End Gift Announcement」，未提供具體贈品內容、金額或領取門檻。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 高額轉帳費用折扣](https://wise.com/) | 海外銀行/卡 | 發送超過 20,000 GBP 或等額貨幣時，Wise 將折扣其服務費。 | 約 TWD 1,350（AI 估） | 長期活動 | AI 預審通過 |
@@ -51,8 +40,30 @@
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠，最高 20% 現金回饋。 | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
 | [玉山信用卡繳學費 0 利率分期](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄後，最高可享 6 期 0 利率分期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費可享 3% 全點回饋。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Trip.com 玉山信用卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣且無上限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle Pay What You Want 優惠活動](https://www.humblebundle.com/) | 軟體/數位服務 | 多款 Bundle（如 Ultimate AI Agents and Applications Bundle、Holiday Encore  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle Humble Choice 會員年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員月費 $14.99；若選擇年繳方案，每月平均成本低於 $13 USD（即年繳比月繳總價更划算，約每月少付 $ | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）提供7天免費試用。Mac 方案與 Mac + iOS 方案包含 1,000  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 年繳方案省 40%](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可省 40% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com 玉山信用卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣且無上限。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
+| [Humble Bundle Pay What You Want 優惠活動](https://www.humblebundle.com/) | 軟體/數位服務 | 多款 Bundle（如 Ultimate AI Agents and Applications Bundle、Holiday Encore  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle Humble Choice 會員年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員月費 $14.99；若選擇年繳方案，每月平均成本低於 $13 USD（即年繳比月繳總價更划算，約每月少付 $ | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）提供7天免費試用。Mac 方案與 Mac + iOS 方案包含 1,000  | 約 TWD 2,566（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 年繳方案省 40%](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可省 40% 的費用。 | 約 TWD 4,900（AI 估） | 長期活動 | 待核實 |
+| [Gate Collectibles Launch Rewards](https://www.gate.com/announcements) | Crypto | 購買第一包收藏包可獲得最高 1,000 USDT 現金獎勵 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Spot Trading Zero Fees Promotion](https://www.gate.com/announcements) | Crypto | 18 個穩定幣交易對提供零交易手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Sign-up USDT Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵（頁面頂部橫幅及公告標題提及） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 2026 Annual Statement Launch](https://www.gate.com/announcements) | Crypto | Gate 2026 年度聲明正式啟動，透過多元 DEX 活動連結用戶年度旅程 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CatchBack Digital Packs Partnership](https://www.gate.com/announcements) | Crypto | 與 CatchBack 合作推出實體收藏品的數碼包，提供即時 USD 兌現功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Prediction Markets & Event Contracts Challenge](https://www.gate.com/announcements) | Crypto | 參與 100 USDT 挑戰 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎金池，最高可賺取 81,200 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Earn Limited-Time Rate-Up Fest](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試用品項及獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Futures Dual Prize Pool Challenge](https://www.gate.com/announcements) | Crypto | 自動 credited 10,000 USDT，每個期最高可獲 1,256 USDT 代幣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate MOUTAI Perpetual Futures Dividend Settlement](https://www.gate.com/announcements) | Crypto | 關於 MOUTAI 永續期貨股息結算的公告 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate ETF Christmas Trading Challenge](https://www.gate.com/announcements) | Crypto | 登上排行榜，每日抽獎並分享最高 80,000 USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Droplets 免費外傳流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站資料傳輸，起訖為每月 500 GiB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds 的 DigitalOcean Functions，且函數調用（function inv | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費容器註冊表](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費提供包含 1 個儲存庫（repository）與 500 MiB 儲存空間的容器註冊表（Container Registry）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean VPC 免費建立與內部流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立無數量限制的 VPC（Virtual Private Cloud）；同一資料中心內及跨 VPC 的資料傳輸免費；進入 VPC 的  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Kubernetes 免費管理控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費的控制平面（control plane）與免費的頻寬額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Databases 免費備份與故障移轉](https://www.digitalocean.com/pricing) | VPS/雲服務 | Managed Databases 包含免費的每日備份（daily backups）與自動故障移轉（automated failover）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費電子郵件支援](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的支援方案中包含電子郵件支援（free email support）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Uptime Monitoring 免費檢查](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次免費的 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的 Logs 和 Traces 額度；平台指標（dashboards and alerts）使用不額外面收費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費帳戶每月包含 25 個 secret-month equivalents 與 10 萬次成功擷取請求（100K successful | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T02:05:19.320Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T04:05:37.255Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -17,7 +17,7 @@
 | [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 驗證學生可無限量使用程式碼自動完成，包含 GitHub AI 額度，以及有限次數的聊天與代理功能（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DataCamp 免費體驗](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 可獲贈 3 個月免費存取權。 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
 | [JetBrains 學生訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生可免費使用 JetBrains IDE 訂閱（如 IntelliJ IDEA, PyCharm），需每年續約。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Humble Bundle Pay What You Want 優惠活動](https://www.humblebundle.com/) | 軟體/數位服務 | 多款 Bundle（如 Ultimate AI Agents and Applications Bundle、Holiday Encore  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle Humble Choice 會員年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員月費 $14.99；若選擇年繳方案，每月平均成本低於 $13 USD（即年繳比月繳總價更划算，約每月少付 $ | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）提供7天免費試用。Mac 方案與 Mac + iOS 方案包含 1,000  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 年繳方案省 40%](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可省 40% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle Pay What You Want 優惠活動](https://www.humblebundle.com/) | 軟體/數位服務 | 多款 Bundle（如 Ultimate AI Agents and Applications Bundle、Holiday Encore  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle Humble Choice 會員年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員月費 $14.99；若選擇年繳方案，每月平均成本低於 $13 USD（即年繳比月繳總價更划算，約每月少付 $ | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）提供7天免費試用。Mac 方案與 Mac + iOS 方案包含 1,000  | 約 TWD 2,566（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 年繳方案省 40%](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可省 40% 的費用。 | 約 TWD 4,900（AI 估） | 長期活動 | 待核實 |
