@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T06:05:23.077Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T08:05:38.335Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,10 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Gemini agent 免費使用](https://one.google.com/about/google-ai-plans/) | AI 工具 | Gemini agent 對符合資格的用戶免費提供。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [OKX 2026 年度年末禮物活動](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面僅列出自「2026 Year-End Gift Announcement」，未提供具體贈品內容、金額或領取門檻。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 高額轉帳費用折扣](https://wise.com/) | 海外銀行/卡 | 發送超過 20,000 GBP 或等額貨幣時，Wise 將折扣其服務費。 | 約 TWD 1,350（AI 估） | 長期活動 | AI 預審通過 |
-| [Wise Assets 投資收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 後，日常餘額可賺取 3.47% 的可變利率。 | 約 TWD 4,550（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含不計量的 DDoS 防護、CDN、Universal SSL 憑證、免費 Managed Ruleset、WAF 等核心功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費，適用於 50 名用戶以下的團隊或企業概念驗證測試。包含社群論壇與 Discord 支援、標準日誌保留最長 24 小時。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求，每請求 10ms CPU 時間，不計費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -105,3 +101,8 @@
 | [DigitalOcean Uptime Monitoring 免費檢查](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次免費的 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的 Logs 和 Traces 額度；平台指標（dashboards and alerts）使用不額外面收費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費帳戶每月包含 25 個 secret-month equivalents 與 10 萬次成功擷取請求（100K successful | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google Gemini Agent 免費試用](https://one.google.com/about/google-ai-plans/) | AI 工具 | 提供個人、主動且強大的連續對話 Gemini Agent 功能，對符合資格的用戶免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案者，無額外費用即可享受 YouTube Premium 家庭方案，包括無廣告 YouTube、Yo | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案者，無額外費用即可享受 YouTube Premium Lite 個人方案，減少大多數影片的廣告。 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
+| [Google AI Pro/Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 或 Google AI Ultra 方案者，無額外費用即可享受 Google Health Premium | 約 TWD 4,320（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 使用量 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |

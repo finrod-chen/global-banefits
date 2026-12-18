@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T06:05:23.077Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T08:05:38.335Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [OKX 2026 年度年末禮物活動](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 頁面僅列出自「2026 Year-End Gift Announcement」，未提供具體贈品內容、金額或領取門檻。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [KuCoin Earn Boost: Unlock Up to 8% APR on USDT with Net Deposits](https://www.kucoin.com/announcement) | Crypto | USDT 最高可獲得 8% 年收益率 (APR)，需透過淨存款 (Net Deposits) 參與。 | 約 TWD 1,250（AI 估） | 長期活動 | 待核實 |
 | [Kraken Stablecoin Earn 6.15% APY](https://blog.kraken.com/) | Crypto | 穩定幣最高可獲得 6.15% 年化收益 (APY)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Kraken EURC Vault Earn](https://blog.kraken.com/) | Crypto | 透過 EURC Vault 讓閒置資產最高獲得 3.5% 年化收益 (APY)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
