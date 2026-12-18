@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T04:05:37.255Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T05:56:33.215Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -86,13 +86,13 @@
 | [Gate Collectibles Launch Rewards](https://www.gate.com/announcements) | Crypto | 購買第一包收藏包可獲得最高 1,000 USDT 現金獎勵 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Spot Trading Zero Fees Promotion](https://www.gate.com/announcements) | Crypto | 18 個穩定幣交易對提供零交易手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Sign-up USDT Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵（頁面頂部橫幅及公告標題提及） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 2026 Annual Statement Launch](https://www.gate.com/announcements) | Crypto | Gate 2026 年度聲明正式啟動，透過多元 DEX 活動連結用戶年度旅程 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CatchBack Digital Packs Partnership](https://www.gate.com/announcements) | Crypto | 與 CatchBack 合作推出實體收藏品的數碼包，提供即時 USD 兌現功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Prediction Markets & Event Contracts Challenge](https://www.gate.com/announcements) | Crypto | 參與 100 USDT 挑戰 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎金池，最高可賺取 81,200 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Earn Limited-Time Rate-Up Fest](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試用品項及獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Futures Dual Prize Pool Challenge](https://www.gate.com/announcements) | Crypto | 自動 credited 10,000 USDT，每個期最高可獲 1,256 USDT 代幣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 2026 Annual Statement Launch](https://www.gate.com/announcements) | Crypto | Gate 2026 年度聲明正式啟動，透過多元 DEX 活動連結用戶年度旅程 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate CatchBack Digital Packs Partnership](https://www.gate.com/announcements) | Crypto | 與 CatchBack 合作推出實體收藏品的數碼包，提供即時 USD 兌現功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Prediction Markets & Event Contracts Challenge](https://www.gate.com/announcements) | Crypto | 參與 100 USDT 挑戰 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎金池，最高可賺取 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Earn Limited-Time Rate-Up Fest](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試用品項及獎勵 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Futures Dual Prize Pool Challenge](https://www.gate.com/announcements) | Crypto | 自動 credited 10,000 USDT，每個期最高可獲 1,256 USDT 代幣 | 約 TWD 12,560（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate MOUTAI Perpetual Futures Dividend Settlement](https://www.gate.com/announcements) | Crypto | 關於 MOUTAI 永續期貨股息結算的公告 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate ETF Christmas Trading Challenge](https://www.gate.com/announcements) | Crypto | 登上排行榜，每日抽獎並分享最高 80,000 USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Droplets 免費外傳流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站資料傳輸，起訖為每月 500 GiB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
