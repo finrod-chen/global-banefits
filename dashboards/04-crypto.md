@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T13:25:54.742Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T14:05:22.411Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -25,4 +25,4 @@
 | [Gate Futures Dual Prize Pool Challenge](https://www.gate.com/announcements) | Crypto | 自動 credited 10,000 USDT，每個期最高可獲 1,256 USDT 代幣 | 約 TWD 12,560（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate MOUTAI Perpetual Futures Dividend Settlement](https://www.gate.com/announcements) | Crypto | 關於 MOUTAI 永續期貨股息結算的公告 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate ETF Christmas Trading Challenge](https://www.gate.com/announcements) | Crypto | 登上排行榜，每日抽獎並分享最高 80,000 USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin Power Protocol (POWER) 上市活動 368,000 POWER 空投](https://www.kucoin.com/announcement) | Crypto | KuCoin 舉行了 Power Protocol (POWER) 的上市活動，提供 368,000 POWER 的免費贈送（Giveawa | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Power Protocol (POWER) 上市活動 368,000 POWER 空投](https://www.kucoin.com/announcement) | Crypto | KuCoin 舉行了 Power Protocol (POWER) 的上市活動，提供 368,000 POWER 的免費贈送（Giveawa | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

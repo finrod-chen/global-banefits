@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T13:25:54.742Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T14:05:22.411Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,9 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度包含 100 個專案、每專案每月 100 CU-hrs、1 GB 儲存空間、每專案 5 GB 出流量、尺寸上限 2 CU (8 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 提供早期階段新創公司最高 $100k 的點數 (credits) 額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可參與抽獎，獎項包含 NS2、DYSON吹風機、Marshall喇叭等好禮。 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間最高可享 5,875 元回饋。 | 約 TWD 5,875（AI 估） | 2026-12-31 | AI 預審通過 |
 | [玉山信用卡冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山 e point 10,000 點。 | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
@@ -52,10 +49,6 @@
 | [玉山信用卡繳學費 0 利率分期](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄後，最高可享 6 期 0 利率分期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費可享 3% 全點回饋。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Trip.com 玉山信用卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣且無上限。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
-| [Humble Bundle Pay What You Want 優惠活動](https://www.humblebundle.com/) | 軟體/數位服務 | 多款 Bundle（如 Ultimate AI Agents and Applications Bundle、Holiday Encore  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Bundle Humble Choice 會員年繳方案](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員月費 $14.99；若選擇年繳方案，每月平均成本低於 $13 USD（即年繳比月繳總價更划算，約每月少付 $ | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）提供7天免費試用。Mac 方案與 Mac + iOS 方案包含 1,000  | 約 TWD 2,566（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 年繳方案省 40%](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可省 40% 的費用。 | 約 TWD 4,900（AI 估） | 長期活動 | 待核實 |
 | [Gate Collectibles Launch Rewards](https://www.gate.com/announcements) | Crypto | 購買第一包收藏包可獲得最高 1,000 USDT 現金獎勵 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Spot Trading Zero Fees Promotion](https://www.gate.com/announcements) | Crypto | 18 個穩定幣交易對提供零交易手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Sign-up USDT Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵（頁面頂部橫幅及公告標題提及） | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -98,12 +91,18 @@
 | [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 包含無限代碼補全功能、GitHub AI 積分額度，以及有限的聊天與智能體使用權限（僅限自動模型選擇） | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 註冊 DataCamp 訂閱方案時，前 3 個月免費 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱 JetBrains 專業版 IDE（如 IntelliJ IDEA, PyCharm 等），每年更新一次 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 長達 2 年，包含 1Password 開發者工具 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Boot.dev 免費會員資格](https://education.github.com/pack) | 軟體/數位服務 | Boot.dev 完整互動式會員資格免費使用 3 個月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 長達 2 年，包含 1Password 開發者工具 | 約 TWD 1,900（AI 估） | 長期活動 | AI 預審通過 |
+| [Boot.dev 免費會員資格](https://education.github.com/pack) | 軟體/數位服務 | Boot.dev 完整互動式會員資格免費使用 3 個月 | 約 TWD 1,650（AI 估） | 長期活動 | AI 預審通過 |
 | [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 每月 0 美元，提供有限的 AI 使用量、有限的 Chat 請求、有限的 Grok Build agent 請求，以及 X 功能（發帖、回覆 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案相對於月繳，相當於獲得 2 個月免費。Starter 年繳 $60（常價 $72），Creator 年繳 $220（常價 $264） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin Power Protocol (POWER) 上市活動 368,000 POWER 空投](https://www.kucoin.com/announcement) | Crypto | KuCoin 舉行了 Power Protocol (POWER) 的上市活動，提供 368,000 POWER 的免費贈送（Giveawa | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享受所有專用伺服器 (dedicated servers) 15% 的終身折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 年繳方案 2 個月免費](https://elevenlabs.io/pricing) | AI 工具 | 年繳方案相對於月繳，相當於獲得 2 個月免費。Starter 年繳 $60（常價 $72），Creator 年繳 $220（常價 $264） | 約 TWD 14,000（AI 估） | 長期活動 | 待核實 |
+| [KuCoin Power Protocol (POWER) 上市活動 368,000 POWER 空投](https://www.kucoin.com/announcement) | Crypto | KuCoin 舉行了 Power Protocol (POWER) 的上市活動，提供 368,000 POWER 的免費贈送（Giveawa | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享受所有專用伺服器 (dedicated servers) 15% 的終身折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多款 KVM VPS 特價方案，例如 1GB RAM 方案年費 $21.99、2GB RAM 方案年費 $35.99、4GB RAM 方 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 主機控管面板，可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 主機控管面板，可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。分為兩個主要層級：「Activate Founders」提供最高 $5,000 U | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | $0/月。包含無限 API 請求、每月 50,000 活躍用戶、500 MB 資料庫大小、共享 CPU 500 MB RAM、5 GB 出口 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 方案包含每月 $10 的 Compute 額度，足以覆蓋一個 Micro 執行個體 (1 GB RAM / Share | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 0美元，無時間限制，無需信用卡。包含：100個專案、每月每專案100 CU-hrs、每專案1GB儲存空間、每專案5GB出口流量、最大2 CU | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 為早期創業公司（Early-stage startups）提供最高100,000美元的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用所有方案（Mac、Mac + iOS、Power User），試用期間包含AI積分（Mac方案1,000 AI credit | 免費（價值視使用而定） | 長期活動 | 待核實 |
