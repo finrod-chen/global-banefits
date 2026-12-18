@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T14:05:22.411Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T16:05:23.767Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -16,4 +16,4 @@
 | [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱 JetBrains 專業版 IDE（如 IntelliJ IDEA, PyCharm 等），每年更新一次 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 長達 2 年，包含 1Password 開發者工具 | 約 TWD 1,900（AI 估） | 長期活動 | AI 預審通過 |
 | [Boot.dev 免費會員資格](https://education.github.com/pack) | 軟體/數位服務 | Boot.dev 完整互動式會員資格免費使用 3 個月 | 約 TWD 1,650（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用所有方案（Mac、Mac + iOS、Power User），試用期間包含AI積分（Mac方案1,000 AI credit | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用所有方案（Mac、Mac + iOS、Power User），試用期間包含AI積分（Mac方案1,000 AI credit | 約 TWD 3,600（AI 估） | 長期活動 | AI 預審通過 |
