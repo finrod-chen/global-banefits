@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T05:56:33.215Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T06:05:23.077Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -57,11 +57,11 @@
 | [Gate Futures Dual Prize Pool Challenge](https://www.gate.com/announcements) | Crypto | 自動 credited 10,000 USDT，每個期最高可獲 1,256 USDT 代幣 | 約 TWD 12,560（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate MOUTAI Perpetual Futures Dividend Settlement](https://www.gate.com/announcements) | Crypto | 關於 MOUTAI 永續期貨股息結算的公告 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate ETF Christmas Trading Challenge](https://www.gate.com/announcements) | Crypto | 登上排行榜，每日抽獎並分享最高 80,000 USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Droplets 免費外傳流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站資料傳輸，起訖為每月 500 GiB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Droplets 免費外傳流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站資料傳輸，起訖為每月 500 GiB。 | 約 TWD 13,000（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds 的 DigitalOcean Functions，且函數調用（function inv | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費容器註冊表](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費提供包含 1 個儲存庫（repository）與 500 MiB 儲存空間的容器註冊表（Container Registry）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 免費建立與內部流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立無數量限制的 VPC（Virtual Private Cloud）；同一資料中心內及跨 VPC 的資料傳輸免費；進入 VPC 的  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Kubernetes 免費管理控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費的控制平面（control plane）與免費的頻寬額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Kubernetes 免費管理控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費的控制平面（control plane）與免費的頻寬額度。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Databases 免費備份與故障移轉](https://www.digitalocean.com/pricing) | VPS/雲服務 | Managed Databases 包含免費的每日備份（daily backups）與自動故障移轉（automated failover）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費電子郵件支援](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的支援方案中包含電子郵件支援（free email support）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Uptime Monitoring 免費檢查](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次免費的 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

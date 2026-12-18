@@ -4853,7 +4853,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-18T04:07:07.514Z",
     "lastVerified": "2026-12-18",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-18T06:05:23.077Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "提供的頁面文字中未包含「Gate ETF Christmas Trading Challenge」相關資訊，僅列出ETF的一般功能描述，無法判斷該特定優惠的性質。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "null",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "null",
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "80000"
+      ]
+    }
   },
   {
     "id": "digitalocean-pricing-20261218-1",
@@ -4881,7 +4912,46 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-18T04:07:28.719Z",
     "lastVerified": "2026-12-18",
     "risks": "超過每月 500 GiB 的免費額度後，額外的出站流量會以每 GiB $0.01 計費。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-18T06:05:23.077Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是 Droplets 服務的一般定價政策（包含免費流量額度），而非限時優惠、試用或新戶專屬獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Droplets include free outbound data transfer, starting at 500 GiB / mo",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 13000,
+      "basis": "ai-estimate",
+      "note": "假設使用者完全用完免費的 500 GiB 流量，按頁面提及的超額費用 $0.01/GiB 計算，每月價值約 $5，一年 60 個月約 $5 USD。保守轉換為新台幣約 1500 元？不，等等，$5 * 12 = $60 USD。$60 * 30 TWD = 1800 TWD。若要保守估算「價值」，通常是指如果沒有免費額度需支付的費用。500 GiB * $0.01/GiB = $5/月。$5 * 12 = $60/年。$60 * 32 (匯率) ≈ 1920。考慮到流量可能有更多或匯率波動，保守一點取 1500-2000 區間。這裡取 1500 作為保守值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20261218-2",
@@ -4909,7 +4979,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-18T04:07:28.719Z",
     "lastVerified": "2026-12-18",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-18T06:05:23.077Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該免費額度是包含在 DigitalOcean Functions 標準定價方案中的常態免費分額（free tier），並非限時優惠、促銷或新戶專用獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Use 90,000 GiB-seconds per month for free with DigitalOcean Functions. There are no additional charges for function invocations",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261218-3",
@@ -4937,7 +5040,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-18T04:07:28.719Z",
     "lastVerified": "2026-12-18",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-18T06:05:23.077Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費的儲存庫與特定容量（500 MiB）的容器註冊表，屬於免費方案或額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free container registry with 1 repository and 500 MiB storage",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261218-4",
@@ -4965,7 +5100,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-18T04:07:28.719Z",
     "lastVerified": "2026-12-18",
     "risks": "跨資料中心的 VPC 對等連接費用為每 GiB $0.01；VPC NAT Gateway 基礎費用為每節點 $40，包含 100 GiB 頻寬，超過部分每 GiB $0.01。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-18T06:05:23.077Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供無限制建立 VPC 及特定內部流量的免費額度",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Create unlimited VPCs at no additional cost.\nIngress data transfer to VPCs is free. Egress data transfer from VPCs to the internet counts against bandwidth quotas.\nIntra-datacenter VPC peering is free. Inter-datacenter VPC peering is $0.01/",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "null",
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": "null",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261218-5",
@@ -4993,7 +5160,46 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-18T04:07:28.719Z",
     "lastVerified": "2026-12-18",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-18T06:05:23.077Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示 Kubernetes 為每月 $12 起的付費方案，僅列出該服務內含免費控制平面與頻寬額度，非限時或免費試用方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Starting at\n$12 /month Simple, managed Kubernetes\nSimple, managed Kubernetes built for scale\nFree control plane, free bandwidth allowance, and more",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1200,
+      "basis": "ai-estimate",
+      "note": "基於 Kubernetes 方案起價 $12/月，保守估算第一年價值為 12*12=144 美元，約合 144*8.3=1195.2 新台幣，四捨五入為 1200。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20261218-6",
@@ -5021,7 +5227,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-18T04:07:28.719Z",
     "lastVerified": "2026-12-18",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-18T06:05:23.077Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是一般付費方案的產品功能描述（包含免費備份與故障移轉），非針對新戶、特定身分或限時的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Worry-free setup, maintenance, and easy migration\nFree daily backups, automated failover, and more!",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261218-7",
@@ -5049,7 +5288,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-18T04:07:28.719Z",
     "lastVerified": "2026-12-18",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-18T06:05:23.077Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是標準支援計畫（Starting at $0 /month）中常態包含的免費功能，非限時優惠或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Find answers to common questions, development guidelines written by experts and get free email support",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261218-8",
