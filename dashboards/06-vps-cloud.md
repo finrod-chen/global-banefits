@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T00:05:20.691Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T02:05:19.320Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,5 +21,5 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求，每次調用 10ms CPU 時間，1 GB 儲存空間。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd Dedicated Servers 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享所有獨立伺服器 (dedicated servers) 終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度包含 100 個專案、每專案每月 100 CU-hrs、1 GB 儲存空間、每專案 5 GB 出流量、尺寸上限 2 CU (8 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 提供早期階段新創公司最高 $100k 的點數 (credits) 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 提供早期階段新創公司最高 $100k 的點數 (credits) 額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
