@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-17T22:31:10.176Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T00:05:20.691Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,12 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 $0，包含 100 個專案、每個專案 100 CU-hrs、1 GB 儲存空間、5 GB 出站流量、最大 2 CU (8 GB RAM | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最高 $100,000 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 API 與 MCP 存取](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含不計量的 DDoS 防護、CDN、Universal SSL 憑證、免費 Managed Ruleset、WAF 等核心功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費，適用於 50 名用戶以下的團隊或企業概念驗證測試。包含社群論壇與 Discord 支援、標準日誌保留最長 24 小時。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求，每請求 10ms CPU 時間，不計費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -25,4 +19,7 @@
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間，100 萬次 Class A 操作，1,000 萬次 Class B 操作。無出口費用（egress fee | 約 TWD 960（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器運行時數，3 個並行瀏覽器。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求，每次調用 10ms CPU 時間，1 GB 儲存空間。 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [RackNerd Dedicated Servers 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享所有獨立伺服器 (dedicated servers) 終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd Dedicated Servers 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享所有獨立伺服器 (dedicated servers) 終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度包含 100 個專案、每專案每月 100 CU-hrs、1 GB 儲存空間、每專案 5 GB 出流量、尺寸上限 2 CU (8 GB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 提供早期階段新創公司最高 $100k 的點數 (credits) 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
