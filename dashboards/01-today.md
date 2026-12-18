@@ -1,31 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-18T16:05:23.767Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-18T18:05:24.736Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Gate Collectibles Launch Rewards](https://www.gate.com/announcements) | Crypto | 購買第一包收藏包可獲得最高 1,000 USDT 現金獎勵 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Spot Trading Zero Fees Promotion](https://www.gate.com/announcements) | Crypto | 18 個穩定幣交易對提供零交易手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Sign-up USDT Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵（頁面頂部橫幅及公告標題提及） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 2026 Annual Statement Launch](https://www.gate.com/announcements) | Crypto | Gate 2026 年度聲明正式啟動，透過多元 DEX 活動連結用戶年度旅程 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate CatchBack Digital Packs Partnership](https://www.gate.com/announcements) | Crypto | 與 CatchBack 合作推出實體收藏品的數碼包，提供即時 USD 兌現功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Prediction Markets & Event Contracts Challenge](https://www.gate.com/announcements) | Crypto | 參與 100 USDT 挑戰 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎金池，最高可賺取 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Earn Limited-Time Rate-Up Fest](https://www.gate.com/announcements) | Crypto | 滿足淨存款門檻可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試用品項及獎勵 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Futures Dual Prize Pool Challenge](https://www.gate.com/announcements) | Crypto | 自動 credited 10,000 USDT，每個期最高可獲 1,256 USDT 代幣 | 約 TWD 12,560（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate MOUTAI Perpetual Futures Dividend Settlement](https://www.gate.com/announcements) | Crypto | 關於 MOUTAI 永續期貨股息結算的公告 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate ETF Christmas Trading Challenge](https://www.gate.com/announcements) | Crypto | 登上排行榜，每日抽獎並分享最高 80,000 USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Droplets 免費外傳流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站資料傳輸，起訖為每月 500 GiB。 | 約 TWD 13,000（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds 的 DigitalOcean Functions，且函數調用（function inv | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費容器註冊表](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費提供包含 1 個儲存庫（repository）與 500 MiB 儲存空間的容器註冊表（Container Registry）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean VPC 免費建立與內部流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立無數量限制的 VPC（Virtual Private Cloud）；同一資料中心內及跨 VPC 的資料傳輸免費；進入 VPC 的  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Kubernetes 免費管理控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費的控制平面（control plane）與免費的頻寬額度。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean Databases 免費備份與故障移轉](https://www.digitalocean.com/pricing) | VPS/雲服務 | Managed Databases 包含免費的每日備份（daily backups）與自動故障移轉（automated failover）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費電子郵件支援](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的支援方案中包含電子郵件支援（free email support）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Uptime Monitoring 免費檢查](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次免費的 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的 Logs 和 Traces 額度；平台指標（dashboards and alerts）使用不額外面收費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費帳戶每月包含 25 個 secret-month equivalents 與 10 萬次成功擷取請求（100K successful | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google Gemini Agent 免費試用](https://one.google.com/about/google-ai-plans/) | AI 工具 | 提供個人、主動且強大的連續對話 Gemini Agent 功能，對符合資格的用戶免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案者，無額外費用即可享受 YouTube Premium 家庭方案，包括無廣告 YouTube、Yo | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
 | [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案者，無額外費用即可享受 YouTube Premium Lite 個人方案，減少大多數影片的廣告。 | 約 TWD 288（AI 估） | 長期活動 | AI 預審通過 |
@@ -62,6 +40,16 @@
 | [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用所有方案（Mac、Mac + iOS、Power User），試用期間包含AI積分（Mac方案1,000 AI credit | 約 TWD 3,600（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 2,000（AI 估） | 2026-12-31 | AI 預審通過 |
-| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡繳學費活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Droplets 免費出口流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 方案包含每月 500 GiB 的免費出口資料傳輸（outbound data transfer），超出部分按 $0.01/ | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
+| [DigitalOcean VPC 與網路免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立 VPC 無額外費用，資料中心內及跨資料中心的 VPC 之間資料傳輸免費，進入資料中心（Ingress）的資料傳輸免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月提供 90,000 GiB-seconds 的免費執行時間，且函式調用（invocations）不額外收費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Kubernetes 免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案包含免費的控制平面（Control Plane）和免費的頻寬額度（bandwidth allowance）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Managed Databases 免費備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | 管理型資料庫服務包含免費的每日備份（free daily backups）。 | 約 TWD 6,000（AI 估） | 長期活動 | 待核實 |
+| [DigitalOcean 免費容器登錄](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的容器登錄服務（Container Registry），包含 1 個倉庫和 500 MiB 的儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費雲防火牆與 DNS](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費的雲防火牆（Cloud Firewalls）和免費的 DNS 管理服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的日誌與追蹤（Logs and Traces）配額，平台指標（儀表板與警報）使用無需額外付費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month equivalents 和 100K 次成功檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
