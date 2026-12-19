@@ -1,17 +1,17 @@
 {
-  "at": "2026-12-19T20:05:23.361Z",
+  "at": "2026-12-19T21:43:02.300Z",
   "summary": {
     "sourcesChecked": 48,
-    "changed": 33,
-    "fetchFailed": 5,
+    "changed": 32,
+    "fetchFailed": 6,
     "activeDeals": 86,
-    "pending": 22,
-    "aiReviewed": 27,
+    "pending": 16,
+    "aiReviewed": 33,
     "archived": 170
   },
   "aiExtraction": {
-    "attempted": 7,
-    "extracted": 12,
+    "attempted": 0,
+    "extracted": 0,
     "duplicateSkipped": 0,
     "deferred": 1,
     "errors": [],
@@ -19,11 +19,13 @@
     "noKey": false
   },
   "aiReview": {
-    "attempted": 8,
-    "passed": 5,
-    "flagged": 3,
+    "attempted": 7,
+    "passed": 6,
+    "flagged": 0,
     "rejudged": 0,
-    "errors": []
+    "errors": [
+      "digitalocean-pricing-20261219-1: LLM 輸出解析失敗（長度 413，結束原因 stop，開頭「{\\n \"claims\": [\\n {\\\"field\\\": \\\"summary\\\", \\\"quote\\\": null},」，結尾「$12，共計 $16/月，一年約 $192 換算新台幣。\\\",\\n \\\"confidence\\\": \\\"low\\\"\\n}」）"
+    ]
   },
   "needsReview": [
     {
@@ -31,10 +33,10 @@
       "category": "ai",
       "name": "OpenAI ChatGPT 定價頁",
       "url": "https://openai.com/chatgpt/pricing/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 915885,
-      "hash": "e3131a4d9d32d2a3",
+      "bytes": 916293,
+      "hash": "91bb708a12296dd4",
       "keywordHits": [
         "free",
         "plus"
@@ -46,10 +48,10 @@
       "category": "ai",
       "name": "Anthropic Claude 定價頁",
       "url": "https://www.anthropic.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 1480395,
-      "hash": "2abac8900f12428e",
+      "hash": "d25421caeb3b445a",
       "keywordHits": [
         "free"
       ],
@@ -60,10 +62,10 @@
       "category": "ai",
       "name": "Google One AI 方案",
       "url": "https://one.google.com/about/google-ai-plans/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 447604,
-      "hash": "94d8a4413d3be480",
+      "hash": "92bec81ce63abbce",
       "keywordHits": [
         "free",
         "trial"
@@ -75,9 +77,9 @@
       "category": "ai",
       "name": "Midjourney 訂閱文件",
       "url": "https://docs.midjourney.com/hc/en-us",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 403,
-      "bytes": 5519,
+      "bytes": 5525,
       "error": "HTTP 403",
       "change": "fetch-failed"
     },
@@ -86,10 +88,10 @@
       "category": "ai",
       "name": "Suno 定價頁",
       "url": "https://suno.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 436991,
-      "hash": "b3db686b4d94568e",
+      "hash": "5f06d875b5c54f69",
       "keywordHits": [
         "free",
         "credits"
@@ -101,10 +103,10 @@
       "category": "ai",
       "name": "GitHub Copilot 方案",
       "url": "https://github.com/features/copilot/plans",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 1034507,
-      "hash": "698c55f41cec73be",
+      "bytes": 1034502,
+      "hash": "d06b9f8c00315f64",
       "keywordHits": [
         "free"
       ],
@@ -115,7 +117,7 @@
       "category": "crypto",
       "name": "Binance 官方公告",
       "url": "https://www.binance.com/en/support/announcement",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 202,
       "bytes": 0,
       "error": "空回應（HTTP 202），可能被擋",
@@ -126,10 +128,10 @@
       "category": "crypto",
       "name": "OKX 官方公告",
       "url": "https://www.okx.com/help/section/announcements-latest-announcements",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 91239,
-      "hash": "726e39a743146441",
+      "hash": "369314182ed69a2a",
       "keywordHits": [
         "airdrop",
         "reward",
@@ -142,9 +144,9 @@
       "category": "banking",
       "name": "Revolut 官網",
       "url": "https://www.revolut.com/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 403,
-      "bytes": 818199,
+      "bytes": 818201,
       "error": "HTTP 403",
       "change": "fetch-failed"
     },
@@ -153,10 +155,10 @@
       "category": "banking",
       "name": "Wise 官網",
       "url": "https://wise.com/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 907463,
-      "hash": "25e18db05b1f1f38",
+      "bytes": 910713,
+      "hash": "e1f0cc62942fae84",
       "keywordHits": [
         "promo",
         "cashback"
@@ -168,10 +170,10 @@
       "category": "vps-cloud",
       "name": "Oracle Cloud Free Tier",
       "url": "https://www.oracle.com/cloud/free/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 80520,
-      "hash": "55923bfd96936ff8",
+      "bytes": 80521,
+      "hash": "87e4d0b7b01ded89",
       "keywordHits": [
         "$300",
         "always free"
@@ -183,10 +185,10 @@
       "category": "vps-cloud",
       "name": "AWS Free Tier",
       "url": "https://aws.amazon.com/free/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 439360,
-      "hash": "de3e3aa54933f250",
+      "hash": "f19db9bdc414c6e2",
       "keywordHits": [
         "free"
       ],
@@ -197,10 +199,10 @@
       "category": "vps-cloud",
       "name": "Google Cloud 免費試用說明",
       "url": "https://cloud.google.com/free/docs/free-cloud-features",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 188309,
-      "hash": "3bc561ab61313ae1",
+      "bytes": 188499,
+      "hash": "9d46399e059aca17",
       "keywordHits": [
         "$300",
         "free trial"
@@ -212,10 +214,10 @@
       "category": "vps-cloud",
       "name": "Azure 免費帳戶",
       "url": "https://azure.microsoft.com/free/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 502485,
-      "hash": "7981c4d8d5e75e60",
+      "bytes": 502482,
+      "hash": "9bb819244b055d60",
       "keywordHits": [
         "credit",
         "free"
@@ -227,23 +229,19 @@
       "category": "vps-cloud",
       "name": "Cloudflare 方案頁",
       "url": "https://www.cloudflare.com/plans/",
-      "at": "2026-12-19T20:05:23.361Z",
-      "httpStatus": 200,
-      "bytes": 753989,
-      "hash": "44459787ba65c85d",
-      "keywordHits": [
-        "free"
-      ],
-      "change": "content-changed"
+      "at": "2026-12-19T21:43:02.300Z",
+      "httpStatus": "error",
+      "error": "fetch failed",
+      "change": "fetch-failed"
     },
     {
       "id": "namecheap-promo",
       "category": "vps-cloud",
       "name": "Namecheap 促銷頁",
       "url": "https://www.namecheap.com/promotions/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 403,
-      "bytes": 5558,
+      "bytes": 5560,
       "error": "HTTP 403",
       "change": "fetch-failed"
     },
@@ -252,10 +250,10 @@
       "category": "software",
       "name": "GitHub 學生包",
       "url": "https://education.github.com/pack",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 271824,
-      "hash": "2d8e09d182c24922",
+      "bytes": 271836,
+      "hash": "a081bd58cdb64c01",
       "keywordHits": [
         "student",
         "free"
@@ -267,10 +265,10 @@
       "category": "ai",
       "name": "Cursor 定價頁",
       "url": "https://cursor.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 216691,
-      "hash": "1cb849b43ab26fbe",
+      "hash": "38ec81da1048d573",
       "keywordHits": [
         "free",
         "student"
@@ -282,10 +280,10 @@
       "category": "ai",
       "name": "Claude 定價頁（claude.com）",
       "url": "https://claude.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 1480395,
-      "hash": "d4e25c1d9f6a86d8",
+      "hash": "34fcaf0ebb7b040d",
       "keywordHits": [
         "free",
         "pro"
@@ -297,10 +295,10 @@
       "category": "ai",
       "name": "Gemini 學生方案",
       "url": "https://gemini.google/students/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 194165,
-      "hash": "90548e027666db8d",
+      "hash": "02099e69f4d154ff",
       "keywordHits": [
         "free",
         "student"
@@ -312,10 +310,10 @@
       "category": "ai",
       "name": "ElevenLabs 定價頁",
       "url": "https://elevenlabs.io/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 691117,
-      "hash": "eb22bf33e7de8d21",
+      "bytes": 689643,
+      "hash": "9ae18e216456edcd",
       "keywordHits": [
         "free",
         "credits"
@@ -327,7 +325,7 @@
       "category": "ai",
       "name": "v0 定價頁",
       "url": "https://v0.app/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 403,
       "bytes": 59,
       "error": "HTTP 403",
@@ -338,10 +336,10 @@
       "category": "crypto",
       "name": "Bitget 官方公告",
       "url": "https://www.bitget.com/support/sections/360007868532",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 147147,
-      "hash": "5f229b79fbf9611b",
+      "hash": "988942b3b8958ad4",
       "keywordHits": [
         "airdrop",
         "reward",
@@ -354,10 +352,10 @@
       "category": "crypto",
       "name": "KuCoin 官方公告",
       "url": "https://www.kucoin.com/announcement",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 166652,
-      "hash": "9c8947fd9715c55e",
+      "bytes": 166656,
+      "hash": "a6ffb3d81cfe88e1",
       "keywordHits": [
         "reward",
         "campaign"
@@ -369,10 +367,10 @@
       "category": "crypto",
       "name": "Gate 官方公告",
       "url": "https://www.gate.com/announcements",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 371826,
-      "hash": "64c1fe262aa8961f",
+      "bytes": 371832,
+      "hash": "103d619d87539997",
       "keywordHits": [
         "airdrop",
         "reward",
@@ -385,10 +383,10 @@
       "category": "crypto",
       "name": "BitoPro 幣託公告（台灣）",
       "url": "https://www.bitopro.com/ns/announcements",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 114526,
-      "hash": "7f06b121fdba75ca",
+      "hash": "9771c6a89074553c",
       "keywordHits": [
         "活動",
         "回饋"
@@ -400,10 +398,10 @@
       "category": "crypto",
       "name": "Kraken 官方部落格",
       "url": "https://blog.kraken.com/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 1142611,
-      "hash": "db0d771068452ca2",
+      "bytes": 1142610,
+      "hash": "a54fb58ee55c7a8c",
       "keywordHits": [
         "reward"
       ],
@@ -414,13 +412,29 @@
       "category": "banking",
       "name": "Airwallex 官網",
       "url": "https://www.airwallex.com/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 679576,
-      "hash": "8d88bc744a09e7ae",
+      "hash": "72db95164026764c",
       "keywordHits": [
         "free",
         "offer"
+      ],
+      "change": "content-changed"
+    },
+    {
+      "id": "esun-card-offers",
+      "category": "banking",
+      "name": "玉山信用卡優惠",
+      "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+      "at": "2026-12-19T21:43:02.300Z",
+      "httpStatus": 200,
+      "bytes": 194488,
+      "hash": "beb46bd2ddfad770",
+      "keywordHits": [
+        "回饋",
+        "優惠",
+        "活動"
       ],
       "change": "content-changed"
     },
@@ -429,10 +443,10 @@
       "category": "vps-cloud",
       "name": "DigitalOcean 定價與試用額度",
       "url": "https://www.digitalocean.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 333357,
-      "hash": "8444d5f2d21507b3",
+      "bytes": 333115,
+      "hash": "b52c88517d5468c5",
       "keywordHits": [
         "free",
         "credit"
@@ -444,10 +458,10 @@
       "category": "vps-cloud",
       "name": "RackNerd 特價 VPS",
       "url": "https://www.racknerd.com/specials/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 90603,
-      "hash": "30af06dfcf134be5",
+      "hash": "8c5c11cf33ad0275",
       "keywordHits": [
         "special",
         "deal",
@@ -460,25 +474,10 @@
       "category": "vps-cloud",
       "name": "AWS Activate 新創額度",
       "url": "https://aws.amazon.com/startups/credits/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 405319,
-      "hash": "47eee4c7e5f9b154",
-      "keywordHits": [
-        "credits",
-        "free"
-      ],
-      "change": "content-changed"
-    },
-    {
-      "id": "cloudflare-startups",
-      "category": "vps-cloud",
-      "name": "Cloudflare 新創方案",
-      "url": "https://www.cloudflare.com/startups/",
-      "at": "2026-12-19T20:05:23.361Z",
-      "httpStatus": 200,
-      "bytes": 604408,
-      "hash": "d867cc71dc6b5028",
+      "hash": "82986630c5d2c87b",
       "keywordHits": [
         "credits",
         "free"
@@ -490,10 +489,10 @@
       "category": "vps-cloud",
       "name": "Porkbun 網域價格",
       "url": "https://porkbun.com/products/domains",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 814298,
-      "hash": "f2b67a5a870f834f",
+      "hash": "acd0bb75be49b85c",
       "keywordHits": [
         "sale",
         "first year"
@@ -505,10 +504,10 @@
       "category": "software",
       "name": "GOG 免費遊戲",
       "url": "https://www.gog.com/en/games?priceRange=0,0",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 1089266,
-      "hash": "497399d881eb33dd",
+      "hash": "4fac83f3c36ef751",
       "keywordHits": [
         "free"
       ],
@@ -519,10 +518,10 @@
       "category": "software",
       "name": "Steam 特價頁",
       "url": "https://store.steampowered.com/specials",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 1332197,
-      "hash": "93d85507044e1c90",
+      "bytes": 1341440,
+      "hash": "1e94b671e7bc0a32",
       "keywordHits": [
         "sale",
         "free"
@@ -534,10 +533,10 @@
       "category": "software",
       "name": "Humble Bundle 首頁",
       "url": "https://www.humblebundle.com/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 442348,
-      "hash": "6200eaee8d3f5a60",
+      "bytes": 442520,
+      "hash": "80949bf68d844078",
       "keywordHits": [
         "bundle",
         "free"
@@ -549,10 +548,10 @@
       "category": "software",
       "name": "Setapp 定價頁",
       "url": "https://setapp.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 1162676,
-      "hash": "80e66363645a5bb3",
+      "hash": "6d5687e9add13e98",
       "keywordHits": [
         "free",
         "trial"
@@ -564,10 +563,10 @@
       "category": "software",
       "name": "Notion 定價頁",
       "url": "https://www.notion.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 412339,
-      "hash": "49721141496427fc",
+      "hash": "0e423ffab6224ce5",
       "keywordHits": [
         "free",
         "trial"
@@ -581,10 +580,10 @@
       "category": "ai",
       "name": "OpenAI ChatGPT 定價頁",
       "url": "https://openai.com/chatgpt/pricing/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 915885,
-      "hash": "e3131a4d9d32d2a3",
+      "bytes": 916293,
+      "hash": "91bb708a12296dd4",
       "keywordHits": [
         "free",
         "plus"
@@ -596,10 +595,10 @@
       "category": "ai",
       "name": "Anthropic Claude 定價頁",
       "url": "https://www.anthropic.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 1480395,
-      "hash": "2abac8900f12428e",
+      "hash": "d25421caeb3b445a",
       "keywordHits": [
         "free"
       ],
@@ -610,10 +609,10 @@
       "category": "ai",
       "name": "Google One AI 方案",
       "url": "https://one.google.com/about/google-ai-plans/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 447604,
-      "hash": "94d8a4413d3be480",
+      "hash": "92bec81ce63abbce",
       "keywordHits": [
         "free",
         "trial"
@@ -625,9 +624,9 @@
       "category": "ai",
       "name": "Midjourney 訂閱文件",
       "url": "https://docs.midjourney.com/hc/en-us",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 403,
-      "bytes": 5519,
+      "bytes": 5525,
       "error": "HTTP 403",
       "change": "fetch-failed"
     },
@@ -636,10 +635,10 @@
       "category": "ai",
       "name": "Suno 定價頁",
       "url": "https://suno.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 436991,
-      "hash": "b3db686b4d94568e",
+      "hash": "5f06d875b5c54f69",
       "keywordHits": [
         "free",
         "credits"
@@ -651,10 +650,10 @@
       "category": "ai",
       "name": "GitHub Copilot 方案",
       "url": "https://github.com/features/copilot/plans",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 1034507,
-      "hash": "698c55f41cec73be",
+      "bytes": 1034502,
+      "hash": "d06b9f8c00315f64",
       "keywordHits": [
         "free"
       ],
@@ -665,7 +664,7 @@
       "category": "crypto",
       "name": "Binance 官方公告",
       "url": "https://www.binance.com/en/support/announcement",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 202,
       "bytes": 0,
       "error": "空回應（HTTP 202），可能被擋",
@@ -676,10 +675,10 @@
       "category": "crypto",
       "name": "OKX 官方公告",
       "url": "https://www.okx.com/help/section/announcements-latest-announcements",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 91239,
-      "hash": "726e39a743146441",
+      "hash": "369314182ed69a2a",
       "keywordHits": [
         "airdrop",
         "reward",
@@ -692,9 +691,9 @@
       "category": "banking",
       "name": "Revolut 官網",
       "url": "https://www.revolut.com/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 403,
-      "bytes": 818199,
+      "bytes": 818201,
       "error": "HTTP 403",
       "change": "fetch-failed"
     },
@@ -703,10 +702,10 @@
       "category": "banking",
       "name": "Wise 官網",
       "url": "https://wise.com/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 907463,
-      "hash": "25e18db05b1f1f38",
+      "bytes": 910713,
+      "hash": "e1f0cc62942fae84",
       "keywordHits": [
         "promo",
         "cashback"
@@ -718,10 +717,10 @@
       "category": "vps-cloud",
       "name": "Oracle Cloud Free Tier",
       "url": "https://www.oracle.com/cloud/free/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 80520,
-      "hash": "55923bfd96936ff8",
+      "bytes": 80521,
+      "hash": "87e4d0b7b01ded89",
       "keywordHits": [
         "$300",
         "always free"
@@ -733,10 +732,10 @@
       "category": "vps-cloud",
       "name": "AWS Free Tier",
       "url": "https://aws.amazon.com/free/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 439360,
-      "hash": "de3e3aa54933f250",
+      "hash": "f19db9bdc414c6e2",
       "keywordHits": [
         "free"
       ],
@@ -747,10 +746,10 @@
       "category": "vps-cloud",
       "name": "Google Cloud 免費試用說明",
       "url": "https://cloud.google.com/free/docs/free-cloud-features",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 188309,
-      "hash": "3bc561ab61313ae1",
+      "bytes": 188499,
+      "hash": "9d46399e059aca17",
       "keywordHits": [
         "$300",
         "free trial"
@@ -762,10 +761,10 @@
       "category": "vps-cloud",
       "name": "Azure 免費帳戶",
       "url": "https://azure.microsoft.com/free/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 502485,
-      "hash": "7981c4d8d5e75e60",
+      "bytes": 502482,
+      "hash": "9bb819244b055d60",
       "keywordHits": [
         "credit",
         "free"
@@ -777,23 +776,19 @@
       "category": "vps-cloud",
       "name": "Cloudflare 方案頁",
       "url": "https://www.cloudflare.com/plans/",
-      "at": "2026-12-19T20:05:23.361Z",
-      "httpStatus": 200,
-      "bytes": 753989,
-      "hash": "44459787ba65c85d",
-      "keywordHits": [
-        "free"
-      ],
-      "change": "content-changed"
+      "at": "2026-12-19T21:43:02.300Z",
+      "httpStatus": "error",
+      "error": "fetch failed",
+      "change": "fetch-failed"
     },
     {
       "id": "namecheap-promo",
       "category": "vps-cloud",
       "name": "Namecheap 促銷頁",
       "url": "https://www.namecheap.com/promotions/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 403,
-      "bytes": 5558,
+      "bytes": 5560,
       "error": "HTTP 403",
       "change": "fetch-failed"
     },
@@ -802,7 +797,7 @@
       "category": "software",
       "name": "JetBrains 社群與免費授權",
       "url": "https://www.jetbrains.com/community/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 44193,
       "hash": "1ca19cf02d4b1c87",
@@ -817,10 +812,10 @@
       "category": "software",
       "name": "GitHub 學生包",
       "url": "https://education.github.com/pack",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 271824,
-      "hash": "2d8e09d182c24922",
+      "bytes": 271836,
+      "hash": "a081bd58cdb64c01",
       "keywordHits": [
         "student",
         "free"
@@ -832,7 +827,7 @@
       "category": "software",
       "name": "Figma 定價頁",
       "url": "https://www.figma.com/pricing/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 2784846,
       "hash": "8aec6e817c4f2bd0",
@@ -846,10 +841,10 @@
       "category": "ai",
       "name": "Cursor 定價頁",
       "url": "https://cursor.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 216691,
-      "hash": "1cb849b43ab26fbe",
+      "hash": "38ec81da1048d573",
       "keywordHits": [
         "free",
         "student"
@@ -861,10 +856,10 @@
       "category": "ai",
       "name": "Claude 定價頁（claude.com）",
       "url": "https://claude.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 1480395,
-      "hash": "d4e25c1d9f6a86d8",
+      "hash": "34fcaf0ebb7b040d",
       "keywordHits": [
         "free",
         "pro"
@@ -876,10 +871,10 @@
       "category": "ai",
       "name": "Gemini 學生方案",
       "url": "https://gemini.google/students/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 194165,
-      "hash": "90548e027666db8d",
+      "hash": "02099e69f4d154ff",
       "keywordHits": [
         "free",
         "student"
@@ -891,10 +886,10 @@
       "category": "ai",
       "name": "ElevenLabs 定價頁",
       "url": "https://elevenlabs.io/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 691117,
-      "hash": "eb22bf33e7de8d21",
+      "bytes": 689643,
+      "hash": "9ae18e216456edcd",
       "keywordHits": [
         "free",
         "credits"
@@ -906,7 +901,7 @@
       "category": "ai",
       "name": "Mistral 定價頁",
       "url": "https://mistral.ai/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 646315,
       "hash": "836a822556137050",
@@ -921,7 +916,7 @@
       "category": "ai",
       "name": "v0 定價頁",
       "url": "https://v0.app/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 403,
       "bytes": 59,
       "error": "HTTP 403",
@@ -932,10 +927,10 @@
       "category": "crypto",
       "name": "Bitget 官方公告",
       "url": "https://www.bitget.com/support/sections/360007868532",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 147147,
-      "hash": "5f229b79fbf9611b",
+      "hash": "988942b3b8958ad4",
       "keywordHits": [
         "airdrop",
         "reward",
@@ -948,10 +943,10 @@
       "category": "crypto",
       "name": "KuCoin 官方公告",
       "url": "https://www.kucoin.com/announcement",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 166652,
-      "hash": "9c8947fd9715c55e",
+      "bytes": 166656,
+      "hash": "a6ffb3d81cfe88e1",
       "keywordHits": [
         "reward",
         "campaign"
@@ -963,10 +958,10 @@
       "category": "crypto",
       "name": "Gate 官方公告",
       "url": "https://www.gate.com/announcements",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 371826,
-      "hash": "64c1fe262aa8961f",
+      "bytes": 371832,
+      "hash": "103d619d87539997",
       "keywordHits": [
         "airdrop",
         "reward",
@@ -979,10 +974,10 @@
       "category": "crypto",
       "name": "BitoPro 幣託公告（台灣）",
       "url": "https://www.bitopro.com/ns/announcements",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 114526,
-      "hash": "7f06b121fdba75ca",
+      "hash": "9771c6a89074553c",
       "keywordHits": [
         "活動",
         "回饋"
@@ -994,10 +989,10 @@
       "category": "crypto",
       "name": "Kraken 官方部落格",
       "url": "https://blog.kraken.com/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 1142611,
-      "hash": "db0d771068452ca2",
+      "bytes": 1142610,
+      "hash": "a54fb58ee55c7a8c",
       "keywordHits": [
         "reward"
       ],
@@ -1008,7 +1003,7 @@
       "category": "banking",
       "name": "HSBC 香港帳戶與開戶優惠",
       "url": "https://www.hsbc.com.hk/accounts/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 264713,
       "hash": "f385511f9a0df70c",
@@ -1024,7 +1019,7 @@
       "category": "banking",
       "name": "ZA Bank 優惠頁",
       "url": "https://bank.za.group/en/promotions",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 30728,
       "hash": "bc9faa77187ac7a4",
@@ -1036,10 +1031,10 @@
       "category": "banking",
       "name": "Airwallex 官網",
       "url": "https://www.airwallex.com/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 679576,
-      "hash": "8d88bc744a09e7ae",
+      "hash": "72db95164026764c",
       "keywordHits": [
         "free",
         "offer"
@@ -1051,22 +1046,26 @@
       "category": "banking",
       "name": "玉山信用卡優惠",
       "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 17391,
-      "hash": "f9c7c643ffb0fe9f",
-      "keywordHits": [],
-      "change": "unchanged"
+      "bytes": 194488,
+      "hash": "beb46bd2ddfad770",
+      "keywordHits": [
+        "回饋",
+        "優惠",
+        "活動"
+      ],
+      "change": "content-changed"
     },
     {
       "id": "digitalocean-pricing",
       "category": "vps-cloud",
       "name": "DigitalOcean 定價與試用額度",
       "url": "https://www.digitalocean.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 333357,
-      "hash": "8444d5f2d21507b3",
+      "bytes": 333115,
+      "hash": "b52c88517d5468c5",
       "keywordHits": [
         "free",
         "credit"
@@ -1078,10 +1077,10 @@
       "category": "vps-cloud",
       "name": "RackNerd 特價 VPS",
       "url": "https://www.racknerd.com/specials/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 90603,
-      "hash": "30af06dfcf134be5",
+      "hash": "8c5c11cf33ad0275",
       "keywordHits": [
         "special",
         "deal",
@@ -1094,10 +1093,10 @@
       "category": "vps-cloud",
       "name": "AWS Activate 新創額度",
       "url": "https://aws.amazon.com/startups/credits/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 405319,
-      "hash": "47eee4c7e5f9b154",
+      "hash": "82986630c5d2c87b",
       "keywordHits": [
         "credits",
         "free"
@@ -1109,7 +1108,7 @@
       "category": "vps-cloud",
       "name": "Cloudflare 新創方案",
       "url": "https://www.cloudflare.com/startups/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 604408,
       "hash": "d867cc71dc6b5028",
@@ -1117,14 +1116,14 @@
         "credits",
         "free"
       ],
-      "change": "content-changed"
+      "change": "unchanged"
     },
     {
       "id": "supabase-pricing",
       "category": "vps-cloud",
       "name": "Supabase 定價頁",
       "url": "https://supabase.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 410988,
       "hash": "46229e707928f455",
@@ -1138,7 +1137,7 @@
       "category": "vps-cloud",
       "name": "Neon 定價頁",
       "url": "https://neon.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 866881,
       "hash": "0309335dd00ee408",
@@ -1152,10 +1151,10 @@
       "category": "vps-cloud",
       "name": "Porkbun 網域價格",
       "url": "https://porkbun.com/products/domains",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 814298,
-      "hash": "f2b67a5a870f834f",
+      "hash": "acd0bb75be49b85c",
       "keywordHits": [
         "sale",
         "first year"
@@ -1167,7 +1166,7 @@
       "category": "software",
       "name": "Epic 每週免費遊戲（官方 JSON）",
       "url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 4449,
       "hash": "08860253433de6c7",
@@ -1182,10 +1181,10 @@
       "category": "software",
       "name": "GOG 免費遊戲",
       "url": "https://www.gog.com/en/games?priceRange=0,0",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 1089266,
-      "hash": "497399d881eb33dd",
+      "hash": "4fac83f3c36ef751",
       "keywordHits": [
         "free"
       ],
@@ -1196,10 +1195,10 @@
       "category": "software",
       "name": "Steam 特價頁",
       "url": "https://store.steampowered.com/specials",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 1332197,
-      "hash": "93d85507044e1c90",
+      "bytes": 1341440,
+      "hash": "1e94b671e7bc0a32",
       "keywordHits": [
         "sale",
         "free"
@@ -1211,10 +1210,10 @@
       "category": "software",
       "name": "Humble Bundle 首頁",
       "url": "https://www.humblebundle.com/",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
-      "bytes": 442348,
-      "hash": "6200eaee8d3f5a60",
+      "bytes": 442520,
+      "hash": "80949bf68d844078",
       "keywordHits": [
         "bundle",
         "free"
@@ -1226,7 +1225,7 @@
       "category": "software",
       "name": "Adobe 特別優惠",
       "url": "https://www.adobe.com/products/special-offers.html",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 28685,
       "hash": "2c9493555363e8b8",
@@ -1242,10 +1241,10 @@
       "category": "software",
       "name": "Setapp 定價頁",
       "url": "https://setapp.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 1162676,
-      "hash": "80e66363645a5bb3",
+      "hash": "6d5687e9add13e98",
       "keywordHits": [
         "free",
         "trial"
@@ -1257,10 +1256,10 @@
       "category": "software",
       "name": "Notion 定價頁",
       "url": "https://www.notion.com/pricing",
-      "at": "2026-12-19T20:05:23.361Z",
+      "at": "2026-12-19T21:43:02.300Z",
       "httpStatus": 200,
       "bytes": 412339,
-      "hash": "49721141496427fc",
+      "hash": "0e423ffab6224ce5",
       "keywordHits": [
         "free",
         "trial"
