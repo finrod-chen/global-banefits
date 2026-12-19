@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T08:05:26.343Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T10:05:20.154Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -90,6 +90,6 @@
 | [DigitalOcean Insights 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | Insights 每月包含 5 GB 的 Logs 和 Traces 配額（共用），平台指標儀表板與警報免費使用 | 約 TWD 4,700（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建置與部署 3 個靜態網站 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean DNS 管理免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費 DNS 管理 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 雲端防火牆免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費雲端防火牆 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Droplets 免費出站資料傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站資料傳輸，每月起 500 GiB | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 保留 IP 免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 當分配給 Droplet 時，保留 IP 免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 雲端防火牆免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費雲端防火牆 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Droplets 免費出站資料傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站資料傳輸，每月起 500 GiB | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
+| [DigitalOcean 保留 IP 免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 當分配給 Droplet 時，保留 IP 免費 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

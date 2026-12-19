@@ -4576,7 +4576,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
     "lastVerified": "2026-12-19",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T10:05:20.154Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示該功能為免費，屬於免費額度方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free cloud firewalls",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261219-11",
@@ -4605,7 +4625,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
     "lastVerified": "2026-12-19",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T10:05:20.154Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Droplets 方案內含每月至少 500 GiB 的免費出站資料傳輸額度，屬於一般方案中免費提供的資源額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Industry leading bandwidth pricing, Droplets include free outbound data transfer, starting at 500 GiB / mo",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 10000,
+      "basis": "ai-estimate",
+      "note": "以每月 500 GiB 免費出站流量計，若依常見頻寬計費標準（約 $0.05-$0.10/GiB）估算，每月約 $25-$50 美元，取保守值 $10/月（$120/年），依 1 USD = 30 TWD 換算約為 3600 TWD，但考量可能使用量較多，保守估算整年價值約 10000 TWD。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20261219-12",
@@ -4634,6 +4680,26 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
     "lastVerified": "2026-12-19",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T10:05:20.154Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確指出特定資源在滿足條件時免費，屬於免費額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Reserved IPs when assigned to a Droplet",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   }
 ]
