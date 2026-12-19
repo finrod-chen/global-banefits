@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T04:05:22.597Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T05:45:29.815Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -18,5 +18,7 @@
 | [Termius Pro 免費存取](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費存取所有 Termius Pro 和 Termius Team 功能。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供無限程式碼自動完成、GitHub AI 積分額度，以及有限的聊天與代理使用權限（僅限自動模型選擇）。 | 約 TWD 8,380（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG 歡迎優惠 (Welcome Offer)](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 開始您的遊戲收藏的特別限時交易 (special limited-time deals) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 會員免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，涵蓋 Mac、Mac + iOS 或 Power User 方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每個月 $0，供個人組織個人專案和生活中使用，包含有限儲存空間、可試用 AI 功能（如生成文件、自動填充資料庫）以及基本的表單。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 會員免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，涵蓋 Mac、Mac + iOS 或 Power User 方案。 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每個月 $0，供個人組織個人專案和生活中使用，包含有限儲存空間、可試用 AI 功能（如生成文件、自動填充資料庫）以及基本的表單。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle 免費慈善捐贈（Pay What You Want）](https://www.humblebundle.com/) | 軟體/數位服務 | 透過「Pay What You Want」機制，用戶可以支付 0 美元（即免費）購買多款遊戲組合、書籍或軟體組合，並將所有收入捐贈給指定的慈 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle 限時聖誕促銷折扣（Humble Holidays Sale）](https://www.humblebundle.com/) | 軟體/數位服務 | 針對特定遊戲提供限時折扣，例如 Hollow Knight 7 折（-30% 價格 $14.99）、Microsoft Flight Sim | 約 TWD 8,000（AI 估） | 2026-12-25 | 待核實 |

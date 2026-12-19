@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T04:05:22.597Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T05:45:29.815Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -34,4 +34,4 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 出站流量，規格上限 2 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 新創企業獎勵：早期階段新創企業可獲得最高 100,000 美元的使用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 開源專案獎勵：提供針對維護開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域首年折扣促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供大量網域擴展名（如 .inc, .xyz, .tech 等）的首年註冊超低價，例如 .inc 首年 $257.98（原價 $2,060. | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年折扣促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供大量網域擴展名（如 .inc, .xyz, .tech 等）的首年註冊超低價，例如 .inc 首年 $257.98（原價 $2,060. | 約 TWD 312（AI 估） | 長期活動 | AI 預審通過 |

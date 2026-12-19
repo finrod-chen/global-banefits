@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T04:05:22.597Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T05:45:29.815Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -82,7 +82,9 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 出站流量，規格上限 2 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 新創企業獎勵：早期階段新創企業可獲得最高 100,000 美元的使用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 開源專案獎勵：提供針對維護開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域首年折扣促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供大量網域擴展名（如 .inc, .xyz, .tech 等）的首年註冊超低價，例如 .inc 首年 $257.98（原價 $2,060. | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年折扣促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供大量網域擴展名（如 .inc, .xyz, .tech 等）的首年註冊超低價，例如 .inc 首年 $257.98（原價 $2,060. | 約 TWD 312（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG 歡迎優惠 (Welcome Offer)](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 開始您的遊戲收藏的特別限時交易 (special limited-time deals) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 會員免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，涵蓋 Mac、Mac + iOS 或 Power User 方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每個月 $0，供個人組織個人專案和生活中使用，包含有限儲存空間、可試用 AI 功能（如生成文件、自動填充資料庫）以及基本的表單。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 會員免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，涵蓋 Mac、Mac + iOS 或 Power User 方案。 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每個月 $0，供個人組織個人專案和生活中使用，包含有限儲存空間、可試用 AI 功能（如生成文件、自動填充資料庫）以及基本的表單。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle 免費慈善捐贈（Pay What You Want）](https://www.humblebundle.com/) | 軟體/數位服務 | 透過「Pay What You Want」機制，用戶可以支付 0 美元（即免費）購買多款遊戲組合、書籍或軟體組合，並將所有收入捐贈給指定的慈 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle 限時聖誕促銷折扣（Humble Holidays Sale）](https://www.humblebundle.com/) | 軟體/數位服務 | 針對特定遊戲提供限時折扣，例如 Hollow Knight 7 折（-30% 價格 $14.99）、Microsoft Flight Sim | 約 TWD 8,000（AI 估） | 2026-12-25 | 待核實 |

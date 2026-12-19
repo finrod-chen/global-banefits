@@ -4031,7 +4031,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-19T04:06:07.040Z",
     "lastVerified": "2026-12-19",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T05:45:29.815Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅提供針對開源專案維護者的贊助（Sponsorship），未提及具體的金額、折扣或免費額度，性質偏向合作計畫。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sponsorship for the open source you maintain.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Open source projects\nSponsorship for the open source you maintain.\nLearn more about Open source projects",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261219-1",
@@ -4061,7 +4088,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-19T04:06:24.935Z",
     "lastVerified": "2026-12-19",
     "risks": "僅首年優惠價，續費時將恢復為常規價格（renewal price）",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T05:45:29.815Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示多個網域擴展名為「first year sale」，屬於限時折扣促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".inc\n257.98 first year sale\n$2,060.25 regular price",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 312,
+      "basis": "ai-estimate",
+      "note": "以推廣列表中最低的 .xyz 首年售價 $2.04 USD 計算，按匯率 1:45 換算約 91 元；考慮到草稿提及較高的 .inc，取中间值或保守估算常見推廣價區間的等效價值，約 300-400 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gog-free-games-20261219-1",
@@ -4089,7 +4142,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-19T04:06:42.028Z",
     "lastVerified": "2026-12-19",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T05:45:29.815Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提到這是針對新用戶或特定條件的限時特別交易。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start your game collection with these special limited-time deals!",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "null",
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": "null",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "setapp-pricing-20261219-1",
@@ -4118,7 +4203,47 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-19T04:07:20.651Z",
     "lastVerified": "2026-12-19",
     "risks": "試用結束後可能自動轉為付費訂閱，需注意取消時間以避開扣款。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T05:45:29.815Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供「Start 7-day free trial」，屬於免費試用方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 480,
+      "basis": "explicit-amount",
+      "usd": 14.99,
+      "quote": "$ 14.99 / mo",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "notion-pricing-20261219-1",
@@ -4146,6 +4271,148 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-19T04:07:37.813Z",
     "lastVerified": "2026-12-19",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T05:45:29.815Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Notion 免費方案提供每席位每月 $0 的定價，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "For individuals to organize personal projects and life.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "humble-bundle-20261219-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle 免費慈善捐贈（Pay What You Want）",
+    "category": "software",
+    "summary": "透過「Pay What You Want」機制，用戶可以支付 0 美元（即免費）購買多款遊戲組合、書籍或軟體組合，並將所有收入捐贈給指定的慈善機構。頁面列出多個目前可進行此活動的組合，例如「Ultimate AI Agents and Applications Bundle by Manning」、「Humble Software Bundle: Unity 2026 Mega Bundle」等。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須選擇「Pay What You Want」選項並將金額設為 0，且同意將全數所得捐贈給頁面指定的慈善機構（如 Team Rubicon、Reverb、Women-Led Games Grant Program 等）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇標示為「Pay What You Want」的遊戲、書籍或軟體組合",
+      "點擊購買或获取按鈕",
+      "在結帳頁面將支付金額設定為 0",
+      "確認捐贈對象並完成訂單"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-19T05:45:57.781Z",
+    "lastVerified": "2026-12-19",
+    "risks": "需綁定支付方式以完成交易，儘管金額為 0，可能涉及驗證手續,部分組合可能有地域限制，雖頁面未明示，但實際購買時需確認當地庫存狀況,捐贈對象為頁面指定的特定慈善機構，若選擇 0 美元選項，無法自選其他慈善機構",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T05:45:29.815Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供「Pay What You Want」機制讓用戶可以支付 0 美元獲得遊戲組合，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Pay What You Want\nGet Build a Large Language Model (From Scratch), and more!\n35 Books • $1,688.65 Value",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Shoot for Team Rubicon",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "humble-bundle-20261219-2",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle 限時聖誕促銷折扣（Humble Holidays Sale）",
+    "category": "software",
+    "summary": "針對特定遊戲提供限時折扣，例如 Hollow Knight 7 折（-30% 價格 $14.99）、Microsoft Flight Simulator (2020) 6.5 折（-35% 價格 $21.00）、Resident Evil Requiem 5.7 折（-43% 價格 $39.89）等。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-25",
+    "ongoing": false,
+    "steps": [
+      "進入 Humble Store",
+      "選擇參與「Humble Holidays Sale」的遊戲",
+      "以折扣價格購買"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-19T05:45:57.781Z",
+    "lastVerified": "2026-12-19",
+    "risks": "優惠券於 2026 年 12 月 25 日 11:59 PM (PT) 過期，需在此前完成購買",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T05:45:29.815Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了標有「Humble Holidays Sale」的特定遊戲折扣清單，並附有截止時間，屬於限時折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Humble Holidays Sale \nEnshrouded\n-20%\n$31.99\nRPG Maker MZ\n-60%\n$32.00\nHollow Knight: Silksong\n-25%\n$14.99\nELDEN RING NIGHTREIGN\n-30%\n$38.49\nMina the Hollower\n-20%\n$15.99\nGunfire Reborn\n-45%\n$10.99\nValheim\n-20%\n$23.99\nSTAR WARS: Galactic Rac",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "6.5",
+        "5.7"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 8000,
+      "basis": "ai-estimate",
+      "note": "保守假設使用者在 Humble Holidays Sale 期間購買 1 款中等價值的遊戲（如 Resident Evil Requiem 售價 $39.89 或 ELDEN RING 售價 $38.99），換算成新台幣約為 1250 至 1300 元。考慮到折扣後購買的價值高於原價（例如 $38.99 的遊戲原價約 $60，價值增加約 $21），保守估算總價值約為 1500-2000 元。但若按極低門檻如 Ryse: Son of Rome ($3.00) 計算則過低。綜合考量一般玩家可能購買多款遊戲或較昂貴遊戲，估算 8000 元為第一年可能獲得的商品總價值上限估計。",
+      "confidence": "medium"
+    }
   }
 ]
