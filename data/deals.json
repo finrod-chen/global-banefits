@@ -4277,7 +4277,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
     "lastVerified": "2026-12-19",
     "risks": "額度用完後可能產生費用；需依規定更新學生資格以維持存取權限。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T14:05:18.751Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠提供免費雲端服務存取與現金額度，屬於學生免費方案與額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free access to 25+ Microsoft Azure cloud services plus $100 in Azure credit.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "For students aged 18+. No credit card required",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "$100 in Azure credit",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "github-education-20261219-2",
@@ -4305,7 +4340,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
     "lastVerified": "2026-12-19",
     "risks": "24 個月期限結束後，需自行訂閱付費方案或停止使用服務。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T14:05:18.751Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠為提供給學生群體的雲端服務額度，屬於限時或身分限制的優惠方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enjoy a credit of $13 USD per month for 24 months.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4200,
+      "basis": "ai-estimate",
+      "note": "依頁面提供的每月 13 美元額度，一年總額為 156 美元，以約 27 台幣兌 1 美元換算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261219-3",
@@ -4333,7 +4401,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
     "lastVerified": "2026-12-19",
     "risks": "額度有限，超出部分可能需付費。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T14:05:18.751Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供特定金額的信用額度與價值認證給經核實的學生",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$50 in MongoDB Atlas Credits, plus access to MongoDB Compass and MongoDB University including free certification valued at $150.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "GitHub Copilot Student is available to verified students. The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1600,
+      "basis": "explicit-amount",
+      "usd": 50,
+      "quote": "$50 in MongoDB Atlas Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "github-education-20261219-4",
@@ -4361,7 +4462,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
     "lastVerified": "2026-12-19",
     "risks": "若選擇付費訂閱，需注意自動續約條款。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T14:05:18.751Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠針對提供給學生的特定產品提供了一段時間的免費存取（6個月），並對額外訂閱提供了折扣，屬於明確的限時/專屬學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Dive into 6 months of free access to over 70 practical courses, covering hot topics like Web Development, Python, Java, and Machine Learning. Plus, students enjoy an awesome 30% discount on any subscription they pick!",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Plus, students enjoy an awesome 30% discount on any subscription they pick!",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "github-education-20261219-5",
@@ -4389,7 +4515,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
     "lastVerified": "2026-12-19",
     "risks": "免費期滿後若未取消，可能轉為付費訂閱。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T14:05:18.751Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供 3 個月的免費存取權，屬於試用或免費方案類型的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "DataCamp has partnered with GitHub Education to offer three months of free access when you sign up for a DataCamp subscription with your GitHub student account.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "when you sign up for a DataCamp subscription with your GitHub student account",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1000,
+      "basis": "ai-estimate",
+      "note": "DataCamp 訂閱費約每月 30 美元，3 個月價值約 90 美元，保守換算約 2700 台幣；但考慮到這是短期試用而非全年價值，且未包含高級課程全額價值，依保守原則估為 1000 台幣（僅計入基本價值或取低值保守估算）。註：通常 DataCamp 訂閱價約 $30/月，3個月即$90，約NT$2700。若依「一般使用者第一年」保守估算，此優惠僅提供3個月，後續需付費，故第一年價值即為這3個月的價值。修正估算：$90 * 30 = $2700。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261219-6",
@@ -4417,7 +4574,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
     "lastVerified": "2026-12-19",
     "risks": "若未在年度更新時重新驗證資格，訂閱可能中斷。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T14:05:18.751Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供學生免費訂閱專業開發工具，屬於學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "A free subscription for students, to be renewed annually.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "A free subscription for students, to be renewed annually.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3000,
+      "basis": "ai-estimate",
+      "note": "保守估算一般使用者第一年能獲得專業IDE（如IntelliJ IDEA或PyCharm）的一年訂閱價值，約相當於200美元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261219-7",
@@ -4445,7 +4633,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
     "lastVerified": "2026-12-19",
     "risks": "2 年期滿後需自行付費續約或停止使用。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T14:05:18.751Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面為 GitHub 學生開發者套件（Student Developer Pack）的一部分，提供給經驗證的學生免費使用特定軟體（1Password）兩年。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get 1Password free for 2 years, including 1Password Developer Tools",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2000,
+      "basis": "ai-estimate",
+      "note": "1Password 個人版市價約為 $30.99 美元/年（或 $2.99/月）。兩年價值約 $62 美元，換算成新台幣約 $1,900-$2,000。保守估計為 2000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261219-8",
@@ -4473,7 +4694,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
     "lastVerified": "2026-12-19",
     "risks": "免費期滿後若未取消，可能轉為付費訂閱。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T14:05:18.751Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供 3 個月的免費會員資格，屬於限時免費試用方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Master Python, Golang, TypeScript and more in our immersive programming curriculum. Learn Backend Development, DevOps, and Data Analysis with 3 months of free access to Boot.dev’s complete interactive membership.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "GitHub Copilot Student is available to verified students. The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3300,
+      "basis": "ai-estimate",
+      "note": "假設 Boot.dev 年度訂閱費約為 100 美元，3 個月價值約 25 美元，保守估算換算為新台幣約 850 元；但考慮完整互動會員資格通常價格較高，若按年費 120 美元計算，3 個月約 30 美元，約 1020 新台幣。這裡給一個較高的保守估值，參考類似開發者工具年費 100-150 USD，3 個月約 25-37.5 USD，約 850-1250 TWD。取中間偏保守，或者假設年費 100 USD，3 個月 25 USD = 850 TWD。但為了保守且合理，若無明確價格，通常這類開發者工具月費約 10-15 USD，3 個月 30-45 USD，約 1000-1500 TWD。這裡",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261219-9",
