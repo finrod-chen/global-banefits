@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T16:05:21.648Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T18:05:22.921Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,17 +42,10 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $5,000 USD 至 $200,000+ USD 的 AWS 優惠額度（Credits）。 Activate Founders | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，提供 2 個活躍專案限制、50,000 月度活躍用戶、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 出站流量，規格上限 2 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 新創企業獎勵：早期階段新創企業可獲得最高 100,000 美元的使用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 開源專案獎勵：提供針對維護開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域首年折扣促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供大量網域擴展名（如 .inc, .xyz, .tech 等）的首年註冊超低價，例如 .inc 首年 $257.98（原價 $2,060. | 約 TWD 312（AI 估） | 長期活動 | AI 預審通過 |
-| [GOG 歡迎優惠 (Welcome Offer)](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 開始您的遊戲收藏的特別限時交易 (special limited-time deals) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 會員免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，涵蓋 Mac、Mac + iOS 或 Power User 方案。 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每個月 $0，供個人組織個人專案和生活中使用，包含有限儲存空間、可試用 AI 功能（如生成文件、自動填充資料庫）以及基本的表單。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Bundle 免費慈善捐贈（Pay What You Want）](https://www.humblebundle.com/) | 軟體/數位服務 | 透過「Pay What You Want」機制，用戶可以支付 0 美元（即免費）購買多款遊戲組合、書籍或軟體組合，並將所有收入捐贈給指定的慈 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Bundle 限時聖誕促銷折扣（Humble Holidays Sale）](https://www.humblebundle.com/) | 軟體/數位服務 | 針對特定遊戲提供限時折扣，例如 Hollow Knight 7 折（-30% 價格 $14.99）、Microsoft Flight Sim | 約 TWD 8,000（AI 估） | 2026-12-25 | 待核實 |
 | [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
 | [出發吧！冬日旅行季玉山e point活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
 | [玉山環球賞指定萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -96,3 +89,14 @@
 | [KuCoin Power Protocol (POWER) 上市贈送 368,000 POWER](https://www.kucoin.com/announcement) | Crypto | KuCoin 針對 Power Protocol (POWER) 的上市推出贈送活動，總計贈送 368,000 個 POWER 代幣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd 伺服器促銷](https://www.racknerd.com/specials/) | VPS/雲服務 | 所有獨佔伺服器 (dedicated servers) 永久享受 15% 折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Epic 遊戲商城 免費遊戲：1000xRESIST](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲 1000xRESIST 免費領取 | 免費（價值視使用而定） | 2026-12-20 | 待核實 |
+| [AWS Activate Credits (Founders)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 5,000 美元 AWS 額度，初始為 1,000 美元，部分受選參與者符合資格獲得額外部額度。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits (Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 200,000 美元 AWS 額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上 AWS 額度，投資規模隨工作負載大小調整，從數千到數百萬美元不等。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域第一年份促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域後綴提供第一年份優惠價，例如 .xyz 第一年 $2.04（原價 $14.21）、.inc 第一年 $257.98（原價 $2,06 | 約 TWD 60（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email 轉發功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 URL 轉發功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Choice 年度訂閱](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 會員可享 DOOM: The Dark Ages 及 11 個未來月份的遊戲；會員在商店消費最高可省 20 | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
+| [Humble Bundle 遊戲特價促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如 Enshrouded -20% ($31.99)、RPG Maker MZ -60% ($32.00)、ELDEN  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 7 天免費試用，試用期間包含 1,000 或 2,000 點 AI 積分（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
