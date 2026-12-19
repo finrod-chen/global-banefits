@@ -1,11 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T14:05:18.751Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T16:05:21.648Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [KuCoin Power Protocol (POWER) 上市贈送活動](https://www.kucoin.com/announcement) | Crypto | 368,000 POWER 贈送 (Giveaway) | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
-| [RackNerd 專屬伺服器長期折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI，所有專屬伺服器（Dedicated Servers）可享 15% 終身折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $5,000 USD 至 $200,000+ USD 的 AWS 優惠額度（Credits）。 Activate Founders | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，提供 2 個活躍專案限制、50,000 月度活躍用戶、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 出站流量，規格上限 2 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
@@ -55,5 +53,8 @@
 | [JetBrains 專業 IDE 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱，並可每年更新。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
 | [1Password 密碼管理免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 2 年，包含 1Password Developer Tools。 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
 | [Boot.dev 互動課程免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月免費存取 Boot.dev 的完整互動會員資格，涵蓋 Python、Golang、TypeScript 等課程。 | 約 TWD 3,300（AI 估） | 長期活動 | AI 預審通過 |
-| [Termius 行動與桌面 SSH 客戶端免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生身份期間，免費存取所有 Termius Pro 和 Termius Team 功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Namecheap 網域與 SSL 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年 .me 網域註冊，以及 1 年免費的 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Termius 行動與桌面 SSH 客戶端免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生身份期間，免費存取所有 Termius Pro 和 Termius Team 功能。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap 網域與 SSL 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年 .me 網域註冊，以及 1 年免費的 SSL 憑證。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [KuCoin Power Protocol (POWER) 上市贈送 368,000 POWER](https://www.kucoin.com/announcement) | Crypto | KuCoin 針對 Power Protocol (POWER) 的上市推出贈送活動，總計贈送 368,000 個 POWER 代幣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd 伺服器促銷](https://www.racknerd.com/specials/) | VPS/雲服務 | 所有獨佔伺服器 (dedicated servers) 永久享受 15% 折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Epic 遊戲商城 免費遊戲：1000xRESIST](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲 1000xRESIST 免費領取 | 免費（價值視使用而定） | 2026-12-20 | 待核實 |

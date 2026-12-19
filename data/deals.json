@@ -1896,114 +1896,6 @@
     }
   },
   {
-    "id": "kucoin-announce-20261219-1",
-    "sourceId": "kucoin-announce",
-    "name": "KuCoin Power Protocol (POWER) 上市贈送活動",
-    "category": "crypto",
-    "summary": "368,000 POWER 贈送 (Giveaway)",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-18",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "關注 KuCoin 官方公告頁面以取得 POWER 上市贈送活動詳情"
-    ],
-    "officialUrl": "https://www.kucoin.com/announcement",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-19T02:06:05.204Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T04:05:22.597Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提及「Giveaway」（贈送），屬於新幣上市時的用戶獎勵活動，符合免費額度或新戶獎勵定義。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Power Protocol (POWER) Listing Campaign — 368,000 POWER Giveaway",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 10000,
-      "basis": "ai-estimate",
-      "note": "由於頁面未提供 POWER 幣當時的價格，無法精確換算美元價值。基於新幣上市贈送活動（Listing Campaign）的常見規模及對一般用戶的價值保守估算約為等值新台幣一萬元。",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "racknerd-specials-20261219-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd 專屬伺服器長期折扣",
-    "category": "vps-cloud",
-    "summary": "使用促銷代碼 15OFFDEDI，所有專屬伺服器（Dedicated Servers）可享 15% 終身折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需在訂單中使用指定的促銷代碼 15OFFDEDI。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇 RackNerd 專屬伺服器方案",
-      "在結帳頁面輸入促銷代碼 15OFFDEDI"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-19T02:07:12.836Z",
-    "lastVerified": "2026-12-19",
-    "risks": "折扣適用於「終身」，但若服務中斷或取消可能影響折扣資格；頁面未明確說明失效條件。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T04:05:22.597Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供特定促銷代碼以獲得專屬伺服器的長期折扣，屬於限時或條件式的折扣優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "using promo code: 15OFFDEDI",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "aws-startups-credits-20261219-1",
     "sourceId": "aws-startups-credits",
     "name": "AWS Activate 新創額度",
@@ -4753,7 +4645,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
     "lastVerified": "2026-12-19",
     "risks": "畢業或學生身分失效後，需轉為付費用戶或功能受限。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T16:05:21.648Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對學生提供免費存取付費版本功能的權益。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free access to all Termius Pro and Termius Team features, while you're a student.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "while you're a student",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2000,
+      "basis": "ai-estimate",
+      "note": "Termius Pro 訂閱費約 $12-15 美元/月，保守以 $10/月 * 12 個月計算約 $120，換算新台幣約 2000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261219-10",
@@ -4781,6 +4704,201 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
     "lastVerified": "2026-12-19",
     "risks": "免費期滿後需自行付費續訂網域與 SSL 憑證。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T16:05:21.648Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠針對學生提供免費的網域註冊與 SSL 憑證，屬於免費方案與學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Offer #1\n1 year domain name registration on the .me TLD.\nTags\nVirtual Events\nOffer #2\n1 SSL certificate free for 1 year.\nTags\nDomains\nVirtual Events",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "For students aged 18+.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "依據一般市場價格，1年 .me 網域約 $10-$15 USD，SSL 憑證通常免費或約 $10-$20 USD，總計約 $20-$35 USD，換算成新臺幣約 1500 元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "kucoin-announce-20261219-1",
+    "sourceId": "kucoin-announce",
+    "name": "KuCoin Power Protocol (POWER) 上市贈送 368,000 POWER",
+    "category": "crypto",
+    "summary": "KuCoin 針對 Power Protocol (POWER) 的上市推出贈送活動，總計贈送 368,000 個 POWER 代幣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-12-18",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "關注 KuCoin 官方公告頁面",
+      "查找並參與標題為 'Power Protocol (POWER) Listing Campaign — 368,000 POWER Giveaway' 的活動"
+    ],
+    "officialUrl": "https://www.kucoin.com/announcement",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-19T16:05:44.600Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T16:05:21.648Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題明確提到「Giveaway」（贈送）活動，屬於空投或新幣上市獎勵類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Power Protocol (POWER) Listing Campaign — 368,000 POWER Giveaway",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "racknerd-specials-20261219-1",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd 伺服器促銷",
+    "category": "vps-cloud",
+    "summary": "所有獨佔伺服器 (dedicated servers) 永久享受 15% 折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需使用促銷代碼 15OFFDEDI",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選購獨佔伺服器產品",
+      "在結帳時輸入促銷代碼 15OFFDEDI"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-19T16:06:51.725Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T16:05:21.648Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示使用特定促銷代碼可獲得 15% 永久折扣，屬於限時或特定條件下的折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "epic-free-games-20261219-1",
+    "sourceId": "epic-free-games",
+    "name": "Epic 遊戲商城 免費遊戲：1000xRESIST",
+    "category": "software",
+    "summary": "遊戲 1000xRESIST 免費領取",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "TW"
+    ],
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-20",
+    "ongoing": false,
+    "steps": [
+      "開啟官方頁面 https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW 或 Epic Games 商城",
+      "尋找並領取 1000xRESIST"
+    ],
+    "officialUrl": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-19T16:07:44.463Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T16:05:21.648Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面價格顯示為 0 TWD，且分類包含 freegames，符合免費遊戲促銷定義",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "1000xRESIST",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "2026-12-20T16:00:00.000Z",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "TWD",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   }
 ]
