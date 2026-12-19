@@ -1896,1006 +1896,6 @@
     }
   },
   {
-    "id": "cloudflare-plans-20261219-1",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Network & CDN 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 $0，包含 Fast DNS、無限量 DDoS 防護、CDN、Universal SSL 憑證、免費 Managed Ruleset 及 WAF。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Get started」建立帳號並選擇 Free 方案"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T00:06:44.993Z",
-    "lastVerified": "2026-12-19",
-    "risks": "部分高級功能（如 Lossless Image Optimization、AMP）不支援免費方案",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T00:05:31.936Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該方案明確標示為 $0 且持續提供免費功能，屬於免費方案（Free Tier）。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Fast, Easy-to-use DNS\nFree",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261219-2",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare SASE / Zero Trust 免費方案",
-    "category": "vps-cloud",
-    "summary": "永久免費（$0 forever），適用於 50 人以下團隊或企業概念驗證測試，包含 24 小時日誌留存及社群論壇支援。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "用戶數限 50 人以下，或用於企業概念驗證測試",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Get started」建立帳號並選擇 Free 方案"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T00:06:44.993Z",
-    "lastVerified": "2026-12-19",
-    "risks": "超過 50 人須升級至付費方案，付費方案為 $7/user/month",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T00:05:31.936Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供永久免費的方案給特定類型的用戶（小團隊或PoC測試），屬於免費額度或方案。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\nTeams under 50 users or enterprise proof-of-concept tests.\n$0\nforever",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Teams under 50 users or enterprise proof-of-concept tests",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261219-3",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Workers 免費額度",
-    "category": "vps-cloud",
-    "summary": "每日 100,000 次請求及 10 ms CPU 時間。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Cloudflare Dashboard 啟用 Workers 功能"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T00:06:44.993Z",
-    "lastVerified": "2026-12-19",
-    "risks": "超出額度將按 $0.30 / million requests 及 $0.02 / million CPU ms 計費",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T00:05:31.936Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出 Workers 服務的免費額度（Free tier），包含每日請求與 CPU 時間，屬於免費方案。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Requests\nFree 100k / day\n\nCPU Time\nFree 10 ms / request",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "保守估算：若無免費額度，100,000 次請求按 $0.30/M 計約 $0.3，10ms CPU/req 共 10,000,000ms 按 $0.02/M 計約 $0.2，合計約 $0.5/日。乘以 365 天約 $182/年，換算台幣約 $5,800。考量實際使用量通常較低且為常態額度，取保守值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261219-4",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Containers 免費額度",
-    "category": "vps-cloud",
-    "summary": "包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間及 1 TB 網路出口流量。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Cloudflare Dashboard 啟用 Containers 功能"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T00:06:44.993Z",
-    "lastVerified": "2026-12-19",
-    "risks": "超出額度將按具體單位價格計費",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T00:05:31.936Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出了 Cloudflare Containers 的免費額度，屬於常態性的免費資源或方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free 25 GiB-hrs included\nPaid $0.0000025 / GiB-second\nCPU\nFree 375 vCPU-min included\nPaid $0.000020 / vCPU-second\nDisk\nFree 200 GB-hrs included\nPaid $0.00000007 / GB-second\nNetwork Egress (NA/EU)\nFree 1 TB included\nPaid $0.025 / GB",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261219-5",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Durable Objects 免費額度",
-    "category": "vps-cloud",
-    "summary": "每日 100,000 次請求、13,000 GB-s 持續時間、5,000 萬行 SQL 讀取、10 萬行 SQL 寫入、5 GB SQL 儲存資料及 1 GB KV 儲存資料。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Cloudflare Dashboard 啟用 Durable Objects 功能"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T00:06:44.993Z",
-    "lastVerified": "2026-12-19",
-    "risks": "超出額度將按具體單位價格計費",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T00:05:31.936Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出了 Durable Objects 的免費額度限制。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Requests\nFree 100,000 requests / day\nPaid $0.15 / million requests\nDuration\nFree 13,000 GB-s / day\nPaid $12.50 / million GB-s\nSQL Rows Read\nFree 50M / day\nPaid $0.001 / million rows\nSQL Rows Written\nFree 100K / day\nPaid $1.00 / million rows",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "5000"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 4500,
-      "basis": "ai-estimate",
-      "note": "依據頁面提供的免費額度 (100k 請求、13k GB-s 等)，以保守假設使用者每月使用約 30% 的免費額度，並乘以對應的付費價格 ($0.15/百萬請求、$12.50/百萬 GB-s 等) 估算其月均價值，再乘以 12 個月換算成新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261219-6",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Browser Rendering 免費額度",
-    "category": "vps-cloud",
-    "summary": "每日 10 分鐘瀏覽器使用時數及 3 個並行瀏覽器。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Cloudflare Dashboard 啟用 Browser Rendering 功能"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T00:06:44.993Z",
-    "lastVerified": "2026-12-19",
-    "risks": "超出額度將按 $0.09 / hour 及 $2.00 / browser 計費",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T00:05:31.936Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出 Browser Rendering 服務在 Free 階層下包含每日 10 分鐘瀏覽器時數與 3 個並行瀏覽器的免費額度。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Browser Hours\nFree 10 min / day\nConcurrent Browsers\nFree 3 browsers",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 500,
-      "basis": "ai-estimate",
-      "note": "付費標準為 $0.09/小時，3 個並行瀏覽器為 $2.00/browser。保守估算一年使用 100 小時（每月平均不到 9 小時，且常態閒置），價值約 $9，換算新台幣約 300 元；若考慮並行額度價值，上限約 $24/月 (每年 $288 即 NT$8,640)。取中間偏保守估計約 NT$500。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "cloudflare-plans-20261219-7",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare R2 免費額度",
-    "category": "vps-cloud",
-    "summary": "每月 10 GB 標準儲存空間、100 萬次 Class A 操作及 1,000 萬次 Class B 操作，且無出口流量費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 Cloudflare Dashboard 啟用 R2 服務"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T00:06:44.993Z",
-    "lastVerified": "2026-12-19",
-    "risks": "超出額度將按 $0.015 / GB-month 等價格計費",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T00:05:31.936Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "草稿描述的是 Cloudflare R2 的免費額度，屬於免費方案或額度類型的行銷資訊。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Standard Storage\n10 GB-month\n$0.015 / GB-month\nStandard Class A operations\n1 million\n$4.50 / million requests\nStandard Class B operations\n10 million\n$0.36 / million requests",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "1000"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 1800,
-      "basis": "ai-estimate",
-      "note": "假設使用量超出免費額度，保守估算：10GB 儲存費約 $0.15，100萬 Class A 操作約 $4.5，1000萬 Class B 操作約 $3.6，總計約 $8.25/月。$8.25 * 12 = $99 USD/年。1 USD ≈ 18 TWD，故約 1782 TWD，取整為 1800。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261219-1",
-    "sourceId": "github-education",
-    "name": "Microsoft Azure 學生雲端額度",
-    "category": "software",
-    "summary": "免費使用 25 項以上的 Microsoft Azure 雲端服務，並獲得 100 美元 Azure 信用額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "年滿 18 歲的學生；免信用卡。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "使用 GitHub 學生帳戶註冊 Microsoft Azure 教育方案"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T00:05:31.936Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "針對特定學生群體提供免費雲端服務與現金信用額度，屬於典型的學生優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free access to 25+ Microsoft Azure cloud services plus $100 in Azure credit.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "For students aged 18+. \nTags\nCloud\nVirtual Events\nGet help at\nMicrosoft Azure support",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3200,
-      "basis": "explicit-amount",
-      "usd": 100,
-      "quote": "$100 in Azure credit",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "github-education-20261219-2",
-    "sourceId": "github-education",
-    "name": "Namecheap 學生域名與憑證優惠",
-    "category": "software",
-    "summary": "免費獲得 1 年 .me 頂級網域註冊，以及 1 年免費 SSL 憑證。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 GitHub Student Developer Pack 中兌換 Namecheap 優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T02:05:25.017Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提供 1 年免費的域名註冊與 SSL 憑證，屬於免費額度或新戶獎勵。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "1 year domain name registration on the .me TLD.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 800,
-      "basis": "ai-estimate",
-      "note": ".me 網域市價約每年 500-800 TWD，SSL 憑證基礎版免費或低價，此處保守估算僅計入網域註冊費用。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261219-3",
-    "sourceId": "github-education",
-    "name": "GitHub 免費 Pro 帳戶",
-    "category": "software",
-    "summary": "在學期間免費使用 GitHub Pro 服務。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "學生身份。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "自動包含於 GitHub Student Developer Pack 中"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T02:05:25.017Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提供學生在學期間免費使用 GitHub Pro 服務，屬於學生專屬的免費優惠方案。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free GitHub Pro while you are a student.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Free GitHub Pro while you are a student.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 800,
-      "basis": "ai-estimate",
-      "note": "保守估算 GitHub Pro 年費價值，約折合新台幣 800 元，假設僅計入單一帳號的一般個人年度訂閱價值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261219-4",
-    "sourceId": "github-education",
-    "name": "Heroku 月度信用額度",
-    "category": "software",
-    "summary": "每個月 13 美元信用額度，有效期期為 24 個月。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 GitHub Student Developer Pack 中兌換 Heroku 優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T02:05:25.017Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供固定月份的信用額度，屬於額度型優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Enjoy a credit of $13 USD per month for 24 months.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 9984,
-      "basis": "ai-estimate",
-      "usd": 312,
-      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "github-education-20261219-5",
-    "sourceId": "github-education",
-    "name": "1Password 免費訂閱",
-    "category": "software",
-    "summary": "免費使用 1Password 及 1Password 開發者工具，期限為 2 年。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 GitHub Student Developer Pack 中兌換 1Password 優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "期限結束後可能恢復為付費方案",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T02:05:25.017Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該優惠為提供兩年免費訂閱及開發者工具，屬於學生或特定群體的免費方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Get 1Password free for 2 years, including 1Password Developer Tools",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "1Password 個人版訂閱費約為每月 200-300 新台幣，兩年約 48-72 個月，保守估算約為 3000-5000 元，取整數 3000 為保守估值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261219-6",
-    "sourceId": "github-education",
-    "name": "MongoDB 信用額度與認證",
-    "category": "software",
-    "summary": "50 美元 MongoDB Atlas 信用額度，加上 MongoDB Compass 與 MongoDB University 訪問權，包含價值 150 美元的免費認證。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 GitHub Student Developer Pack 中兌換 MongoDB 優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T02:05:25.017Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供明確金額的信用額度及免費認證價值，屬於典型的額度與學生優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$50 in MongoDB Atlas Credits, plus access to MongoDB Compass and MongoDB University including free certification valued at $150.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400,
-      "basis": "ai-estimate",
-      "usd": 200,
-      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面已明確標示優惠總價值為 200 美元（50 美元額度 + 150 美元認證），無需保守估算。",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "github-education-20261219-7",
-    "sourceId": "github-education",
-    "name": "Educative 課程與折扣",
-    "category": "software",
-    "summary": "免費訪問超過 70 門實用課程 6 個月；任何訂閱方案享有 30% 折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 GitHub Student Developer Pack 中兌換 Educative 優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T02:05:25.017Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供免費試用額度與特定族群折扣。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Dive into 6 months of free access to over 70 practical courses, covering hot topics like Web Development, Python, Java, and Machine Learning. Plus, students enjoy an awesome 30% discount on any subscription they pick!",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1500,
-      "basis": "ai-estimate",
-      "note": "Educative 訂閱費約為每月 $19 美元，6 個月價值約 $114，加上不確定折扣金額，保守估算總價值約 $150 美元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261219-8",
-    "sourceId": "github-education",
-    "name": "JetBrains 免費訂閱",
-    "category": "software",
-    "summary": "學生免費訂閱，需每年更新。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "學生身份；需每年手動更新資格。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 GitHub Student Developer Pack 中兌換 JetBrains 優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "若未每年更新，訂閱可能中斷",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T02:05:25.017Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供學生免費訂閱專業開發工具，屬於針對特定群體的免費方案優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "A free subscription for students, to be renewed annually.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "A free subscription for students, to be renewed annually.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5000,
-      "basis": "ai-estimate",
-      "note": "JetBrains 訂閱費每年約 40-50 美元，保守估算換算成新台幣約 5000 元價值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261219-9",
-    "sourceId": "github-education",
-    "name": "Notion 教育方案",
-    "category": "software",
-    "summary": "獲得 Notion 教育方案，包含 Plus 方案所有功能、增強的分享與協作能力、更長頁面歷史記錄及額外 AI 回應。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 GitHub Student Developer Pack 中兌換 Notion 優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T02:05:25.017Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供學生專屬的教育方案權益，包含付費功能的升級與額外 AI 回應，屬於特定群體的專屬優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Everything in the Notion Education plan with additional AI responses. Notion Education plan offers everything in our Plus plan + increased sharing & collaboration capabilities and longer page history.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 4500,
-      "basis": "ai-estimate",
-      "note": "保守估算基於 Notion 個人付費方案（Plus）的年費約 150 美元（約 4500 台幣）作為第一年價值，並考慮額外 AI 回應與教育功能。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261219-10",
-    "sourceId": "github-education",
-    "name": "Termius Pro 免費存取",
-    "category": "software",
-    "summary": "在學期間免費存取所有 Termius Pro 和 Termius Team 功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "學生身份。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 GitHub Student Developer Pack 中兌換 Termius 優惠"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "畢業或失去學生資格後，功能將不再免費",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T04:05:22.597Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是針對學生的免費方案，屬於特定族群的免費存取福利。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free access to all Termius Pro and Termius Team features, while you're a student.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "while you're a student",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1500,
-      "basis": "ai-estimate",
-      "note": "假設 Termius Pro 市價約每年 $12 USD (約 $380 TWD)，但學生期間不限時，保守估算一年價值約 $380 TWD 較低估，考慮其功能（多平台同步 SSH）較實價應約 $36 USD/年 (約 $1100 TWD) 至 $45 USD/年 (約 $1400 TWD)，取中間偏保守值估算為 1500 TWD。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "github-education-20261219-11",
-    "sourceId": "github-education",
-    "name": "GitHub Copilot 學生版",
-    "category": "software",
-    "summary": "提供無限程式碼自動完成、GitHub AI 積分額度，以及有限的聊天與代理使用權限（僅限自動模型選擇）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "經驗證的學生。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在 GitHub Student Developer Pack 中啟用 GitHub Copilot Student"
-    ],
-    "officialUrl": "https://education.github.com/pack",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T00:07:06.123Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T04:05:22.597Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "針對學生群體提供的免費方案。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "GitHub Copilot Student is available to verified students.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 8380,
-      "basis": "ai-estimate",
-      "note": "以一般付費版 GitHub Copilot 月費 10 美元 × 12 個月計算（約 120 美元），匯率依 70 TWD/USD 換算。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "kucoin-announce-20261219-1",
     "sourceId": "kucoin-announce",
     "name": "KuCoin Power Protocol (POWER) 上市贈送活動",
@@ -4649,68 +3649,6 @@
     }
   },
   {
-    "id": "copilot-plans-20261219-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 30% 折扣活動",
-    "category": "ai",
-    "summary": "Copilot Fusion 使用量享有 30% 折扣",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2024-12-31",
-    "ongoing": false,
-    "steps": [
-      "前往 GitHub Copilot 方案頁面",
-      "選擇並使用 Copilot Fusion"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-19T12:06:55.839Z",
-    "lastVerified": "2026-12-19",
-    "risks": "折扣將於 12 月 31 日結束後失效，恢復常態價格",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T12:05:24.643Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標題明確標示了「30% off... until Dec 31」的限時折扣活動。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "30% off Copilot Fusion usage until Dec 31.",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "until Dec 31.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "expired"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 115000,
-      "basis": "ai-estimate",
-      "note": "以該頁面上最高階個人方案 Max 月費 $100 USD 計算，30% 折扣一年相當於 $360 USD，保守換算為新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "copilot-plans-20261219-2",
     "sourceId": "copilot-plans",
     "name": "GitHub Copilot 學生方案",
@@ -4886,5 +3824,711 @@
       "note": "假設使用者維持約 NT$150,000 的常態外幣帳戶餘額進行投資，以 3.47% 的年利率計算，約可獲得 NT$5,000 的利息收入。",
       "confidence": "medium"
     }
+  },
+  {
+    "id": "cloudflare-plans-20261219-1",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare 免費方案 (Network & CDN)",
+    "category": "vps-cloud",
+    "summary": "提供每月 $0 的免費方案，包含 DNS、無限 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集以及 WAF。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Cloudflare 網站",
+      "選擇 Free 方案並點擊 Get started"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T12:49:41.542Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T12:48:26.380Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Cloudflare 提供每個月 0 美元的 Network & CDN 免費方案，且包含多款基礎服務。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free For personal or hobby projects that aren&#x27;t business-critical. $0 /month Get started Pro For professional websites that aren&#x27;t business-critical. $20 /mo billed annually, or $25/mo billed monthly Get started Business For small",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "cloudflare-plans-20261219-2",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare SASE / Zero Trust 免費方案",
+    "category": "vps-cloud",
+    "summary": "提供永久免費的 SASE / Zero Trust 方案，適用於 50 名以下使用者的團隊，支援社群論壇與 Discord 支援，標準日誌留存最長 24 小時。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "限 50 名以下使用者或企業概念驗證測試",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Cloudflare 網站",
+      "選擇 SASE / Zero Trust 類別下的 Free 方案並點擊 Get started"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T12:49:41.542Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T12:48:26.380Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供永久免費（$0 forever）的使用額度與方案，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\nTeams under 50 users or enterprise proof-of-concept tests.\n$0\nforever",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Teams under 50 users or enterprise proof-of-concept tests.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "cloudflare-plans-20261219-3",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Workers 免費額度",
+    "category": "vps-cloud",
+    "summary": "每日 100k 次請求 (Requests) 免費額度，以及每請求 10 ms CPU 時間免費額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Cloudflare 帳戶",
+      "部署 Workers 即可自動享受每日免費額度"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T12:49:41.542Z",
+    "lastVerified": "2026-12-19",
+    "risks": "超出免費額度後將按每百萬次請求 $0.30 及每百萬 CPU ms $0.02 計費",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T12:48:26.380Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出 Workers 產品的免費方案額度（每日請求數與 CPU 時間），屬於免費額度類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Workers\nServerless functions that run everywhere, instantly\nComponent\nFree\nPaid\nRequests\n100k / day\n$0.30 / million requests\nCPU Time\n10 ms / request\n$0.02 / million CPU ms",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 11000,
+      "basis": "ai-estimate",
+      "note": "假設使用者每年請求 1 億次 (10,000,000,000 requests)。免費額度內未包含的部分按 $0.30/million 計算，總價值為 $30,000/年。因實際使用者難以達到此量且無法全額領取免費額度（免費額度是包含在價格內而非額外現金獎勵），此處保守估算其相對付費版本的價值約為 11,000 元 (假設每月使用量接近免費上限或略多，年費差異)。*修正：直接計算免費額度若轉為付費的價格：365天 * 100k * 0.30 / 1,000,000 = $109.5。加上 CPU 時間假設每請求耗時 1ms，10ms/req * 100k = 1,000,000 ms = 1M",
+      "confidence": "low"
+    }
+  },
+  {
+    "id": "cloudflare-plans-20261219-4",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Containers 免費額度",
+    "category": "vps-cloud",
+    "summary": "每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間，以及 1 TB 網路出口流量（北美/歐洲）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Cloudflare 帳戶",
+      "部署 Containers 即可自動享受每月包含額度"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T12:49:41.542Z",
+    "lastVerified": "2026-12-19",
+    "risks": "超出包含額度後將按 GiB-second、vCPU-second、GB-second 及 GB 出口流量計費",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T12:48:26.380Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了 Cloudflare Containers 產品包含的免費額度（Free 欄位），且標示為持續性（ongoing: true）。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Memory\n25 GiB-hrs included\n$0.0000025 / GiB-second\nCPU\n375 vCPU-min included\n$0.000020 / vCPU-second\nDisk\n200 GB-hrs included\n$0.00000007 / GB-second\nNetwork Egress (NA/EU)\n1 TB included\n$0.025 / GB",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "cloudflare-plans-20261219-5",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Durable Objects 免費額度",
+    "category": "vps-cloud",
+    "summary": "每日 100,000 次請求、13,000 GB-s 持續時間、50M 行 SQL 讀取、100K 行 SQL 寫入、5 GB SQL 儲存資料、1 GB KV 儲存資料免費額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Cloudflare 帳戶",
+      "部署 Durable Objects 即可自動享受每日免費額度"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T12:49:41.542Z",
+    "lastVerified": "2026-12-19",
+    "risks": "超出免費額度後將按每次請求、GB-s、百萬行及 GB-month 計費",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T12:48:26.380Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出 Durable Objects 的免費額度，屬於免費方案。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Requests\nFree 100,000 requests / day\nPaid $0.15 / million requests\nDuration\nFree 13,000 GB-s / day\nPaid $12.50 / million GB-s\nSQL Rows Read\nFree 50M / day\nPaid $0.001 / million rows\nSQL Rows Written\nFree 100K / day\nPaid $1.00 / million rows",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "cloudflare-plans-20261219-6",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Browser Rendering 免費額度",
+    "category": "vps-cloud",
+    "summary": "每日 10 分鐘瀏覽器時間 (Browser Hours) 以及 3 個並行瀏覽器 (Concurrent Browsers) 免費額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Cloudflare 帳戶",
+      "使用 Browser Rendering 服務即可自動享受每日免費額度"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T12:49:41.542Z",
+    "lastVerified": "2026-12-19",
+    "risks": "超出免費額度後將按每小時 $0.09 及每個瀏覽器 $2.00 計費",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T12:48:26.380Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是一般常態定價方案中的免費額度（Free tier），並非限時促銷或新戶專屬優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Browser Hours\nFree 10 min / day\nPaid $0.09 / hour\nConcurrent Browsers\nFree 3 browsers\nPaid $2.00 / browser",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1200,
+      "basis": "ai-estimate",
+      "note": "假設使用者每日使用滿免費額度：10分鐘(1/6小時) x $0.09/小時 x 365天 + 3個瀏覽器 x $2/月 x 12個月 = $6.75 + $72 = $78.75，換算成新台幣約為1200元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "cloudflare-plans-20261219-7",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Workflows 免費額度",
+    "category": "vps-cloud",
+    "summary": "每日 100k 次請求、10 ms CPU 時間/調用、1 GB 儲存空間免費額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Cloudflare 帳戶",
+      "部署 Workflows 即可自動享受每日免費額度"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T12:49:41.542Z",
+    "lastVerified": "2026-12-19",
+    "risks": "超出免費額度後將按每百萬次請求、每百萬 CPU ms 及 GB-month 計費",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T12:48:26.380Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了 Workflows 的免費額度，包含每日請求數、CPU 時間及儲存空間，符合免費額度定義。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Requests\nFree 100k / day\nCPU Time\nFree 10 ms / invocation\nStorage\nFree 1 GB",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "cloudflare-plans-20261219-8",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare R2 免費額度",
+    "category": "vps-cloud",
+    "summary": "每月 10 GB Standard Storage、100 萬次 Class A 操作、1,000 萬次 Class B 操作免費額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用 Cloudflare 帳戶",
+      "使用 R2 儲存空間即可自動享受每月免費額度"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-19T12:49:41.542Z",
+    "lastVerified": "2026-12-19",
+    "risks": "超出免費額度後將按 GB-month 及每次操作次數計費",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T12:48:26.380Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供固定容量的免費方案額度，屬於持續性的免費資源，非一般付費定價。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Standard Storage\n10 GB-month\n$0.015 / GB-month\nStandard Class A operations\n1 million\n$4.50 / million requests\nStandard Class B operations\n10 million\n$0.36 / million requests",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "1000"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 1418,
+      "basis": "ai-estimate",
+      "note": "假設每月使用滿10GB儲存額度並依付費標準計算，每月價值約為 (10 * 0.015) + (1 * 4.50) + (10 * 0.36) = 0.15 + 4.5 + 3.6 = 8.25 美元。一年 12 個月為 99 美元，依匯率 1 USD ≈ 14.32 TWD 估算約 1417.68 元，四捨五入為 1418。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "github-education-20261219-1",
+    "sourceId": "github-education",
+    "name": "Microsoft Azure 免費額度與服務存取",
+    "category": "software",
+    "summary": "免費存取 25+ 項 Microsoft Azure 雲端服務，並獲得 $100 Azure 額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "適用於 18 歲以上學生；頁面標示「無需信用卡 (no credit card required)」。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用符合資格的學生身分註冊 GitHub Student Developer Pack",
+      "透過 Pack 連結領取 Microsoft Azure 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
+    "lastVerified": "2026-12-19",
+    "risks": "額度用完後可能產生費用；需依規定更新學生資格以維持存取權限。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261219-2",
+    "sourceId": "github-education",
+    "name": "Heroku 雲端部署額度",
+    "category": "software",
+    "summary": "每個月提供 $13 USD 額度，持續 24 個月。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為經核實的學生身分。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 連結 Heroku 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
+    "lastVerified": "2026-12-19",
+    "risks": "24 個月期限結束後，需自行訂閱付費方案或停止使用服務。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261219-3",
+    "sourceId": "github-education",
+    "name": "MongoDB Atlas 額度與認證",
+    "category": "software",
+    "summary": "提供 $50 的 MongoDB Atlas 額度，以及包含價值 $150 的免費認證在內的 MongoDB University 存取權。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為經核實的學生身分。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 連結 MongoDB 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
+    "lastVerified": "2026-12-19",
+    "risks": "額度有限，超出部分可能需付費。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261219-4",
+    "sourceId": "github-education",
+    "name": "Educative 課程折扣與免費存取",
+    "category": "software",
+    "summary": "免費存取超過 70 門實用課程共 6 個月；此外，選擇任何訂閱方案可享受 30% 折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為經核實的學生身分。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 連結 Educative 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
+    "lastVerified": "2026-12-19",
+    "risks": "若選擇付費訂閱，需注意自動續約條款。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261219-5",
+    "sourceId": "github-education",
+    "name": "DataCamp 學習平台免費方案",
+    "category": "software",
+    "summary": "使用 GitHub 學生帳號訂閱 DataCamp 時，提供 3 個月免費存取權。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須使用 GitHub 學生帳號進行訂閱。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 連結 DataCamp 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
+    "lastVerified": "2026-12-19",
+    "risks": "免費期滿後若未取消，可能轉為付費訂閱。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261219-6",
+    "sourceId": "github-education",
+    "name": "JetBrains 專業 IDE 免費訂閱",
+    "category": "software",
+    "summary": "提供學生免費訂閱，並可每年更新。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為經核實的學生身分；每年需重新更新資格。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 連結 JetBrains 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
+    "lastVerified": "2026-12-19",
+    "risks": "若未在年度更新時重新驗證資格，訂閱可能中斷。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261219-7",
+    "sourceId": "github-education",
+    "name": "1Password 密碼管理免費方案",
+    "category": "software",
+    "summary": "免費使用 2 年，包含 1Password Developer Tools。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為經核實的學生身分。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 連結 1Password 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
+    "lastVerified": "2026-12-19",
+    "risks": "2 年期滿後需自行付費續約或停止使用。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261219-8",
+    "sourceId": "github-education",
+    "name": "Boot.dev 互動課程免費方案",
+    "category": "software",
+    "summary": "提供 3 個月免費存取 Boot.dev 的完整互動會員資格，涵蓋 Python、Golang、TypeScript 等課程。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為經核實的學生身分。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 連結 Boot.dev 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
+    "lastVerified": "2026-12-19",
+    "risks": "免費期滿後若未取消，可能轉為付費訂閱。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261219-9",
+    "sourceId": "github-education",
+    "name": "Termius 行動與桌面 SSH 客戶端免費方案",
+    "category": "software",
+    "summary": "在學生身份期間，免費存取所有 Termius Pro 和 Termius Team 功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需保持有效的學生身分。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 連結 Termius 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
+    "lastVerified": "2026-12-19",
+    "risks": "畢業或學生身分失效後，需轉為付費用戶或功能受限。",
+    "status": "pending"
+  },
+  {
+    "id": "github-education-20261219-10",
+    "sourceId": "github-education",
+    "name": "Namecheap 網域與 SSL 免費方案",
+    "category": "software",
+    "summary": "提供 1 年 .me 網域註冊，以及 1 年免費的 SSL 憑證。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為經核實的學生身分。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "透過 GitHub Student Developer Pack 連結 Namecheap 方案"
+    ],
+    "officialUrl": "https://education.github.com/pack",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-19T12:50:02.812Z",
+    "lastVerified": "2026-12-19",
+    "risks": "免費期滿後需自行付費續訂網域與 SSL 憑證。",
+    "status": "pending"
   }
 ]
