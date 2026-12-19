@@ -1896,60 +1896,6 @@
     }
   },
   {
-    "id": "copilot-plans-20261218-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生教育優惠",
-    "category": "ai",
-    "summary": "經驗證的學生可存取 GitHub Copilot 學生方案",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是經驗證的學生身分",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "完成學生身分驗證",
-      "存取 GitHub Copilot 學生方案"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-18T22:29:27.261Z",
-    "lastVerified": "2026-12-18",
-    "risks": "需要通過學生身分驗證",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-18T22:27:55.624Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示經驗證的學生可以存取特定的學生方案，屬於針對特定身分的學生優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "cloudflare-plans-20261219-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare Network & CDN 免費方案",
@@ -4700,6 +4646,245 @@
       ],
       "flags": [],
       "numbersMissing": []
+    }
+  },
+  {
+    "id": "copilot-plans-20261219-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 30% 折扣活動",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量享有 30% 折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "前往 GitHub Copilot 方案頁面",
+      "選擇並使用 Copilot Fusion"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-19T12:06:55.839Z",
+    "lastVerified": "2026-12-19",
+    "risks": "折扣將於 12 月 31 日結束後失效，恢復常態價格",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T12:05:24.643Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題明確標示了「30% off... until Dec 31」的限時折扣活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "until Dec 31.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "expired"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 115000,
+      "basis": "ai-estimate",
+      "note": "以該頁面上最高階個人方案 Max 月費 $100 USD 計算，30% 折扣一年相當於 $360 USD，保守換算為新台幣。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "copilot-plans-20261219-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生方案",
+    "category": "ai",
+    "summary": "經驗證的學生可存取 GitHub Copilot 學生方案",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須為經驗證的學生",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身份驗證",
+      "存取 GitHub Copilot 學生方案"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-19T12:06:55.839Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T12:05:24.643Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為針對特定族群（學生）的專屬優惠方案，屬於學生優惠類別。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261219-1",
+    "sourceId": "wise-home",
+    "name": "Wise 大額匯款手續費折扣",
+    "category": "banking",
+    "summary": "匯款超過 20,000 GBP 或等值金額時，Wise 將對其收取的手續費提供折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "UK"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 Wise 介面輸入匯款金額",
+      "當金額超過 20,000 GBP 或等值時，系統自動顯示折扣後的手續費"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-19T12:07:31.986Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T12:05:24.643Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是針對特定高額交易規模的常態費用結構調整（折扣），而非有時限或條件的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Wise United Kingdom",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261219-2",
+    "sourceId": "wise-home",
+    "name": "Wise Assets 帳戶餘額收益",
+    "category": "banking",
+    "summary": "選擇加入 Wise Assets 後，可為日常帳戶餘額賺取 3.47% 的可變利率回報。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須選擇加入 (opt in) Wise Assets 服務。",
+    "regions": [
+      "UK"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "開啟 Wise 帳戶",
+      "在設定中選擇加入 Wise Assets 功能"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-19T12:07:31.986Z",
+    "lastVerified": "2026-12-19",
+    "risks": "貨幣價值可能因政府違約或負利率而下降,目前利率不保證未來表現,可變利率基於過去 7 天的表現（截至 2026/10/11）,可能需繳納稅款",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T12:05:24.643Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是一個常態的可變利率存款帳戶功能，並非限時的促銷或一次性獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Earn 3.47% variable rate",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "by opting in to Wise Assets",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Offered by Wise Assets UK",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5000,
+      "basis": "ai-estimate",
+      "note": "假設使用者維持約 NT$150,000 的常態外幣帳戶餘額進行投資，以 3.47% 的年利率計算，約可獲得 NT$5,000 的利息收入。",
+      "confidence": "medium"
     }
   }
 ]
