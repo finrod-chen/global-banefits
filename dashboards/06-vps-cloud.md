@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T06:05:36.530Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T08:05:26.343Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,13 +26,13 @@
 | [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 開源專案獎勵：提供針對維護開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域首年折扣促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供大量網域擴展名（如 .inc, .xyz, .tech 等）的首年註冊超低價，例如 .inc 首年 $257.98（原價 $2,060. | 約 TWD 312（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean App Platform 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起價 $0 /月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Functions 起價 $0 /月，每月包含 90,000 GiB-seconds 免費使用，函式調用無額外費用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Functions 起價 $0 /月，每月包含 90,000 GiB-seconds 免費使用，函式調用無額外費用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 起價 $12 /月，包含免費的控制平面與免費頻寬配額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Container Registry 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 起價 $0 /月，包含 1 個儲存庫與 500 MiB 儲存空間 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean VPC 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | Virtual Private Cloud 起價 $0 /月，可免費建立無限個 VPC，資料中心內 VPC 之間及入站資料傳輸免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Uptime Monitoring 起價 $0 /月，每個帳戶每月包含 1 次 Uptime Check | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Insights 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | Insights 每月包含 5 GB 的 Logs 和 Traces 配額（共用），平台指標儀表板與警報免費使用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建置與部署 3 個靜態網站 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Container Registry 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 起價 $0 /月，包含 1 個儲存庫與 500 MiB 儲存空間 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean VPC 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | Virtual Private Cloud 起價 $0 /月，可免費建立無限個 VPC，資料中心內 VPC 之間及入站資料傳輸免費 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Uptime Monitoring 起價 $0 /月，每個帳戶每月包含 1 次 Uptime Check | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Insights 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | Insights 每月包含 5 GB 的 Logs 和 Traces 配額（共用），平台指標儀表板與警報免費使用 | 約 TWD 4,700（AI 估） | 長期活動 | 待核實 |
+| [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建置與部署 3 個靜態網站 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean DNS 管理免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費 DNS 管理 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 雲端防火牆免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費雲端防火牆 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Droplets 免費出站資料傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站資料傳輸，每月起 500 GiB | 免費（價值視使用而定） | 長期活動 | 待核實 |
