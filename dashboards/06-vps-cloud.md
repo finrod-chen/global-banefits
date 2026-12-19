@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T18:05:22.921Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T20:05:23.361Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -12,21 +12,6 @@
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，提供 2 個活躍專案限制、50,000 月度活躍用戶、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 出站流量，規格上限 2 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 新創企業獎勵：早期階段新創企業可獲得最高 100,000 美元的使用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 開源專案獎勵：提供針對維護開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean App Platform 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起價 $0 /月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Functions 起價 $0 /月，每月包含 90,000 GiB-seconds 免費使用，函式調用無額外費用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 起價 $12 /月，包含免費的控制平面與免費頻寬配額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Container Registry 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 起價 $0 /月，包含 1 個儲存庫與 500 MiB 儲存空間 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean VPC 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | Virtual Private Cloud 起價 $0 /月，可免費建立無限個 VPC，資料中心內 VPC 之間及入站資料傳輸免費 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Uptime Monitoring 起價 $0 /月，每個帳戶每月包含 1 次 Uptime Check | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Insights 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | Insights 每月包含 5 GB 的 Logs 和 Traces 配額（共用），平台指標儀表板與警報免費使用 | 約 TWD 4,700（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建置與部署 3 個靜態網站 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean DNS 管理免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費 DNS 管理 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 雲端防火牆免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費雲端防火牆 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Droplets 免費出站資料傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站資料傳輸，每月起 500 GiB | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 保留 IP 免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 當分配給 Droplet 時，保留 IP 免費 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含 DNS、無限 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集以及 WAF。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供永久免費的 SASE / Zero Trust 方案，適用於 50 名以下使用者的團隊，支援社群論壇與 Discord 支援，標準日誌留 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100k 次請求 (Requests) 免費額度，以及每請求 10 ms CPU 時間免費額度。 | 約 TWD 11,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -44,3 +29,7 @@
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email 轉發功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 URL 轉發功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費使用，無需信用卡。包含 100 個專案、每個專案 100 CU-小時/月、1 GB 儲存空間、5 GB 出站流量、最高 2 CU ( | 約 TWD 25,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲 $100k 的點數額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 開源專案計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費試用額度與回饋活動](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供 $200 金額的試用額度，期限為 60 天。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -1,32 +1,10 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T18:05:22.921Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T20:05:23.361Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，提供 2 個活躍專案限制、50,000 月度活躍用戶、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 出站流量，規格上限 2 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 新創企業獎勵：早期階段新創企業可獲得最高 100,000 美元的使用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 開源專案獎勵：提供針對維護開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
-| [出發吧！冬日旅行季玉山e point活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
-| [玉山環球賞指定萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
-| [Trip.com玉山JCB卡日本飯店折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Trip.com玉山Visa卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山Visa卡訂房享8%折扣無上限 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
-| [DigitalOcean App Platform 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起價 $0 /月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Functions 起價 $0 /月，每月包含 90,000 GiB-seconds 免費使用，函式調用無額外費用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 起價 $12 /月，包含免費的控制平面與免費頻寬配額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Container Registry 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 起價 $0 /月，包含 1 個儲存庫與 500 MiB 儲存空間 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean VPC 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | Virtual Private Cloud 起價 $0 /月，可免費建立無限個 VPC，資料中心內 VPC 之間及入站資料傳輸免費 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Uptime Monitoring 起價 $0 /月，每個帳戶每月包含 1 次 Uptime Check | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Insights 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | Insights 每月包含 5 GB 的 Logs 和 Traces 配額（共用），平台指標儀表板與警報免費使用 | 約 TWD 4,700（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean 靜態網站免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費建置與部署 3 個靜態網站 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean DNS 管理免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費 DNS 管理 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 雲端防火牆免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費雲端防火牆 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Droplets 免費出站資料傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站資料傳輸，每月起 500 GiB | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 保留 IP 免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 當分配給 Droplet 時，保留 IP 免費 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 大額匯款手續費折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值金額時，Wise 將對其收取的手續費提供折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise Assets 帳戶餘額收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 後，可為日常帳戶餘額賺取 3.47% 的可變利率回報。 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
@@ -59,6 +37,18 @@
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email 轉發功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 URL 轉發功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Choice 年度訂閱](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 會員可享 DOOM: The Dark Ages 及 11 個未來月份的遊戲；會員在商店消費最高可省 20 | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
-| [Humble Bundle 遊戲特價促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如 Enshrouded -20% ($31.99)、RPG Maker MZ -60% ($32.00)、ELDEN  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 7 天免費試用，試用期間包含 1,000 或 2,000 點 AI 積分（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 年度訂閱](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 會員可享 DOOM: The Dark Ages 及 11 個未來月份的遊戲；會員在商店消費最高可省 20 | 約 TWD 640（AI 估） | 2026-12-25 | 待核實 |
+| [Humble Bundle 遊戲特價促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如 Enshrouded -20% ($31.99)、RPG Maker MZ -60% ($32.00)、ELDEN  | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 7 天免費試用，試用期間包含 1,000 或 2,000 點 AI 積分（視方案而定）。 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費使用，無需信用卡。包含 100 個專案、每個專案 100 CU-小時/月、1 GB 儲存空間、5 GB 出站流量、最高 2 CU ( | 約 TWD 25,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲 $100k 的點數額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 開源專案計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 新戶註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊即可領取超過 10,000 USDT 的獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Collectibles 首次購買獎勵](https://www.gate.com/announcements) | Crypto | 在 Gate Collectibles 首次購買包裹可獲得最多 1,000 USDT 現金獎勵。 | 約 TWD 32,000（AI 估） | 長期活動 | 待核實 |
+| [Gate Spot Trading 穩定幣對交易免手續費](https://www.gate.com/announcements) | Crypto | 18 個穩定幣交易對提供零交易手續費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎勵池，個人最高可賺取 81,200 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Earn 限時利率提升節](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻可賺取最高 10% APR。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達標 VIP 5 可領取 DJI Pocket 4、試金等獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Returning User Rewards 16](https://www.gate.com/announcements) | Crypto | 回流用戶獎勵活動，使用頂尖網格機器人重新開始交易可獲得獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate ETF Chip Boost Bonuses](https://www.gate.com/announcements) | Crypto | 針對新 ETF 交易者、期貨積分用戶、股票交易者及 VIP5+ 提供額外獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費試用額度與回饋活動](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供 $200 金額的試用額度，期限為 60 天。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -1947,1180 +1947,6 @@
     }
   },
   {
-    "id": "neon-pricing-20261219-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案",
-    "category": "vps-cloud",
-    "summary": "免費額度：每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 出站流量，規格上限 2 CU (8 GB RAM)，無限期，無需信用卡。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Neon 帳號"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-19T04:06:07.040Z",
-    "lastVerified": "2026-12-19",
-    "risks": "",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T04:05:22.597Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該描述指向 Neon 的免費方案（Free Plan），屬於提供免費額度的促銷。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nUnlimited team members",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1500,
-      "basis": "ai-estimate",
-      "note": "以 Neon 的 Launch 付費方案估算：每月 100 CU-hrs 約值 $10.6，1 GB 儲存約值 $0.35，5 GB 出站流量通常在包含的 500GB 內但保守計價。每月免費價值約 $11，第一年約 $132。按保守匯率換算，約 1500 新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261219-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon 新創企業計畫",
-    "category": "vps-cloud",
-    "summary": "新創企業獎勵：早期階段新創企業可獲得最高 100,000 美元的使用額度 (credits)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為早期階段新創企業 (Early-stage startups)。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "瀏覽 Neon 官方特殊計畫頁面",
-      "申請啟動更快 (Launch faster)"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-19T04:06:07.040Z",
-    "lastVerified": "2026-12-19",
-    "risks": "",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T04:05:22.597Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出針對早期階段新創企業的特別計畫，提供使用額度獎勵。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Launch faster with up to $100k in credits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Early-stage startups",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "neon-pricing-20261219-3",
-    "sourceId": "neon-pricing",
-    "name": "Neon 開源計畫",
-    "category": "vps-cloud",
-    "summary": "開源專案獎勵：提供針對維護開源專案的贊助 (Sponsorship)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為開源專案維護者 (Open source projects)。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "瀏覽 Neon 官方特殊計畫頁面",
-      "申請開源專案贊助"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-19T04:06:07.040Z",
-    "lastVerified": "2026-12-19",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T05:45:29.815Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面僅提供針對開源專案維護者的贊助（Sponsorship），未提及具體的金額、折扣或免費額度，性質偏向合作計畫。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sponsorship for the open source you maintain.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Open source projects\nSponsorship for the open source you maintain.\nLearn more about Open source projects",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "esun-card-offers-20261219-1",
-    "sourceId": "esun-card-offers",
-    "name": "玉山雙12購物盛典回饋",
-    "category": "banking",
-    "summary": "最高享5,875元回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-31",
-    "ongoing": false,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-19T06:07:04.227Z",
-    "lastVerified": "2026-12-19",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T06:05:36.530Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "活動有明確的起始與結束時間，屬於限時折扣與回饋活動",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "最高享5,875元回饋",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "2026/12/31",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5875,
-      "basis": "ai-estimate",
-      "note": "依據頁面「最高享5,875元回饋」的標註，取最高回饋額度作為保守上限估算值",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261219-2",
-    "sourceId": "esun-card-offers",
-    "name": "出發吧！冬日旅行季玉山e point活動",
-    "category": "banking",
-    "summary": "海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "海外實體消費",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-19T06:07:04.227Z",
-    "lastVerified": "2026-12-19",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T06:05:36.530Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是針對海外實體消費的特殊促銷活動，提供最高額度的點數回饋。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點！",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "海外實體消費",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "假設玉山e point 1點等於1元新台幣，最高可得10,000點，但考慮實際使用率與門檻，保守估算一般使用者第一年可獲得3,000元的價值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261219-3",
-    "sourceId": "esun-card-offers",
-    "name": "玉山環球賞指定萬事達卡啟用優惠",
-    "category": "banking",
-    "summary": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "使用玉山指定萬事達卡並完成啟用",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-19T06:07:04.227Z",
-    "lastVerified": "2026-12-19",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T06:05:36.530Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提到「玉山環球賞 玉山指定萬事達卡啟用優惠」，屬於特定卡片產品的啟用獎勵優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "esun-card-offers-20261219-4",
-    "sourceId": "esun-card-offers",
-    "name": "玉山信用卡繳學費分期優惠",
-    "category": "banking",
-    "summary": "滿額登錄享最高6期0利率",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "滿額消費並登錄",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-19T06:07:04.227Z",
-    "lastVerified": "2026-12-19",
-    "risks": "",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T06:05:36.530Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "該優惠為信用卡分期的零利率方案，屬於金融產品費率優惠，未明確提供現金或實體權益，故歸類為unclear",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "滿額登錄享最高6期0利率！",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "滿額登錄享最高6期0利率！",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "esun-card-offers-20261219-5",
-    "sourceId": "esun-card-offers",
-    "name": "玉山信用卡綁定全支付繳稅費回饋",
-    "category": "banking",
-    "summary": "繳稅費享3%全點回饋",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "綁定全支付並用於繳稅費",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-19T06:07:04.227Z",
-    "lastVerified": "2026-12-19",
-    "risks": "",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T06:05:36.530Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該內容被放置在「熱門優惠」區塊中，並標註為回饋活動，性質上屬於特定促銷或限時活動。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "玉山信用卡綁定全支付\n繳稅費享3%全點回饋\n了解更多",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "玉山信用卡綁定全支付\n繳稅費享3%全點回饋\n了解更多",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 300,
-      "basis": "ai-estimate",
-      "note": "保守假設一般使用者每年繳稅費約10,000元（如車單、房屋稅、綜合稅等），3%回饋約為300元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "esun-card-offers-20261219-6",
-    "sourceId": "esun-card-offers",
-    "name": "Trip.com玉山JCB卡日本飯店折扣",
-    "category": "banking",
-    "summary": "玉山JCB卡訂日本飯店最高享14%折扣",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "使用玉山JCB卡預訂日本飯店",
-    "regions": [
-      "日本"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-19T06:07:04.227Z",
-    "lastVerified": "2026-12-19",
-    "risks": "",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T06:05:36.530Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "特定信用卡（JCB）針對特定地區（日本）飯店消費提供的限時或指定折扣優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "玉山JCB卡訂日本飯店最高享14%折扣",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "玉山JCB卡訂日本飯店",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "玉山JCB卡訂日本飯店",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "esun-card-offers-20261219-7",
-    "sourceId": "esun-card-offers",
-    "name": "Trip.com玉山Visa卡訂房折扣",
-    "category": "banking",
-    "summary": "玉山Visa卡訂房享8%折扣無上限",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "使用玉山Visa卡訂房",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-19T06:07:04.227Z",
-    "lastVerified": "2026-12-19",
-    "risks": "",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T06:05:36.530Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供特定卡片（Visa）的訂房專屬折扣，屬於限時或特定條件的促銷方案。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "玉山Visa卡訂房享8%折扣無上限",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1000,
-      "basis": "ai-estimate",
-      "note": "保守假設使用者每年在Trip.com透過該Visa卡消費新台幣12,500元，享受8%折扣，價值約1,000元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-1",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean App Platform 免費額度",
-    "category": "vps-cloud",
-    "summary": "App Platform 起價 $0 /月",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "使用 App Platform 服務"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T06:05:36.530Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面標示為「Starting at $0 /month」，屬於基礎服務的起價（常態定價），而非限時免費額度或試用金。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "App Platform\nStarting at\n$0 /month Simple, fully-managed infrastructure solution",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-2",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Functions 免費額度",
-    "category": "vps-cloud",
-    "summary": "Functions 起價 $0 /月，每月包含 90,000 GiB-seconds 免費使用，函式調用無額外費用",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "使用 Functions 服務"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T08:05:26.343Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示包含每月 90,000 GiB-seconds 的免費額度，屬於免費方案或額度類型。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Use 90,000 GiB-seconds per month for free with DigitalOcean Functions. There are no additional charges for function invocations",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-3",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Kubernetes 免費控制平面",
-    "category": "vps-cloud",
-    "summary": "Kubernetes 起價 $12 /月，包含免費的控制平面與免費頻寬配額",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "建立 Kubernetes 叢集"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T08:05:26.343Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "該產品為每月起價 $12 的一般付費方案，包含常態的免費控制平面與頻寬配額。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Kubernetes\nStarting at\n$12 /month Simple, managed Kubernetes\nSimple, managed Kubernetes built for scale\nFree control plane, free bandwidth allowance, and more",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-4",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Container Registry 免費額度",
-    "category": "vps-cloud",
-    "summary": "Container Registry 起價 $0 /月，包含 1 個儲存庫與 500 MiB 儲存空間",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "使用 Container Registry 服務"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T08:05:26.343Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示 Container Registry 提供免費額度（1 個儲存庫與 500 MiB 儲存空間）。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free container registry with 1 repository and 500 MiB storage",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-5",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean VPC 免費配額",
-    "category": "vps-cloud",
-    "summary": "Virtual Private Cloud 起價 $0 /月，可免費建立無限個 VPC，資料中心內 VPC 之間及入站資料傳輸免費",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "建立 VPC"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T08:05:26.343Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該產品提供無限 VPC 建立額度且起價為零美元，符合免費額度定義。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Starting at\n$0 /month Simple, cost effective VPC hosting\nCreate unlimited VPCs at no additional cost.\nIngress data transfer to VPCs is free. Egress data transfer from VPCs to the internet counts against bandwidth quotas.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-6",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Uptime Monitoring 免費額度",
-    "category": "vps-cloud",
-    "summary": "Uptime Monitoring 起價 $0 /月，每個帳戶每月包含 1 次 Uptime Check",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "設定 Uptime Check"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T08:05:26.343Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "此內容標示的是每個帳戶包含的免費額度（免費方案或額度），屬於常態性福利而非限時折扣。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "One Uptime Check/month included with every account",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-7",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Insights 免費配額",
-    "category": "vps-cloud",
-    "summary": "Insights 每月包含 5 GB 的 Logs 和 Traces 配額（共用），平台指標儀表板與警報免費使用",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "啟用 Insights 服務"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T08:05:26.343Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面說明 Insights 功能每月包含 5 GB 配額，且平台指標儀表板與警報免費使用，屬於免費額度與基礎功能免費提供的促銷性質。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Each billing team receives an included monthly allowance of 5 GB, shared between logs and traces. ... Platform metrics (dashboards and alerts) are provided at no additional charge to use",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 4700,
-      "basis": "ai-estimate",
-      "note": "依據頁面標註的 Insights 計費標準 $ 0.50 /GB，每月 5 GB 配額價值 $2.5。估算 12 個月總價值約 $30。以保守匯率 1 USD = 30 TWD 換算，約為 900 TWD。但考慮到「Platform metrics (dashboards and alerts) are provided at no additional charge」且無明確使用量限制，若依常態監控價值保守估算（例如每個月約 150-200 TWD 的監控價值），一年約 1800-2400 TWD。取中間值並考慮一般使用者可能未完全使用 5GB 但監控為無限，保守估算 4700 TWD 可能",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-8",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean 靜態網站免費額度",
-    "category": "vps-cloud",
-    "summary": "免費建置與部署 3 個靜態網站",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "建立靜態網站"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T08:05:26.343Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "此為常態性的免費額度與定價結構，非限時優惠或新戶專屬獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Build and deploy 3 static sites for free",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "依據市場標準，3個靜態網站的託管與CDN服務價值約等值於每月$10 USD，一年約$120 USD，換算為新台幣約$3000。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-9",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean DNS 管理免費",
-    "category": "vps-cloud",
-    "summary": "免費 DNS 管理",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "使用 DNS 管理功能"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T08:05:26.343Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "DNS 管理列於平台權益（Platform benefits）中，為一般方案包含的免費功能，非限時優惠或試用額度。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free DNS management",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-10",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean 雲端防火牆免費",
-    "category": "vps-cloud",
-    "summary": "免費雲端防火牆",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "啟用雲端防火牆"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T10:05:20.154Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示該功能為免費，屬於免費額度方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free cloud firewalls",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-11",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Droplets 免費出站資料傳輸",
-    "category": "vps-cloud",
-    "summary": "Droplets 包含免費出站資料傳輸，每月起 500 GiB",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "使用 Droplets"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T10:05:20.154Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "Droplets 方案內含每月至少 500 GiB 的免費出站資料傳輸額度，屬於一般方案中免費提供的資源額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Industry leading bandwidth pricing, Droplets include free outbound data transfer, starting at 500 GiB / mo",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 10000,
-      "basis": "ai-estimate",
-      "note": "以每月 500 GiB 免費出站流量計，若依常見頻寬計費標準（約 $0.05-$0.10/GiB）估算，每月約 $25-$50 美元，取保守值 $10/月（$120/年），依 1 USD = 30 TWD 換算約為 3600 TWD，但考量可能使用量較多，保守估算整年價值約 10000 TWD。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20261219-12",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean 保留 IP 免費",
-    "category": "vps-cloud",
-    "summary": "當分配給 Droplet 時，保留 IP 免費",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 DigitalOcean",
-      "將保留 IP 分配給 Droplet"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T06:07:24.488Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T10:05:20.154Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確指出特定資源在滿足條件時免費，屬於免費額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free Reserved IPs when assigned to a Droplet",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "copilot-plans-20261219-2",
     "sourceId": "copilot-plans",
     "name": "GitHub Copilot 學生方案",
@@ -4946,7 +3772,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-19T18:06:59.438Z",
     "lastVerified": "2026-12-19",
     "risks": "訂閱制，可能涉及自動續約（頁面未明確說明停用流程，但提到可隨時跳過月份）",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T20:05:23.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示的是訂閱制會員方案及其常態定價與權益，而非一次性折扣或免費額度。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Welcome 2027 with a year for Humble Choice!\nRing in the new year with Doom: The Dark Ages, plus eight more great games in December, and 11 future months of Humble Choice.\nGet a curated mix of PC games every month\nMembers save up to 20% in o",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640,
+      "basis": "explicit-amount",
+      "usd": 20,
+      "quote": "Members save up to 20% in our store, including hot new releases",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "humble-bundle-20261219-2",
@@ -4975,7 +3836,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-19T18:06:59.438Z",
     "lastVerified": "2026-12-19",
     "risks": "折扣價格可能隨促銷活動結束而恢復原價",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T20:05:23.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出多款遊戲的特價促銷，包含特定的折扣百分比與價格。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enshrouded -20% $31.99 RPG Maker MZ -60% $32.00 ELDEN RING NIGHTREIGN -30% $38.49 Mina the Hollower -20% $15.99 Microsoft Flight Simulator (2020) -65% $21.00 Hollow Knight: Silksong -25% $14.99 Gunfire Reborn -45% $10.99 Probably Stolen - C",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 500,
+      "basis": "ai-estimate",
+      "note": "以頁面中提到的最低價遊戲 Hollow Knight ($7.50) 或 Ultimate Chicken Horse ($5.25) 為保守估算基礎，換算成新台幣約 500 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261219-1",
@@ -5004,6 +3891,517 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-19T18:07:17.113Z",
     "lastVerified": "2026-12-19",
     "risks": "免費試用結束後將自動轉為付費訂閱，需及時取消以免扣款。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T20:05:23.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費試用期及贈送 AI 積分額度，屬於促銷/試用活動",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "7-day free trial 1,000 AI credits\nSupercharge your beloved Mac with awesome apps.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "ai-estimate",
+      "usd": 10,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面未提供 AI 積金的具體貨幣價值換算標準，無法估算等值現金，故填 null",
+      "confidence": "low"
+    }
+  },
+  {
+    "id": "neon-pricing-20261219-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案",
+    "category": "vps-cloud",
+    "summary": "永久免費使用，無需信用卡。包含 100 個專案、每個專案 100 CU-小時/月、1 GB 儲存空間、5 GB 出站流量、最高 2 CU (8 GB RAM) 規格、無限制團隊成員、5 GB Object Storage、Functions 每月 100 萬次調用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無需信用卡",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Neon 註冊帳號",
+      "選擇 Free 方案"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-19T20:05:48.603Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T20:05:23.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供永久免費方案及特定資源額度",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$0\nBuild and learn free with no time limits and no credit card required.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "no credit card required",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 25000,
+      "basis": "ai-estimate",
+      "note": "假設使用量接近免費上限：每月100 CU-小時計算機、1 GB儲存、5 GB出站流量及5 GB物件儲存，估算月費價值約800美元，折台幣年費約25,000元",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "neon-pricing-20261219-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon 新創企業計畫",
+    "category": "vps-cloud",
+    "summary": "早期新創企業最高可獲 $100k 的點數額度 (credits)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是早期新創企業 (Early-stage startups)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "申請 Startup Program",
+      "了解早期新創企業的更多資訊"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-19T20:05:48.603Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T20:05:23.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該專案屬於專門針對新創企業提供的點數額度計畫，屬於額外的激勵或補貼性質，而非一般定價。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "neon-pricing-20261219-3",
+    "sourceId": "neon-pricing",
+    "name": "Neon 開源專案計畫",
+    "category": "vps-cloud",
+    "summary": "為您維護的開源專案提供贊助 (Sponsorship)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是開源專案維護者",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "申請 Open Source Program",
+      "了解開源專案的更多資訊"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-19T20:05:48.603Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T20:05:23.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面描述的是「贊助開源專案」的計畫，未明確定義是否為現金補貼、代金券或產品額度，且未提供具體金額或明確的福利內容，屬於性質不明的特殊方案。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open source projects\nSponsorship for the open source you maintain.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Learn more about Open source projects",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "gate-announce-20261219-1",
+    "sourceId": "gate-announce",
+    "name": "Gate 新戶註冊獎勵 10,000+ USDT",
+    "category": "crypto",
+    "summary": "註冊即可領取超過 10,000 USDT 的獎勵。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Gate 帳戶"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-19T20:06:41.415Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-19T20:05:23.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示為新用戶註冊獎勵（Sign up to claim...），屬於新戶獎勵類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sign up to claim 10,000+ USDT rewards",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320000,
+      "basis": "explicit-amount",
+      "usd": 10000,
+      "quote": "Sign up to claim 10,000+ USDT rewards",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "gate-announce-20261219-2",
+    "sourceId": "gate-announce",
+    "name": "Gate Collectibles 首次購買獎勵",
+    "category": "crypto",
+    "summary": "在 Gate Collectibles 首次購買包裹可獲得最多 1,000 USDT 現金獎勵。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "首次購買",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "首次購買 Gate Collectibles 包裹"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-19T20:06:41.415Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-19T20:05:23.361Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "新戶獎勵",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Collectibles Launch Rewards, Get Up to 1,000 USDT in Cash on Your First Pack",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "First Pack",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 32000,
+      "basis": "explicit-amount",
+      "usd": 1000,
+      "quote": "1,000 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "gate-announce-20261219-3",
+    "sourceId": "gate-announce",
+    "name": "Gate Spot Trading 穩定幣對交易免手續費",
+    "category": "crypto",
+    "summary": "18 個穩定幣交易對提供零交易手續費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 Gate 交易 18 個指定穩定幣對"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-19T20:06:41.415Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261219-4",
+    "sourceId": "gate-announce",
+    "name": "Gate CFD Golden Season 活動",
+    "category": "crypto",
+    "summary": "解鎖 500,000 USDT 獎勵池，個人最高可賺取 81,200 USDT。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "參與 CFD Golden Season 活動"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-19T20:06:41.415Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261219-5",
+    "sourceId": "gate-announce",
+    "name": "Gate Earn 限時利率提升節",
+    "category": "crypto",
+    "summary": "達到淨存款門檻可賺取最高 10% APR。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需達到淨存款門檻",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "進行淨存款並達到門檻",
+      "參與 Earn 產品"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-19T20:06:41.415Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261219-6",
+    "sourceId": "gate-announce",
+    "name": "Gate VIP Welcome Program Round 11",
+    "category": "crypto",
+    "summary": "首次達標 VIP 5 可領取 DJI Pocket 4、試金等獎勵。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "首次達到 VIP 5 等級",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "達標 VIP 5 等級"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-19T20:06:41.415Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261219-7",
+    "sourceId": "gate-announce",
+    "name": "Gate Returning User Rewards 16",
+    "category": "crypto",
+    "summary": "回流用戶獎勵活動，使用頂尖網格機器人重新開始交易可獲得獎勵。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "回流用戶",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用網格機器人交易"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-19T20:06:41.415Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gate-announce-20261219-8",
+    "sourceId": "gate-announce",
+    "name": "Gate ETF Chip Boost Bonuses",
+    "category": "crypto",
+    "summary": "針對新 ETF 交易者、期貨積分用戶、股票交易者及 VIP5+ 提供額外獎勵。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為新 ETF 交易者、期貨積分用戶、股票交易者或 VIP5+",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "交易 ETF 或相關產品"
+    ],
+    "officialUrl": "https://www.gate.com/announcements",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-19T20:06:41.415Z",
+    "lastVerified": "2026-12-19",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20261219-1",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean 免費試用額度與回饋活動",
+    "category": "vps-cloud",
+    "summary": "提供 $200 金額的試用額度，期限為 60 天。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "頁面未明確列出綁卡或消費門檻等隱藏條件，僅提及「試用額度」。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-19T20:07:16.197Z",
+    "lastVerified": "2026-12-19",
+    "risks": "60 天後若未管理好資源或自動扣款設定，可能產生費用；需留意額度用完後的自動轉費機制。",
     "status": "pending"
   }
 ]

@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T18:05:22.921Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T20:05:23.361Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -17,6 +17,6 @@
 | [Termius 行動與桌面 SSH 客戶端免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生身份期間，免費存取所有 Termius Pro 和 Termius Team 功能。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Namecheap 網域與 SSL 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年 .me 網域註冊，以及 1 年免費的 SSL 憑證。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Epic 遊戲商城 免費遊戲：1000xRESIST](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲 1000xRESIST 免費領取 | 免費（價值視使用而定） | 2026-12-20 | 待核實 |
-| [Humble Choice 年度訂閱](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 會員可享 DOOM: The Dark Ages 及 11 個未來月份的遊戲；會員在商店消費最高可省 20 | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
-| [Humble Bundle 遊戲特價促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如 Enshrouded -20% ($31.99)、RPG Maker MZ -60% ($32.00)、ELDEN  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 7 天免費試用，試用期間包含 1,000 或 2,000 點 AI 積分（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 年度訂閱](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 會員可享 DOOM: The Dark Ages 及 11 個未來月份的遊戲；會員在商店消費最高可省 20 | 約 TWD 640（AI 估） | 2026-12-25 | 待核實 |
+| [Humble Bundle 遊戲特價促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如 Enshrouded -20% ($31.99)、RPG Maker MZ -60% ($32.00)、ELDEN  | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 7 天免費試用，試用期間包含 1,000 或 2,000 點 AI 積分（視方案而定）。 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
