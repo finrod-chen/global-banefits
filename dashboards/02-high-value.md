@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T00:05:31.936Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T02:05:25.017Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,11 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [KuCoin Power Protocol (POWER) 上市活動 368,000 POWER 空投](https://www.kucoin.com/announcement) | Crypto | KuCoin 舉行了 Power Protocol (POWER) 的上市活動，提供 368,000 POWER 的免費贈送（Giveawa | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享受所有專用伺服器 (dedicated servers) 15% 的終身折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多款 KVM VPS 特價方案，例如 1GB RAM 方案年費 $21.99、2GB RAM 方案年費 $35.99、4GB RAM 方 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 主機控管面板，可享有 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 USD 的 AWS 促銷額度。分為兩個主要層級：「Activate Founders」提供最高 $5,000 U | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | $0/月。包含無限 API 請求、每月 50,000 活躍用戶、500 MB 資料庫大小、共享 CPU 500 MB RAM、5 GB 出口 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 方案包含每月 $10 的 Compute 額度，足以覆蓋一個 Micro 執行個體 (1 GB RAM / Share | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 0美元，無時間限制，無需信用卡。包含：100個專案、每月每專案100 CU-hrs、每專案1GB儲存空間、每專案5GB出口流量、最大2 CU | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
@@ -76,13 +71,16 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器使用時數及 3 個並行瀏覽器。 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次 Class A 操作及 1,000 萬次 Class B 操作，且無出口流量費。 | 約 TWD 1,800（AI 估） | 長期活動 | 待核實 |
 | [Microsoft Azure 學生雲端額度](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 25 項以上的 Microsoft Azure 雲端服務，並獲得 100 美元 Azure 信用額度。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap 學生域名與憑證優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得 1 年 .me 頂級網域註冊，以及 1 年免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub 免費 Pro 帳戶](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 GitHub Pro 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 月度信用額度](https://education.github.com/pack) | 軟體/數位服務 | 每個月 13 美元信用額度，有效期期為 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 及 1Password 開發者工具，期限為 2 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [MongoDB 信用額度與認證](https://education.github.com/pack) | 軟體/數位服務 | 50 美元 MongoDB Atlas 信用額度，加上 MongoDB Compass 與 MongoDB University 訪問權，包 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Educative 課程與折扣](https://education.github.com/pack) | 軟體/數位服務 | 免費訪問超過 70 門實用課程 6 個月；任何訂閱方案享有 30% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，需每年更新。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 教育方案](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Notion 教育方案，包含 Plus 方案所有功能、增強的分享與協作能力、更長頁面歷史記錄及額外 AI 回應。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Namecheap 學生域名與憑證優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得 1 年 .me 頂級網域註冊，以及 1 年免費 SSL 憑證。 | 約 TWD 800（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub 免費 Pro 帳戶](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費使用 GitHub Pro 服務。 | 約 TWD 800（AI 估） | 長期活動 | AI 預審通過 |
+| [Heroku 月度信用額度](https://education.github.com/pack) | 軟體/數位服務 | 每個月 13 美元信用額度，有效期期為 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
+| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 及 1Password 開發者工具，期限為 2 年。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
+| [MongoDB 信用額度與認證](https://education.github.com/pack) | 軟體/數位服務 | 50 美元 MongoDB Atlas 信用額度，加上 MongoDB Compass 與 MongoDB University 訪問權，包 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
+| [Educative 課程與折扣](https://education.github.com/pack) | 軟體/數位服務 | 免費訪問超過 70 門實用課程 6 個月；任何訂閱方案享有 30% 折扣。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，需每年更新。 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Notion 教育方案](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Notion 教育方案，包含 Plus 方案所有功能、增強的分享與協作能力、更長頁面歷史記錄及額外 AI 回應。 | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Termius Pro 免費存取](https://education.github.com/pack) | 軟體/數位服務 | 在學期間免費存取所有 Termius Pro 和 Termius Team 功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供無限程式碼自動完成、GitHub AI 積分額度，以及有限的聊天與代理使用權限（僅限自動模型選擇）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Power Protocol (POWER) 上市贈送活動](https://www.kucoin.com/announcement) | Crypto | 368,000 POWER 贈送 (Giveaway) | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專屬伺服器長期折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI，所有專屬伺服器（Dedicated Servers）可享 15% 終身折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $5,000 USD 至 $200,000+ USD 的 AWS 優惠額度（Credits）。 Activate Founders | 免費（價值視使用而定） | 長期活動 | 待核實 |

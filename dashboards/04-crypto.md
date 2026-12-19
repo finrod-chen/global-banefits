@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T00:05:31.936Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T02:05:25.017Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,4 +13,4 @@
 | [Gate Convert & Auto-Invest 0 Fee 免手續費交易](https://www.gate.com/announcements) | Crypto | 貨幣兌換與自動投資零手續費且無滑點 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [KuCoin Power Protocol (POWER) 上市活動 368,000 POWER 空投](https://www.kucoin.com/announcement) | Crypto | KuCoin 舉行了 Power Protocol (POWER) 的上市活動，提供 368,000 POWER 的免費贈送（Giveawa | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [KuCoin Power Protocol (POWER) 上市贈送活動](https://www.kucoin.com/announcement) | Crypto | 368,000 POWER 贈送 (Giveaway) | 免費（價值視使用而定） | 長期活動 | 待核實 |
