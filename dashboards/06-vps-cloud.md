@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T02:05:25.017Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-19T04:05:22.597Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,11 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | $0/月。包含無限 API 請求、每月 50,000 活躍用戶、500 MB 資料庫大小、共享 CPU 500 MB RAM、5 GB 出口 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 方案包含每月 $10 的 Compute 額度，足以覆蓋一個 Micro 執行個體 (1 GB RAM / Share | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 0美元，無時間限制，無需信用卡。包含：100個專案、每月每專案100 CU-hrs、每專案1GB儲存空間、每專案5GB出口流量、最大2 CU | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 為早期創業公司（Early-stage startups）提供最高100,000美元的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Droplets 免費出口流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 方案包含每月 500 GiB 的免費出口資料傳輸（outbound data transfer），超出部分按 $0.01/ | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 與網路免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立 VPC 無額外費用，資料中心內及跨資料中心的 VPC 之間資料傳輸免費，進入資料中心（Ingress）的資料傳輸免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月提供 90,000 GiB-seconds 的免費執行時間，且函式調用（invocations）不額外收費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -33,5 +28,10 @@
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求、13,000 GB-s 持續時間、5,000 萬行 SQL 讀取、10 萬行 SQL 寫入、5 GB SQL  | 約 TWD 4,500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器使用時數及 3 個並行瀏覽器。 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次 Class A 操作及 1,000 萬次 Class B 操作，且無出口流量費。 | 約 TWD 1,800（AI 估） | 長期活動 | 待核實 |
-| [RackNerd 專屬伺服器長期折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI，所有專屬伺服器（Dedicated Servers）可享 15% 終身折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $5,000 USD 至 $200,000+ USD 的 AWS 優惠額度（Credits）。 Activate Founders | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專屬伺服器長期折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI，所有專屬伺服器（Dedicated Servers）可享 15% 終身折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $5,000 USD 至 $200,000+ USD 的 AWS 優惠額度（Credits）。 Activate Founders | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，提供 2 個活躍專案限制、50,000 月度活躍用戶、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：每月 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 出站流量，規格上限 2 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 新創企業獎勵：早期階段新創企業可獲得最高 100,000 美元的使用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 開源專案獎勵：提供針對維護開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年折扣促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供大量網域擴展名（如 .inc, .xyz, .tech 等）的首年註冊超低價，例如 .inc 首年 $257.98（原價 $2,060. | 免費（價值視使用而定） | 長期活動 | 待核實 |
