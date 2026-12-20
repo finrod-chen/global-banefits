@@ -1,21 +1,10 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-20T05:41:57.519Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-20T06:05:24.138Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Epic 遊戲商城 免費遊戲：1000xRESIST](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲 1000xRESIST 免費領取 | 免費（價值視使用而定） | 2026-12-20 | 待核實 |
-| [AWS Activate Credits (Founders)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 5,000 美元 AWS 額度，初始為 1,000 美元，部分受選參與者符合資格獲得額外部額度。 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits (Portfolio Pre-Series B)](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最多 200,000 美元 AWS 額度。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 200,000 美元以上 AWS 額度，投資規模隨工作負載大小調整，從數千到數百萬美元不等。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域第一年份促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域後綴提供第一年份優惠價，例如 .xyz 第一年 $2.04（原價 $14.21）、.inc 第一年 $257.98（原價 $2,06 | 約 TWD 60（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email 轉發功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 URL 轉發功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Choice 年度訂閱](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 會員可享 DOOM: The Dark Ages 及 11 個未來月份的遊戲；會員在商店消費最高可省 20 | 約 TWD 640（AI 估） | 2026-12-25 | 待核實 |
-| [Humble Bundle 遊戲特價促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣，例如 Enshrouded -20% ($31.99)、RPG Maker MZ -60% ($32.00)、ELDEN  | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 7 天免費試用，試用期間包含 1,000 或 2,000 點 AI 積分（視方案而定）。 | 約 TWD 320（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費使用，無需信用卡。包含 100 個專案、每個專案 100 CU-小時/月、1 GB 儲存空間、5 GB 出站流量、最高 2 CU ( | 約 TWD 25,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲 $100k 的點數額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -55,5 +44,11 @@
 | [KuCoin Power Protocol (POWER) 空投活動](https://www.kucoin.com/announcement) | Crypto | Power Protocol (POWER) 上幣活動，提供 368,000 POWER 空投。 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Kraken 歐洲區穩定幣收益](https://blog.kraken.com/) | Crypto | 穩定幣最高 6.15% 年化收益 | 約 TWD 77,640（AI 估） | 長期活動 | 待核實 |
 | [Kraken EURC Vault 收益](https://blog.kraken.com/) | Crypto | 閒置資產最高 3.5% 年化收益 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 專有伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 所有專有伺服器（Dedicated Servers）使用代碼 15OFFDEDI 可享受 15% 永久折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供低至 $21.99/年的 KVM VPS 方案（例如 1 GB RAM, 20 GB SSD），標榜為特殊價格（Specials） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專有伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 所有專有伺服器（Dedicated Servers）使用代碼 15OFFDEDI 可享受 15% 永久折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供低至 $21.99/年的 KVM VPS 方案（例如 1 GB RAM, 20 GB SSD），標榜為特殊價格（Specials） | 約 TWD 704（AI 估） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供新創公司最高 200,000 美元的 AWS 額度。自資新創（Activate Founders）最高 5,000 美元，起始 1,00 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Humble Bundle 聖誕節銷售活動折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，例如 Enshrouded -20%、RPG Maker MZ -60%、Microsoft Flight Simul | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle 隨你付價格優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 多個軟體、書籍及遊戲組合（如 Unity 2026 Mega Bundle, Ultimate AI Agents and Applicat | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 年度選擇訂閱優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 2027 年 Humble Choice，包含 DOOM: The Dark Ages 及另外 8 款遊戲，加上未來 11 個月選擇。 | 免費（價值視使用而定） | 2026-12-25 | AI 預審通過 |
+| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期。各方案包含 1,000 至 2,000 個 AI credits。 | 約 TWD 850（AI 估） | 長期活動 | AI 預審通過 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可節省 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
