@@ -1896,67 +1896,6 @@
     }
   },
   {
-    "id": "epic-free-games-20261219-1",
-    "sourceId": "epic-free-games",
-    "name": "Epic 遊戲商城 免費遊戲：1000xRESIST",
-    "category": "software",
-    "summary": "遊戲 1000xRESIST 免費領取",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "TW"
-    ],
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-20",
-    "ongoing": false,
-    "steps": [
-      "開啟官方頁面 https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW 或 Epic Games 商城",
-      "尋找並領取 1000xRESIST"
-    ],
-    "officialUrl": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-19T16:07:44.463Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T16:05:21.648Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面價格顯示為 0 TWD，且分類包含 freegames，符合免費遊戲促銷定義",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "1000xRESIST",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "2026-12-20T16:00:00.000Z",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "TWD",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "neon-pricing-20261219-1",
     "sourceId": "neon-pricing",
     "name": "Neon 免費方案",
@@ -2245,287 +2184,6 @@
       "basis": "explicit-amount",
       "usd": 10,
       "quote": "$10/mo in compute credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "kucoin-announce-20261220-1",
-    "sourceId": "kucoin-announce",
-    "name": "KuCoin Power Protocol (POWER) 空投活動",
-    "category": "crypto",
-    "summary": "Power Protocol (POWER) 上幣活動，提供 368,000 POWER 空投。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-18",
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://www.kucoin.com/announcement",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-20T05:42:18.520Z",
-    "lastVerified": "2026-12-20",
-    "risks": "",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-20T05:41:57.519Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標題明確標示為 POWER 上幣活動並提供 368,000 POWER 空投 (Giveaway)，屬於限時的空投獎勵活動。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Power Protocol (POWER) Listing Campaign — 368,000 POWER Giveaway",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 15000,
-      "basis": "ai-estimate",
-      "note": "因頁面未提供 POWER 幣種的具體美元價格，此處無法精確換算。保守估算一般使用者能分得的部分價值約為 1 萬至 1.5 萬新台幣。",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "kraken-blog-20261220-1",
-    "sourceId": "kraken-blog",
-    "name": "Kraken 歐洲區穩定幣收益",
-    "category": "crypto",
-    "summary": "穩定幣最高 6.15% 年化收益",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "Europe"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "存取穩定幣至 Kraken"
-    ],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-20T05:42:52.296Z",
-    "lastVerified": "2026-12-20",
-    "risks": "收益可能隨市場變化",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-20T05:41:57.519Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是一個常態的穩定幣存款收益方案，而非限時折扣或一次性獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Up to 6.15% APY on your stablecoins",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "Up to 6.15% APY on your stablecoins, now live in Europe",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 77640,
-      "basis": "ai-estimate",
-      "note": "假設存款金額為 10,000 美元，年化收益率為 6.15%，計算方式為 10,000 * 6.15% = 615 美元，再按匯率 126.24 換算成新台幣 (615 * 126.24 ≈ 77637.6)。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "kraken-blog-20261220-2",
-    "sourceId": "kraken-blog",
-    "name": "Kraken EURC Vault 收益",
-    "category": "crypto",
-    "summary": "閒置資產最高 3.5% 年化收益",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "使用 EURC Vault",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "將 EURC 存入 Vault"
-    ],
-    "officialUrl": "https://blog.kraken.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Kraken 官方部落格」，待人工核實，提取時間 2026-12-20T05:42:52.296Z",
-    "lastVerified": "2026-12-20",
-    "risks": "收益可能隨市場變化",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-20T06:05:24.138Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是常態的貨幣儲蓄收益（APY），非限時折扣或一次性獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Earn up to 3.5% APY* on your idle assets with the EURC Vault",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Put your euros to work on Kraken Pro with the EURC Vault",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "racknerd-specials-20261220-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd 專有伺服器 15% 永久折扣",
-    "category": "vps-cloud",
-    "summary": "所有專有伺服器（Dedicated Servers）使用代碼 15OFFDEDI 可享受 15% 永久折扣",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇專有伺服器方案",
-      "結帳時輸入促銷代碼 15OFFDEDI"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-20T05:43:26.916Z",
-    "lastVerified": "2026-12-20",
-    "risks": "優惠僅適用於專有伺服器，不適用於 VPS 或主機方案",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-20T06:05:24.138Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該優惠提供專有伺服器 15% 的永久折扣，屬於特定的折扣促銷活動。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "racknerd-specials-20261220-2",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd VPS 特價方案",
-    "category": "vps-cloud",
-    "summary": "提供低至 $21.99/年的 KVM VPS 方案（例如 1 GB RAM, 20 GB SSD），標榜為特殊價格（Specials）",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需支付年費，非免費額度",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇 VPS 規格",
-      "點擊 Order now 或 Deploy 進行訂購"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-20T05:43:26.916Z",
-    "lastVerified": "2026-12-20",
-    "risks": "頁面標示為 'WHILE AVAILABLE'（售完即止），價格可能隨時變動或售罄；部分價格為年繳，需注意訂閱期限",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-20T06:05:24.138Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出的是常態的年度訂閱費定價方案，並無提供特定折扣碼或限時優惠，屬於一般付費定價。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "1 GB KVM VPS\n$ 21.99 /year",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "1 GB KVM VPS\n$ 21.99 /year",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 704,
-      "basis": "explicit-amount",
-      "usd": 21.99,
-      "quote": "$ 21.99 /year",
       "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
       "confidence": "high"
     }
@@ -4161,7 +3819,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-20T16:07:08.810Z",
     "lastVerified": "2026-12-20",
     "risks": "若帳戶地址不唯一，系統可能將請求視為重複",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T18:05:22.212Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供特定網域的免費註冊，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build your project on a select free domain with over 25 domain extensions like .live, .studio, .software, .app, and .dev. Be sure your Name.com account includes a unique address, otherwise the system may assume your request is a duplicate.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1000,
+      "basis": "ai-estimate",
+      "note": "一般 .com 或類似常見網域的一年註冊費用約 10-15 美元，保守估算約 300-450 新台幣；但此優惠指定「select free domain」且列舉較少見的副標（TLD），市價可能較高，保守估計第一價值約 1000 新台幣。",
+      "confidence": "low"
+    }
   },
   {
     "id": "github-education-20261220-2",
@@ -4187,7 +3871,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-20T16:07:08.810Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T18:05:22.212Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案提供學生免費註冊 1 年 .me 網域，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "1 year domain name registration on the .me TLD.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 500,
+      "basis": "ai-estimate",
+      "note": "一般 .me 網域註冊費用約為 300 至 500 新台幣，保守估算其市場價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261220-3",
@@ -4213,7 +3923,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-20T16:07:08.810Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T18:05:22.212Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費的 SSL 憑證，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "1 SSL certificate free for 1 year.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "github-education-20261220-4",
@@ -4239,7 +3969,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-20T16:07:08.810Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T18:05:22.212Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面內容提供給特定身分（學生）免費使用的雲端服務及額度，屬於學生優惠與免費額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free access to 25+ Microsoft Azure cloud services plus $100 in Azure credit. For students aged 18+.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "For students aged 18+.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "$100 in Azure credit",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "github-education-20261220-5",
@@ -4265,7 +4028,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-20T16:07:08.810Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T18:05:22.212Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費的一年網域註冊，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "One standard .TECH domain free for 1 year.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 500,
+      "basis": "ai-estimate",
+      "note": "以一般 .TECH 網域年費約 15-20 美元估算，保守取整換算為新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261220-6",
@@ -4291,7 +4080,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-20T16:07:08.810Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T18:05:22.212Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對學生身分提供免費使用付費軟體的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free GitHub Pro while you are a student.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "while you are a student",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1700,
+      "basis": "ai-estimate",
+      "note": "GitHub Pro 一般訂閱費約為每月 15 美元，估算學生期間（約一年）的價值為 180 美元，換算新台幣約 5,500 元；但考慮學生可能未全額使用或僅部分月份使用，保守估算為約 1,700 元（相當於幾個月的使用價值或部分價值），若按全額年度價值計算應更高，此處取中間值保守估計。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261220-7",
@@ -4317,7 +4137,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-20T16:07:08.810Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T18:05:22.212Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案提供學生免費或折扣價存取 Microsoft 365 及 AI 助手，屬於針對特定身分的學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Students can now get free or discounted access to our powerful productivity apps with AI built in, 1TB of cloud Storage, and and advanced security for your data and devices.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Students can now get free or discounted access to our powerful productivity apps with AI built in, 1TB of cloud Storage, and and advanced security for your data and devices.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5000,
+      "basis": "ai-estimate",
+      "note": "微軟官方一般商業版 Microsoft 365 Business Standard 訂閱費約為 9 美元/月，保守估算 12 個月總值約 108 美元，約 3300 新台幣；加上 1TB 雲端儲存空間及進階安全性功能，整體價值估計在 5000 新台幣左右。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261220-8",
@@ -4343,7 +4194,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-20T16:07:08.810Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T18:05:22.212Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該頁面列出的 Notion 優惠方案為針對 GitHub 學生包使用者提供的免費或折扣方案，屬於學生專屬的優惠方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Everything in the Notion Education plan with additional AI responses. Notion Education plan offers everything in our Plus plan + increased sharing & collaboration capabilities and longer page history.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4500,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者第一年訂閱 Notion 付費版 (Plus 方案) 的市場價值，約為每月 10 美元，一年 120 美元，換算成新台幣約 4500 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261220-9",
@@ -4589,6 +4466,144 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-20T16:08:00.514Z",
     "lastVerified": "2026-12-20",
     "risks": "Requires upfront payment for the full year; unused credits from previous cycles may be lost if downgrading.",
+    "status": "pending"
+  },
+  {
+    "id": "epic-free-games-20261220-1",
+    "sourceId": "epic-free-games",
+    "name": "Epic 免費遊戲活動 (Graveyard Keeper)",
+    "category": "software",
+    "summary": "遊戲「Graveyard Keeper」定價為 0 TWD，屬於免費遊戲類別。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "TW"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-20T18:06:04.159Z",
+    "lastVerified": "2026-12-20",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "epic-free-games-20261220-2",
+    "sourceId": "epic-free-games",
+    "name": "Epic 免費遊戲活動 (Mystery Game 6 - Holiday Sale 2026)",
+    "category": "software",
+    "summary": "遊戲「Mystery Game 6 - Holiday Sale 2026」定價為 0 TWD，屬於免費遊戲類別。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "TW"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Epic 每週免費遊戲（官方 JSON）」，待人工核實，提取時間 2026-12-20T18:06:04.159Z",
+    "lastVerified": "2026-12-20",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "kucoin-announce-20261220-1",
+    "sourceId": "kucoin-announce",
+    "name": "KuCoin Power Protocol (POWER) 上市贈送活動",
+    "category": "crypto",
+    "summary": "POWER 代幣上市贈送活動，總共贈送 368,000 枚 POWER 代幣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2026-12-18",
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "關注 KuCoin 官方公告關於 Power Protocol (POWER) 上市贈送活動的詳情"
+    ],
+    "officialUrl": "https://www.kucoin.com/announcement",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-20T18:06:21.329Z",
+    "lastVerified": "2026-12-20",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "racknerd-specials-20261220-1",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd 專用伺服器 15% 優惠",
+    "category": "vps-cloud",
+    "summary": "使用優惠碼 15OFFDEDI 可享所有專用伺服器（dedicated servers）終身 85 折（15% off for life）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須使用促銷代碼 15OFFDEDI。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇專用伺服器方案",
+      "結帳時輸入優惠代碼 15OFFDEDI"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-20T18:07:29.426Z",
+    "lastVerified": "2026-12-20",
+    "risks": "適用於「所有專用伺服器」，VPS 與共享主機不在優惠範圍內。",
+    "status": "pending"
+  },
+  {
+    "id": "racknerd-specials-20261220-2",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd VPS 特價方案",
+    "category": "vps-cloud",
+    "summary": "KVM VPS 年費方案，最低 1GB RAM 方案年費 $21.99；其他規格包含 2GB $35.99、4GB $59.99、6GB $89.99、8GB $119.99。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "頁面標示為 'VPS Specials'，需支付年費。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 VPS 規格（1GB 至 8GB）",
+      "點擊 'Order now' 或 'Deploy' 進行訂購"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-20T18:07:29.426Z",
+    "lastVerified": "2026-12-20",
+    "risks": "此為年繳方案，非月繳，需注意付款週期。",
     "status": "pending"
   }
 ]
