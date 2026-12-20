@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-20T06:05:24.138Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-20T08:05:24.451Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -23,4 +23,4 @@
 | [Humble Bundle 隨你付價格優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 多個軟體、書籍及遊戲組合（如 Unity 2026 Mega Bundle, Ultimate AI Agents and Applicat | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Bundle 年度選擇訂閱優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 2027 年 Humble Choice，包含 DOOM: The Dark Ages 及另外 8 款遊戲，加上未來 11 個月選擇。 | 免費（價值視使用而定） | 2026-12-25 | AI 預審通過 |
 | [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期。各方案包含 1,000 至 2,000 個 AI credits。 | 約 TWD 850（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可節省 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可節省 20% 費用。 | 約 TWD 1,800（AI 估） | 長期活動 | 待核實 |

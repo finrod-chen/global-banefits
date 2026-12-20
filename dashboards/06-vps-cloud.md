@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-20T06:05:24.138Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-20T08:05:24.451Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,7 +14,6 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 永久免費使用，無需信用卡。包含 100 個專案、每個專案 100 CU-小時/月、1 GB 儲存空間、5 GB 出站流量、最高 2 CU ( | 約 TWD 25,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲 $100k 的點數額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費試用額度與回饋活動](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供 $200 金額的試用額度，期限為 60 天。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 名月度活躍使用者 (MAUs)、500 MB 資料庫大小、5 GB 頻出流量、5 GB 快取頻出流量、1 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase Pro 方案計算信貸](https://supabase.com/pricing) | VPS/雲服務 | 付費 Pro 方案（每月 $25 起）包含每月 $10 的計算信貸 (compute credits)，可涵蓋一個 Micro 實例的費用。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，適用於個人或業餘專案，包含快速易用的 DNS、無限 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
