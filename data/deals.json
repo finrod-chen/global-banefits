@@ -1896,176 +1896,6 @@
     }
   },
   {
-    "id": "neon-pricing-20261219-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案",
-    "category": "vps-cloud",
-    "summary": "永久免費使用，無需信用卡。包含 100 個專案、每個專案 100 CU-小時/月、1 GB 儲存空間、5 GB 出站流量、最高 2 CU (8 GB RAM) 規格、無限制團隊成員、5 GB Object Storage、Functions 每月 100 萬次調用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無需信用卡",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Neon 註冊帳號",
-      "選擇 Free 方案"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-19T20:05:48.603Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T20:05:23.361Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供永久免費方案及特定資源額度",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\n$0\nBuild and learn free with no time limits and no credit card required.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "no credit card required",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 25000,
-      "basis": "ai-estimate",
-      "note": "假設使用量接近免費上限：每月100 CU-小時計算機、1 GB儲存、5 GB出站流量及5 GB物件儲存，估算月費價值約800美元，折台幣年費約25,000元",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261219-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon 新創企業計畫",
-    "category": "vps-cloud",
-    "summary": "早期新創企業最高可獲 $100k 的點數額度 (credits)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是早期新創企業 (Early-stage startups)",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "申請 Startup Program",
-      "了解早期新創企業的更多資訊"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-19T20:05:48.603Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-19T20:05:23.361Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該專案屬於專門針對新創企業提供的點數額度計畫，屬於額外的激勵或補貼性質，而非一般定價。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Launch faster with up to $100k in credits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Early-stage startups",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "neon-pricing-20261219-3",
-    "sourceId": "neon-pricing",
-    "name": "Neon 開源專案計畫",
-    "category": "vps-cloud",
-    "summary": "為您維護的開源專案提供贊助 (Sponsorship)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是開源專案維護者",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "申請 Open Source Program",
-      "了解開源專案的更多資訊"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-19T20:05:48.603Z",
-    "lastVerified": "2026-12-19",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-19T20:05:23.361Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面描述的是「贊助開源專案」的計畫，未明確定義是否為現金補貼、代金券或產品額度，且未提供具體金額或明確的福利內容，屬於性質不明的特殊方案。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Open source projects\nSponsorship for the open source you maintain.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Learn more about Open source projects",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "supabase-pricing-20261220-1",
     "sourceId": "supabase-pricing",
     "name": "Supabase 免費方案",
@@ -3927,7 +3757,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-20T20:06:24.757Z",
     "lastVerified": "2026-12-20",
     "risks": "涉及購買數位收藏品，可能涉及市場價格波動與流動性風險。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T22:05:20.585Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個針對特定產品（集換包）首次購買的限時新戶/活動獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Collectibles Launch Rewards, Get Up to 1,000 USDT in Cash on Your First Pack",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Gate Collectibles Launch Rewards, Get Up to 1,000 USDT in Cash on Your First Pack",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 32000,
+      "basis": "explicit-amount",
+      "usd": 1000,
+      "quote": "Up to 1,000 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261220-3",
@@ -3956,7 +3819,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-20T20:06:24.757Z",
     "lastVerified": "2026-12-20",
     "risks": "僅限特定交易對，其他交易對可能仍收取手續費。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-20T22:05:20.585Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅列出公告標題，缺乏該活動的具體規則、期限或適用對象等細節。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Spot Trading Update: Zero Trading Fees on 18 Stablecoin Pairs",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Gate Spot Trading Update: Zero Trading Fees on 18 Stablecoin Pairs",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261220-4",
@@ -3985,7 +3875,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-20T20:06:24.757Z",
     "lastVerified": "2026-12-20",
     "risks": "CFD 交易具有高槓桿風險，可能導致虧損超過初始存款。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-20T22:05:20.585Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題與列表明確標示為限時活動（Golden Season）且提供具體獎池，屬於新戶或特定時期的獎勵促銷。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "CFD Golden Season: Unlock 500,000 USDT, Earn Up to 81,200 USDT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2598400,
+      "basis": "explicit-amount",
+      "usd": 81200,
+      "quote": "Earn Up to 81,200 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261220-5",
@@ -4014,7 +3939,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-20T20:06:24.757Z",
     "lastVerified": "2026-12-20",
     "risks": "限時活動，逾期後利率可能恢復標準水平；存款資產價值可能有波動。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T22:05:20.585Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "活動名稱包含「Limited-Time」與「Rate-Up Fest」，表明這是一個限時的利率上調促銷活動，而非常態定價。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Earn Limited-Time Rate-Up Fest: Meet the Net Deposit Threshold to Earn Up to 10% APR",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Meet the Net Deposit Threshold",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 174500,
+      "basis": "ai-estimate",
+      "note": "假設使用者淨存款 1 萬美元，按最高 10% 年利率計算，一年所得收益為 1,000 美元，以匯率 1 USD ≈ 17.45 TWD 估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20261220-6",
@@ -4043,7 +3999,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-20T20:06:24.757Z",
     "lastVerified": "2026-12-20",
     "risks": "VIP 等級需通過交易量或資產持有量維持，若等級下降，相關優惠可能失效。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T22:05:20.585Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對特定VIP等級提供獎勵品項，屬於VIP會員福利與新升級獎勵活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "VIP Welcome Program, Round 11: Reach VIP 5 for the First Time and Claim a DJI Pocket 4, Trial Funds,...",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Reach VIP 5 for the First Time",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 25000,
+      "basis": "ai-estimate",
+      "note": "保守以DJI Pocket 4單品市價估算（約新臺幣8,000-10,000元），加上試資金潛在價值，約估算整體總價值達25,000元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20261220-7",
@@ -4072,7 +4059,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-20T20:06:24.757Z",
     "lastVerified": "2026-12-20",
     "risks": "網格交易策略在單邊市場中可能產生庫存風險或虧損。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T22:05:20.585Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面公告標題「Returning User Rewards 16」明確標示為針對返舊用戶的獎勵活動，屬於新戶/返舊獎勵類型的促銷方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Returning User Rewards 16, Restart Trading With Top Grid Bots",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Returning User Rewards 16, Restart Trading With Top Grid Bots",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261220-1",
@@ -4100,7 +4112,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-20T20:06:45.364Z",
     "lastVerified": "2026-12-20",
     "risks": "超過 500 GiB 的出站流量需付費，費率為 $0.01 / GiB",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T22:05:20.585Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "Droplets 每月包含免費的出站資料傳輸額度，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Industry leading bandwidth pricing, Droplets include free outbound data transfer, starting at 500 GiB / mo",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 180,
+      "basis": "ai-estimate",
+      "note": "保守估算每月 500 GiB 流量，依超出額度的單價 $0.01/GiB 計算，每月價值約 $5，一年為 $60，約折合 180 新台幣（匯率假設約 3.0）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20261220-2",
@@ -4128,7 +4166,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-20T20:06:45.364Z",
     "lastVerified": "2026-12-20",
     "risks": "超過免費額度後的用量計費方式未在此頁面明細列出，可能產生額外費用",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-20T22:05:20.585Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該條款提供每月免費的使用額度（Free tier），屬於免費方案或額度類別。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Use 90,000 GiB-seconds per month for free with DigitalOcean Functions. There are no additional charges for function invocations",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261220-3",
@@ -4722,6 +4780,91 @@
     ],
     "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-20T21:58:29.245Z",
+    "lastVerified": "2026-12-20",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261220-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案",
+    "category": "vps-cloud",
+    "summary": "免費提供 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量，以及 5 GB Object Storage。無需信用卡，無時間限制。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "不需信用卡",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Neon 帳戶",
+      "選擇 Free 方案"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-20T22:05:44.971Z",
+    "lastVerified": "2026-12-20",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261220-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon 新創公司計畫",
+    "category": "vps-cloud",
+    "summary": "早期階段新創公司可獲得最高 100,000 美元的金額抵用金 (credits)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為早期階段新創公司",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "申請 Startup Program"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-20T22:05:44.971Z",
+    "lastVerified": "2026-12-20",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261220-3",
+    "sourceId": "neon-pricing",
+    "name": "Neon 開源計畫",
+    "category": "vps-cloud",
+    "summary": "為其維護的開源專案提供贊助 (Sponsorship)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需維護開源專案",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "申請 Open Source Program"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-20T22:05:44.971Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
