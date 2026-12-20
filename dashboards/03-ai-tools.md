@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-20T12:05:21.862Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-20T12:53:48.273Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,5 +24,5 @@
 | [v0 免費方案](https://v0.app/pricing) | AI 工具 | 每月 $0，包含 v0 免費存取、部署應用程式到 Vercel、使用 Design Mode 視覺編輯、與 GitHub 同步，限制為每日  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 新用戶一次性獎勵](https://v0.app/pricing) | AI 工具 | 新用戶可獲得一次性的 $5 信用額度。 | 約 TWD 160 | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot 學生方案（頁面提及該方案存在，但未列出具體免費額度或折扣數字） | 約 TWD 19,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Claude Pro 年繳優惠](https://claude.com/pricing) | AI 工具 | 年繳月費 $17，較月繳 $20 便宜；需一次性預付 $200。 | 約 TWD 96（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot 30% off Copilot Fusion](https://github.com/features/copilot/plans) | AI 工具 | 30% 折扣適用於 Copilot Fusion 使用量。 | 免費（價值視使用而定） | 2023-12-31 | 待核實 |
