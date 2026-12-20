@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-20T02:05:23.842Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-20T04:05:21.207Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -32,5 +32,5 @@
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：25 GiB-hrs 記憶體，375 vCPU-min CPU 時間，200 GB-hrs 磁碟空間，1 TB 網路輸出流量（ | 約 TWD 18,500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每天 100,000 次請求，每天 13,000 GB-s 持續時間，每天讀取 50M SQL 列，每天寫入 100K SQL | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每天 10 分鐘瀏覽器時長，3 個並行瀏覽器。 | 約 TWD 777（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每天 100,000 次請求，每次調用 10 ms CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每月 10 GB 標準儲存空間，每月 100 萬次標準 Class A 操作，每月 1000 萬次標準 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每天 100,000 次請求，每次調用 10 ms CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每月 10 GB 標準儲存空間，每月 100 萬次標準 Class A 操作，每月 1000 萬次標準 Class B 操作。 | 約 TWD 150（AI 估） | 長期活動 | 待核實 |

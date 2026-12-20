@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-20T02:05:23.842Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-20T04:05:21.207Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -40,14 +40,14 @@
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：25 GiB-hrs 記憶體，375 vCPU-min CPU 時間，200 GB-hrs 磁碟空間，1 TB 網路輸出流量（ | 約 TWD 18,500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每天 100,000 次請求，每天 13,000 GB-s 持續時間，每天讀取 50M SQL 列，每天寫入 100K SQL | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每天 10 分鐘瀏覽器時長，3 個並行瀏覽器。 | 約 TWD 777（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每天 100,000 次請求，每次調用 10 ms CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每月 10 GB 標準儲存空間，每月 100 萬次標準 Class A 操作，每月 1000 萬次標準 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 學生雲服務與額度](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 25+ 種 Microsoft Azure 雲端服務，並提供 $100 的 Azure 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生期間免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼自動補全、GitHub AI 額度，以及有限的聊天和代理功能使用權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 註冊 DataCamp 訂閱時，可使用 GitHub 學生帳戶獲得三個月的免費使用權。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年更新資格。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 兩年，包含 1Password Developer Tools。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每天 100,000 次請求，每次調用 10 ms CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含：每月 10 GB 標準儲存空間，每月 100 萬次標準 Class A 操作，每月 1000 萬次標準 Class B 操作。 | 約 TWD 150（AI 估） | 長期活動 | 待核實 |
+| [Microsoft Azure 學生雲服務與額度](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 25+ 種 Microsoft Azure 雲端服務，並提供 $100 的 Azure 額度。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生期間免費使用 GitHub Pro。 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼自動補全、GitHub AI 額度，以及有限的聊天和代理功能使用權限。 | 約 TWD 5,670（AI 估） | 長期活動 | AI 預審通過 |
+| [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 註冊 DataCamp 訂閱時，可使用 GitHub 學生帳戶獲得三個月的免費使用權。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年更新資格。 | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
+| [1Password 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 兩年，包含 1Password Developer Tools。 | 約 TWD 6,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Boot.dev 免費會員資格](https://education.github.com/pack) | 軟體/數位服務 | 提供 Boot.dev 完整互動式會員資格三個月的免費使用權，可學習後端開發、DevOps 和資料分析。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Termius Pro 免費使用權](https://education.github.com/pack) | 軟體/數位服務 | 在學生期間免費使用所有 Termius Pro 和 Termius Team 功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [MongoDB Atlas 額度與認證](https://education.github.com/pack) | 軟體/數位服務 | 提供 $50 的 MongoDB Atlas 額度，以及訪問 MongoDB Compass 和 MongoDB University（含價 | 免費（價值視使用而定） | 長期活動 | 待核實 |
