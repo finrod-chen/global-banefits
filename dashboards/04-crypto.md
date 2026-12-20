@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-20T08:05:24.451Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-20T10:05:23.283Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -23,4 +23,4 @@
 | [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎金池，最高可賺取 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Earn 限時利率提升活動](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻即可賺取最高 10% APR | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate VIP Welcome Program (第 11 期)](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試金等獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate 回歸用戶 Grid Bots 獎勵](https://www.gate.com/announcements) | Crypto | 回歸用戶重新開始使用 Top Grid Bots 交易 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 回歸用戶 Grid Bots 獎勵](https://www.gate.com/announcements) | Crypto | 回歸用戶重新開始使用 Top Grid Bots 交易 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
