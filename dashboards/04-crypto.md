@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T22:05:28.502Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-20T00:05:26.353Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -22,3 +22,4 @@
 | [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達標 VIP 5 可領取 DJI Pocket 4、試金等獎勵。 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Returning User Rewards 16](https://www.gate.com/announcements) | Crypto | 回流用戶獎勵活動，使用頂尖網格機器人重新開始交易可獲得獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate ETF Chip Boost Bonuses](https://www.gate.com/announcements) | Crypto | 針對新 ETF 交易者、期貨積分用戶、股票交易者及 VIP5+ 提供額外獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [OKX 2026 年度尾聲獎勵活動](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 提供年度尾聲獎勵（2026 Year-End Gift） | 免費（價值視使用而定） | 長期活動 | 待核實 |

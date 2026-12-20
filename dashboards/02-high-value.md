@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-19T22:05:28.502Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-20T00:05:26.353Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -43,9 +43,6 @@
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，提供 2 個活躍專案限制、50,000 月度活躍用戶、500 MB 資料庫大小、5 GB 出口流量、5 GB 緩存出口流量、1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 大額匯款手續費折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值金額時，Wise 將對其收取的手續費提供折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise Assets 帳戶餘額收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 後，可為日常帳戶餘額賺取 3.47% 的可變利率回報。 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含 DNS、無限 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集以及 WAF。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供永久免費的 SASE / Zero Trust 方案，適用於 50 名以下使用者的團隊，支援社群論壇與 Discord 支援，標準日誌留 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100k 次請求 (Requests) 免費額度，以及每請求 10 ms CPU 時間免費額度。 | 約 TWD 11,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -90,3 +87,6 @@
 | [Gate Returning User Rewards 16](https://www.gate.com/announcements) | Crypto | 回流用戶獎勵活動，使用頂尖網格機器人重新開始交易可獲得獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate ETF Chip Boost Bonuses](https://www.gate.com/announcements) | Crypto | 針對新 ETF 交易者、期貨積分用戶、股票交易者及 VIP5+ 提供額外獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 免費試用額度與回饋活動](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供 $200 金額的試用額度，期限為 60 天。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣，有效期至 12 月 31 日 | 約 TWD 10（AI 估） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot 學生方案（頁面提及該方案存在，但未列出具體免費額度或折扣數字） | 約 TWD 19,500（AI 估） | 長期活動 | AI 預審通過 |
+| [OKX 2026 年度尾聲獎勵活動](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 提供年度尾聲獎勵（2026 Year-End Gift） | 免費（價值視使用而定） | 長期活動 | 待核實 |
