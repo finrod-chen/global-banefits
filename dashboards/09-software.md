@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-20T04:05:21.207Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-20T05:41:57.519Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -16,9 +16,9 @@
 | [DataCamp 免費試用](https://education.github.com/pack) | 軟體/數位服務 | 註冊 DataCamp 訂閱時，可使用 GitHub 學生帳戶獲得三個月的免費使用權。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [JetBrains 學生免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年更新資格。 | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
 | [1Password 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 兩年，包含 1Password Developer Tools。 | 約 TWD 6,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Boot.dev 免費會員資格](https://education.github.com/pack) | 軟體/數位服務 | 提供 Boot.dev 完整互動式會員資格三個月的免費使用權，可學習後端開發、DevOps 和資料分析。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Termius Pro 免費使用權](https://education.github.com/pack) | 軟體/數位服務 | 在學生期間免費使用所有 Termius Pro 和 Termius Team 功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [MongoDB Atlas 額度與認證](https://education.github.com/pack) | 軟體/數位服務 | 提供 $50 的 MongoDB Atlas 額度，以及訪問 MongoDB Compass 和 MongoDB University（含價 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Boot.dev 免費會員資格](https://education.github.com/pack) | 軟體/數位服務 | 提供 Boot.dev 完整互動式會員資格三個月的免費使用權，可學習後端開發、DevOps 和資料分析。 | 約 TWD 1,800（AI 估） | 長期活動 | AI 預審通過 |
+| [Termius Pro 免費使用權](https://education.github.com/pack) | 軟體/數位服務 | 在學生期間免費使用所有 Termius Pro 和 Termius Team 功能。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [MongoDB Atlas 額度與認證](https://education.github.com/pack) | 軟體/數位服務 | 提供 $50 的 MongoDB Atlas 額度，以及訪問 MongoDB Compass 和 MongoDB University（含價 | 約 TWD 1,600（AI 估） | 長期活動 | AI 預審通過 |
 | [Datadog Pro 帳戶免費使用權](https://education.github.com/pack) | 軟體/數位服務 | 免費使用包含 10 台伺服器的 Pro 帳戶兩年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 每月額度](https://education.github.com/pack) | 軟體/數位服務 | 提供每月 $13 美元的額度，持續 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Namecheap 免費域名與證書](https://education.github.com/pack) | 軟體/數位服務 | 免費提供 1 年的 .me TLD 域名註冊，以及 1 年的免費 SSL 證書。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 每月額度](https://education.github.com/pack) | 軟體/數位服務 | 提供每月 $13 美元的額度，持續 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap 免費域名與證書](https://education.github.com/pack) | 軟體/數位服務 | 免費提供 1 年的 .me TLD 域名註冊，以及 1 年的免費 SSL 證書。 | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
