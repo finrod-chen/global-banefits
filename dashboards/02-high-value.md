@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T20:05:24.093Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T22:05:36.450Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,21 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Bitget Playbook AI 100萬 USDT 獎勵與 100% 存款現金回饋](https://www.bitget.com/support/sections/360007868532) | Crypto | 總獎 pool 達 100 萬 USDT，並提供 100% 存款現金回饋（以禮券形式發放）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate 新戶註冊 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取超過 10,000 USDT 的獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Collectibles 首次購買獎勵](https://www.gate.com/announcements) | Crypto | 首次購買實體收藏品數位包，最高可獲得 1,000 USDT 現金獎勵。 | 約 TWD 30,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Spot 18 個穩定幣交易對免手續費](https://www.gate.com/announcements) | Crypto | 18 個穩定幣交易對零交易手續費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺取 81,200 USDT。 | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4 及試金。 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Convert Lucky Draw](https://www.gate.com/announcements) | Crypto | 連續交易可參與抽獎，每次最高獲獎 888 USDT。 | 約 TWD 28,416（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Copy Trading Advanced Plan Phase 7](https://www.gate.com/announcements) | Crypto | 提供 200,000 USDT 支持穩定交易。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Year-End Stock Rewards](https://www.gate.com/announcements) | Crypto | 邀請朋友交易股票，分享 80,000 美元獎池。 | 約 TWD 2,560,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Earn Rate-Up Fest Round 2](https://www.gate.com/announcements) | Crypto | 在 USDT、BTC、ETH 和 XAUT 上最高可賺取 10% APR。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Trenches Solana Lucky Mystery Box Phase 3](https://www.gate.com/announcements) | Crypto | 保證獲獎，最高可贏 100 USDT。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CandyDrop 197th (GEN)](https://www.gate.com/announcements) | Crypto | 交易並邀請朋友分享 2,520,000 GEN 代幣。 | 約 TWD 80,640,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits: Activate Founders](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 5,000 美元（USD）的 AWS 點數。起始為 1,000 美元，部分合格參與者可獲得額外最高 5,000 美元的點數。 | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate Credits: Activate Portfolio Pre-Series B](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元（USD）的 AWS 點數。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元（USD）以上的 AWS 點數，投資規模隨初创公司工作負載大小而定，曾部署從數千到數百萬美元的點數方案。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費 100 CU-hrs 計算量、1 GB 儲存空間、5 GB 出站流量、最多 100 個專案、最大 2 CU 配置，無時間限制且無需 | 約 TWD 30,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段的創始團隊可獲得最高 100,000 美元的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供所有訂閱方案（Mac、Mac + iOS、Power User）7天的免費試用期。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -86,7 +71,27 @@
 | [Microsoft 365 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 提供免費或折扣的生產力應用程式（內建 AI）、1TB 雲端儲存空間以及進階安全功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion 教育版方案，包含 Plus 方案的所有功能、增加的分享與協作功能、更長的頁面歷史記錄以及額外的 AI 回應。 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Heroku 月度代金券](https://education.github.com/pack) | 軟體/數位服務 | 每月提供 13 美元的美金代金券，持續 24 個月。 | 約 TWD 312（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供 GitHub Copilot 學生版，包含無限代碼補全、GitHub AI 積分額度，以及受限的聊天與代理功能使用權限（僅限自動模型選 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin Content Mining Rewards](https://www.kucoin.com/announcement) | Crypto | KuCoin Feed 內容挖掘獎勵，時間區間為 2026-12-14 至 2026-12-20，獎勵已結算 | 免費（價值視使用而定） | 2026-12-20 | 待核實 |
-| [RackNerd 專用伺服器優惠](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多項 KVM VPS 年繳特價：1GB 記憶體 $21.99/年、2GB $35.99/年、4GB $59.99/年、6GB $89.9 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生版](https://education.github.com/pack) | 軟體/數位服務 | 提供 GitHub Copilot 學生版，包含無限代碼補全、GitHub AI 積分額度，以及受限的聊天與代理功能使用權限（僅限自動模型選 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
+| [RackNerd 專用伺服器優惠](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器終身 15% 折扣。 | 約 TWD 4,000（AI 估） | 長期活動 | AI 預審通過 |
+| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多項 KVM VPS 年繳特價：1GB 記憶體 $21.99/年、2GB $35.99/年、4GB $59.99/年、6GB $89.9 | 約 TWD 704（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Sign up Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取超過 10,000 USDT 的獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Collectibles Launch Rewards](https://www.gate.com/announcements) | Crypto | 首次購買 NFT 包最高可獲得 1,000 USDT 現金獎勵 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Spot Trading Update: Zero Fees](https://www.gate.com/announcements) | Crypto | 18 個穩定幣交易對手續費為零 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎金池，單筆最高可得 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試金等獎勵 | 約 TWD 25,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Convert Lucky Draw](https://www.gate.com/announcements) | Crypto | 通過連續交易抽獎，單次最高可獲 888 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Copy Trading Advanced Plan Phase 7](https://www.gate.com/announcements) | Crypto | 200,000 USDT 獎金池支持穩定交易策略 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Year-End Stock Rewards](https://www.gate.com/announcements) | Crypto | 邀請朋友交易股票並分享 80,000 美元獎金池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Earn Rate-Up Fest Round 2](https://www.gate.com/announcements) | Crypto | USDT、BTC、ETH 和 XAUT 最高可獲 10% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches Solana Lucky Mystery Box Phase 3](https://www.gate.com/announcements) | Crypto | 必中獎，最高可得 100 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CandyDrop 197th: CandyDrop x Genlayer (GEN)](https://www.gate.com/announcements) | Crypto | 交易並邀請朋友分享 2,520,000 GEN 代幣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即有抽獎資格，獎項包含 NS2、DYSON吹風機、Marshall喇叭等禮品 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費最高可獲 5,875 元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
+| [出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高可再享玉山 e point 10,000 點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠，最高可享 20% 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [繳學費 就愛刷玉山信用卡](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費可享 3% 全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com 訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣且無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費平台效益與免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含以下多項免費資源與額度： 1. 免費建立並部署 3 個靜態網站。 2. 資料中心內及跨 VPC 的資料傳輸免費；進入資料傳輸 (Ingr | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供新創公司最高 $200,000 的 AWS 促銷額度。根據融資階段分為不同層級：自籌資金者（Activate Founders）最高可獲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年特惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域首年註冊價格低於標準價，例如 .xyz 首年 $2.04（原價 $14.21）、.online 首年 $1.96（原價 $28.84 | 免費（價值視使用而定） | 長期活動 | 待核實 |
