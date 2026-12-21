@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T02:05:20.202Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T04:05:21.673Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -28,5 +28,4 @@
 | [Grok 學生或教育優惠](https://cursor.com/pricing) | AI 工具 | 頁面資源連結中提及 'Students'，暗示可能有針對學生的特定服務或優惠，但未列出具體價格或條件。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [ElevenLabs Free Plan](https://elevenlabs.io/pricing) | AI 工具 | Free plan offering $0/month with 10,000 credits per month, 3 Projects  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [ElevenLabs Annual Billing Discount](https://elevenlabs.io/pricing) | AI 工具 | Annual billing offers 2 months free compared to monthly pricing (e.g., | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量 30% 折扣，直至 12 月 31 日。 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費或獲得專屬的 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

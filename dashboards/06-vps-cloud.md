@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T02:05:20.202Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T04:05:21.673Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -38,5 +38,5 @@
 | [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 及 MCP 介面（Free API & MCP）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | AWS 提供新創企業促銷額度（Promotional Credits），最高可達 20 萬美元。其中 Activate Founders 自 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費提供 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量，以及 5 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段新創公司可獲得最高 100,000 美元的金額抵用金 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段新創公司可獲得最高 100,000 美元的金額抵用金 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 為其維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

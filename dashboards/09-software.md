@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T02:05:20.202Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T04:05:21.673Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,5 +21,5 @@
 | [1Password 免費使用](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 兩年，包含 1Password Developer Tools | 約 TWD 4,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Epic 免費遊戲活動 (Graveyard Keeper)](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲「Graveyard Keeper」定價為 0 TWD，屬於免費遊戲類別。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic 免費遊戲活動 (Mystery Game 6 - Holiday Sale 2026)](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲「Mystery Game 6 - Holiday Sale 2026」定價為 0 TWD，屬於免費遊戲類別。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Choice 年度訂閱促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 可獲得 12 個月（11 個未來月份加當月）的精選 PC 遊戲，會員在商店消費可享有最高 20% 折扣，且 | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
+| [Humble Choice 年度訂閱促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 可獲得 12 個月（11 個未來月份加當月）的精選 PC 遊戲，會員在商店消費可享有最高 20% 折扣，且 | 免費（價值視使用而定） | 2026-12-25 | AI 預審通過 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有方案（Mac、Mac + iOS、Power User）均提供7天免費試用。 | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
