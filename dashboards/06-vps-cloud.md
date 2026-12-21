@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T18:05:25.628Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T20:05:24.093Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [RackNerd 專用伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 所有專用伺服器（Dedicated Servers）使用促銷代碼 15OFFDEDI 可享受 15% 的終身折扣（Save 15% off  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits: Activate Founders](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 5,000 美元（USD）的 AWS 點數。起始為 1,000 美元，部分合格參與者可獲得額外最高 5,000 美元的點數。 | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Credits: Activate Portfolio Pre-Series B](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元（USD）的 AWS 點數。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元（USD）以上的 AWS 點數，投資規模隨初创公司工作負載大小而定，曾部署從數千到數百萬美元的點數方案。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
@@ -26,3 +25,5 @@
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 服務提供免費額度：每日 100,000 次請求，以及每請求 10 毫秒的 CPU 時間。超過此額度需按量付費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Containers 服務提供免費額度：25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間，以及 | 約 TWD 165（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存提供免費額度：每月 10 GB 標準儲存空間、100 萬次 Class A 操作、1,000 萬次 Class B 操作。且無 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器優惠](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多項 KVM VPS 年繳特價：1GB 記憶體 $21.99/年、2GB $35.99/年、4GB $59.99/年、6GB $89.9 | 免費（價值視使用而定） | 長期活動 | 待核實 |
