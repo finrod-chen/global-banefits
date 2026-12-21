@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T04:05:21.673Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T06:05:22.825Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -44,31 +44,6 @@
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 名月度活躍使用者 (MAUs)、500 MB 資料庫大小、5 GB 頻出流量、5 GB 快取頻出流量、1 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase Pro 方案計算信貸](https://supabase.com/pricing) | VPS/雲服務 | 付費 Pro 方案（每月 $25 起）包含每月 $10 的計算信貸 (compute credits)，可涵蓋一個 Micro 實例的費用。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含快速且易用的 DNS、無計量的 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集以及網頁應用防火牆 (WAF)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0 forever），適用於 50 人以下的團隊或企業概念驗證測試。包含社群論壇與 Discord 支援，以及最長 24 小時的 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求，每請求 10ms CPU 時間。 | 約 TWD 50（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間，以及 1 TB 網路外發（北美/歐 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求、13,000 GB-s 持續時間、50M 次 SQL 讀取、100K 次 SQL 寫入、5 GB SQL 儲存 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器使用時間，最多 3 個並行瀏覽器。 | 約 TWD 356（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求，每次調用 10ms CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間，100 萬次標準 Class A 操作，1000 萬次標準 Class B 操作。無外發費用。 | 約 TWD 1,080（AI 估） | 長期活動 | 待核實 |
-| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得一個特定網域（超過25種擴展名，如 .live, .studio, .software, .app, .dev） | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap 1年 .me 網域註冊](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得 1 年的 .me 頂級網域註冊 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap 免費 SSL 憑證](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得 1 年的 SSL 憑證 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Microsoft Azure 雲端服務與額度](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 25+ 種 Microsoft Azure 雲端服務，並獲得 100 美元 Azure 額度 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得 1 年的標準 .TECH 網域 | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro | 約 TWD 1,700（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft 365 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 免費或優惠價獲得生產力應用（含 AI 助手 Copilot）、1TB 雲端儲存空間及進階安全性保護 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion Education 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得 Notion Education 方案（包含 Plus 方案功能、增強共享與協作功能、更長頁面歷史）及額外 AI 回應配額 | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Heroku 每月額度](https://education.github.com/pack) | 軟體/數位服務 | 24 個月內每月 13 美元美金的額度 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 獲得無限制程式碼自動完成、GitHub AI 額度配額，以及有限的聊天和代理使用權限（僅限自動模型選擇） | 約 TWD 8,000（AI 估） | 長期活動 | AI 預審通過 |
-| [DataCamp 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 透過 GitHub 學生帳戶訂閱時，獲得 3 個月的免費存取權限 | 約 TWD 2,750（AI 估） | 長期活動 | AI 預審通過 |
-| [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱專業桌面 IDE（如 IntelliJ IDEA, PyCharm 等），需每年續約 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [1Password 免費使用](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 1Password 兩年，包含 1Password Developer Tools | 約 TWD 4,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | Grok 免費方案提供有限的 AI 使用額度，包含有限的聊天請求與 Grok Build 代理請求。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Grok 學生或教育優惠](https://cursor.com/pricing) | AI 工具 | 頁面資源連結中提及 'Students'，暗示可能有針對學生的特定服務或優惠，但未列出具體價格或條件。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs Free Plan](https://elevenlabs.io/pricing) | AI 工具 | Free plan offering $0/month with 10,000 credits per month, 3 Projects  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [ElevenLabs Annual Billing Discount](https://elevenlabs.io/pricing) | AI 工具 | Annual billing offers 2 months free compared to monthly pricing (e.g., | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [Epic 免費遊戲活動 (Graveyard Keeper)](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲「Graveyard Keeper」定價為 0 TWD，屬於免費遊戲類別。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic 免費遊戲活動 (Mystery Game 6 - Holiday Sale 2026)](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲「Mystery Game 6 - Holiday Sale 2026」定價為 0 TWD，屬於免費遊戲類別。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [KuCoin Power Protocol (POWER) 上市贈送活動](https://www.kucoin.com/announcement) | Crypto | POWER 代幣上市贈送活動，總共贈送 368,000 枚 POWER 代幣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -107,7 +82,25 @@
 | [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費提供 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量，以及 5 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段新創公司可獲得最高 100,000 美元的金額抵用金 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 為其維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費或獲得專屬的 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 免費開戶](https://wise.com/) | 海外銀行/卡 | 免費開立帳戶 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 高金額匯款費率折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值貨幣時，將提供費率折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 為其維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費或獲得專屬的 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 免費開戶](https://wise.com/) | 海外銀行/卡 | 免費開立帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 高金額匯款費率折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值貨幣時，將提供費率折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare 免費方案（Network & CDN）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0。包含快速簡易 DNS、不限流量 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集、WAF、單點登入 (S | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare 免費方案（SASE / Zero Trust）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久 $0。適用於 50 人以下團隊或企業概念驗證測試。包含最多 50 名用戶、社群論壇及 Discord 支援、標準日誌保存最長 24 小 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每請求 10 ms CPU 時間。超出額度後，請求費率為每百萬次 $0.30，CPU 時間為每百萬 CPU ms $0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路輸出（北美/歐洲）。超出 | 約 TWD 10,500（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 請求、13,000 GB-s 持續時間、50M SQL 列讀取、100K SQL 列寫入、5 GB SQL 儲存資料、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器小時、3 個並行瀏覽器。超出後，瀏覽器小時 $0.09/小時，並行瀏覽器 $2.00/瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬請求、每調用 10 ms CPU 時間、1 GB 儲存空間。超出後，請求 $0.30/百萬次，CPU $0.02/百萬 CPU | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 10 GB-month 標準儲存、1 百萬次 Class A 操作、10 百萬次 Class B 操作。無輸出費用。超出後，標準儲存 $0. | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Namecheap 免費域名與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年的 .me TLD 域名註冊以及 1 年的免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 雲端服務與信用額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 種以上的 Azure 雲端服務，並提供 $100 的 Azure 信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [.TECH 免費域名優惠](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年的標準 .TECH 域名免費使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生期間免費使用 GitHub Pro 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft 365 學生免費或折扣方案](https://education.github.com/pack) | 軟體/數位服務 | 學生可獲得免費或折扣的生产力應用程式存取權限，包含 1TB 雲端儲存空間及進階安全性保護。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 教育版方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion 教育版方案，包含 Plus 方案的所有功能、增強的分享與協作能力、更長的頁面歷史記錄及額外的 AI 回應配額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 每月信用額度](https://education.github.com/pack) | 軟體/數位服務 | 提供連續 24 個月每月 $13 美元（共計 $312）的 Heroku 服務信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼補全、GitHub AI 積分配額，以及有限的聊天和代理功能使用權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DataCamp 免費學習會員](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月的免費 DataCamp 訂閱存取權。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供 2 年的免費 1Password 訂閱，包含 1Password 開發者工具。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
