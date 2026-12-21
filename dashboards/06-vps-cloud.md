@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-20T22:05:20.585Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T00:05:20.254Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,13 +26,13 @@
 | [DigitalOcean Droplets 每月 500 GiB 免費出站流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的出站資料傳輸，每月起訖 500 GiB。 | 約 TWD 180（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Functions 每月 90,000 GiB-seconds 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月提供 90,000 GiB-seconds 的免費使用額度，函式調用不另外收費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費的控制平面 (Control Plane) 以及免費的頻寬額度 (Free bandwidth allow | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含 1 個儲存庫 (repository) 與 500 MiB 儲存量。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含 1 個儲存庫 (repository) 與 500 MiB 儲存量。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean VPC 免費建立與數據中心內流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立無限量的 VPC，同一數據中心內的 VPC 資料傳輸 (Ingress 及 Intra-datacenter VPC peerin | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Action Gateway 免費工具搜尋](https://www.digitalocean.com/pricing) | VPS/雲服務 | 在 Action Gateway 服務中，工具搜尋 (Tool search) 不另外收費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Support 免費 email 支援](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供無限度的客製化支援選項，但基礎方案包含免費的 email 支援。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Action Gateway 免費工具搜尋](https://www.digitalocean.com/pricing) | VPS/雲服務 | 在 Action Gateway 服務中，工具搜尋 (Tool search) 不另外收費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Support 免費 email 支援](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供無限度的客製化支援選項，但基礎方案包含免費的 email 支援。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Uptime Monitoring 每月 1 次檢查免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳號每月包含 1 次 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域第一年的促銷折扣](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域後綴提供「1st Yr Sale!」第一年的促銷價格，價格遠低於常態價格（例如 .xyz 促銷價 $2.04，.blog 促銷價 $ | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護（Free WHOIS Privacy）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域第一年的促銷折扣](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域後綴提供「1st Yr Sale!」第一年的促銷價格，價格遠低於常態價格（例如 .xyz 促銷價 $2.04，.blog 促銷價 $ | 約 TWD 350（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護（Free WHOIS Privacy）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發功能（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 及 MCP 介面（Free API & MCP）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

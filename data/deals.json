@@ -4214,7 +4214,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-20T20:06:45.364Z",
     "lastVerified": "2026-12-20",
     "risks": "節點 (Nodes) 與儲存空間需付費，僅控制平面與部分頻寬免費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-21T00:05:20.254Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是常態定價，包含每月的固定費用與隨附的免費資源，並非限時的促銷或新戶專屬優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Starting at\n$12 /month Simple, managed Kubernetes\nSimple, managed Kubernetes built for scale\nFree control plane, free bandwidth allowance, and more",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261220-4",
@@ -4242,7 +4264,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-20T20:06:45.364Z",
     "lastVerified": "2026-12-20",
     "risks": "超過 1 個儲存庫或 500 MiB 儲存量後，需升級至付費方案",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T00:05:20.254Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示該功能為免費提供，且列於平台福利中。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free container registry with 1 repository and 500 MiB storage",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261220-5",
@@ -4270,7 +4312,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-20T20:06:45.364Z",
     "lastVerified": "2026-12-20",
     "risks": "跨數據中心的 VPC peering 需付費 ($0.01/GiB)，出站至公網流量依帳號頻寬配額計算，超額需付費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-21T00:05:20.254Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確指出無限量VPC建立與特定資料傳輸（Ingress及數據中心內Peering）為免費，屬於免費額度/功能。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Create unlimited VPCs at no additional cost. Ingress data transfer to VPCs is free. ... Intra-datacenter VPC peering is free.",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261220-6",
@@ -4298,7 +4362,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-20T20:06:45.364Z",
     "lastVerified": "2026-12-20",
     "risks": "代碼執行 (Code execution) 與付費工具 (paid tools) 需另外付費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T00:05:20.254Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確指出工具搜尋服務「不另外收費」（included at no charge），屬於免費方案或包含在內的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "*Tool search included at no charge.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261220-7",
@@ -4326,7 +4410,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-20T20:06:45.364Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T00:05:20.254Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該內容描述了基礎方案中免費包含的服務項目（free email support），屬於免費額度或方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unlimited customized support\nFind answers to common questions, development guidelines written by experts and get free email support",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261220-8",
@@ -4354,7 +4458,30 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-20T20:06:45.364Z",
     "lastVerified": "2026-12-20",
     "risks": "超過每月 1 次的檢查次數後，需付費訂閱 Uptime Monitoring 服務",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-21T00:05:20.254Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261220-1",
@@ -4383,7 +4510,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-20T20:07:21.967Z",
     "lastVerified": "2026-12-20",
     "risks": "這些是「第一年」的促銷價格（1st Yr Sale），續費或轉入價格通常為較高的常態價格，需注意次年成本。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T00:05:20.254Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供明確的「1st Yr Sale!」促銷價格，遠低於標示的常態價格，屬於限時折扣。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".xyz\n2.04 first year sale\n$14.21 regular price",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 350,
+      "basis": "ai-estimate",
+      "note": "以頁面中價格最低的常見網域 .xyz 為例，促銷價 $2.04 低於常態價 $14.21，節省約 $12.17，換算成新台幣約 350 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20261220-2",
@@ -4411,7 +4564,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-20T20:07:21.967Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T00:05:20.254Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示提供免費的隱私保護服務",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free WHOIS Privacy",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261220-3",
