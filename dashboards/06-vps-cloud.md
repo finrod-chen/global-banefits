@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T06:05:22.825Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T06:23:52.437Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,8 +13,6 @@
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 名月度活躍使用者 (MAUs)、500 MB 資料庫大小、5 GB 頻出流量、5 GB 快取頻出流量、1 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase Pro 方案計算信貸](https://supabase.com/pricing) | VPS/雲服務 | 付費 Pro 方案（每月 $25 起）包含每月 $10 的計算信貸 (compute credits)，可涵蓋一個 Micro 實例的費用。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [RackNerd 專用伺服器 15% 優惠](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器（dedicated servers）終身 85 折（15% off for life）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 年費方案，最低 1GB RAM 方案年費 $21.99；其他規格包含 2GB $35.99、4GB $59.99、6GB $ | 約 TWD 475（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Droplets 每月 500 GiB 免費出站流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的出站資料傳輸，每月起訖 500 GiB。 | 約 TWD 180（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Functions 每月 90,000 GiB-seconds 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月提供 90,000 GiB-seconds 的免費使用額度，函式調用不另外收費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費的控制平面 (Control Plane) 以及免費的頻寬額度 (Free bandwidth allow | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -37,6 +35,7 @@
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每請求 10 ms CPU 時間。超出額度後，請求費率為每百萬次 $0.30，CPU 時間為每百萬 CPU ms $0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路輸出（北美/歐洲）。超出 | 約 TWD 10,500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 請求、13,000 GB-s 持續時間、50M SQL 列讀取、100K SQL 列寫入、5 GB SQL 儲存資料、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器小時、3 個並行瀏覽器。超出後，瀏覽器小時 $0.09/小時，並行瀏覽器 $2.00/瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬請求、每調用 10 ms CPU 時間、1 GB 儲存空間。超出後，請求 $0.30/百萬次，CPU $0.02/百萬 CPU | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 10 GB-month 標準儲存、1 百萬次 Class A 操作、10 百萬次 Class B 操作。無輸出費用。超出後，標準儲存 $0. | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器小時、3 個並行瀏覽器。超出後，瀏覽器小時 $0.09/小時，並行瀏覽器 $2.00/瀏覽器。 | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬請求、每調用 10 ms CPU 時間、1 GB 儲存空間。超出後，請求 $0.30/百萬次，CPU $0.02/百萬 CPU | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 10 GB-month 標準儲存、1 百萬次 Class A 操作、10 百萬次 Class B 操作。無輸出費用。超出後，標準儲存 $0. | 約 TWD 12（AI 估） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 所有專用伺服器（Dedicated Servers）使用促銷代碼 15OFFDEDI 可享受 15% 的終身折扣（Save 15% off  | 免費（價值視使用而定） | 長期活動 | 待核實 |

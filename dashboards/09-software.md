@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T06:05:22.825Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T06:23:52.437Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -10,10 +10,10 @@
 | [Epic 免費遊戲活動 (Mystery Game 6 - Holiday Sale 2026)](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲「Mystery Game 6 - Holiday Sale 2026」定價為 0 TWD，屬於免費遊戲類別。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Humble Choice 年度訂閱促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 可獲得 12 個月（11 個未來月份加當月）的精選 PC 遊戲，會員在商店消費可享有最高 20% 折扣，且 | 免費（價值視使用而定） | 2026-12-25 | AI 預審通過 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有方案（Mac、Mac + iOS、Power User）均提供7天免費試用。 | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
-| [Namecheap 免費域名與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年的 .me TLD 域名註冊以及 1 年的免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 雲端服務與信用額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 種以上的 Azure 雲端服務，並提供 $100 的 Azure 信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 免費域名優惠](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年的標準 .TECH 域名免費使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生期間免費使用 GitHub Pro 服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Namecheap 免費域名與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年的 .me TLD 域名註冊以及 1 年的免費 SSL 憑證。 | 約 TWD 800（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft Azure 雲端服務與信用額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 種以上的 Azure 雲端服務，並提供 $100 的 Azure 信用額度。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [.TECH 免費域名優惠](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年的標準 .TECH 域名免費使用。 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
+| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生期間免費使用 GitHub Pro 服務。 | 約 TWD 3,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Microsoft 365 學生免費或折扣方案](https://education.github.com/pack) | 軟體/數位服務 | 學生可獲得免費或折扣的生产力應用程式存取權限，包含 1TB 雲端儲存空間及進階安全性保護。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 教育版方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion 教育版方案，包含 Plus 方案的所有功能、增強的分享與協作能力、更長的頁面歷史記錄及額外的 AI 回應配額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Heroku 每月信用額度](https://education.github.com/pack) | 軟體/數位服務 | 提供連續 24 個月每月 $13 美元（共計 $312）的 Heroku 服務信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
