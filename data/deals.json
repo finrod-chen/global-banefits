@@ -4612,7 +4612,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-20T20:07:21.967Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T02:05:20.202Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出的「Free SSL Certificates」屬於免費方案，符合 promotion 定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free SSL Certificates",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261220-4",
@@ -4640,7 +4660,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-20T20:07:21.967Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T02:05:20.202Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供免費的電子郵件轉發功能，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Email Forwarding",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261220-5",
@@ -4668,7 +4708,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-20T20:07:21.967Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T02:05:20.202Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面將「Free API & MCP」列為免費提供的功能，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free API & MCP",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261220-1",
@@ -4699,7 +4759,44 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-20T21:57:18.178Z",
     "lastVerified": "2026-12-20",
     "risks": "促銷額度非無限期，通常有使用期限限制（需參考具體條款）。額度主要用於抵扣 AWS 服務費用。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-21T02:05:20.202Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供針對特定條件新創企業的促銷額度（Promotional Credits），屬於有限額度的優惠資源。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Move from prototype to production faster. Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "20"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Up to $200,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "humble-bundle-20261220-1",
@@ -4728,7 +4825,8 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-20T21:57:36.014Z",
     "lastVerified": "2026-12-20",
     "risks": "訂閱服務通常涉及自動續約，需注意取消時程",
-    "status": "pending"
+    "status": "pending",
+    "reviewAttempts": 1
   },
   {
     "id": "setapp-pricing-20261220-1",
@@ -4757,7 +4855,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-20T21:57:53.531Z",
     "lastVerified": "2026-12-20",
     "risks": "免費試用結束後若未取消，將自動轉為付費訂閱",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T02:05:20.202Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供「Start 7-day free trial」，屬於免費試用性質的促銷。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 700,
+      "basis": "ai-estimate",
+      "note": "最低月費方案為 $14.99，7天約為一個月，保守估計價值約為 700 台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261220-1",
@@ -4785,7 +4909,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-20T21:58:29.245Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T02:05:20.202Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個需要登錄並刷卡才能參加的抽獎活動，屬於限時的新戶獎勵或空投積分類型的促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "登錄任刷玉山卡就抽，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "登錄任刷玉山卡就抽，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 15000,
+      "basis": "ai-estimate",
+      "note": "獎項包含NS2（可能是新款設備，約值6000-8000元）、DYSON吹風機（約值8000-10000元）等，考慮到抽獎的中獎機率，保守估算期望值約為15000元。",
+      "confidence": "low"
+    }
   },
   {
     "id": "esun-card-offers-20261220-2",
@@ -4813,7 +4968,46 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-20T21:58:29.245Z",
     "lastVerified": "2026-12-20",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-21T02:05:20.202Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個有時限的購物回饋活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山雙12購物盛典，最高享5,875元回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "endDate",
+          "quote": "活動期間：2026/12/1~2026/12/31",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5470,
+      "basis": "ai-estimate",
+      "usd": 170.95,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面已明確標示具體金額，因此不需進行保守估算。",
+      "confidence": "low"
+    }
   },
   {
     "id": "esun-card-offers-20261220-3",
@@ -5039,6 +5233,120 @@
     "officialUrl": "https://neon.com/pricing",
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-20T22:05:44.971Z",
     "lastVerified": "2026-12-20",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261221-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 限時折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量 30% 折扣，直至 12 月 31 日。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2025-12-31",
+    "ongoing": false,
+    "steps": [
+      "前往官方頁面了解並選擇 Copilot 方案。"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-21T02:06:57.485Z",
+    "lastVerified": "2026-12-21",
+    "risks": "折扣期限結束後恢復正常價格。",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261221-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生方案",
+    "category": "ai",
+    "summary": "經驗證的學生可免費或獲得專屬的 GitHub Copilot 學生方案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是經驗證的學生。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證。",
+      "前往官方頁面註冊或啟用 GitHub Copilot 學生方案。"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-21T02:06:57.485Z",
+    "lastVerified": "2026-12-21",
+    "risks": "資格可能於畢業或失去學生身分後失效。",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261221-1",
+    "sourceId": "wise-home",
+    "name": "Wise 免費開戶",
+    "category": "banking",
+    "summary": "免費開立帳戶",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Wise 官網",
+      "點擊 Open a free account"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-21T02:07:31.980Z",
+    "lastVerified": "2026-12-21",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261221-2",
+    "sourceId": "wise-home",
+    "name": "Wise 高金額匯款費率折扣",
+    "category": "banking",
+    "summary": "匯款超過 20,000 GBP 或等值貨幣時，將提供費率折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "匯款金額超過 20,000 GBP 或等值貨幣",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "發起超過 20,000 GBP 或等值金額的匯款"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-21T02:07:31.980Z",
+    "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
   }

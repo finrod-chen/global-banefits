@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T00:05:20.254Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T02:05:20.202Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -54,14 +54,14 @@
 | [DigitalOcean Uptime Monitoring 每月 1 次檢查免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳號每月包含 1 次 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域第一年的促銷折扣](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域後綴提供「1st Yr Sale!」第一年的促銷價格，價格遠低於常態價格（例如 .xyz 促銷價 $2.04，.blog 促銷價 $ | 約 TWD 350（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護（Free WHOIS Privacy）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發功能（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 及 MCP 介面（Free API & MCP）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | AWS 提供新創企業促銷額度（Promotional Credits），最高可達 20 萬美元。其中 Activate Founders 自 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 SSL 憑證（Free SSL Certificates）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費電子郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的電子郵件轉發功能（Free Email Forwarding）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 API & MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 及 MCP 介面（Free API & MCP）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | AWS 提供新創企業促銷額度（Promotional Credits），最高可達 20 萬美元。其中 Activate Founders 自 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
 | [Humble Choice 年度訂閱促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 可獲得 12 個月（11 個未來月份加當月）的精選 PC 遊戲，會員在商店消費可享有最高 20% 折扣，且 | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有方案（Mac、Mac + iOS、Power User）均提供7天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可參加抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費最高可享5,875元回饋。 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有方案（Mac、Mac + iOS、Power User）均提供7天免費試用。 | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
+| [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可參加抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮。 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
+| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費最高可享5,875元回饋。 | 約 TWD 5,470（AI 估） | 2026-12-31 | 待核實 |
 | [出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳學費滿額登錄可享有最高6期0利率。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -70,3 +70,7 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費提供 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量，以及 5 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段新創公司可獲得最高 100,000 美元的金額抵用金 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 為其維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量 30% 折扣，直至 12 月 31 日。 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費或獲得專屬的 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 免費開戶](https://wise.com/) | 海外銀行/卡 | 免費開立帳戶 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 高金額匯款費率折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值貨幣時，將提供費率折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
