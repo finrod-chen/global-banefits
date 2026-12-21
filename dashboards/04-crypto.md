@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T06:23:52.437Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T08:05:21.508Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,4 +21,4 @@
 | [Gate Earn Limited-Time Rate-Up Fest: Up to 10% APR](https://www.gate.com/announcements) | Crypto | 達到淨存款門檻可享有最高 10% 年化利率 (APR) | 約 TWD 174,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試資金等獎勵 | 約 TWD 25,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Returning User Rewards 16: Grid Bot Incentives](https://www.gate.com/announcements) | Crypto | 返舊用戶可使用頂級網格機器人交易並獲得獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Power Protocol (POWER) 上幣活動 368,000 POWER 空投](https://www.kucoin.com/announcement) | Crypto | 368,000 POWER 代幣獎勵活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Power Protocol (POWER) 上幣活動 368,000 POWER 空投](https://www.kucoin.com/announcement) | Crypto | 368,000 POWER 代幣獎勵活動 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

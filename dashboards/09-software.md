@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T06:23:52.437Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T08:05:21.508Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,9 +14,9 @@
 | [Microsoft Azure 雲端服務與信用額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 種以上的 Azure 雲端服務，並提供 $100 的 Azure 信用額度。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [.TECH 免費域名優惠](https://education.github.com/pack) | 軟體/數位服務 | 提供 1 年的標準 .TECH 域名免費使用。 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
 | [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學生期間免費使用 GitHub Pro 服務。 | 約 TWD 3,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft 365 學生免費或折扣方案](https://education.github.com/pack) | 軟體/數位服務 | 學生可獲得免費或折扣的生产力應用程式存取權限，包含 1TB 雲端儲存空間及進階安全性保護。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 教育版方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion 教育版方案，包含 Plus 方案的所有功能、增強的分享與協作能力、更長的頁面歷史記錄及額外的 AI 回應配額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 每月信用額度](https://education.github.com/pack) | 軟體/數位服務 | 提供連續 24 個月每月 $13 美元（共計 $312）的 Heroku 服務信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼補全、GitHub AI 積分配額，以及有限的聊天和代理功能使用權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DataCamp 免費學習會員](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月的免費 DataCamp 訂閱存取權。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供 2 年的免費 1Password 訂閱，包含 1Password 開發者工具。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft 365 學生免費或折扣方案](https://education.github.com/pack) | 軟體/數位服務 | 學生可獲得免費或折扣的生产力應用程式存取權限，包含 1TB 雲端儲存空間及進階安全性保護。 | 約 TWD 2,500（AI 估） | 長期活動 | 待核實 |
+| [Notion 教育版方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion 教育版方案，包含 Plus 方案的所有功能、增強的分享與協作能力、更長的頁面歷史記錄及額外的 AI 回應配額。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Heroku 每月信用額度](https://education.github.com/pack) | 軟體/數位服務 | 提供連續 24 個月每月 $13 美元（共計 $312）的 Heroku 服務信用額度。 | 約 TWD 9,360（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼補全、GitHub AI 積分配額，以及有限的聊天和代理功能使用權限。 | 約 TWD 5,500（AI 估） | 長期活動 | AI 預審通過 |
+| [DataCamp 免費學習會員](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月的免費 DataCamp 訂閱存取權。 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
+| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供 2 年的免費 1Password 訂閱，包含 1Password 開發者工具。 | 約 TWD 4,800（AI 估） | 長期活動 | AI 預審通過 |

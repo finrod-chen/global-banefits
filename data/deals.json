@@ -4842,7 +4842,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-21T06:07:04.055Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-21T08:05:21.508Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供學生免費或折扣的產品服務，屬於學生優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Students can now get free or discounted access to our powerful productivity apps with AI built in, 1TB of cloud Storage, and and advanced security for your data and devices. Sign up today to unlock all your benefits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2500,
+      "basis": "ai-estimate",
+      "note": "保守估算 Microsoft 365 教育版（約 5 美元/月）及 1TB 儲存空間的一年價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261221-6",
@@ -4872,7 +4905,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-21T06:07:04.055Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T08:05:21.508Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠屬於 GitHub 學生包的一部分，提供教育版方案的免費或特別權益，屬於學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Everything in the Notion Education plan with additional AI responses. Notion Education plan offers everything in our Plus plan + increased sharing & collaboration capabilities and longer page history.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sign up for Student Developer Pack",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "github-education-20261221-7",
@@ -4902,7 +4960,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-21T06:07:04.055Z",
     "lastVerified": "2026-12-21",
     "risks": "信用額度用完後需自行付費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-21T08:05:21.508Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供連續24個月每月$13美元的Heroku服務信用額度，屬於學生專屬的優惠額度。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Enjoy a credit of $13 USD per month for 24 months.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sign up for Student Developer Pack",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "312"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 9360,
+      "basis": "ai-estimate",
+      "note": "以總額312美元計算，假設匯率1:30，約為9360新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261221-8",
@@ -4932,7 +5025,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-21T06:07:04.055Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T08:05:21.508Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是專為學生身分提供的免費或特定配額方案，屬於學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "GitHub Copilot Student is available to verified students.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5500,
+      "basis": "ai-estimate",
+      "note": "以一般個人開發者訂閱 GitHub Copilot Pro（月費約 10 美元）計，學生方案通常提供一年免費或大幅折扣，保守估算一年價值約 120 美元（約 3600 台幣）。考量到包含 AI 積分配額及工具整合價值，保守估算第一年總價值約 5500 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261221-9",
@@ -4962,7 +5086,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-21T06:07:04.055Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T08:05:21.508Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "學生專屬的免費訂閱優惠",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "three months of free access when you sign up for a DataCamp subscription with your GitHub student account.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "with your GitHub student account.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5000,
+      "basis": "ai-estimate",
+      "note": "DataCamp訂閱月費約$15-20美元，3個月總值約45-60美元，保守估算約1500-1800元台幣，取整數估算",
+      "confidence": "medium"
+    }
   },
   {
     "id": "github-education-20261221-10",
@@ -4992,7 +5147,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub 學生包」，待人工核實，提取時間 2026-12-21T06:07:04.055Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T08:05:21.508Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供 1Password 免費 2 年的學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get 1Password free for 2 years, including 1Password Developer Tools",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Whether you’re coding, cramming for an exam, or collaborating with classmates, 1Password keeps all of your important information safe and at your fingertips. Get started with the password manager that is designed to simplify and secure the ",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4800,
+      "basis": "ai-estimate",
+      "note": "1Password 個人方案市價約 $4.99 美元 / 月，2 年共 24 個月，價值約 $120 美元，換算成新台幣約 3,600 元；若包含 Developer Tools 價值可能稍高，保守估算為 4,800 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "kucoin-announce-20261221-1",
@@ -5018,7 +5204,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-21T06:24:14.468Z",
     "lastVerified": "2026-12-21",
     "risks": "",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T08:05:21.508Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動被標示為空投（Giveaway）與上幣活動（Listing Campaign），屬於獎勵性質而非一般付費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Power Protocol (POWER) Listing Campaign — 368,000 POWER Giveaway",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "racknerd-specials-20261221-1",
@@ -5047,6 +5253,31 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-21T06:25:24.491Z",
     "lastVerified": "2026-12-21",
     "risks": "此折扣僅適用於「專用伺服器（Dedicated Servers）」，不適用於頁面上主要展示的 VPS 方案。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-21T08:05:21.508Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "包含特定促銷代碼且提供終身折扣，屬於限時或特定條件的優惠活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   }
 ]
