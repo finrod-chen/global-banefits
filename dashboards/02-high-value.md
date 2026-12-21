@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T10:05:34.135Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T12:05:30.802Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,15 +42,8 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 名月度活躍使用者 (MAUs)、500 MB 資料庫大小、5 GB 頻出流量、5 GB 快取頻出流量、1 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase Pro 方案計算信貸](https://supabase.com/pricing) | VPS/雲服務 | 付費 Pro 方案（每月 $25 起）包含每月 $10 的計算信貸 (compute credits)，可涵蓋一個 Micro 實例的費用。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Epic 免費遊戲活動 (Graveyard Keeper)](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲「Graveyard Keeper」定價為 0 TWD，屬於免費遊戲類別。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Epic 免費遊戲活動 (Mystery Game 6 - Holiday Sale 2026)](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲「Mystery Game 6 - Holiday Sale 2026」定價為 0 TWD，屬於免費遊戲類別。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Choice 年度訂閱促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 訂閱 Humble Choice 可獲得 12 個月（11 個未來月份加當月）的精選 PC 遊戲，會員在商店消費可享有最高 20% 折扣，且 | 免費（價值視使用而定） | 2026-12-25 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有方案（Mac、Mac + iOS、Power User）均提供7天免費試用。 | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費提供 100 個專案、每個專案每月 100 CU-hrs 運算額度、每個專案 1 GB 儲存空間、每個專案 5 GB 出站流量，以及 5 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段新創公司可獲得最高 100,000 美元的金額抵用金 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 為其維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可免費或獲得專屬的 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 免費開戶](https://wise.com/) | 海外銀行/卡 | 免費開立帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 高金額匯款費率折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值貨幣時，將提供費率折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -82,10 +75,17 @@
 | [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4 及試金。 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Convert Lucky Draw](https://www.gate.com/announcements) | Crypto | 連續交易可參與抽獎，每次最高獲獎 888 USDT。 | 約 TWD 28,416（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Copy Trading Advanced Plan Phase 7](https://www.gate.com/announcements) | Crypto | 提供 200,000 USDT 支持穩定交易。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Year-End Stock Rewards](https://www.gate.com/announcements) | Crypto | 邀請朋友交易股票，分享 80,000 美元獎池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Earn Rate-Up Fest Round 2](https://www.gate.com/announcements) | Crypto | 在 USDT、BTC、ETH 和 XAUT 上最高可賺取 10% APR。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Trenches Solana Lucky Mystery Box Phase 3](https://www.gate.com/announcements) | Crypto | 保證獲獎，最高可贏 100 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CandyDrop 197th (GEN)](https://www.gate.com/announcements) | Crypto | 交易並邀請朋友分享 2,520,000 GEN 代幣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits: Activate Founders](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 5,000 美元（USD）的 AWS 點數。起始為 1,000 美元，部分合格參與者可獲得額外最高 5,000 美元的點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits: Activate Portfolio Pre-Series B](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元（USD）的 AWS 點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元（USD）以上的 AWS 點數，投資規模隨初创公司工作負載大小而定，曾部署從數千到數百萬美元的點數方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Year-End Stock Rewards](https://www.gate.com/announcements) | Crypto | 邀請朋友交易股票，分享 80,000 美元獎池。 | 約 TWD 2,560,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Earn Rate-Up Fest Round 2](https://www.gate.com/announcements) | Crypto | 在 USDT、BTC、ETH 和 XAUT 上最高可賺取 10% APR。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Trenches Solana Lucky Mystery Box Phase 3](https://www.gate.com/announcements) | Crypto | 保證獲獎，最高可贏 100 USDT。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CandyDrop 197th (GEN)](https://www.gate.com/announcements) | Crypto | 交易並邀請朋友分享 2,520,000 GEN 代幣。 | 約 TWD 80,640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits: Activate Founders](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 5,000 美元（USD）的 AWS 點數。起始為 1,000 美元，部分合格參與者可獲得額外最高 5,000 美元的點數。 | 約 TWD 160,000（AI 估） | 長期活動 | 待核實 |
+| [AWS Activate Credits: Activate Portfolio Pre-Series B](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元（USD）的 AWS 點數。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元（USD）以上的 AWS 點數，投資規模隨初创公司工作負載大小而定，曾部署從數千到數百萬美元的點數方案。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費 100 CU-hrs 計算量、1 GB 儲存空間、5 GB 出站流量、最多 100 個專案、最大 2 CU 配置，無時間限制且無需 | 約 TWD 30,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段的創始團隊可獲得最高 100,000 美元的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供所有訂閱方案（Mac、Mac + iOS、Power User）7天的免費試用期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 0 美元，提供有限儲存空間、Notion AI 試用功能、基本表單、可發佈網頁的基本網站功能，以及有限的文件上傳（單檔 5MB） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳模式最多可節省 20% 的费用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 2 個活躍專案上限、1 週無活動後暫停、無限 API 請求、每月 50,000 MAU、500 MB 資料庫大小、共享 C | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算積點（Compute Credits）](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每個月包含 $10 美元的計算積點（Compute Credits），足夠涵蓋一個 Micro 實例的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
