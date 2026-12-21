@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T12:05:30.802Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T14:05:36.286Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,6 +24,6 @@
 | [AWS Activate Credits: Activate Portfolio Pre-Series B](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最多 200,000 美元（USD）的 AWS 點數。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元（USD）以上的 AWS 點數，投資規模隨初创公司工作負載大小而定，曾部署從數千到數百萬美元的點數方案。 | 約 TWD 6,400,000（AI 估） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費 100 CU-hrs 計算量、1 GB 儲存空間、5 GB 出站流量、最多 100 個專案、最大 2 CU 配置，無時間限制且無需 | 約 TWD 30,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段的創始團隊可獲得最高 100,000 美元的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段的創始團隊可獲得最高 100,000 美元的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 2 個活躍專案上限、1 週無活動後暫停、無限 API 請求、每月 50,000 MAU、500 MB 資料庫大小、共享 C | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算積點（Compute Credits）](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每個月包含 $10 美元的計算積點（Compute Credits），足夠涵蓋一個 Micro 實例的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案計算積點（Compute Credits）](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每個月包含 $10 美元的計算積點（Compute Credits），足夠涵蓋一個 Micro 實例的費用。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |

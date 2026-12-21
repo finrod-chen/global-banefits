@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T12:05:30.802Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T14:05:36.286Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,3 +26,6 @@
 | [Gate Earn Rate-Up Fest Round 2](https://www.gate.com/announcements) | Crypto | 在 USDT、BTC、ETH 和 XAUT 上最高可賺取 10% APR。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate Trenches Solana Lucky Mystery Box Phase 3](https://www.gate.com/announcements) | Crypto | 保證獲獎，最高可贏 100 USDT。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CandyDrop 197th (GEN)](https://www.gate.com/announcements) | Crypto | 交易並邀請朋友分享 2,520,000 GEN 代幣。 | 約 TWD 80,640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [OKX Buy/Sell 零手續費優惠](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 透過超過 100 種付款方式进行買賣，免除交易手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [OKX Convert 零手續費轉幣](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 快速轉幣，零交易手續費，無滑點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [OKX 2026 年末禮包](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 2026 年末限時贈禮活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |

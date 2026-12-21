@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T12:05:30.802Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T14:05:36.286Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -18,6 +18,6 @@
 | [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼補全、GitHub AI 積分配額，以及有限的聊天和代理功能使用權限。 | 約 TWD 5,500（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 免費學習會員](https://education.github.com/pack) | 軟體/數位服務 | 提供 3 個月的免費 DataCamp 訂閱存取權。 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 提供 2 年的免費 1Password 訂閱，包含 1Password 開發者工具。 | 約 TWD 4,800（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供所有訂閱方案（Mac、Mac + iOS、Power User）7天的免費試用期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供所有訂閱方案（Mac、Mac + iOS、Power User）7天的免費試用期。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每席位 0 美元，提供有限儲存空間、Notion AI 試用功能、基本表單、可發佈網頁的基本網站功能，以及有限的文件上傳（單檔 5MB） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳模式最多可節省 20% 的费用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳模式最多可節省 20% 的费用。 | 約 TWD 9,375（AI 估） | 長期活動 | 待核實 |
