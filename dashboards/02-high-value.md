@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T14:05:36.286Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-21T16:05:23.519Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,8 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Epic 免費遊戲活動 (Graveyard Keeper)](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲「Graveyard Keeper」定價為 0 TWD，屬於免費遊戲類別。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Epic 免費遊戲活動 (Mystery Game 6 - Holiday Sale 2026)](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 遊戲「Mystery Game 6 - Holiday Sale 2026」定價為 0 TWD，屬於免費遊戲類別。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案（Network & CDN）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0。包含快速簡易 DNS、不限流量 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集、WAF、單點登入 (S | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案（SASE / Zero Trust）](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久 $0。適用於 50 人以下團隊或企業概念驗證測試。包含最多 50 名用戶、社群論壇及 Discord 支援、標準日誌保存最長 24 小 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每請求 10 ms CPU 時間。超出額度後，請求費率為每百萬次 $0.30，CPU 時間為每百萬 CPU ms $0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -86,10 +84,9 @@
 | [Notion 年繳促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳模式最多可節省 20% 的费用。 | 約 TWD 9,375（AI 估） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 2 個活躍專案上限、1 週無活動後暫停、無限 API 請求、每月 50,000 MAU、500 MB 資料庫大小、共享 C | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案計算積點（Compute Credits）](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每個月包含 $10 美元的計算積點（Compute Credits），足夠涵蓋一個 Micro 實例的費用。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣。 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
 | [GitHub Copilot 學生教育優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案（Student plan）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [OKX Buy/Sell 零手續費優惠](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 透過超過 100 種付款方式进行買賣，免除交易手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [OKX Convert 零手續費轉幣](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 快速轉幣，零交易手續費，無滑點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [OKX 2026 年末禮包](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 2026 年末限時贈禮活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 免費帳戶開通](https://wise.com/) | 海外銀行/卡 | 開啟一個免費帳戶（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [OKX 2026 年末禮包](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 2026 年末限時贈禮活動 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 免費帳戶開通](https://wise.com/) | 海外銀行/卡 | 開啟一個免費帳戶（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 英鎊（GBP）或其等值貨幣時，會折扣其費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
