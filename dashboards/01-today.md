@@ -1,19 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-22T20:05:32.869Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-22T22:05:24.481Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 針對個人或業餘專案提供免費方案，每月 $0。包含無計量的 DDoS 保護、CDN、通用 SSL 憑證、免費管理規則集、WAF、角色基礎的帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供永久免費方案，適用於 50 名以下使用者的團隊或企業概念驗證測試。每月 $0。包含社群論壇與 Discord 支援，標準日誌保留時間最長 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 100,000 次請求和 10ms/請求 的 CPU 時間。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間及 1 TB 網路出口流量 (NA/ | 約 TWD 1,250（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 100,000 次請求、13,000 GB-s 持續時間、50M SQL 讀取、100K SQL 寫入、5GB SQL 儲存數據及 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 分鐘的瀏覽器使用時數及 3 個並行瀏覽器。 | 約 TWD 4,700（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 100,000 次請求、10ms/調用的 CPU 時間及 1GB 儲存空間。 | 約 TWD 1,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB 標準儲存空間、100 萬次 Class A 操作及 1,000 萬次 Class B 操作。 | 約 TWD 167（AI 估） | 長期活動 | 待核實 |
-| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | $0/月，包含有限制的 AI 使用量、有限的聊天請求、有限的 Grok Build agent 請求，以及 X 平台上的發文、回覆和追蹤功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [ElevenLabs 年繳優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳比月繳便宜，相當於享有 2 個月免費。各方案年繳價格：Starter $60、Creator $220、Pro $990、Scale | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 專有伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可獲享所有專有伺服器 (dedicated servers) 15% 的終身折扣 (Save 15% off | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 在 RackNerd VPS 上透過 ctrl 面板安裝 AdminBolt 控制面板，可享受 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Mistral Vibe 免費方案](https://mistral.ai/pricing) | AI 工具 | 提供免費方案，包含有限的訊息與網路搜尋次數、有限的程式碼編寫會話、基本的圖片生成與編輯功能，以及100個以上的連接器。可透過網頁和行動裝置使 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -42,3 +32,11 @@
 | [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 註冊並開啟 Wise 帳戶免費，無月費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯出金額超過 20,000 GBP 或等值貨幣時，Wise 將對其手續費進行折扣。 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Wise Assets 存款回報](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 服務，可為日常餘額賺取 3.47% 的可變利率。 | 約 TWD 2,100（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 0 美元，包含無限 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、Web 應用程式防火牆（WAF）、角色基於的帳戶控制及 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久 0 美元，支援 50 名使用者，提供社群論壇與 Discord 支援，標準日誌保留最長 24 小時。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次請求 CPU 時間 10 毫秒 | 約 TWD 350（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-小時記憶體、375 vCPU-分鐘 CPU、200 GB-小時磁碟空間及 1 TB 網路出口流量（北美/歐洲） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、13,000 GB-秒執行時間、每日讀取 5000 萬行 SQL、每日寫入 10 萬行 SQL、5 GB SQL 儲存 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器使用時間，最多 3 個並行瀏覽器 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次呼叫 10 毫秒 CPU 時間，1 GB 儲存空間 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次 Class A 操作、1000 萬次 Class B 操作，無出口流量費 | 約 TWD 1,450（AI 估） | 長期活動 | 待核實 |
