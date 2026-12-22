@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-22T02:05:23.209Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-22T04:05:22.573Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,10 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生教育優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案（Student plan）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [OKX Buy/Sell 零手續費優惠](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 透過超過 100 種付款方式进行買賣，免除交易手續費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [OKX Convert 零手續費轉幣](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 快速轉幣，零交易手續費，無滑點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [OKX 2026 年末禮包](https://www.okx.com/help/section/announcements-latest-announcements) | Crypto | 2026 年末限時贈禮活動 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 免費帳戶開通](https://wise.com/) | 海外銀行/卡 | 開啟一個免費帳戶（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 英鎊（GBP）或其等值貨幣時，會折扣其費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Free Tier 免費信用額度](https://aws.amazon.com/free/) | VPS/雲服務 | 新創建新用戶可獲得立即 $100 的信用額度，透過探索關鍵服務最多可再賺取 $100，總共最高 $200 的信用額度，可維持 6 個月。 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
@@ -96,4 +92,6 @@
 | [Humble Bundle WINTER26 優惠碼](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 購買一年 Humble Choice 會員資格，售價 $114.99，比每個月 $14.99 的常態月費更便宜。 | 約 TWD 1,843（AI 估） | 2026-12-25 | AI 預審通過 |
 | [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，適用於 Mac、Mac + iOS 及 Power User 方案。 | 約 TWD 140（AI 估） | 長期活動 | 待核實 |
 | [Setapp AI Credits Offer](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱特定方案可獲得 1,000 或 2,000 個 AI 額度（AI credits）。Mac 及 Mac + iOS 方案提供 1,000 | 約 TWD 32,000（AI 估） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 0 美元；提供有限的儲存空間、Notion AI 功能試用（如生成文件或自動填充資料庫）、Notion AI 試用、基本表單、發 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 0 美元；提供有限的儲存空間、Notion AI 功能試用（如生成文件或自動填充資料庫）、Notion AI 試用、基本表單、發 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Copilot Fusion 限時 7 折](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經核實的學生可存取 GitHub Copilot 學生方案 | 約 TWD 460（AI 估） | 長期活動 | AI 預審通過 |
