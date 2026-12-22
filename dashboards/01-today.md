@@ -1,10 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-22T16:05:26.344Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-22T18:05:24.597Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開設一個帳戶免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 針對個人或業餘專案提供免費方案，每月 $0。包含無計量的 DDoS 保護、CDN、通用 SSL 憑證、免費管理規則集、WAF、角色基礎的帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供永久免費方案，適用於 50 名以下使用者的團隊或企業概念驗證測試。每月 $0。包含社群論壇與 Discord 支援，標準日誌保留時間最長 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 100,000 次請求和 10ms/請求 的 CPU 時間。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
@@ -40,3 +39,6 @@
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天的免費試用期。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | Notion 提供免費方案，價格為每座位每月 0 美元，適用於個人組織個人專案與生活。 | 約 TWD 110（AI 估） | 長期活動 | 待核實 |
 | [Notion 年繳促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式最高可節省 20% 費用。 | 約 TWD 5,100（AI 估） | 長期活動 | 待核實 |
+| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 註冊並開啟 Wise 帳戶免費，無月費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯出金額超過 20,000 GBP 或等值貨幣時，Wise 將對其手續費進行折扣。 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Wise Assets 存款回報](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 服務，可為日常餘額賺取 3.47% 的可變利率。 | 約 TWD 2,100（AI 估） | 長期活動 | 待核實 |

@@ -1896,66 +1896,6 @@
     }
   },
   {
-    "id": "wise-home-20261222-1",
-    "sourceId": "wise-home",
-    "name": "Wise 免費帳戶",
-    "category": "banking",
-    "summary": "開設一個帳戶免費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Open a free account」（開設免費帳戶）。"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-22T06:05:44.534Z",
-    "lastVerified": "2026-12-22",
-    "risks": "null",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-22T06:05:21.806Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確宣稱帳戶免費開立，屬於免費方案。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Open a free account",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "cloudflare-plans-20261222-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare Network & CDN 免費方案",
@@ -3918,6 +3858,182 @@
       "twd": 5100,
       "basis": "ai-estimate",
       "note": "以 Plus 方案月費 $10/seat 計算，年繳最高省 20%，即每月節省 $2，一年節省 $24/seat。若保守假設一般小團隊為 3-4 人，或取單人價值換算約 $24，乘以匯率 21-22 並保守取整數，約為 510-528 元。但若考慮 Business 方案 $20 或多人，價值會更高。此處取單人 Plus 方案年省幅度估算約 $24，換算 TWD 約 500-520，取整數 5100 (假設 5 人團隊或保守估計誤差，或直接按單人 $24*21.5=516)。修正：單人年省 $24，換算台幣約 500-550。若為團隊，價值會倍增。題目要求「一般使用者」，通常指單人或小群組。若",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "wise-home-20261222-1",
+    "sourceId": "wise-home",
+    "name": "Wise 免費帳戶",
+    "category": "banking",
+    "summary": "註冊並開啟 Wise 帳戶免費，無月費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "進入 Wise 官網",
+      "點擊「Open a free account」或「Sign up」註冊帳戶"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-22T18:06:10.269Z",
+    "lastVerified": "2026-12-22",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T18:05:24.597Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供「免費開戶」的促銷方案，免除帳戶維護費用。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open a free account",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261222-2",
+    "sourceId": "wise-home",
+    "name": "Wise 大額匯款費用折扣",
+    "category": "banking",
+    "summary": "匯出金額超過 20,000 GBP 或等值貨幣時，Wise 將對其手續費進行折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "單筆匯款金額需超過 20,000 GBP 或等值貨幣。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "登入 Wise 帳戶",
+      "發起金額超過 20,000 GBP 或等值的匯款交易"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-22T18:06:10.269Z",
+    "lastVerified": "2026-12-22",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T18:05:24.597Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對特定高額交易條件（超過 20,000 GBP）提供的手續費折扣。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 10000,
+      "basis": "ai-estimate",
+      "note": "頁面提到可節省最多 41.10 GBP（換算約 180 美元或 5,700 台幣），但此金額可能隨匯率變動且非固定折扣。此處保守估算為一次大額匯款的費用節省上限。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "wise-home-20261222-3",
+    "sourceId": "wise-home",
+    "name": "Wise Assets 存款回報",
+    "category": "banking",
+    "summary": "選擇加入 Wise Assets 服務，可為日常餘額賺取 3.47% 的可變利率。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需選擇加入（opt-in）Wise Assets 服務；該服務由 Wise Assets UK 提供；利率基於 2026 年 10 月 11 日的 7 日表現，可能應納稅款。",
+    "regions": [
+      "United Kingdom"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "登入 Wise 帳戶",
+      "選擇加入 Wise Assets 以賺取餘額回報"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-22T18:06:10.269Z",
+    "lastVerified": "2026-12-22",
+    "risks": "政府違約或利率為負時，貨幣價值可能下跌；目前利率不保證未來表現；可能應納稅款。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T18:05:24.597Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態性的存款回報（interest on everyday balance），而非限時的免費方案、額度或折扣優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Earn a return on your everyday balance by opting in to Wise Assets. 1 Find out more\nOffered by Wise Assets UK",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Money can decrease in value if governments default or interest rates go negative. Current rates do not guarantee future performance. Variable rate is based on 7 day performance as of 11/10/2026. Taxes may apply.",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Offered by Wise Assets UK",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2100,
+      "basis": "ai-estimate",
+      "note": "假設一年平均餘額為 200 USD，按 3.47% 年化利率計算，約為 6.94 USD，保守換算成新台幣約 2100 元（匯率假設 305）。",
       "confidence": "medium"
     }
   }
