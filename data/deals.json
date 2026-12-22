@@ -3982,7 +3982,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-21T22:06:33.793Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T00:05:23.555Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動透過連續交易抽獎提供最高金額的獎品，屬於限時或條件式的促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Convert Lucky Draw: Trade For Streak Draws, Max 888 USDT Each",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Trade For Streak Draws",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 28416,
+      "basis": "explicit-amount",
+      "usd": 888,
+      "quote": "Max 888 USDT Each",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261221-7",
@@ -4010,7 +4043,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-21T22:06:33.793Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T00:05:23.555Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目屬於特定階段的獎勵活動，提供獎金池支持交易，符合限時活動或獎勵的性質。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "200,000 USDT to Support Steady Trading",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "200,000 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261221-8",
@@ -4038,7 +4099,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-21T22:06:33.793Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T00:05:23.555Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "活動透過邀請好友交易股票提供獎金池分享，屬於新戶獎勵或活動獎勵性質",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Year-End Stock Rewards: Invite Friends to Trade Stocks and Share an $80,000 Prize Pool",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Invite Friends to Trade Stocks",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2560000,
+      "basis": "explicit-amount",
+      "usd": 80000,
+      "quote": "$80,000 Prize Pool",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261221-9",
@@ -4066,7 +4160,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-21T22:06:33.793Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T00:05:23.555Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動被標記為「Rate-Up Fest」（利率提升節），提供高於常態的年化報酬率，屬於限時優惠或獎勵活動。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Earn Rate-Up Fest Round 2, Earn Up to 10% APR on USDT, BTC, ETH, and XAUT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 375,
+      "basis": "ai-estimate",
+      "note": "假設使用者投入 1,000 美元，按最高 10% 年化報酬率計算一年的收益約為 100 美元，匯率按 1 USD = 37.5 TWD 估算，約為 3,750 台幣；但由於是保守估算一般使用者價值，若無投入本金無法估算絕對價值，此處假設 100 USD 本金，10% 收益為 10 USD，約 375 TWD。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20261221-10",
@@ -4094,7 +4214,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-21T22:06:33.793Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T00:05:23.555Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動提供保證中獎機會及最高金額之獎勵，屬於空投或活動獎勵性質。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Trenches Solana Lucky Mystery Box Phase 3: Guaranteed Win, Win Up to 100 USDT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "Win Up to 100 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261221-11",
@@ -4122,7 +4270,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-21T22:06:33.793Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T00:05:23.555Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動提供空投代幣獎勵，屬於典型的促銷或激勵方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "CandyDrop 197th: CandyDrop x Genlayer (GEN), Trade and Invite Friends to Share 2,520,000 GEN",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "CandyDrop 197th: CandyDrop x Genlayer (GEN), Trade and Invite Friends to Share 2,520,000 GEN",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261221-1",
@@ -4151,7 +4324,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-21T22:06:52.815Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T00:05:23.555Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "此為隨機抽獎活動，不屬於固定折扣、免費額度或現金回饋。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "登錄任刷玉山卡就抽，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "登錄任刷玉山卡就抽",
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261221-2",
@@ -4179,7 +4380,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-21T22:06:52.815Z",
     "lastVerified": "2026-12-21",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T00:05:23.555Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "限時特約回饋活動",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山雙12購物盛典，最高享5,875元回饋",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "活動期間：2026/12/1~2026/12/31",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5389,
+      "basis": "ai-estimate",
+      "usd": 168.4,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；null",
+      "confidence": "low"
+    }
   },
   {
     "id": "esun-card-offers-20261221-3",

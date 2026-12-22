@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-21T22:05:36.450Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-22T00:05:23.555Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -79,14 +79,14 @@
 | [Gate Spot Trading Update: Zero Fees](https://www.gate.com/announcements) | Crypto | 18 個穩定幣交易對手續費為零 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎金池，單筆最高可得 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate VIP Welcome Program Round 11](https://www.gate.com/announcements) | Crypto | 首次達到 VIP 5 等級可領取 DJI Pocket 4、試金等獎勵 | 約 TWD 25,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Convert Lucky Draw](https://www.gate.com/announcements) | Crypto | 通過連續交易抽獎，單次最高可獲 888 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Copy Trading Advanced Plan Phase 7](https://www.gate.com/announcements) | Crypto | 200,000 USDT 獎金池支持穩定交易策略 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Year-End Stock Rewards](https://www.gate.com/announcements) | Crypto | 邀請朋友交易股票並分享 80,000 美元獎金池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Earn Rate-Up Fest Round 2](https://www.gate.com/announcements) | Crypto | USDT、BTC、ETH 和 XAUT 最高可獲 10% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Trenches Solana Lucky Mystery Box Phase 3](https://www.gate.com/announcements) | Crypto | 必中獎，最高可得 100 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CandyDrop 197th: CandyDrop x Genlayer (GEN)](https://www.gate.com/announcements) | Crypto | 交易並邀請朋友分享 2,520,000 GEN 代幣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Convert Lucky Draw](https://www.gate.com/announcements) | Crypto | 通過連續交易抽獎，單次最高可獲 888 USDT | 約 TWD 28,416（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Copy Trading Advanced Plan Phase 7](https://www.gate.com/announcements) | Crypto | 200,000 USDT 獎金池支持穩定交易策略 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Year-End Stock Rewards](https://www.gate.com/announcements) | Crypto | 邀請朋友交易股票並分享 80,000 美元獎金池 | 約 TWD 2,560,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Earn Rate-Up Fest Round 2](https://www.gate.com/announcements) | Crypto | USDT、BTC、ETH 和 XAUT 最高可獲 10% APR | 約 TWD 375（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Trenches Solana Lucky Mystery Box Phase 3](https://www.gate.com/announcements) | Crypto | 必中獎，最高可得 100 USDT | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CandyDrop 197th: CandyDrop x Genlayer (GEN)](https://www.gate.com/announcements) | Crypto | 交易並邀請朋友分享 2,520,000 GEN 代幣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即有抽獎資格，獎項包含 NS2、DYSON吹風機、Marshall喇叭等禮品 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費最高可獲 5,875 元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
+| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費最高可獲 5,875 元回饋 | 約 TWD 5,389（AI 估） | 2026-12-31 | AI 預審通過 |
 | [出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高可再享玉山 e point 10,000 點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠，最高可享 20% 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [繳學費 就愛刷玉山信用卡](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
