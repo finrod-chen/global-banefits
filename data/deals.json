@@ -1896,119 +1896,6 @@
     }
   },
   {
-    "id": "racknerd-specials-20261221-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd 專用伺服器優惠",
-    "category": "vps-cloud",
-    "summary": "使用優惠碼 15OFFDEDI 可享所有專用伺服器終身 15% 折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇專用伺服器方案",
-      "在結帳時輸入優惠碼 15OFFDEDI"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-21T20:07:00.380Z",
-    "lastVerified": "2026-12-21",
-    "risks": "僅適用於專用伺服器（Dedicated Servers），不適用於 VPS 或其他服務",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-21T22:05:36.450Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提供專屬優惠碼以換取特定產品（專用伺服器）的長期折扣，屬於限時折扣或新戶獎勵類型的促銷活動。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 4000,
-      "basis": "ai-estimate",
-      "note": "保守假設一般使用者選購價格約 1,000 美元/年的入門級專用伺服器方案，第一年的折扣價值約為 150 美元，換算成新台幣約 4,500 元，取保守整數 4000 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "racknerd-specials-20261221-2",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd VPS 特價方案",
-    "category": "vps-cloud",
-    "summary": "提供多項 KVM VPS 年繳特價：1GB 記憶體 $21.99/年、2GB $35.99/年、4GB $59.99/年、6GB $89.99/年、8GB $119.99/年。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "進入 VPS 特價頁面",
-      "選擇所需的 VPS 規格",
-      "點擊 Order now 進行訂購"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-21T20:07:00.380Z",
-    "lastVerified": "2026-12-21",
-    "risks": "頁面標註 WHILE AVAILABLE，售完即止,價格為年繳方案",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-21T22:05:36.450Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標題明確標示為「VPS Specials」與「New VPS specials」，顯示這些價格為特別方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "RackNerd VPS specials\n1 GB\n1 vCPU · 20 GB SSD\n$21.99 /yr\n2 GB\n2 vCPU · 35 GB SSD Popular\n$35.99 /yr\n4 GB\n3 vCPU · 60 GB SSD\n$59.99 /yr\n6 GB\n6 vCPU · 100 GB SSD\n$89.99 /yr\n8 GB\n7 vCPU · 150 GB SSD\n$119.99 /yr",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 704,
-      "basis": "explicit-amount",
-      "usd": 21.99,
-      "quote": "$21.99 /yr",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "gate-announce-20261221-1",
     "sourceId": "gate-announce",
     "name": "Gate Sign up Rewards",
@@ -4289,7 +4176,36 @@
     "lastVerified": "2026-12-22",
     "risks": "超過免費額度後將按量計費（儲存 $0.015/GB-month，Class A 操作 $4.50/百萬次，Class B 操作 $0.36/百萬次）。",
     "status": "pending",
-    "reviewAttempts": 1
+    "review": {
+      "at": "2026-12-22T10:05:23.985Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了 Cloudflare R2 的免費額度（Free tier），屬於免費方案或額度類型。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Standard Storage\n10 GB-month\n$0.015 / GB-month\nStandard Class A operations\n1 million\n$4.50 / million requests\nStandard Class B operations\n10 million\n$0.36 / million requests",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "1000"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 167,
+      "basis": "ai-estimate",
+      "note": "基於付費價格估算：10GB儲存約$0.15 + 1M Class A操作$4.5 + 10M Class B操作$3.6，總計約$8.25美元，換算成新台幣約167元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cursor-pricing-20261222-1",
@@ -4319,7 +4235,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cursor 定價頁」，待人工核實，提取時間 2026-12-22T08:07:27.787Z",
     "lastVerified": "2026-12-22",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T10:05:23.985Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供每月 $0 的免費方案，包含特定的有限功能與 AI 使用額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$ 0 /month Get started Limited AI usage AI features Limited Chat requests Limited Grok Build agent requests X features Post, reply, and follow",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "elevenlabs-pricing-20261222-2",
@@ -4347,6 +4283,179 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「ElevenLabs 定價頁」，待人工核實，提取時間 2026-12-22T08:08:02.621Z",
     "lastVerified": "2026-12-22",
     "risks": "年繳費用一次性支付，若中途取消通常不退費（頁面未明確說明退費政策，但為年繳常態風險）",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T10:05:23.985Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示年繳方案為常態定價選項，提供比月繳更低的每月等效價格及「2個月免費」的折扣，屬於常態的年繳比月繳便宜之情形，而非限時或針對特定對象的促銷。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Do you offer annual billing and what does it cost?\nElevenLabs offers annual billing with two months free. Annual prices are $60 (Starter), $220 (Creator), $990 (Pro), $2,990 (Scale), and $9,900 (Business), which is $5, $18.33, $82.50, $249.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "racknerd-specials-20261222-1",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd 專有伺服器 15% 終身折扣",
+    "category": "vps-cloud",
+    "summary": "使用促銷碼 15OFFDEDI 可獲享所有專有伺服器 (dedicated servers) 15% 的終身折扣 (Save 15% off for life)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂購專有伺服器時輸入促銷碼 15OFFDEDI"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-22T10:06:58.128Z",
+    "lastVerified": "2026-12-22",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T10:05:23.985Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個需要特定促銷碼才能使用的限時或特定條件折扣活動。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "racknerd-specials-20261222-2",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd AdminBolt 30 天免費試用",
+    "category": "vps-cloud",
+    "summary": "在 RackNerd VPS 上透過 ctrl 面板安裝 AdminBolt 控制面板，可享受 30 天免費試用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 ctrl 面板中點擊安裝 AdminBolt"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-22T10:06:58.128Z",
+    "lastVerified": "2026-12-22",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T10:05:23.985Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供第三方軟體 30 天免費試用期，屬於限時或額度型的免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Install AdminBolt in one click through ctrl and enjoy a 30-day free trial.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "mistral-pricing-20261222-1",
+    "sourceId": "mistral-pricing",
+    "name": "Mistral Vibe 免費方案",
+    "category": "ai",
+    "summary": "提供免費方案，包含有限的訊息與網路搜尋次數、有限的程式碼編寫會話、基本的圖片生成與編輯功能，以及100個以上的連接器。可透過網頁和行動裝置使用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Start Free」按鈕",
+      "建立帳號並開始使用 Vibe"
+    ],
+    "officialUrl": "https://mistral.ai/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Mistral 定價頁」，待人工核實，提取時間 2026-12-22T10:07:33.327Z",
+    "lastVerified": "2026-12-22",
+    "risks": "此方案有使用限制，超出限制可能需升級至付費方案；公平使用限制受 Mistral 服務條款約束。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T10:05:23.985Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供標示為 Free 的方案，包含有限的功能使用額度，屬於免費方案或額度優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Limited messages and web searches.\nLimited coding sessions.\nBasic image generation and editing.\n100+ connectors.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1000,
+      "basis": "ai-estimate",
+      "note": "假設用戶使用基本 AI 助手功能（如有限的訊息與圖片生成），若無免費方案需購買 Pro 方案（$14.99/月），一年約 $179.88，換算新台幣約 NT$5,500，但考慮「有限」限制，保守估算價值約 NT$1,000。",
+      "confidence": "medium"
+    }
   }
 ]
