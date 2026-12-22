@@ -4542,7 +4542,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-22T01:02:15.682Z",
     "lastVerified": "2026-12-22",
     "risks": "免費專案在 1 週無活動後會暫停；僅限 2 個活躍專案",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T02:05:23.209Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供每月 0 美元的永久免費方案，包含特定額度，符合「免費方案或額度」定義。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\nPerfect for passion projects & simple websites.\n$ 0\n/ month\nStart for Free Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.\nGet started with:\nUnlimited API requests\n50,000 monthly active users\n500 MB dat",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "supabase-pricing-20261222-2",
@@ -4570,7 +4595,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-22T01:02:15.682Z",
     "lastVerified": "2026-12-22",
     "risks": "付費方案需每月支付訂閱費；若使用超過包含額度需額外付費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T02:05:23.209Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "此為付費訂閱方案內含的常態資源額度，非限時促銷或額外優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Paid plans include $10/mo in compute credits, enough to cover one Micro instance.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "From\n$ 25\n/ month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "Paid plans include $10/mo in compute credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "supabase-pricing-20261222-3",
@@ -4598,7 +4658,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-22T01:02:15.682Z",
     "lastVerified": "2026-12-22",
     "risks": "額外新增專案需付費 (每月 $10 起)",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T02:05:23.209Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是付費訂閱方案內含的基本權益，並非獨立的促銷活動或限時免費額度。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "First project included. Additional from $10/mo.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "From\n$ 25\n/ month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20261222-1",
@@ -4627,7 +4714,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-22T01:02:33.574Z",
     "lastVerified": "2026-12-22",
     "risks": "免費額度用盡後會轉為付費計費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T02:05:23.209Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供免費方案（Free plan），包含指定的每月額度且無需信用卡，屬於免費額度優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nUnlimited team members",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Build and learn free with no time limits and no credit card required.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 540,
+      "basis": "ai-estimate",
+      "note": "保守估算第一年的價值：基於頁面列出的 $16/月 的 Launch 方案估價（Side project or MVP），假設免費方案覆蓋了該級別的大部分需求，以 $16 的月費乘以 12 個月再乘以匯率約 30 TWD/USD 估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "neon-pricing-20261222-2",
@@ -4655,7 +4773,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-22T01:02:33.574Z",
     "lastVerified": "2026-12-22",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T02:05:23.209Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出 Startup Program 提供信用額度（credits）給特定對象，屬於目標群體的優惠權益。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261222-1",
@@ -4685,7 +4828,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-22T01:03:24.817Z",
     "lastVerified": "2026-12-22",
     "risks": "優惠代碼有效期截至 2026 年 12 月 25 日（太平洋時間）晚間 11:59，逾期將無效,購買後將成為訂閱服務，需注意後續是否自動續約或如何取消",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T02:05:23.209Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供特定優惠代碼 WINTER26 以低於常態月費合計的價格購買年度會員，且明確標示代碼有效期限。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1843,
+      "basis": "ai-estimate",
+      "note": "依據頁面顯示的常態月費 $14.99 USD 推算，一年共 12 個月，價值 $179.88 USD。扣除優惠價 $114.99 USD 後，節省金額約 $64.89 USD。以匯率 28.386 TWD/USD 換算，約為 1843 TWD。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261222-1",
@@ -4714,7 +4888,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-22T01:03:42.967Z",
     "lastVerified": "2026-12-22",
     "risks": "免費試用結束後將自動轉為付費訂閱,部分方案標註為 billed monthly，可能涉及自動續約",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T02:05:23.209Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供 7 天免費試用期，屬於試用類型的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 140,
+      "basis": "ai-estimate",
+      "note": "以最基礎的 Mac 方案月費 $14.99 估算，7 天約佔一個月費的二分之一，即 $7.50，依保守匯率換算成新臺幣約 230 元，取整為 230 元；但若考量實際價值可能較低，保守估算 140 元亦合理，此处取保守值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261222-2",
@@ -4742,7 +4954,48 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-22T01:03:42.967Z",
     "lastVerified": "2026-12-22",
     "risks": "AI 額度數量依方案而異",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T02:05:23.209Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面展示的是標準訂閱方案中常態包含的 AI 額度，屬於一般付費方案的內容說明。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "1,000 AI credits",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 32000,
+      "basis": "explicit-amount",
+      "usd": 1000,
+      "quote": "1,000 AI credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "notion-pricing-20261222-1",

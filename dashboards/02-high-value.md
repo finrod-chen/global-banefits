@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-22T01:01:49.886Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-22T02:05:23.209Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -88,12 +88,12 @@
 | [DigitalOcean 免費平台效益與免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含以下多項免費資源與額度： 1. 免費建立並部署 3 個靜態網站。 2. 資料中心內及跨 VPC 的資料傳輸免費；進入資料傳輸 (Ingr | 約 TWD 16,000（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供新創公司最高 $200,000 的 AWS 促銷額度。根據融資階段分為不同層級：自籌資金者（Activate Founders）最高可獲 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域首年特惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域首年註冊價格低於標準價，例如 .xyz 首年 $2.04（原價 $14.21）、.online 首年 $1.96（原價 $28.84 | 約 TWD 60（AI 估） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元。包含：無限制 API 請求、50,000 月度活躍用戶 (MAU)、500 MB 資料庫大小、共享 CPU 與 500 MB | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro/Team) 每月包含 $10 的 Compute 額度，足夠覆蓋一個 Micro 實例 (Shared compute, | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元。包含：無限制 API 請求、50,000 月度活躍用戶 (MAU)、500 MB 資料庫大小、共享 CPU 與 500 MB | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro/Team) 每月包含 $10 的 Compute 額度，足夠覆蓋一個 Micro 實例 (Shared compute, | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案第一個專案免費](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案的第一個專案包含在訂閱費內，額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 100 個專案，每個專案每月 100 CU 小時、1 GB 儲存空間、5 GB 出站流量，最多 2 CU (8 GB RAM) 規格， | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 100,000 美元的信用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle WINTER26 優惠碼](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 購買一年 Humble Choice 會員資格，售價 $114.99，比每個月 $14.99 的常態月費更便宜。 | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
-| [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，適用於 Mac、Mac + iOS 及 Power User 方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp AI Credits Offer](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱特定方案可獲得 1,000 或 2,000 個 AI 額度（AI credits）。Mac 及 Mac + iOS 方案提供 1,000 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 100 個專案，每個專案每月 100 CU 小時、1 GB 儲存空間、5 GB 出站流量，最多 2 CU (8 GB RAM) 規格， | 約 TWD 540（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 100,000 美元的信用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle WINTER26 優惠碼](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 購買一年 Humble Choice 會員資格，售價 $114.99，比每個月 $14.99 的常態月費更便宜。 | 約 TWD 1,843（AI 估） | 2026-12-25 | AI 預審通過 |
+| [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，適用於 Mac、Mac + iOS 及 Power User 方案。 | 約 TWD 140（AI 估） | 長期活動 | 待核實 |
+| [Setapp AI Credits Offer](https://setapp.com/pricing) | 軟體/數位服務 | 訂閱特定方案可獲得 1,000 或 2,000 個 AI 額度（AI credits）。Mac 及 Mac + iOS 方案提供 1,000 | 約 TWD 32,000（AI 估） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 0 美元；提供有限的儲存空間、Notion AI 功能試用（如生成文件或自動填充資料庫）、Notion AI 試用、基本表單、發 | 免費（價值視使用而定） | 長期活動 | 待核實 |
