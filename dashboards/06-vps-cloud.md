@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-22T00:05:23.555Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-22T01:01:49.886Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,10 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費 100 CU-hrs 計算量、1 GB 儲存空間、5 GB 出站流量、最多 100 個專案、最大 2 CU 配置，無時間限制且無需 | 約 TWD 30,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段的創始團隊可獲得最高 100,000 美元的點數（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 2 個活躍專案上限、1 週無活動後暫停、無限 API 請求、每月 50,000 MAU、500 MB 資料庫大小、共享 C | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算積點（Compute Credits）](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每個月包含 $10 美元的計算積點（Compute Credits），足夠涵蓋一個 Micro 實例的費用。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [AWS Free Tier 免費信用額度](https://aws.amazon.com/free/) | VPS/雲服務 | 新創建新用戶可獲得立即 $100 的信用額度，透過探索關鍵服務最多可再賺取 $100，總共最高 $200 的信用額度，可維持 6 個月。 | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [AWS Free Tier 長期免費服務](https://aws.amazon.com/free/) | VPS/雲服務 | 在免費方案和付費方案中，30 多款 AWS 服務提供每月使用限制內的永久免費服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，適用於個人或非商業關鍵的愛好項目。包含無限量 DDoS 防護、CDN、萬用 SSL 憑證、免費管理規則集等核心功 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -24,6 +20,11 @@
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | R2 物件儲存提供免費額度：每月 10 GB 標準儲存空間、100 萬次 Class A 操作、1,000 萬次 Class B 操作。且無 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 專用伺服器優惠](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專用伺服器終身 15% 折扣。 | 約 TWD 4,000（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多項 KVM VPS 年繳特價：1GB 記憶體 $21.99/年、2GB $35.99/年、4GB $59.99/年、6GB $89.9 | 約 TWD 704（AI 估） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 免費平台效益與免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含以下多項免費資源與額度： 1. 免費建立並部署 3 個靜態網站。 2. 資料中心內及跨 VPC 的資料傳輸免費；進入資料傳輸 (Ingr | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供新創公司最高 $200,000 的 AWS 促銷額度。根據融資階段分為不同層級：自籌資金者（Activate Founders）最高可獲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域首年特惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域首年註冊價格低於標準價，例如 .xyz 首年 $2.04（原價 $14.21）、.online 首年 $1.96（原價 $28.84 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費平台效益與免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含以下多項免費資源與額度： 1. 免費建立並部署 3 個靜態網站。 2. 資料中心內及跨 VPC 的資料傳輸免費；進入資料傳輸 (Ingr | 約 TWD 16,000（AI 估） | 長期活動 | 待核實 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供新創公司最高 $200,000 的 AWS 促銷額度。根據融資階段分為不同層級：自籌資金者（Activate Founders）最高可獲 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域首年特惠](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域首年註冊價格低於標準價，例如 .xyz 首年 $2.04（原價 $14.21）、.online 首年 $1.96（原價 $28.84 | 約 TWD 60（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 0 美元。包含：無限制 API 請求、50,000 月度活躍用戶 (MAU)、500 MB 資料庫大小、共享 CPU 與 500 MB | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | 付費方案 (Pro/Team) 每月包含 $10 的 Compute 額度，足夠覆蓋一個 Micro 實例 (Shared compute, | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案第一個專案免費](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案的第一個專案包含在訂閱費內，額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月 100 個專案，每個專案每月 100 CU 小時、1 GB 儲存空間、5 GB 出站流量，最多 2 CU (8 GB RAM) 規格， | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 100,000 美元的信用額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
