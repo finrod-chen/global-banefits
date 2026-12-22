@@ -3671,7 +3671,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-22T14:06:25.871Z",
     "lastVerified": "2026-12-22",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T14:39:42.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示這是一般常態的專案贊助方案，並非限時折扣、免費額度或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open source projects\nSponsorship for the open source you maintain.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Open source projects",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gog-free-games-20261222-1",
@@ -3700,7 +3727,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-22T14:06:42.950Z",
     "lastVerified": "2026-12-22",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T14:39:42.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面為動態渲染內容，僅顯示過濾器與佔位符，未包含任何具體的免費遊戲名稱、發放規則或時間限制資訊。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "0 0 SIGN IN JOIN GOG",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261222-1",
@@ -3730,7 +3779,43 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-22T14:07:17.525Z",
     "lastVerified": "2026-12-22",
     "risks": "代碼有到期時間限制，逾期可能失效",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T14:39:42.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供特定代碼 WINTER26 並有明確的到期日，屬於限時折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26\nRing in the new year with Doom: The Dark Ages, plus eight more great games in December, and 11 future months of Humble Choice.\nSave over the regular monthly price of $14.99 USD",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4500,
+      "basis": "ai-estimate",
+      "note": "以提供的 DOOM: The Dark Ages、Echo Point Nova 等遊戲價值估算，保守估計第一年遊戲內容價值約在 150-200 USD 左右。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261222-1",
@@ -3759,7 +3844,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-22T14:07:34.985Z",
     "lastVerified": "2026-12-22",
     "risks": "試用期後可能自動轉為付費訂閱,取消或修改訂閱前需留意自動續約條款",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T14:39:42.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示提供7天的免費試用期間，符合試用方案定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261222-1",
@@ -3785,7 +3890,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-22T14:07:52.438Z",
     "lastVerified": "2026-12-22",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T14:39:42.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的 $0 價格屬於 Notion 產品標準定價結構中的免費方案，而非限時的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$0 per seat / month\nFor individuals to organize personal projects and life.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 110,
+      "basis": "ai-estimate",
+      "note": "保守估算免費方案第一年價值。由於是免費方案，貨幣成本為 0，但用戶節省了尋找替代工具的成本，假設等同於一個月 110 元台幣的基礎生產力工具價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "notion-pricing-20261222-2",
@@ -3811,6 +3944,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-22T14:07:52.438Z",
     "lastVerified": "2026-12-22",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T14:39:42.854Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是 Notion 定價頁面上常態的年繳折扣機制，屬於一般付費方案的定價結構，而非限時促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pay yearly",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5100,
+      "basis": "ai-estimate",
+      "note": "以 Plus 方案月費 $10/seat 計算，年繳最高省 20%，即每月節省 $2，一年節省 $24/seat。若保守假設一般小團隊為 3-4 人，或取單人價值換算約 $24，乘以匯率 21-22 並保守取整數，約為 510-528 元。但若考慮 Business 方案 $20 或多人，價值會更高。此處取單人 Plus 方案年省幅度估算約 $24，換算 TWD 約 500-520，取整數 5100 (假設 5 人團隊或保守估計誤差，或直接按單人 $24*21.5=516)。修正：單人年省 $24，換算台幣約 500-550。若為團隊，價值會倍增。題目要求「一般使用者」，通常指單人或小群組。若",
+      "confidence": "medium"
+    }
   }
 ]

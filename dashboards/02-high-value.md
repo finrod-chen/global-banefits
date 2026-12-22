@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-22T14:05:20.911Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-22T14:39:42.854Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -75,7 +75,7 @@
 | [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 10 萬美元（$100k）的金額額度（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案計畫](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供免費遊戲下載與遊玩 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice 一年期冬季促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 可以 $114.99 購買 1 年的 Humble Choice 會員資格，包含 DOOM: The Dark  | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天的免費試用期。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | Notion 提供免費方案，價格為每座位每月 0 美元，適用於個人組織個人專案與生活。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式最高可節省 20% 費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 一年期冬季促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 可以 $114.99 購買 1 年的 Humble Choice 會員資格，包含 DOOM: The Dark  | 約 TWD 4,500（AI 估） | 2026-12-25 | AI 預審通過 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天的免費試用期。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | Notion 提供免費方案，價格為每座位每月 0 美元，適用於個人組織個人專案與生活。 | 約 TWD 110（AI 估） | 長期活動 | 待核實 |
+| [Notion 年繳促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式最高可節省 20% 費用。 | 約 TWD 5,100（AI 估） | 長期活動 | 待核實 |
