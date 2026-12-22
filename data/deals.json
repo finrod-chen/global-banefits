@@ -1896,600 +1896,6 @@
     }
   },
   {
-    "id": "aws-startups-credits-20261221-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate Credits",
-    "category": "vps-cloud",
-    "summary": "提供新創公司最高 $200,000 的 AWS 促銷額度。根據融資階段分為不同層級：自籌資金者（Activate Founders）最高可獲 $5,000（起始 $1,000）；由加速器、天使投資人或風投支持且屬 Pre-Series B 階段者（Activate Portfolio）最高可獲 $200,000；AI 新創在通過 Activate Portfolio 後可獲邀獲得 $200,000 以上的額外額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "1. 符合 AWS Activate 資格：Pre-Series B 階段、成立於過去 10 年內、擁有付費層級的 AWS 帳戶、且為新申請者或請求的額度高於此前獲得的額度。2. 自籌資金者需直接申請。3. 融資支持者需持有來自 Activate Provider（如加速器、風投）的組織 ID（Org ID）。4. 需建立 AWS Builder ID 並綁定 AWS 帳戶。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 AWS Builder ID（使用專業電子郵件或登入現有帳戶）並完成個人檔案驗證。",
-      "選擇額度層級：自籌資金者申請 Activate Founders；獲融資支持者確認其提供者是否為 Activate Provider 並使用 Org ID 申請 Activate Portfolio。",
-      "提供新創產品、融資階段及公司檔案細節以確認資格。",
-      "建立或連結 AWS 帳戶至 Builder ID 並提交申請。"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-21T22:07:30.158Z",
-    "lastVerified": "2026-12-21",
-    "risks": "額度為促銷性質，受 AWS 促銷額度條款與細則約束。,申請後需等待 5-10 個工作日消息。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-22T01:01:49.886Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該活動提供促銷額度（Credits）予符合資格的企業與創業者，屬於促銷或額度方案。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Apply for up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400000,
-      "basis": "explicit-amount",
-      "usd": 200000,
-      "quote": "Up to $200,000 USD in Activate Credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "supabase-pricing-20261222-1",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 0 美元。包含：無限制 API 請求、50,000 月度活躍用戶 (MAU)、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、社群支援。免費專案在 1 週無活動後會暫停，限 2 個活躍專案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "免費專案在 1 週無活動後會暫停；限制 2 個活躍專案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊 'Start for Free' 開始使用"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-22T01:02:15.682Z",
-    "lastVerified": "2026-12-22",
-    "risks": "免費專案在 1 週無活動後會暫停；僅限 2 個活躍專案",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-22T02:05:23.209Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供每月 0 美元的永久免費方案，包含特定額度，符合「免費方案或額度」定義。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\nPerfect for passion projects & simple websites.\n$ 0\n/ month\nStart for Free Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.\nGet started with:\nUnlimited API requests\n50,000 monthly active users\n500 MB dat",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "supabase-pricing-20261222-2",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 付費方案 Compute 額度",
-    "category": "vps-cloud",
-    "summary": "付費方案 (Pro/Team) 每月包含 $10 的 Compute 額度，足夠覆蓋一個 Micro 實例 (Shared compute, 1 GB RAM)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Pro 或 Team 方案 (Pro 起價 $25/月)",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Pro 或 Team 方案"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-22T01:02:15.682Z",
-    "lastVerified": "2026-12-22",
-    "risks": "付費方案需每月支付訂閱費；若使用超過包含額度需額外付費",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-22T02:05:23.209Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "此為付費訂閱方案內含的常態資源額度，非限時促銷或額外優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Paid plans include $10/mo in compute credits, enough to cover one Micro instance.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "From\n$ 25\n/ month",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 320,
-      "basis": "explicit-amount",
-      "usd": 10,
-      "quote": "Paid plans include $10/mo in compute credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "supabase-pricing-20261222-3",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 付費方案第一個專案免費",
-    "category": "vps-cloud",
-    "summary": "Pro 與 Team 方案的第一個專案包含在訂閱費內，額外專案每月 $10 起。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Pro ($25/月起) 或 Team ($599/月起) 方案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Pro 或 Team 方案"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-22T01:02:15.682Z",
-    "lastVerified": "2026-12-22",
-    "risks": "額外新增專案需付費 (每月 $10 起)",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-22T02:05:23.209Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是付費訂閱方案內含的基本權益，並非獨立的促銷活動或限時免費額度。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "First project included. Additional from $10/mo.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "From\n$ 25\n/ month",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "neon-pricing-20261222-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 100 個專案，每個專案每月 100 CU 小時、1 GB 儲存空間、5 GB 出站流量，最多 2 CU (8 GB RAM) 規格，無團隊人數限制。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無需信用卡",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Neon 帳號",
-      "建立專案即可使用免費額度"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-22T01:02:33.574Z",
-    "lastVerified": "2026-12-22",
-    "risks": "免費額度用盡後會轉為付費計費",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-22T02:05:23.209Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供免費方案（Free plan），包含指定的每月額度且無需信用卡，屬於免費額度優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nUnlimited team members",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Build and learn free with no time limits and no credit card required.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 540,
-      "basis": "ai-estimate",
-      "note": "保守估算第一年的價值：基於頁面列出的 $16/月 的 Launch 方案估價（Side project or MVP），假設免費方案覆蓋了該級別的大部分需求，以 $16 的月費乘以 12 個月再乘以匯率約 30 TWD/USD 估算。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261222-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon 新創企業計畫 (Startup Program)",
-    "category": "vps-cloud",
-    "summary": "早期新創企業可獲得最高 100,000 美元的信用額度 (credits)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是早期新創企業 (Early-stage startups)",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊 'Learn more about Early-stage startups' 申請"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-22T01:02:33.574Z",
-    "lastVerified": "2026-12-22",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-22T02:05:23.209Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出 Startup Program 提供信用額度（credits）給特定對象，屬於目標群體的優惠權益。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Launch faster with up to $100k in credits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Early-stage startups",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "humble-bundle-20261222-1",
-    "sourceId": "humble-bundle",
-    "name": "Humble Bundle WINTER26 優惠碼",
-    "category": "software",
-    "summary": "使用代碼 WINTER26 購買一年 Humble Choice 會員資格，售價 $114.99，比每個月 $14.99 的常態月費更便宜。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2026-12-25",
-    "ongoing": false,
-    "steps": [
-      "前往 Humble Bundle 網頁",
-      "選擇 Humble Choice 年度會員方案",
-      "在結帳時輸入優惠代碼 WINTER26"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-22T01:03:24.817Z",
-    "lastVerified": "2026-12-22",
-    "risks": "優惠代碼有效期截至 2026 年 12 月 25 日（太平洋時間）晚間 11:59，逾期將無效,購買後將成為訂閱服務，需注意後續是否自動續約或如何取消",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-22T02:05:23.209Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供特定優惠代碼 WINTER26 以低於常態月費合計的價格購買年度會員，且明確標示代碼有效期限。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1843,
-      "basis": "ai-estimate",
-      "note": "依據頁面顯示的常態月費 $14.99 USD 推算，一年共 12 個月，價值 $179.88 USD。扣除優惠價 $114.99 USD 後，節省金額約 $64.89 USD。以匯率 28.386 TWD/USD 換算，約為 1843 TWD。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "setapp-pricing-20261222-1",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 7-day free trial",
-    "category": "software",
-    "summary": "提供 7 天免費試用，適用於 Mac、Mac + iOS 及 Power User 方案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇 Mac、Mac + iOS 或 Power User 方案",
-      "點擊 'Start 7-day free trial'"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-22T01:03:42.967Z",
-    "lastVerified": "2026-12-22",
-    "risks": "免費試用結束後將自動轉為付費訂閱,部分方案標註為 billed monthly，可能涉及自動續約",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-22T02:05:23.209Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供 7 天免費試用期，屬於試用類型的促銷活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Start 7-day free trial",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 140,
-      "basis": "ai-estimate",
-      "note": "以最基礎的 Mac 方案月費 $14.99 估算，7 天約佔一個月費的二分之一，即 $7.50，依保守匯率換算成新臺幣約 230 元，取整為 230 元；但若考量實際價值可能較低，保守估算 140 元亦合理，此处取保守值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "setapp-pricing-20261222-2",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp AI Credits Offer",
-    "category": "software",
-    "summary": "訂閱特定方案可獲得 1,000 或 2,000 個 AI 額度（AI credits）。Mac 及 Mac + iOS 方案提供 1,000 個，Power User 方案提供 2,000 個。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Mac、Mac + iOS 或 Power User 方案"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-22T01:03:42.967Z",
-    "lastVerified": "2026-12-22",
-    "risks": "AI 額度數量依方案而異",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-22T02:05:23.209Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面展示的是標準訂閱方案中常態包含的 AI 額度，屬於一般付費方案的內容說明。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "1,000 AI credits",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 32000,
-      "basis": "explicit-amount",
-      "usd": 1000,
-      "quote": "1,000 AI credits",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "notion-pricing-20261222-1",
-    "sourceId": "notion-pricing",
-    "name": "Notion 免費方案",
-    "category": "software",
-    "summary": "每座位每月 0 美元；提供有限的儲存空間、Notion AI 功能試用（如生成文件或自動填充資料庫）、Notion AI 試用、基本表單、發布頁面至網路、基本網站、Notion 日曆、資料庫功能、協作方塊，以及每個檔案上傳大小限制在 5 MB。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇 Free 方案",
-      "註冊 Notion 帳號並開始使用"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-22T01:04:00.656Z",
-    "lastVerified": "2026-12-22",
-    "risks": "免費方案有儲存空間與檔案上傳大小限制（5 MB）,若要使用進階功能需升級至付費方案",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-22T04:05:22.573Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "草稿描述的是 Notion 的免費方案，包含 0 美元價格與基本功能，屬於免費額度/試用性質。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\n$0 per seat / month\nFor individuals to organize personal projects and life.\nSign up",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "copilot-plans-20261222-2",
     "sourceId": "copilot-plans",
     "name": "GitHub Copilot 學生方案",
@@ -3791,6 +3197,618 @@
     ],
     "officialUrl": "https://porkbun.com/products/domains",
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-22T12:07:34.309Z",
+    "lastVerified": "2026-12-22",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T14:05:20.911Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示「1st Yr Sale!」及「first year sale」，屬於首年註冊限時折扣。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".xyz\n2.04 first year sale\n$14.21 regular price",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 65,
+      "basis": "explicit-amount",
+      "usd": 2.04,
+      "quote": ".xyz\n2.04 first year sale",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "aws-startups-credits-20261222-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Founders 自創額度",
+    "category": "vps-cloud",
+    "summary": "最高可獲得 5,000 美元 AWS Activate Credits（起始為 1,000 美元，部分參與者可能符合額外額度至 5,000 美元的資格）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須為 Pre-Series B 階段、成立於過去 10 年內、AWS 帳戶為付費階層、且為新申請或申請比之前更多額度的創業者；需為自資（bootstrapped）或自創（self-funded）類型。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "建立 AWS Builder ID 並完成驗證",
+      "選擇 Activate Founders 額度類型",
+      "提供產品、融資階段及公司檔案資訊以確認資格",
+      "連結 AWS 帳戶並提交申請"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-22T14:05:49.323Z",
+    "lastVerified": "2026-12-22",
+    "risks": "所有 AWS Activate Credits 均為美元，且受 AWS 促銷條款與細則約束。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T14:05:20.911Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠為提供給符合條件創業者（特定資金階段與類型）的限時或資格性推廣額度，非一般常態定價。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Up to $5,000 USD in Activate Credits\n*Start with $1,000 USD in Activate Credits. Select participants may qualify for additional credits up to $5,000",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Apply directly if you’re bootstrapped or self-funded",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000,
+      "basis": "explicit-amount",
+      "usd": 5000,
+      "quote": "Up to $5,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "aws-startups-credits-20261222-2",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Portfolio Pre-Series B 額度",
+    "category": "vps-cloud",
+    "summary": "最高可獲得 200,000 美元 AWS Activate Credits。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須為 Pre-Series B 階段、成立於過去 10 年內、AWS 帳戶為付費階層、且為新申請或申請比之前更多額度的創業者；必須擁有來自 Activate Provider（如加速器、天使投資人或風投機構）的組織 ID（Org ID）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "建立 AWS Builder ID 並完成驗證",
+      "確認您的 Activate Provider 並使用其 Org ID 申請 Activate Portfolio 額度",
+      "提供產品、融資階段及公司檔案資訊以確認資格",
+      "連結 AWS 帳戶並提交申請"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-22T14:05:49.323Z",
+    "lastVerified": "2026-12-22",
+    "risks": "所有 AWS Activate Credits 均為美元，且受 AWS 促銷條款與細則約束。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T14:05:20.911Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供針對特定資格新創公司的推廣性 AWS 額度（Credits），屬於免費方案或額度類型。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Up to $200,000 USD in Activate Credits",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligibility for AWS Activate: Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan, and either new to Activate Credits or requesting more credits than previously received",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400000,
+      "basis": "explicit-amount",
+      "usd": 200000,
+      "quote": "Up to $200,000 USD in Activate Credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "aws-startups-credits-20261222-3",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Credits for AI Startups",
+    "category": "vps-cloud",
+    "summary": "提供 200,000 美元以上的 AWS Credits（額度視工作負載規模而定，曾部署給從數千到數百萬的創業者）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "僅限受邀者（Invite only），且必須已透過 Activate Portfolio 資格審查；需與帳戶經理（Account Manager）聯繫。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "聯繫帳戶經理以獲取邀請或支援"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-22T14:05:49.323Z",
+    "lastVerified": "2026-12-22",
+    "risks": "所有 AWS Activate Credits 均為美元，且受 AWS 促銷條款與細則約束。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T14:05:20.911Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對特定創新的促銷額度方案，提供高金額的 AWS Credits 以支持其工作負載。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$200,000+ USD in AWS Credits *Our investment scales with the size of the startup's workload. We have deployed credit offers to startups ranging from thousands into the millions.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Invite only, after Activate Portfolio *Talk with your Account Manager",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "supabase-pricing-20261222-1",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月 $0。包含：無限制 API 請求、50,000 月活躍用戶、500 MB 資料庫大小、共享 CPU 與 500 MB RAM、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存空間、500,000 次 Edge Functions 執行、2,000,000 條 Realtime 訊息。專案在 1 週無活動後會暫停，最多可維持 2 個活躍專案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Start for Free」按鈕註冊帳號並建立專案"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-22T14:06:07.578Z",
+    "lastVerified": "2026-12-22",
+    "risks": "專案在 1 週無活動後會自動暫停,免費方案不支援自動備份與點在時間恢復",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T14:05:20.911Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供了每月 $0 的免費方案，包含特定資源額度與限制，屬於常見軟體的免費層。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Perfect for passion projects & simple websites.\n$ 0\n/ month\nStart for Free Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.\nGet started with:\nUnlimited API requests\n50,000 monthly active users\n500 MB database",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "2000000"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 185,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者一年 12 個月，使用 Pro 方案 (每月 $25) 作為參考基準，計算 $25 * 12 = $300 美元，換算成新台幣約 100 元/美元，保守估算約 18,000 至 30,000 元，但因免費方案限制較多，取極低保守值或視為零成本。此處若無明確金額，估算價值極低，填 null 或極小值較為合理。重新評估：由於是免費方案，沒有直接成本，價值為避免的付費。若以 Pro 方案 $25/月計算，一年 $300 (約 NT$9,000 依匯率)。依保守原則，可能低於此。若以微機算機 $10/月計算，一年 $120 (約 NT$4,000)。填 null 最安全，因為「價值」取決",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "supabase-pricing-20261222-2",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 付費方案計算資源額度",
+    "category": "vps-cloud",
+    "summary": "Pro 與 Team 方案每個月包含 $10 的計算資源額度，可用於抵銷一台 Micro 實例費用或減免其他計算資源成本。第一台實例在付費方案中免費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "訂閱 Pro 或 Team 方案",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Pro 或 Team 付費方案",
+      "系統自動套用 $10 計算資源額度抵銷費用"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-22T14:06:07.578Z",
+    "lastVerified": "2026-12-22",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-22T14:05:20.911Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該額度是付費方案（Pro/Team）的標準定價結構與包含項目，屬於一般訂閱內容而非限時優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Paid plans include $10/mo in compute credits, enough to cover one Micro instance.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "First instance free on paid plans",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "$10 /month in compute credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "neon-pricing-20261222-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月 $0，無時間限制。包含 100 個專案、每專案 100 CU-hrs/月、每專案 1 GB 儲存空間、每專案 5 GB 出站流量、最大 2 CU (8 GB RAM)、無限團隊成員、5 GB Object Storage、Functions、AI Gateway、Realtime (Beta)、Managed Better Auth。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Neon 帳號",
+      "選擇 Free 方案",
+      "開始使用 Lakebase Postgres 及後端服務"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-22T14:06:25.871Z",
+    "lastVerified": "2026-12-22",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T14:05:20.911Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個長期無時間限制的免費使用額度方案，符合免費方案或額度的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$0\nBuild and learn free with no time limits and no credit card required.\nTry Neon\nLakebase Postgres\n100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nUnlimite",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "neon-pricing-20261222-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon 新創企業計畫",
+    "category": "vps-cloud",
+    "summary": "為早期新創企業提供最高 10 萬美元（$100k）的金額額度（credits）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是早期新創企業（Early-stage startups）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "確認符合早期新創企業資格",
+      "瀏覽相關頁面了解詳情（頁面提及 Learn more about Early-stage startups）"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-22T14:06:25.871Z",
+    "lastVerified": "2026-12-22",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-22T14:05:20.911Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確指出新創企業計畫提供最高 10 萬美元的額度（credits），屬於特定對象的金額額度優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "neon-pricing-20261222-3",
+    "sourceId": "neon-pricing",
+    "name": "Neon 開源專案計畫",
+    "category": "vps-cloud",
+    "summary": "為維護的開源專案提供贊助（Sponsorship）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是維護開源專案的項目。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "確認擁有開源專案",
+      "瀏覽相關頁面了解詳情（頁面提及 Learn more about Open source projects）"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-22T14:06:25.871Z",
+    "lastVerified": "2026-12-22",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gog-free-games-20261222-1",
+    "sourceId": "gog-free-games",
+    "name": "GOG 免費遊戲",
+    "category": "software",
+    "summary": "提供免費遊戲下載與遊玩",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往頁面",
+      "選擇標記為 Free 的遊戲"
+    ],
+    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-22T14:06:42.950Z",
+    "lastVerified": "2026-12-22",
+    "risks": "",
+    "status": "pending"
+  },
+  {
+    "id": "humble-bundle-20261222-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Choice 一年期冬季促銷",
+    "category": "software",
+    "summary": "使用代碼 WINTER26 可以 $114.99 購買 1 年的 Humble Choice 會員資格，包含 DOOM: The Dark Ages、Echo Point Nova 以及未來 11 個月的精選遊戲。此價格低於每月 $14.99 的標準月費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須在結帳時輸入代碼 WINTER26",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-25",
+    "ongoing": false,
+    "steps": [
+      "前往 Humble Bundle 網頁",
+      "選擇 Humble Choice 一年期訂閱",
+      "在代碼欄輸入 WINTER26"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-22T14:07:17.525Z",
+    "lastVerified": "2026-12-22",
+    "risks": "代碼有到期時間限制，逾期可能失效",
+    "status": "pending"
+  },
+  {
+    "id": "setapp-pricing-20261222-1",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 7天免費試用",
+    "category": "software",
+    "summary": "提供 7 天的免費試用期。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 Mac、Mac + iOS 或 Power User 方案",
+      "點擊「Start 7-day free trial」"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-22T14:07:34.985Z",
+    "lastVerified": "2026-12-22",
+    "risks": "試用期後可能自動轉為付費訂閱,取消或修改訂閱前需留意自動續約條款",
+    "status": "pending"
+  },
+  {
+    "id": "notion-pricing-20261222-1",
+    "sourceId": "notion-pricing",
+    "name": "Notion 免費方案",
+    "category": "software",
+    "summary": "Notion 提供免費方案，價格為每座位每月 0 美元，適用於個人組織個人專案與生活。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-22T14:07:52.438Z",
+    "lastVerified": "2026-12-22",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "notion-pricing-20261222-2",
+    "sourceId": "notion-pricing",
+    "name": "Notion 年繳促銷",
+    "category": "software",
+    "summary": "選擇年繳付款模式最高可節省 20% 費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "須選擇年繳（Pay yearly）付款方式。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-22T14:07:52.438Z",
     "lastVerified": "2026-12-22",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
