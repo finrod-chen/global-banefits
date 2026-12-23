@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T16:05:26.038Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T18:05:25.233Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -29,6 +29,6 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月度活躍用戶、500 MB 資料庫大小、共享 CPU、500 MB RAM、5 GB 出口流量、5 GB  | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算積分](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 等付費方案每月包含 $10 的計算積分，足以覆蓋一個 Micro 實例（$10）的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個 Micro 計算實例（通常價格為 $10/月）是免費的。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Porkbun 網域第一年年費促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域後綴（如 .xyz, .work, .one, .blog, .tech, .online, .dev, .app, .info,  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域第一年年費促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域後綴（如 .xyz, .work, .one, .blog, .tech, .online, .dev, .app, .info,  | 約 TWD 50（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域轉讓免費活動](https://porkbun.com/products/domains) | VPS/雲服務 | 部分網域轉讓費用為 $0.00，例如 .au 網域的轉讓費用為 $0.00。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .web 網域優先存取權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 的 .com 網域可免費獲得配對的 .web 網域保留權，並享有優先註冊權（Priority Access），該功能於 | 免費（價值視使用而定） | 2027-01-12 | 待核實 |
+| [Porkbun .web 網域優先存取權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 的 .com 網域可免費獲得配對的 .web 網域保留權，並享有優先註冊權（Priority Access），該功能於 | 免費（價值視使用而定） | 2027-01-12 | AI 預審通過 |

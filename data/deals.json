@@ -1896,415 +1896,6 @@
     }
   },
   {
-    "id": "setapp-pricing-20261223-1",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 7日免費試用",
-    "category": "software",
-    "summary": "所有付費方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇所需的訂閱方案（Mac, Mac + iOS, 或 Power User）",
-      "點擊「Start 7-day free trial」按鈕"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-23T04:07:20.252Z",
-    "lastVerified": "2026-12-23",
-    "risks": "免費試用結束後將自動轉為付費訂閱，除非手動取消,標註為「+ tax」，最終價格可能因稅務而異",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-23T08:05:24.002Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面顯示所有付費方案均提供「Start 7-day free trial」，符合免費試用的促銷類型。",
-      "passed": true,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save on apps with Setapp Membership\nGet hundreds of high-quality apps in one subscription. Pick your plan.\nShow AI plans\nSave up to 40% yearly\nMac\n$ 14.99 / mo\n+ tax, billed monthly\nStart 7-day free trial 1,000 AI credits",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Cancel anytime\nSecure payment encryption\n24/7 customer support",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "Mac\n$ 14.99 / mo\n+ tax, billed monthly",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 369,
-      "basis": "ai-estimate",
-      "note": "以7天免費試用期計算，假設選擇最低價的Mac方案（$14.99/月），換算成新台幣後為：14.99 USD × 32.75（保守匯率） × (7/30) 天 = 約 113 TWD。此估值僅反映最低方案7天的價值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "setapp-pricing-20261223-2",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 年繳折扣",
-    "category": "software",
-    "summary": "選擇年繳方式最高可節省 40% 費用（Save up to 40% yearly）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需選擇年繳計劃",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在定價頁面選擇年繳選項"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-23T04:07:20.252Z",
-    "lastVerified": "2026-12-23",
-    "risks": "年繳通常涉及一次性較大金額的支出",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-23T08:05:24.002Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "年繳比月繳便宜的常態定價策略。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save up to 40% yearly",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "null",
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": "null",
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "notion-pricing-20261223-1",
-    "sourceId": "notion-pricing",
-    "name": "Notion 免費方案",
-    "category": "software",
-    "summary": "提供每席位每月 0 美元的免費方案，包含有限的儲存空間（512 MB 文件儲存，單檔上傳限制 5 MB）、7 天頁面歷史記錄、10 位外部訪客、1 個 notion.site 網域名稱，以及 Notion AI 的有限試用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Notion 定價頁面",
-      "選擇 'Free' 方案",
-      "點擊 'Sign up' 建立帳號"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-23T04:07:38.653Z",
-    "lastVerified": "2026-12-23",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-23T08:05:24.002Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該項目描述的是 Notion 的免費方案（Free plan），提供零成本的基礎功能與有限額度，屬於免費額度類型。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "On the Free plan, you can upload images, videos and file attachments up to 5 MB each. Upgrade to a paid plan to upload files up to 5 GB each.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 14400,
-      "basis": "ai-estimate",
-      "note": "以同級付費方案（Plus, $10/seat/月）的市場定價作為參考基準，估算該免費額度相當於一年（12個月）的 Plus 方案價值：$10 x 12 = $120。換算成新台幣約為 $120 x 120 TWD/USD = 14,400 TWD。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "notion-pricing-20261223-2",
-    "sourceId": "notion-pricing",
-    "name": "Notion 年繳折扣促銷",
-    "category": "software",
-    "summary": "選擇年度付款方式可節省最多 20% 的費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在定價頁面選擇 'Pay yearly' 選項",
-      "選擇付費方案（Plus 或 Business）",
-      "完成付款"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-23T04:07:38.653Z",
-    "lastVerified": "2026-12-23",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-23T10:05:21.334Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面標示年度付款相較於月度付款可節省費用，屬於常態的定價折扣機制而非限時促銷。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save up to 20% with yearly",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 450,
-      "basis": "ai-estimate",
-      "note": "以 Plus 方案月繳 $10/座/月計算，年繳節省 20% 即為每年 $24/座，換算台幣約 450 元（匯率 1:18.75）。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "notion-pricing-20261223-3",
-    "sourceId": "notion-pricing",
-    "name": "Notion 自訂網域額外付費選項",
-    "category": "software",
-    "summary": "在付費方案中，連結自訂網域並移除 Notion 品牌標誌需額外付費：年繳為每網域每月 8 美元，月繳為每網域每月 10 美元。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是付費方案使用者",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "升級至 Plus 或 Business 方案",
-      "在自訂網域設定中付費連線"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-23T04:07:38.653Z",
-    "lastVerified": "2026-12-23",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-23T10:05:21.334Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出的是連結自訂網域的常規月費，而非限時優惠或折扣。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Connect a custom domain to your Site and remove Notion branding for $8/month/domain paid annually, or $10/month per domain paid monthly.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Turn on search engine indexing for any Site. Upgrade to a paid plan to customize your title and description metadata.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "copilot-plans-20261223-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot Copilot Fusion 限時折扣",
-    "category": "ai",
-    "summary": "Copilot Fusion 用量享 30% 折扣，有效期至 12 月 31 日",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 GitHub Copilot 方案頁面",
-      "啟用 Copilot Fusion 以享有 30% 折扣用量"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-23T06:06:57.874Z",
-    "lastVerified": "2026-12-23",
-    "risks": "折扣僅限 12 月 31 日前，逾期恢復原價",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-23T10:05:21.334Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面頂部明確標示「30% off」並註明期限「until Dec 31」，屬於限時折扣優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "30% off Copilot Fusion usage until Dec 31. Learn more",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "12"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 985,
-      "basis": "ai-estimate",
-      "note": "假設用戶使用最基礎的 $10 USD Pro 方案，節省 30% 即每月 $3 USD，一年 12 個月共 $36 USD，換算為 3.2 匯率約 NT$115。但若基於「保守估算一般使用者」，多數可能使用 Free 方案（不適用此折扣）或 Pro 方案。此處採用 Pro 方案年費 $120 USD 的 30% 折扣價值 $36 USD，換算約 NT$115。若考慮到 Pro+ 或 Max 使用者，價值會更高。為保守起見，且因 Free 方案包含 Copilot Fusion Standard 但折扣通常針對付費額度或特定用量，若用戶使用 Pro 方案，年省約 NT$115。若用戶使用 Pro",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "copilot-plans-20261223-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生優惠",
-    "category": "ai",
-    "summary": "經驗證的學生可存取 GitHub Copilot 學生方案",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為經驗證的學生",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "完成學生身分驗證",
-      "存取 GitHub Copilot 學生方案"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-23T06:06:57.874Z",
-    "lastVerified": "2026-12-23",
-    "risks": "學生身分驗證可能因畢業或資格外效而失效",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-23T10:05:21.334Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提及經驗證的學生可存取特定的學生方案，符合學生優惠之定義。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "aws-free-20261223-1",
     "sourceId": "aws-free",
     "name": "AWS 短期試用",
@@ -4061,7 +3652,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-23T16:06:46.761Z",
     "lastVerified": "2026-12-23",
     "risks": "標示為「first year」的優惠僅限第一年，後續續費將恢復原價（Regular Price）。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T18:05:25.233Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示多項網域有「1st Yr Sale」第一年期促銷價與原價對比。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".xyz\n2.04 first year sale\n$14.21 regular price",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 50,
+      "basis": "ai-estimate",
+      "note": "以摘要中最低價的 .xyz 網域為例，第一年期促銷價約 $2.04，換算成新台幣約 50 元（假設匯率 1 美元兌 25 新台幣）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20261223-2",
@@ -4090,7 +3707,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-23T16:06:46.761Z",
     "lastVerified": "2026-12-23",
     "risks": "僅適用於特定網域後綴，非所有網域轉讓均免費。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T18:05:25.233Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出 .au 網域轉讓費用為 $0.00，屬於免費額度或特殊定價。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$ 0.00",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261223-3",
@@ -4119,7 +3758,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-23T16:06:46.761Z",
     "lastVerified": "2026-12-23",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T18:05:25.233Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為針對持有特定網域（.com）使用者的專屬保留與優先註冊方案，屬於特定條件的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Own a .com at Porkbun? Its .web match is reserved for you. Priority Access opens January 12, 2027 at 04:00 UTC, before anyone else can register it.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Own a .com at Porkbun?",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Priority Access opens January 12, 2027 at 04:00 UTC",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gog-free-games-20261223-1",
@@ -4148,7 +3817,30 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-23T16:07:21.472Z",
     "lastVerified": "2026-12-23",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T18:05:25.233Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面為動態列表且無具體免費遊戲內容，僅顯示\"Free\"標籤與價格篩選器，無法確認具體優惠形式。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "提供價格範圍為 0 元的遊戲，標示為 \"Free\"。",
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gog-free-games-20261223-2",
@@ -4177,7 +3869,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-23T16:07:21.472Z",
     "lastVerified": "2026-12-23",
     "risks": "優惠為限時，需關注倒數計時。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T18:05:25.233Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提及「Welcome Offer」及「limited-time deals」，屬於新戶或特定用戶的限時優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Don’t miss your Welcome Offer! Start your game collection with these special limited-time deals!",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261223-1",
@@ -4208,7 +3927,47 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-23T16:07:58.364Z",
     "lastVerified": "2026-12-23",
     "risks": "代碼將於 2026 年 12 月 25 日 11:59 pm PT 過期。訂閱為常態付費服務，需留意自動續約條款（頁面提及可隨時跳過月份，但需確認是否自動續費，通常訂閱制皆為自動續約直到取消）。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T18:05:25.233Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠透過特定折扣代碼在規定的截止日期前提供低於常規價格的年度訂閱。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26\nRing in the new year with Doom: The Dark Ages, plus eight more great games in December, and 11 future months of Humble Choice.\nSave over the regular monthly price of $14.99 USD",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "179.88"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 5000,
+      "basis": "ai-estimate",
+      "note": "基於常規月費 14.99 美元，一年共 12 個月，總價值約 179.88 美元。按保守匯率 1 美元 ≈ 30 新台幣換算，約 5396 新台幣，取整為 5000 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "humble-bundle-20261223-2",
@@ -4238,6 +3997,162 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-23T16:07:58.364Z",
     "lastVerified": "2026-12-23",
     "risks": "節日促銷通常有時限，頁面未明確標示結束日期，建議儘早購買。價格可能隨時變動。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T18:05:25.233Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示「Humble Holidays Sale」並列出多款遊戲的限時折扣百分比與價格，屬於限時折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Humble Holidays Sale\nEnshrouded\n-20%\n$31.99\nWarhammer 40,000: Space Marine 2 - 2-Year Anniversary Edition\n-65%\n$42.00\nProbably Stolen - Cyberpunk Shopkeeper Sim\n-10%\n$17.99\nMicrosoft Flight Simulator 2024\n-30%\n$48.99\nRimWorld - Anomaly\n-15%",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "setapp-pricing-20261223-1",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 免費試用",
+    "category": "software",
+    "summary": "提供 7 天免費試用，試用期間包含 1,000 或 2,000 AI 積分（視方案而定）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 Mac、Mac + iOS 或 Power User 方案",
+      "點擊「Start 7-day free trial」"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-23T18:05:49.507Z",
+    "lastVerified": "2026-12-23",
+    "risks": "頁面標示可隨時取消（Cancel anytime），但未明確說明取消後是否自動轉為付費訂閱或需要綁定信用卡方可開始試用。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T18:05:25.233Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供 7 天免費試用，符合試用方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "notion-pricing-20261223-1",
+    "sourceId": "notion-pricing",
+    "name": "Notion 免費方案",
+    "category": "software",
+    "summary": "每席位每月 $0，提供有限儲存空間、AI 功能試用、基本表單與發布網頁等功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無",
+    "regions": [
+      "null"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點選「Sign up」註冊帳號"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-23T18:06:06.730Z",
+    "lastVerified": "2026-12-23",
+    "risks": "無",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261223-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 30% 折扣促銷",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用費用享 30% 折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "前往 GitHub Copilot 方案頁面",
+      "選擇包含 Copilot Fusion 的方案（如 Free 或付費方案）",
+      "使用 Copilot Fusion 功能即可自動適用折扣"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-23T18:07:31.948Z",
+    "lastVerified": "2026-12-23",
+    "risks": "折扣有期限，12月31日後可能恢復原價",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261223-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生方案",
+    "category": "ai",
+    "summary": "經驗證的學生可取得 GitHub Copilot 學生方案（頁面未明確標註免費，但提及可存取該方案）",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為經驗證的學生",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證",
+      "取得 GitHub Copilot 學生方案存取權限"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-23T18:07:31.948Z",
+    "lastVerified": "2026-12-23",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
   }
 ]
