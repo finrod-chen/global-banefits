@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T14:24:28.854Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T16:05:26.038Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,13 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月0美元，包含無限制API請求、每月50,000名活躍用戶、500MB資料庫大小、共享CPU與500MB RAM、5GB出站流量、5GB快 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 的 AWS 雲端額度（Credits） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域首年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域副標（TLD）提供首年優惠價格（1st Yr Sale!），例如：.inc 首年 $257.98（原價 $2,060.25）、.xy | 約 TWD 8,255（AI 估） | 長期活動 | AI 預審通過 |
-| [GOG Welcome Offer 限時折扣](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 新會員或特定用戶可見的限時特別折扣活動，提供遊戲組合包折扣（包含多個遊戲的折扣百分比）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG 免費遊戲清單](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | GOG 平台提供標價為 0 元（免費）的遊戲供用戶領取，屬於免費額度或免費方案的一種形式（透過過濾 priceRange=0,0 篩選）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Bundle WINTER26 一年期 Humble Choice 訂閱優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 以 114.99 美元獲得一年期的 Humble Choice 會員資格（相當於 12 個月的遊戲內容），比常規 | 約 TWD 3,680（AI 估） | 2026-12-25 | 待核實 |
-| [Humble Bundle Pay What You Want 慈善捆綁包](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍、軟體及音樂捆綁包提供「自願支付」（Pay What You Want）模式，價格起於 0 美元；購買部分捆綁包時，可選擇將部 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有付費方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用。 | 約 TWD 369（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方式最高可節省 40% 費用（Save up to 40% yearly）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每席位每月 0 美元的免費方案，包含有限的儲存空間（512 MB 文件儲存，單檔上傳限制 5 MB）、7 天頁面歷史記錄、10 位外部訪 | 約 TWD 14,400（AI 估） | 長期活動 | AI 預審通過 |
@@ -80,6 +73,17 @@
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用指定萬事達卡享最高 20% 現金回饋。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 綁定全支付並繳稅費，享 3% 全點回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡 Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣無上限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供100個專案、每月每專案100 CU-hr計算資源、1 GB儲存空間、5 GB出站流量。無需信用卡，無時間限制。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創公司方案](https://neon.com/pricing) | VPS/雲服務 | 針對早期階段新創公司，提供最高10萬美元的額度（credits）以加速上線。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡 Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣無上限。 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供100個專案、每月每專案100 CU-hr計算資源、1 GB儲存空間、5 GB出站流量。無需信用卡，無時間限制。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創公司方案](https://neon.com/pricing) | VPS/雲服務 | 針對早期階段新創公司，提供最高10萬美元的額度（credits）以加速上線。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供給合資格新創公司的 AWS 使用額度，最高可達 200,000 美元 (Up to $200K)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月度活躍用戶、500 MB 資料庫大小、共享 CPU、500 MB RAM、5 GB 出口流量、5 GB  | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算積分](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 等付費方案每月包含 $10 的計算積分，足以覆蓋一個 Micro 實例（$10）的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Supabase 付費方案首個實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個 Micro 計算實例（通常價格為 $10/月）是免費的。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Porkbun 網域第一年年費促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域後綴（如 .xyz, .work, .one, .blog, .tech, .online, .dev, .app, .info,  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域轉讓免費活動](https://porkbun.com/products/domains) | VPS/雲服務 | 部分網域轉讓費用為 $0.00，例如 .au 網域的轉讓費用為 $0.00。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun .web 網域優先存取權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 的 .com 網域可免費獲得配對的 .web 網域保留權，並享有優先註冊權（Priority Access），該功能於 | 免費（價值視使用而定） | 2027-01-12 | 待核實 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0 元的遊戲，標示為 "Free"。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG 歡迎優惠 (Welcome Offer)](https://www.gog.com/en) | 軟體/數位服務 | 新用戶或特定用戶可獲得限時特別折扣交易 (special limited-time deals)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 年費冬季優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用折扣代碼 WINTER26 購買一年的 Humble Choice 訂閱，價格為 114.99 美元。此價格包含 12 月的遊戲 DOO | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
+| [Humble 節日促銷 (Humble Holidays Sale)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣。包括：Enshrouded 折扣 20%（$31.99）、Warhammer 40,000: Space Marine 2 | 免費（價值視使用而定） | 長期活動 | 待核實 |
