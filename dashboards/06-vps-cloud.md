@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T06:35:14.317Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T08:05:24.002Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -34,4 +34,4 @@
 | [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段新創公司可獲得最高 $100,000 的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案贊助計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 的 AWS 雲端額度（Credits） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域首年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域副標（TLD）提供首年優惠價格（1st Yr Sale!），例如：.inc 首年 $257.98（原價 $2,060.25）、.xy | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域副標（TLD）提供首年優惠價格（1st Yr Sale!），例如：.inc 首年 $257.98（原價 $2,060.25）、.xy | 約 TWD 8,255（AI 估） | 長期活動 | AI 預審通過 |

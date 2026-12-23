@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T06:35:14.317Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T08:05:24.002Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,14 +45,14 @@
 | [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段新創公司可獲得最高 $100,000 的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案贊助計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 的 AWS 雲端額度（Credits） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域首年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域副標（TLD）提供首年優惠價格（1st Yr Sale!），例如：.inc 首年 $257.98（原價 $2,060.25）、.xy | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域副標（TLD）提供首年優惠價格（1st Yr Sale!），例如：.inc 首年 $257.98（原價 $2,060.25）、.xy | 約 TWD 8,255（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG Welcome Offer 限時折扣](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 新會員或特定用戶可見的限時特別折扣活動，提供遊戲組合包折扣（包含多個遊戲的折扣百分比）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG 免費遊戲清單](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | GOG 平台提供標價為 0 元（免費）的遊戲供用戶領取，屬於免費額度或免費方案的一種形式（透過過濾 priceRange=0,0 篩選）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle WINTER26 一年期 Humble Choice 訂閱優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 以 114.99 美元獲得一年期的 Humble Choice 會員資格（相當於 12 個月的遊戲內容），比常規 | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
+| [GOG 免費遊戲清單](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | GOG 平台提供標價為 0 元（免費）的遊戲供用戶領取，屬於免費額度或免費方案的一種形式（透過過濾 priceRange=0,0 篩選）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle WINTER26 一年期 Humble Choice 訂閱優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 以 114.99 美元獲得一年期的 Humble Choice 會員資格（相當於 12 個月的遊戲內容），比常規 | 約 TWD 3,680（AI 估） | 2026-12-25 | 待核實 |
 | [Humble Bundle Pay What You Want 慈善捆綁包](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍、軟體及音樂捆綁包提供「自願支付」（Pay What You Want）模式，價格起於 0 美元；購買部分捆綁包時，可選擇將部 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有付費方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有付費方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用。 | 約 TWD 369（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方式最高可節省 40% 費用（Save up to 40% yearly）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每席位每月 0 美元的免費方案，包含有限的儲存空間（512 MB 文件儲存，單檔上傳限制 5 MB）、7 天頁面歷史記錄、10 位外部訪 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每席位每月 0 美元的免費方案，包含有限的儲存空間（512 MB 文件儲存，單檔上傳限制 5 MB）、7 天頁面歷史記錄、10 位外部訪 | 約 TWD 14,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 年繳折扣促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年度付款方式可節省最多 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 自訂網域額外付費選項](https://www.notion.com/pricing) | 軟體/數位服務 | 在付費方案中，連結自訂網域並移除 Notion 品牌標誌需額外付費：年繳為每網域每月 8 美元，月繳為每網域每月 10 美元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 折扣，有效期至 12 月 31 日 | 免費（價值視使用而定） | 長期活動 | 待核實 |

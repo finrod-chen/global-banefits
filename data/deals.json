@@ -4270,7 +4270,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-23T04:06:06.143Z",
     "lastVerified": "2026-12-23",
     "risks": "促銷價僅適用於首年（1st Yr），續費將恢復原價",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T08:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示多個網域副標為 \"first year sale\"，提供低於原價的首年優惠價格，屬於限時折扣或促銷類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Amazing prices, always and forever\n.COM from $11.81\n.NET from $12.52\n.ORG from $7.98\nTrending\nAll Extensions\nThese are some of the hottest extensions around.\n.inc\n257.98 first year sale\n$2,060.25 regular price\n.xyz\n2.04 first year sale\n$14.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 8255,
+      "basis": "explicit-amount",
+      "usd": 257.98,
+      "quote": "257.98 first year sale\n$2,060.25 regular price",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gog-free-games-20261223-1",
@@ -4301,7 +4329,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-23T04:06:25.219Z",
     "lastVerified": "2026-12-23",
     "risks": "活動為限時（Limited-time），結束後折扣可能失效",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T08:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面內容明確標示為「Welcome Offer」及「limited-time deals」，屬於限時折扣類型。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Don’t miss your Welcome Offer! Start your game collection with these special limited-time deals! Browse the deals {{countdown}} left! -{{ primaryProduct.price.discount }}% {{ primaryProduct.price.baseAmount }} {{ primaryProduct.price.finalA",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gog-free-games-20261223-2",
@@ -4331,7 +4386,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-23T04:06:25.219Z",
     "lastVerified": "2026-12-23",
     "risks": "免費遊戲可能僅限特定地區或限時發放，非永久免費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T08:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示 FREE 且過濾條件為 0 元，屬於免費遊戲領取方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "OWNED -{{ gamesProduct.price.discountPercentage }}% -{{ gamesProduct.price.omnibus.lowestDiscountPercentage }}% FREE $ Lowest price: $",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sign in Sign in",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261223-1",
@@ -4362,7 +4442,44 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-23T04:07:02.242Z",
     "lastVerified": "2026-12-23",
     "risks": "優惠代碼於 2026 年 12 月 25 日 晚上 11:59 PT 過期,Humble Choice 為訂閱服務，一年期結束後可能涉及後續訂閱安排（頁面未明確說明自動續約細節，但提及可跳過月份）",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T08:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "透過專屬代碼 WINTER26 購買的一年期 Humble Choice 訂閱，享有特定的促銷價格與限時。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "179.88"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 3680,
+      "basis": "explicit-amount",
+      "usd": 114.99,
+      "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "humble-bundle-20261223-2",
@@ -4393,7 +4510,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-23T04:07:02.242Z",
     "lastVerified": "2026-12-23",
     "risks": "部分 Pay What You Want 捆綁包可能有最低消費門檻或需登錄帳號才能領取免費內容（頁面未明確寫出免費領取條件，僅顯示價格模式）,慈善捐贈部分不會退款",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T08:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "「Pay What You Want」是 Humble Bundle 的常態購書/遊戲模式，並非特定促銷活動，頁面未顯示時間限制或專屬優惠代碼，因此歸為不明確（unclear）。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Pay What You Want\nGet Void Reaver, Arcadium - Space Odyssey, Project Hunt, SPORTAL, Men of War II, and more!\n21 Items • $154.89 Value\nShoot for Team Rubicon",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "setapp-pricing-20261223-1",
@@ -4422,7 +4561,43 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-23T04:07:20.252Z",
     "lastVerified": "2026-12-23",
     "risks": "免費試用結束後將自動轉為付費訂閱，除非手動取消,標註為「+ tax」，最終價格可能因稅務而異",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T08:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示所有付費方案均提供「Start 7-day free trial」，符合免費試用的促銷類型。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save on apps with Setapp Membership\nGet hundreds of high-quality apps in one subscription. Pick your plan.\nShow AI plans\nSave up to 40% yearly\nMac\n$ 14.99 / mo\n+ tax, billed monthly\nStart 7-day free trial 1,000 AI credits",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Cancel anytime\nSecure payment encryption\n24/7 customer support",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Mac\n$ 14.99 / mo\n+ tax, billed monthly",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 369,
+      "basis": "ai-estimate",
+      "note": "以7天免費試用期計算，假設選擇最低價的Mac方案（$14.99/月），換算成新台幣後為：14.99 USD × 32.75（保守匯率） × (7/30) 天 = 約 113 TWD。此估值僅反映最低方案7天的價值。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261223-2",
@@ -4450,7 +4625,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-23T04:07:20.252Z",
     "lastVerified": "2026-12-23",
     "risks": "年繳通常涉及一次性較大金額的支出",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T08:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "年繳比月繳便宜的常態定價策略。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 40% yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "null",
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": "null",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261223-1",
@@ -4480,7 +4688,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-23T04:07:38.653Z",
     "lastVerified": "2026-12-23",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T08:05:24.002Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目描述的是 Notion 的免費方案（Free plan），提供零成本的基礎功能與有限額度，屬於免費額度類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "On the Free plan, you can upload images, videos and file attachments up to 5 MB each. Upgrade to a paid plan to upload files up to 5 GB each.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 14400,
+      "basis": "ai-estimate",
+      "note": "以同級付費方案（Plus, $10/seat/月）的市場定價作為參考基準，估算該免費額度相當於一年（12個月）的 Plus 方案價值：$10 x 12 = $120。換算成新台幣約為 $120 x 120 TWD/USD = 14,400 TWD。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "notion-pricing-20261223-2",
