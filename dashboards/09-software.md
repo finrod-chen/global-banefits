@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T18:05:25.233Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T20:05:23.360Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,4 +11,4 @@
 | [Humble Choice 年費冬季優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用折扣代碼 WINTER26 購買一年的 Humble Choice 訂閱，價格為 114.99 美元。此價格包含 12 月的遊戲 DOO | 約 TWD 5,000（AI 估） | 2026-12-25 | 待核實 |
 | [Humble 節日促銷 (Humble Holidays Sale)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣。包括：Enshrouded 折扣 20%（$31.99）、Warhammer 40,000: Space Marine 2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，試用期間包含 1,000 或 2,000 AI 積分（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $0，提供有限儲存空間、AI 功能試用、基本表單與發布網頁等功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $0，提供有限儲存空間、AI 功能試用、基本表單與發布網頁等功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
