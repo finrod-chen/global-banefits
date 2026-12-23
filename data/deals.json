@@ -4744,7 +4744,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-23T04:07:38.653Z",
     "lastVerified": "2026-12-23",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T10:05:21.334Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面標示年度付款相較於月度付款可節省費用，屬於常態的定價折扣機制而非限時促銷。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 450,
+      "basis": "ai-estimate",
+      "note": "以 Plus 方案月繳 $10/座/月計算，年繳節省 20% 即為每年 $24/座，換算台幣約 450 元（匯率 1:18.75）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "notion-pricing-20261223-3",
@@ -4773,7 +4801,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-23T04:07:38.653Z",
     "lastVerified": "2026-12-23",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T10:05:21.334Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是連結自訂網域的常規月費，而非限時優惠或折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Connect a custom domain to your Site and remove Notion branding for $8/month/domain paid annually, or $10/month per domain paid monthly.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Turn on search engine indexing for any Site. Upgrade to a paid plan to customize your title and description metadata.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "copilot-plans-20261223-1",
@@ -4802,7 +4857,37 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-23T06:06:57.874Z",
     "lastVerified": "2026-12-23",
     "risks": "折扣僅限 12 月 31 日前，逾期恢復原價",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T10:05:21.334Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面頂部明確標示「30% off」並註明期限「until Dec 31」，屬於限時折扣優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31. Learn more",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "12"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 985,
+      "basis": "ai-estimate",
+      "note": "假設用戶使用最基礎的 $10 USD Pro 方案，節省 30% 即每月 $3 USD，一年 12 個月共 $36 USD，換算為 3.2 匯率約 NT$115。但若基於「保守估算一般使用者」，多數可能使用 Free 方案（不適用此折扣）或 Pro 方案。此處採用 Pro 方案年費 $120 USD 的 30% 折扣價值 $36 USD，換算約 NT$115。若考慮到 Pro+ 或 Max 使用者，價值會更高。為保守起見，且因 Free 方案包含 Copilot Fusion Standard 但折扣通常針對付費額度或特定用量，若用戶使用 Pro 方案，年省約 NT$115。若用戶使用 Pro",
+      "confidence": "medium"
+    }
   },
   {
     "id": "copilot-plans-20261223-2",
@@ -4831,6 +4916,31 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-23T06:06:57.874Z",
     "lastVerified": "2026-12-23",
     "risks": "學生身分驗證可能因畢業或資格外效而失效",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T10:05:21.334Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提及經驗證的學生可存取特定的學生方案，符合學生優惠之定義。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   }
 ]
