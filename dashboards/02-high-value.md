@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T04:05:22.051Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T06:05:23.921Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -70,13 +70,13 @@
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡繳學費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 約 TWD 50（AI 估） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山JCB卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Droplets 免費外傳數據額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的外傳數據傳輸，起點為每月 500 GiB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山JCB卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂日本飯店最高享14%折扣 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
+| [玉山Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Droplets 免費外傳數據額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的外傳數據傳輸，起點為每月 500 GiB。 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 提供免費的控制平面（free control plane）以及免費的頻寬額度（free bandwidth allow | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Functions 免費運算額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月免費提供 90,000 GiB-seconds 的運算額度，且函式呼叫次數沒有額外收費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立不限數量的 VPC 無額外費用；數據中心內的 VPC 內部流量免費；Ingress 數據傳輸免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 平台免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費建立 3 個靜態網站、免費 DNS 管理、免費容器登錄中心（1 個 repository 與 500 MiB 儲存空間）、免費雲防火 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 平台免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費建立 3 個靜態網站、免費 DNS 管理、免費容器登錄中心（1 個 repository 與 500 MiB 儲存空間）、免費雲防火 | 約 TWD 160（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 個免費的 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳單團隊每月包含 5 GB 的Logs 和 Traces 免費額度；平台指標（儀表板與警報）免費使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month equivalents 及 100,000 次成功的檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -96,3 +96,5 @@
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每席位每月 0 美元的免費方案，包含有限的儲存空間（512 MB 文件儲存，單檔上傳限制 5 MB）、7 天頁面歷史記錄、10 位外部訪 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年度付款方式可節省最多 20% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 自訂網域額外付費選項](https://www.notion.com/pricing) | 軟體/數位服務 | 在付費方案中，連結自訂網域並移除 Notion 品牌標誌需額外付費：年繳為每網域每月 8 美元，月繳為每網域每月 10 美元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 折扣，有效期至 12 月 31 日 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T04:05:22.051Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T06:05:23.921Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -20,11 +20,11 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次呼叫 10 毫秒 CPU 時間，1 GB 儲存空間 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間、100 萬次 Class A 操作、1000 萬次 Class B 操作，無出口流量費 | 約 TWD 1,450（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 專用伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Droplets 免費外傳數據額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的外傳數據傳輸，起點為每月 500 GiB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Droplets 免費外傳數據額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的外傳數據傳輸，起點為每月 500 GiB。 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 提供免費的控制平面（free control plane）以及免費的頻寬額度（free bandwidth allow | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Functions 免費運算額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月免費提供 90,000 GiB-seconds 的運算額度，且函式呼叫次數沒有額外收費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立不限數量的 VPC 無額外費用；數據中心內的 VPC 內部流量免費；Ingress 數據傳輸免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 平台免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費建立 3 個靜態網站、免費 DNS 管理、免費容器登錄中心（1 個 repository 與 500 MiB 儲存空間）、免費雲防火 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 平台免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費建立 3 個靜態網站、免費 DNS 管理、免費容器登錄中心（1 個 repository 與 500 MiB 儲存空間）、免費雲防火 | 約 TWD 160（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 個免費的 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳單團隊每月包含 5 GB 的Logs 和 Traces 免費額度；平台指標（儀表板與警報）免費使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month equivalents 及 100,000 次成功的檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
