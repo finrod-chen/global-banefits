@@ -1,10 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T12:05:21.987Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T14:05:22.745Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [RackNerd 專用伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Bitget Playbook AI 存款返現優惠](https://www.bitget.com/support/sections/360007868532) | Crypto | 總額 100 萬 USDT 獎勵池，存款享 100% 返現禮券 (1M USDT Up for Grabs + 100% Deposit C | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate 新戶註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Collectibles 首購獎勵](https://www.gate.com/announcements) | Crypto | 首個 Collectibles 包裹最高可獲得 1,000 USDT 現金獎勵。 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -57,7 +56,11 @@
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路出站流量（北美/歐洲 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 請求、每日 13,000 GB-s 持續時間、每日 50M SQL 讀取、每日 100K SQL 寫入、5 GB 儲存 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器小時，3 個並行瀏覽器。 | 約 TWD 4,450（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100k 請求，每次調用 10 ms CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存、100 萬次標準 Class A 操作、1000 萬次標準 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 月費 $0，提供有限的 AI 使用量、有限的聊天請求、有限的 Grok Build agent 請求，以及 X 平台的貼文、回覆與追蹤功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Grok 網頁/行動版免費試玩](https://cursor.com/pricing) | AI 工具 | 在網頁、iOS 和 Android 上免費試用 Grok 聊天功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100k 請求，每次調用 10 ms CPU 時間，1 GB 儲存空間。 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存、100 萬次標準 Class A 操作、1000 萬次標準 Class B 操作。 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
+| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 月費 $0，提供有限的 AI 使用量、有限的聊天請求、有限的 Grok Build agent 請求，以及 X 平台的貼文、回覆與追蹤功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Grok 網頁/行動版免費試玩](https://cursor.com/pricing) | AI 工具 | 在網頁、iOS 和 Android 上免費試用 Grok 聊天功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [KuCoin Earn Wednesday Week 143](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、CFX、ATOM 最高可獲得 19% APR 年化報酬 | 約 TWD 57,450（AI 估） | 長期活動 | AI 預審通過 |
+| [KuCoin NewEra (NEA) Listing Campaign](https://www.kucoin.com/announcement) | Crypto | 新幣 NewEra (NEA) 上幣活動，總計 27,000,000 枚 NEA 贈送 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd 專屬伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI，所有專屬伺服器（dedicated servers）終身享有 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供 VPS 特價套餐，1 GB RAM 方案年費 $21.99（20 GB SSD, 3 TB 流量），2 GB RAM 方案年費 $35 | 免費（價值視使用而定） | 長期活動 | 待核實 |

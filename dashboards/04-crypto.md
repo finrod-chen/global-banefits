@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T12:05:21.987Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T14:05:22.745Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,3 +24,5 @@
 | [Gate CFD Gold 空投](https://www.gate.com/announcements) | Crypto | CFD 黃金空投活動，總獎勵價值 640,000 USDx，每位交易者最高可獲 3,435 USDx。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate ETF 歡迎回歸獎勵](https://www.gate.com/announcements) | Crypto | 首次交易獎勵 10 USDT，總計最高可獲得 130 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate AI Spotlight 期貨挑戰](https://www.gate.com/announcements) | Crypto | 交易 ANT 貨幣以分享 65,000 USDT 獎金池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Earn Wednesday Week 143](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、CFX、ATOM 最高可獲得 19% APR 年化報酬 | 約 TWD 57,450（AI 估） | 長期活動 | AI 預審通過 |
+| [KuCoin NewEra (NEA) Listing Campaign](https://www.kucoin.com/announcement) | Crypto | 新幣 NewEra (NEA) 上幣活動，總計 27,000,000 枚 NEA 贈送 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

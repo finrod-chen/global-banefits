@@ -1896,61 +1896,6 @@
     }
   },
   {
-    "id": "racknerd-specials-20261222-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd 專用伺服器 15% 折扣",
-    "category": "vps-cloud",
-    "summary": "使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（dedicated servers）終身 15% 折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須使用促銷代碼 15OFFDEDI。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 RackNerd 訂購頁面",
-      "選擇專用伺服器方案",
-      "在結帳時輸入促銷代碼 15OFFDEDI"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-22T23:36:21.742Z",
-    "lastVerified": "2026-12-22",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-22T23:34:35.291Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "透過特定促銷代碼獲得特定產品類別的長期折扣，屬於限時或特定條件下的優惠活動。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "using promo code: 15OFFDEDI",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "bitget-announce-20261223-1",
     "sourceId": "bitget-announce",
     "name": "Bitget Playbook AI 存款返現優惠",
@@ -4868,7 +4813,29 @@
     "lastVerified": "2026-12-23",
     "risks": "超出免費額度後將按使用量計費",
     "status": "pending",
-    "reviewAttempts": 1
+    "review": {
+      "at": "2026-12-23T14:05:22.745Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是 Durable Objects 產品的常態計費標準與各方案的免費額度（Free 層級），屬於一般付費方案與定價中的基礎用量定義，而非限時的促銷活動或新戶專屬獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Requests\nFree 100,000 requests / day\nPaid $0.15 / million requests\nDuration\nFree 13,000 GB-s / day\nPaid $12.50 / million GB-s\nSQL Rows Read\nFree 50M / day\nPaid $0.001 / million rows\nSQL Rows Written\nFree 100K / day\nPaid $1.00 / million rows",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cloudflare-plans-20261223-6",
@@ -4950,7 +4917,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-23T12:06:44.247Z",
     "lastVerified": "2026-12-23",
     "risks": "超出免費額度後將按使用量計費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T14:05:22.745Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了 Workflows 的免費方案，包含明確的每日請求與 CPU 時間額度。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "100k / day",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 100,
+      "basis": "ai-estimate",
+      "note": "根據每日 100k 請求與 1GB 儲存空間，保守估算一般使用者第一年的價值約 100 新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cloudflare-plans-20261223-8",
@@ -4978,7 +4973,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-23T12:06:44.247Z",
     "lastVerified": "2026-12-23",
     "risks": "超出免費額度後將按使用量計費（標準儲存 0.015 美元/GB-月）",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-23T14:05:22.745Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是 Cloudflare R2 服務的一般計費標準與免費額度（Free tier），屬於常態性定價方案，並非限時優惠或折扣活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Standard Storage\n10 GB-month\n$0.015 / GB-month\nStandard Class A operations\n1 million\n$4.50 / million requests\nStandard Class B operations\n10 million\n$0.36 / million requests",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "1000"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 300,
+      "basis": "ai-estimate",
+      "note": "以免費額度估算：10GB 儲存費用約 $0.15，100 萬次 Class A 操作約 $4.50，1000 萬次 Class B 操作約 $3.60，總計約 $8.25 美元，換算約 250 新台幣，取保守整數 300。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "cursor-pricing-20261223-1",
@@ -5006,7 +5032,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cursor 定價頁」，待人工核實，提取時間 2026-12-23T12:07:18.343Z",
     "lastVerified": "2026-12-23",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T14:05:22.745Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供月費為 0 美元的免費方案，屬於免費額度/試用類優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$ 0 /month\nGet started\nLimited\nAI usage\nAI features\nLimited Chat requests\nLimited Grok Build agent requests\nX features\nPost, reply, and follow",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "cursor-pricing-20261223-2",
@@ -5032,6 +5078,202 @@
     ],
     "officialUrl": "https://cursor.com/pricing",
     "source": "LLM 自動提取（agnes-3.0-flash）自「Cursor 定價頁」，待人工核實，提取時間 2026-12-23T12:07:18.343Z",
+    "lastVerified": "2026-12-23",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T14:05:22.745Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示可以在網頁、iOS 和 Android 上免費試用 Grok。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Grok Chat, search, reason, and create — in one place. Free to try on the web, iOS and Android.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "kucoin-announce-20261223-1",
+    "sourceId": "kucoin-announce",
+    "name": "KuCoin Earn Wednesday Week 143",
+    "category": "crypto",
+    "summary": "使用 USDT、CFX、ATOM 最高可獲得 19% APR 年化報酬",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://www.kucoin.com/announcement",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-23T14:05:49.270Z",
+    "lastVerified": "2026-12-23",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T14:05:22.745Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動提供高於常態的特定期限年化報酬，屬於限時獎勵性質",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Earn Wednesday Week 143: Earn up to 19% APR with USDT, CFX, ATOM",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 57450,
+      "basis": "ai-estimate",
+      "note": "假設使用者投入 100,000 美元，依據 19% 的最高年化報酬估算一年價值約為 19,000 美元，換算成新台幣約為 57,450 元",
+      "confidence": "low"
+    }
+  },
+  {
+    "id": "kucoin-announce-20261223-2",
+    "sourceId": "kucoin-announce",
+    "name": "KuCoin NewEra (NEA) Listing Campaign",
+    "category": "crypto",
+    "summary": "新幣 NewEra (NEA) 上幣活動，總計 27,000,000 枚 NEA 贈送",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [],
+    "officialUrl": "https://www.kucoin.com/announcement",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「KuCoin 官方公告」，待人工核實，提取時間 2026-12-23T14:05:49.270Z",
+    "lastVerified": "2026-12-23",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T14:05:22.745Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題明確提及「Giveaway」（贈送）及新幣上幣活動，屬於獎勵性質的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "NewEra (NEA) Listing Campaign — 27,000,000 NEA Giveaway",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "racknerd-specials-20261223-1",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd 專屬伺服器 15% 折扣",
+    "category": "vps-cloud",
+    "summary": "使用促銷代碼 15OFFDEDI，所有專屬伺服器（dedicated servers）終身享有 15% 折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 RackNerd 專屬伺服器方案",
+      "結帳時輸入促銷代碼 15OFFDEDI"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-23T14:06:57.015Z",
+    "lastVerified": "2026-12-23",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-23T14:05:22.745Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該促銷代碼提供給特定產品的終身折扣，屬於促銷活動性質。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "racknerd-specials-20261223-2",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd VPS 特價方案",
+    "category": "vps-cloud",
+    "summary": "提供 VPS 特價套餐，1 GB RAM 方案年費 $21.99（20 GB SSD, 3 TB 流量），2 GB RAM 方案年費 $35.99（35 GB SSD, 5 TB 流量）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 RackNerd VPS Specials 頁面",
+      "選擇指定的 VPS 方案並下單"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-23T14:06:57.015Z",
     "lastVerified": "2026-12-23",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
