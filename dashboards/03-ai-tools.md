@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T10:05:21.334Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T12:05:21.987Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,3 +26,5 @@
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享 30% 折扣，有效期至 12 月 31 日 | 約 TWD 985（AI 估） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生優惠](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 月費 $0，提供有限的 AI 使用量、有限的聊天請求、有限的 Grok Build agent 請求，以及 X 平台的貼文、回覆與追蹤功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Grok 網頁/行動版免費試玩](https://cursor.com/pricing) | AI 工具 | 在網頁、iOS 和 Android 上免費試用 Grok 聊天功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
