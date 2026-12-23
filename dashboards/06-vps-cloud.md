@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T02:05:23.204Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T04:05:22.051Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,10 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [Porkbun 網域 1 年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供多種網域（如 .xyz, .club, .blog, .tech, .online, .lat, .homes, .my 等）的首年註冊 | 約 TWD 65（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Founders 自創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 5,000 美元 AWS Activate Credits（起始為 1,000 美元，部分參與者可能符合額外額度至 5,000  | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Activate Portfolio Pre-Series B 額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 最高可獲得 200,000 美元 AWS Activate Credits。 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS Credits for AI Startups](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供 200,000 美元以上的 AWS Credits（額度視工作負載規模而定，曾部署給從數千到數百萬的創業者）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 0 美元，包含無限 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、Web 應用程式防火牆（WAF）、角色基於的帳戶控制及 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久 0 美元，支援 50 名使用者，提供社群論壇與 Discord 支援，標準日誌保留最長 24 小時。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次請求 CPU 時間 10 毫秒 | 約 TWD 350（AI 估） | 長期活動 | 待核實 |
@@ -37,3 +33,5 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費額度包含：100 個專案、每個專案每月 100 CU-hr 運算資源、每個專案 1 GB 儲存空間、每個專案 5 GB 外掛流量、最 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段新創公司可獲得最高 $100,000 的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源專案贊助計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 的 AWS 雲端額度（Credits） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域副標（TLD）提供首年優惠價格（1st Yr Sale!），例如：.inc 首年 $257.98（原價 $2,060.25）、.xy | 免費（價值視使用而定） | 長期活動 | 待核實 |
