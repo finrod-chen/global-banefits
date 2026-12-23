@@ -1,12 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-23T06:05:23.921Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-23T06:35:14.317Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 註冊並開啟 Wise 帳戶免費，無月費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯出金額超過 20,000 GBP 或等值貨幣時，Wise 將對其手續費進行折扣。 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Wise Assets 存款回報](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 服務，可為日常餘額賺取 3.47% 的可變利率。 | 約 TWD 2,100（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 0 美元，包含無限 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、Web 應用程式防火牆（WAF）、角色基於的帳戶控制及 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久 0 美元，支援 50 名使用者，提供社群論壇與 Discord 支援，標準日誌保留最長 24 小時。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求，每次請求 CPU 時間 10 毫秒 | 約 TWD 350（AI 估） | 長期活動 | 待核實 |
@@ -40,12 +37,12 @@
 | [DigitalOcean VPC 免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立不限數量的 VPC 無額外費用；數據中心內的 VPC 內部流量免費；Ingress 數據傳輸免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 平台免費功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含免費建立 3 個靜態網站、免費 DNS 管理、免費容器登錄中心（1 個 repository 與 500 MiB 儲存空間）、免費雲防火 | 約 TWD 160（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Uptime Monitoring 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 個免費的 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳單團隊每月包含 5 GB 的Logs 和 Traces 免費額度；平台指標（儀表板與警報）免費使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Insights 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳單團隊每月包含 5 GB 的Logs 和 Traces 免費額度；平台指標（儀表板與警報）免費使用。 | 約 TWD 2,400（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month equivalents 及 100,000 次成功的檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Managed Databases 免費備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | Managed Databases 提供免費的每日備份（Free daily backups）及自動故障轉移。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月0美元，包含無限制API請求、每月50,000名活躍用戶、500MB資料庫大小、共享CPU與500MB RAM、5GB出站流量、5GB快 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費額度包含：100 個專案、每個專案每月 100 CU-hr 運算資源、每個專案 1 GB 儲存空間、每個專案 5 GB 外掛流量、最 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段新創公司可獲得最高 $100,000 的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月0美元，包含無限制API請求、每月50,000名活躍用戶、500MB資料庫大小、共享CPU與500MB RAM、5GB出站流量、5GB快 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費額度包含：100 個專案、每個專案每月 100 CU-hr 運算資源、每個專案 1 GB 儲存空間、每個專案 5 GB 外掛流量、最 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創公司計畫](https://neon.com/pricing) | VPS/雲服務 | 早期階段新創公司可獲得最高 $100,000 的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案贊助計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 $200,000 的 AWS 雲端額度（Credits） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域首年促銷價](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域副標（TLD）提供首年優惠價格（1st Yr Sale!），例如：.inc 首年 $257.98（原價 $2,060.25）、.xy | 免費（價值視使用而定） | 長期活動 | 待核實 |
