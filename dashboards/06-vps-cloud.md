@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T10:05:25.281Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T12:05:23.606Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供符合資格的啟動公司最多 200,000 美元的雲端資源額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon Free 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，不限專案數量限制，無需信用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最多 100k 美金的額度 (credits) 給早期新創企業。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費工具與功能](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email Forwarding、免費 WHOIS Privacy、免費 SSL Certificates、免費 URL Forw | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費工具與功能](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email Forwarding、免費 WHOIS Privacy、免費 SSL Certificates、免費 URL Forw | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種頂級網域（如 .xyz, .work, .blog, .tech, .app 等）提供首年低價優惠，價格遠低於常規價。例如 .xyz 首 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun .com 網域 .web 優先註冊權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 上的 .com 網域用戶，其對應的 .web 網域已被保留，並可在 2027 年 1 月 12 日 04:00 UTC | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 名月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出站流量、5 GB 快取出站流量、1 GB 檔 | 免費（價值視使用而定） | 長期活動 | 待核實 |

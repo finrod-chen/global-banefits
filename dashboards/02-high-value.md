@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T10:05:25.281Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T12:05:23.606Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -90,14 +90,14 @@
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供符合資格的啟動公司最多 200,000 美元的雲端資源額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon Free 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，不限專案數量限制，無需信用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最多 100k 美金的額度 (credits) 給早期新創企業。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費工具與功能](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email Forwarding、免費 WHOIS Privacy、免費 SSL Certificates、免費 URL Forw | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費工具與功能](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email Forwarding、免費 WHOIS Privacy、免費 SSL Certificates、免費 URL Forw | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種頂級網域（如 .xyz, .work, .blog, .tech, .app 等）提供首年低價優惠，價格遠低於常規價。例如 .xyz 首 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun .com 網域 .web 優先註冊權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 上的 .com 網域用戶，其對應的 .web 網域已被保留，並可在 2027 年 1 月 12 日 04:00 UTC | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice 一年訂閱限時優惠 (WINTER26)](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 以 $114.99 購買一年 Humble Choice 訂閱（原月費 $14.99）。包含 DOOM: The | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
-| [Humble Bundle 自願付酬 (Pay What You Want) 機制](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體捆绑包（如 Unity 2026 Mega Bundle、Indie Metroidvania Mayhem 等）提供「 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Holidays Sale 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣促銷，例如 Enshrouded (-20%, $31.99), Hollow Knight: Silksong (-2 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案（頁面未提供具體金額或額度差異，僅提及資格）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間可獲得 1,000 點 AI 積分（Mac 與 Mac + iOS 方案）或 2,000 點 AI 積分（P | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 一年訂閱限時優惠 (WINTER26)](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 以 $114.99 購買一年 Humble Choice 訂閱（原月費 $14.99）。包含 DOOM: The | 約 TWD 5,350（AI 估） | 2026-12-25 | AI 預審通過 |
+| [Humble Bundle 自願付酬 (Pay What You Want) 機制](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體捆绑包（如 Unity 2026 Mega Bundle、Indie Metroidvania Mayhem 等）提供「 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Holidays Sale 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣促銷，例如 Enshrouded (-20%, $31.99), Hollow Knight: Silksong (-2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案（頁面未提供具體金額或額度差異，僅提及資格）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間可獲得 1,000 點 AI 積分（Mac 與 Mac + iOS 方案）或 2,000 點 AI 積分（P | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每個座位每月 0 美元，包含 512 MB 檔案儲存空間、最多 5 MB 的單個檔案上傳限制、7 天頁面歷史記錄、有限量的 AI 試用額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可享 20% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 名月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出站流量、5 GB 快取出站流量、1 GB 檔 | 免費（價值視使用而定） | 長期活動 | 待核實 |

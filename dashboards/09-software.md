@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T10:05:25.281Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T12:05:23.606Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -15,9 +15,9 @@
 | [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 在超過 25 種網域後綴（如 .live, .studio, .software, .app, .dev 等）中選擇一個免費網域。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
 | [Datadog Pro 學生方案](https://education.github.com/pack) | 軟體/數位服務 | Datadog Pro 帳戶（包含 10 台伺服器）免費使用 2 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice 一年訂閱限時優惠 (WINTER26)](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 以 $114.99 購買一年 Humble Choice 訂閱（原月費 $14.99）。包含 DOOM: The | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
-| [Humble Bundle 自願付酬 (Pay What You Want) 機制](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體捆绑包（如 Unity 2026 Mega Bundle、Indie Metroidvania Mayhem 等）提供「 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Holidays Sale 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣促銷，例如 Enshrouded (-20%, $31.99), Hollow Knight: Silksong (-2 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間可獲得 1,000 點 AI 積分（Mac 與 Mac + iOS 方案）或 2,000 點 AI 積分（P | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 一年訂閱限時優惠 (WINTER26)](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 以 $114.99 購買一年 Humble Choice 訂閱（原月費 $14.99）。包含 DOOM: The | 約 TWD 5,350（AI 估） | 2026-12-25 | AI 預審通過 |
+| [Humble Bundle 自願付酬 (Pay What You Want) 機制](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體捆绑包（如 Unity 2026 Mega Bundle、Indie Metroidvania Mayhem 等）提供「 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Holidays Sale 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣促銷，例如 Enshrouded (-20%, $31.99), Hollow Knight: Silksong (-2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間可獲得 1,000 點 AI 積分（Mac 與 Mac + iOS 方案）或 2,000 點 AI 積分（P | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每個座位每月 0 美元，包含 512 MB 檔案儲存空間、最多 5 MB 的單個檔案上傳限制、7 天頁面歷史記錄、有限量的 AI 試用額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可享 20% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

@@ -4637,7 +4637,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-24T06:07:58.528Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T12:05:23.606Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了多項永久免費的功能與服務，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Email Forwarding\nFree WHOIS Privacy\nFree SSL Certificates\nFree URL Forwarding\nFree API & MCP",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261224-2",
@@ -4666,7 +4686,30 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-24T06:07:58.528Z",
     "lastVerified": "2026-12-24",
     "risks": "促銷價格僅適用於首年，續費將恢復為常規價格（Renewal Price），需注意後續成本。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T12:05:23.606Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的價格為多種頂級網域的首年註冊與續約定價，屬於常態商業定價策略。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261224-3",
@@ -4695,7 +4738,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-24T06:07:58.528Z",
     "lastVerified": "2026-12-24",
     "risks": "需在指定時間（2027-01-12 04:00 UTC）後才能搶先註冊，非長期開放功能。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T12:05:23.606Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "該優惠提供的是特定網域的優先註冊權，並明確標示為付費項目（.web 網域非免費），且未說明任何折扣金額或額度，僅為一般優先處理服務。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Own a .com at Porkbun? Its .web match is reserved for you.\nPriority Access opens January 12, 2027 at 04:00 UTC, before anyone else can register it.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Own a .com at Porkbun?",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261224-1",
@@ -4725,7 +4795,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-24T06:47:35.194Z",
     "lastVerified": "2026-12-24",
     "risks": "訂閱為付費方案，可能涉及自動續約（頁面提及可隨時跳過月份，暗示訂閱性質）；優惠代碼有 expiration date。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T12:05:23.606Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "使用特定代碼 WINTER26 購買一年訂閱享有限時優惠，且頁面明確標示券碼有效期。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26\nRing in the new year with Doom: The Dark Ages, plus eight more great games in December, and 11 future months of Humble Choice.\nSave over the regular monthly price of $14.99 USD\nGe",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5350,
+      "basis": "ai-estimate",
+      "note": "保守估算：一年訂閱費 $114.99，假設會員在商店享有「最多 20% 折扣」，且第一年消費金額等於訂閱費本身，則節省 20% * 114.99 = $22.998。換算成新台幣（保守匯率 35 NTD/USD）約 805 元。若假設其遊戲與軟體 Bundle 的「Pay What You Want」最低價值（例如多個 Bundle 的最小貢獻額），可能更高，但難以精確計算，故僅保守估算折扣部分。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "humble-bundle-20261224-2",
@@ -4755,7 +4856,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-24T06:47:35.194Z",
     "lastVerified": "2026-12-24",
     "risks": "「Pay What You Want」通常意味著可以支付較低價格，但不一定完全免費（視特定活動條款，部分 PWYW 商品最低消費額可能不為零，頁面未明確寫出每個商品的最低金額，僅顯示價值）。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T12:05:23.606Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費方案選項（最低可支付0美元），屬於Pay What You Want機制下的免費額度/方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Pay What You Want\nGet Void Reaver, Arcadium - Space Odyssey, Project Hunt, SPORTAL, Men of War II, and more!",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261224-3",
@@ -4784,7 +4905,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-24T06:47:35.194Z",
     "lastVerified": "2026-12-24",
     "risks": "折扣價格會隨時間或促銷結束而恢復原價。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T12:05:23.606Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出「Humble Holidays Sale」區塊，包含多款遊戲的明確折扣百分比與售價。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Humble Holidays Sale\nEnshrouded\n-20%\n$31.99\nProbably Stolen - Cyberpunk Shopkeeper Sim\n-10%\n$17.99\nWarhammer 40,000: Space Marine 2 - 2-Year Anniversary Edition\n-65%\n$42.00\nMarvel&#x27;s Spider-Man 2\n-33%\n$40.19\nHollow Knight: Silksong\n-25%",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "copilot-plans-20261224-2",
@@ -4812,7 +4953,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-24T06:48:59.810Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T12:05:23.606Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示「經驗證的學生可存取學生方案」，屬於特定族群的學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan. Learn more",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan. Learn more",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "setapp-pricing-20261224-1",
@@ -4842,7 +5008,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-24T08:06:04.972Z",
     "lastVerified": "2026-12-24",
     "risks": "免費試用後若未取消，將自動轉為付費訂閱並開始扣款,每月方案標示為「billed monthly」，年繳可節省最多 40% 費用",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T12:05:23.606Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供 7 天免費試用期，並明確標示可獲得 AI 積分，屬於試用性質的促銷。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "估算依據：頁面顯示 Mac 方案月費 $14.99，7 天約為 1/4 個月，價值約 $3.75 (約 110 台幣)；加上 1,000 AI 積分，保守估算其總價值約 1,500 台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "notion-pricing-20261224-1",
