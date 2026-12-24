@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T20:05:22.813Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T22:05:22.740Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -183,3 +183,4 @@
 | [GitHub Copilot Fusion 30% 折扣促銷](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-23T20:05:23.360Z |
 | [ElevenLabs 首月優惠](https://elevenlabs.io/pricing) | AI 工具 | endDate passed | 2026-12-24T06:05:23.842Z |
 | [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-24T08:05:22.818Z |
+| [GitHub Copilot Fusion 使用量限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-24T22:05:22.740Z |

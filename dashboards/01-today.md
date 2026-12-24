@@ -1,18 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T20:05:22.813Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T22:05:22.740Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Humble Choice 一年訂閱限時優惠 (WINTER26)](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 以 $114.99 購買一年 Humble Choice 訂閱（原月費 $14.99）。包含 DOOM: The | 約 TWD 5,350（AI 估） | 2026-12-25 | AI 預審通過 |
-| [Humble Bundle 自願付酬 (Pay What You Want) 機制](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體捆绑包（如 Unity 2026 Mega Bundle、Indie Metroidvania Mayhem 等）提供「 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Holidays Sale 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣促銷，例如 Enshrouded (-20%, $31.99), Hollow Knight: Silksong (-2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間可獲得 1,000 點 AI 積分（Mac 與 Mac + iOS 方案）或 2,000 點 AI 積分（P | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每個座位每月 0 美元，包含 512 MB 檔案儲存空間、最多 5 MB 的單個檔案上傳限制、7 天頁面歷史記錄、有限量的 AI 試用額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可享 20% 折扣。 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 名月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出站流量、5 GB 快取出站流量、1 GB 檔 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase Pro 方案計算資源信用額度](https://supabase.com/pricing) | VPS/雲服務 | 付費 Pro 方案每月包含 $10 的計算資源信用額度 (Compute Credits)，足以覆蓋一個 Micro 實例 (1 GB RA | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Supabase Pro 方案首個專案包含額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案起價 $25/月，包含首個專案。此外專案中的第一台計算實例 (Micro) 在付費方案中免費 (First instance f | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開設免費帳戶 (Open a free account)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 大额转账费用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值金額時，Wise 將對其服務費進行折扣 (We'll discount our fee)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Network & CDN Free Plan](https://www.cloudflare.com/plans/) | VPS/雲服務 | 0 美元每月，包含無限制 DDoS 防護、CDN、Universal SSL 憑證與免費管理規則集 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -41,11 +32,15 @@
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
 | [玉山JCB卡日本訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [玉山Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [繳學費玉山信用卡優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的初創公司最高可獲得 $200K 的 AWS 額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 100 個專案、每月 100 CU-hrs、每專案 1 GB 儲存空間、5 GB 流量、無需信用卡 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 初創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 最多 10 萬美元的點數 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 使用量限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | GitHub Copilot Fusion 使用量享有 30% 折扣，期限至 12 月 31 日。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
-| [GOG 新用戶歡迎優惠 (Welcome Offer)](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 針對新用戶提供的限時折扣交易，包含多款遊戲的折扣價格，並有倒數計時顯示。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂房享8%折扣無上限 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
+| [繳學費玉山信用卡優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的初創公司最高可獲得 $200K 的 AWS 額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 100 個專案、每月 100 CU-hrs、每專案 1 GB 儲存空間、5 GB 流量、無需信用卡 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 初創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 最多 10 萬美元的點數 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GOG 新用戶歡迎優惠 (Welcome Offer)](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 針對新用戶提供的限時折扣交易，包含多款遊戲的折扣價格，並有倒數計時顯示。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Humble Choice 年度訂閱冬季優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 購買一年 Humble Choice 訂閱，售價 $114.99，比原價每月 $14.99 的常態價格節省。 | 約 TWD 25,880（AI 估） | 2026-12-25 | AI 預審通過 |
+| [Humble Bundle Pay What You Want (自願付費) 系列](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體組合提供「自願付費」(Pay What You Want) 模式，使用者可自行決定出價（包括 $0，視平台政策與限制而定 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Holidays Sale 遊戲限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如 Warhammer 40,000: Space Marine 2 減 65%（$42.00）、Life is S | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 50,000 個月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 外洩流量 (Egress)、1 GB 檔案儲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間包含 1,000 AI 額度（Mac 與 Mac + iOS 方案）或 2,000 AI 額度（Power  | 免費（價值視使用而定） | 長期活動 | 待核實 |
