@@ -1,19 +1,14 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T06:05:23.842Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T06:46:35.145Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月度活躍用戶、500 MB 資料庫大小、共享 CPU、500 MB RAM、5 GB 出口流量、5 GB  | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算積分](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 等付費方案每月包含 $10 的計算積分，足以覆蓋一個 Micro 實例（$10）的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個 Micro 計算實例（通常價格為 $10/月）是免費的。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0 元的遊戲，標示為 "Free"。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG 歡迎優惠 (Welcome Offer)](https://www.gog.com/en) | 軟體/數位服務 | 新用戶或特定用戶可獲得限時特別折扣交易 (special limited-time deals)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice 年費冬季優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用折扣代碼 WINTER26 購買一年的 Humble Choice 訂閱，價格為 114.99 美元。此價格包含 12 月的遊戲 DOO | 約 TWD 5,000（AI 估） | 2026-12-25 | 待核實 |
-| [Humble 節日促銷 (Humble Holidays Sale)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲限時折扣。包括：Enshrouded 折扣 20%（$31.99）、Warhammer 40,000: Space Marine 2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，試用期間包含 1,000 或 2,000 AI 積分（視方案而定）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月 $0，提供有限儲存空間、AI 功能試用、基本表單與發布網頁等功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可取得 GitHub Copilot 學生方案（頁面未明確標註免費，但提及可存取該方案） | 約 TWD 29,520（AI 估） | 長期活動 | AI 預審通過 |
 | [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或其等值金額時，Wise 會對其費用進行折扣（原文：We'll discount our fee）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 開戶免月費](https://wise.com/) | 海外銀行/卡 | 頁面強調可「Open a free account」（開立免費帳戶），暗示基礎帳戶無月租費或開戶費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise Assets 定存收益](https://wise.com/) | 海外銀行/卡 | 提供 3.47% 的變動利率收益（基於 2026 年 10 月 11 日 7 日績效），透過選擇加入 Wise Assets 來賺取日常餘額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -42,12 +37,12 @@
 | [Claude Ultra 方案內含 API 信用額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）每月獲得 $200 的 API 信用額度。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [Bitget Omnibus Custody 零成本安全升級](https://www.bitget.com/support/sections/360007868532) | Crypto | 提供零成本（zero-cost）的託管安全升級服務 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Bitget Playbook AI 存款回贈活動](https://www.bitget.com/support/sections/360007868532) | Crypto | 總獎金 1,000,000 USDT，存款可獲得 100% 現金回饋（以代金券形式發放） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 新用戶註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊並領取超過 10,000 USDT 的獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Collectibles 首次開箱現金獎勵](https://www.gate.com/announcements) | Crypto | 參與 Gate 收藏品活動，首次開箱可獲得最高 1,000 USDT 現金獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Trenches Solana 幸運神秘盒](https://www.gate.com/announcements) | Crypto | Solana 幸運神秘盒第三階段活動，保證中獎，最高可贏 100 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
+| [Gate 新用戶註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊並領取超過 10,000 USDT 的獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
+| [Gate Collectibles 首次開箱現金獎勵](https://www.gate.com/announcements) | Crypto | 參與 Gate 收藏品活動，首次開箱可獲得最高 1,000 USDT 現金獎勵 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Trenches Solana 幸運神秘盒](https://www.gate.com/announcements) | Crypto | Solana 幸運神秘盒第三階段活動，保證中獎，最高可贏 100 USDT | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
 | [玉山環球賞萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com玉山JCB卡日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com玉山Visa卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -68,3 +63,8 @@
 | [Porkbun 免費工具與功能](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email Forwarding、免費 WHOIS Privacy、免費 SSL Certificates、免費 URL Forw | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種頂級網域（如 .xyz, .work, .blog, .tech, .app 等）提供首年低價優惠，價格遠低於常規價。例如 .xyz 首 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun .com 網域 .web 優先註冊權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 上的 .com 網域用戶，其對應的 .web 網域已被保留，並可在 2027 年 1 月 12 日 04:00 UTC | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 一年訂閱限時優惠 (WINTER26)](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 以 $114.99 購買一年 Humble Choice 訂閱（原月費 $14.99）。包含 DOOM: The | 免費（價值視使用而定） | 2026-12-25 | 待核實 |
+| [Humble Bundle 自願付酬 (Pay What You Want) 機制](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體捆绑包（如 Unity 2026 Mega Bundle、Indie Metroidvania Mayhem 等）提供「 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Holidays Sale 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣促銷，例如 Enshrouded (-20%, $31.99), Hollow Knight: Silksong (-2 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用費用享 30% 折扣，持續至 12 月 31 日。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案（頁面未提供具體金額或額度差異，僅提及資格）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

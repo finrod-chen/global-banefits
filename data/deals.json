@@ -2083,235 +2083,6 @@
     }
   },
   {
-    "id": "gog-free-games-20261223-1",
-    "sourceId": "gog-free-games",
-    "name": "GOG 免費遊戲",
-    "category": "software",
-    "summary": "提供價格範圍為 0 元的遊戲，標示為 \"Free\"。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 GOG 遊戲列表頁面",
-      "篩選價格為 0 的遊戲"
-    ],
-    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-23T16:07:21.472Z",
-    "lastVerified": "2026-12-23",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-23T18:05:25.233Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面為動態列表且無具體免費遊戲內容，僅顯示\"Free\"標籤與價格篩選器，無法確認具體優惠形式。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "提供價格範圍為 0 元的遊戲，標示為 \"Free\"。",
-          "found": false
-        }
-      ],
-      "flags": [
-        "kind-unclear",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gog-free-games-20261223-2",
-    "sourceId": "gog-free-games",
-    "name": "GOG 歡迎優惠 (Welcome Offer)",
-    "category": "software",
-    "summary": "新用戶或特定用戶可獲得限時特別折扣交易 (special limited-time deals)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需要登入或建立帳號以查看個人化的歡迎優惠。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "登入 GOG 帳號",
-      "瀏覽頁面顯示的 Welcome Offer 區塊"
-    ],
-    "officialUrl": "https://www.gog.com/en",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-23T16:07:21.472Z",
-    "lastVerified": "2026-12-23",
-    "risks": "優惠為限時，需關注倒數計時。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-23T18:05:25.233Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提及「Welcome Offer」及「limited-time deals」，屬於新戶或特定用戶的限時優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Don’t miss your Welcome Offer! Start your game collection with these special limited-time deals!",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "humble-bundle-20261223-1",
-    "sourceId": "humble-bundle",
-    "name": "Humble Choice 年費冬季優惠",
-    "category": "software",
-    "summary": "使用折扣代碼 WINTER26 購買一年的 Humble Choice 訂閱，價格為 114.99 美元。此價格包含 12 月的遊戲 DOOM: The Dark Ages 和 Echo Point Nova，以及 11 個未來月份的 Humble Choice 遊戲。比常規月費 14.99 美元便宜（常規年費約 179.88 美元）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "使用代碼 WINTER26 結帳。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2026-12-25",
-    "ongoing": false,
-    "steps": [
-      "前往 Humble Bundle 網站",
-      "選擇 Humble Choice 年費方案",
-      "輸入代碼 WINTER26",
-      "完成支付"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-23T16:07:58.364Z",
-    "lastVerified": "2026-12-23",
-    "risks": "代碼將於 2026 年 12 月 25 日 11:59 pm PT 過期。訂閱為常態付費服務，需留意自動續約條款（頁面提及可隨時跳過月份，但需確認是否自動續費，通常訂閱制皆為自動續約直到取消）。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-23T18:05:25.233Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該優惠透過特定折扣代碼在規定的截止日期前提供低於常規價格的年度訂閱。",
-      "passed": false,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26\nRing in the new year with Doom: The Dark Ages, plus eight more great games in December, and 11 future months of Humble Choice.\nSave over the regular monthly price of $14.99 USD",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "179.88"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 5000,
-      "basis": "ai-estimate",
-      "note": "基於常規月費 14.99 美元，一年共 12 個月，總價值約 179.88 美元。按保守匯率 1 美元 ≈ 30 新台幣換算，約 5396 新台幣，取整為 5000 新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "humble-bundle-20261223-2",
-    "sourceId": "humble-bundle",
-    "name": "Humble 節日促銷 (Humble Holidays Sale)",
-    "category": "software",
-    "summary": "多款遊戲限時折扣。包括：Enshrouded 折扣 20%（$31.99）、Warhammer 40,000: Space Marine 2 兩週年紀念版 折扣 65%（$42.00）、Probably Stolen 折扣 10%（$17.99）、Microsoft Flight Simulator 2024 折扣 30%（$48.99）、Microsoft Flight Simulator (2020) 折扣 65%（$21.00）、RimWorld - Anomaly 折扣 15%（$21.24）、SIGNALIS 折扣 30%（$13.99）、Marvel's Spider-Man 2 折扣 33%（$40.19）、Gunfire Reborn 折扣 45%（$10.99）、Hollow Knight: Silksong 折扣 25%（$14.99）、Resident Evil Requiem 折扣 43%（$39.89）、ELDEN RING NIGHTREIGN 折扣 30%（$38.49）、RimWorld - Royalty 折扣 20%（$15.99）、Life is ",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Humble Bundle 節日促銷頁面",
-      "選擇想購買的折扣遊戲",
-      "完成支付"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-23T16:07:58.364Z",
-    "lastVerified": "2026-12-23",
-    "risks": "節日促銷通常有時限，頁面未明確標示結束日期，建議儘早購買。價格可能隨時變動。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-23T18:05:25.233Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示「Humble Holidays Sale」並列出多款遊戲的限時折扣百分比與價格，屬於限時折扣優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Humble Holidays Sale\nEnshrouded\n-20%\n$31.99\nWarhammer 40,000: Space Marine 2 - 2-Year Anniversary Edition\n-65%\n$42.00\nProbably Stolen - Cyberpunk Shopkeeper Sim\n-10%\n$17.99\nMicrosoft Flight Simulator 2024\n-30%\n$48.99\nRimWorld - Anomaly\n-15%",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "setapp-pricing-20261223-1",
     "sourceId": "setapp-pricing",
     "name": "Setapp 免費試用",
@@ -2416,66 +2187,6 @@
       ],
       "flags": [],
       "numbersMissing": []
-    }
-  },
-  {
-    "id": "copilot-plans-20261223-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生方案",
-    "category": "ai",
-    "summary": "經驗證的學生可取得 GitHub Copilot 學生方案（頁面未明確標註免費，但提及可存取該方案）",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為經驗證的學生",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "完成學生身分驗證",
-      "取得 GitHub Copilot 學生方案存取權限"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-23T18:07:31.948Z",
-    "lastVerified": "2026-12-23",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-23T20:05:23.360Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提及學生可存取特定方案，且頂部有折扣資訊，符合學生優惠或免費方案的促銷性質。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 29520,
-      "basis": "ai-estimate",
-      "note": "頁面未明確標註學生方案價格，保守估算以 Pro 方案月費 $10 USD 計算一年價值 ($10 x 12 = $120 USD)，換算為新台幣約 29,520 元 (匯率假設 30)。",
-      "confidence": "medium"
     }
   },
   {
@@ -4044,7 +3755,31 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Bitget 官方公告」，待人工核實，提取時間 2026-12-24T06:06:02.874Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T06:46:35.145Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面內容包含總獎金池與存款現金回饋代金券，屬於明確的促銷與獎勵活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Bitget Playbook AI Just Leveled Up! 1M USDT Up for Grabs + 100% Deposit Cashback in Vouchers",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "1000000"
+      ]
+    }
   },
   {
     "id": "gate-announce-20261224-1",
@@ -4073,7 +3808,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-24T06:06:23.319Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T06:46:35.145Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示新用戶註冊可領取高額獎勵，屬於典型的新戶獎勵方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sign up to claim 10,000+ USDT rewards",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320000,
+      "basis": "explicit-amount",
+      "usd": 10000,
+      "quote": "10,000+ USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261224-2",
@@ -4102,7 +3872,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-24T06:06:23.319Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T06:46:35.145Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此活動提供首次參與開箱的現金獎勵，屬於新戶或首次參與的獎勵性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Collectibles Launch Rewards, Get Up to 1,000 USDT in Cash on Your First Pack",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Get Up to 1,000 USDT in Cash on Your First Pack",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 32000,
+      "basis": "explicit-amount",
+      "usd": 1000,
+      "quote": "Up to 1,000 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261224-3",
@@ -4131,7 +3934,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-24T06:06:23.319Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T06:46:35.145Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面公告明確標註為「Trenches Solana Lucky Mystery Box Phase 3」活動，並提供保證中獎與最高 100 USDT 的獎勵，屬於限時或特定階段的促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Trenches Solana Lucky Mystery Box Phase 3: Guaranteed Win, Win Up to 100 USDT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Gate Trenches has Initial Listed Tokens: PLAY (Playmint), Imagine (Imagine Game Studio), Qavvi (Qavv...",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "Win Up to 100 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "esun-card-offers-20261224-1",
@@ -4160,7 +3996,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-24T06:06:42.547Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T06:46:35.145Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動為特定日期內的限時購物回饋優惠，符合限時折扣或回饋獎勵的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山雙12購物盛典，最高享5,875元回饋",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "活動期間：2026/12/1~2026/12/31",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "null",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5875,
+      "basis": "ai-estimate",
+      "note": "頁面明確標示最高回饋金額為5,875元新台幣，直接採用該金額進行保守估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261224-2",
@@ -4188,7 +4062,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-24T06:06:42.547Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T06:46:35.145Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "屬於新戶獎勵或啟用優惠性質的現金回饋活動",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261224-3",
@@ -4218,7 +4124,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-24T06:06:42.547Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T06:46:35.145Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠為特定目的（繳學費）提供的限時或特定條件下0利率分期方案，屬於促銷性質。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "滿額登錄享最高6期0利率！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2000,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者進行約10,000元的新台幣繳費並使用6期0利率，相較於一般信用卡分期利率（約10%），可節省約2,000元的手續費。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261224-4",
@@ -4247,7 +4191,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-24T06:06:42.547Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T06:46:35.145Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該優惠是特定銀行卡與電子支付平台（全支付）結合的促銷活動，提供額外的點數回饋。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "繳稅費享3%全點回饋",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山信用卡綁定全支付",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261224-5",
@@ -4792,6 +4768,152 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-24T06:07:58.528Z",
     "lastVerified": "2026-12-24",
     "risks": "需在指定時間（2027-01-12 04:00 UTC）後才能搶先註冊，非長期開放功能。",
+    "status": "pending"
+  },
+  {
+    "id": "humble-bundle-20261224-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Choice 一年訂閱限時優惠 (WINTER26)",
+    "category": "software",
+    "summary": "使用代碼 WINTER26 以 $114.99 購買一年 Humble Choice 訂閱（原月費 $14.99）。包含 DOOM: The Dark Ages 及未來11個月每月精選 PC 遊戲。會員在商店可獲得最多 20% 折扣，且訂閱費用的 5% 將捐贈給慈善機構。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-25",
+    "ongoing": false,
+    "steps": [
+      "前往 Humble Bundle 首頁",
+      "輸入優惠代碼 WINTER26",
+      "完成購買一年 Humble Choice 訂閱"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-24T06:47:35.194Z",
+    "lastVerified": "2026-12-24",
+    "risks": "訂閱為付費方案，可能涉及自動續約（頁面提及可隨時跳過月份，暗示訂閱性質）；優惠代碼有 expiration date。",
+    "status": "pending"
+  },
+  {
+    "id": "humble-bundle-20261224-2",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle 自願付酬 (Pay What You Want) 機制",
+    "category": "software",
+    "summary": "多個遊戲、書籍及軟體捆绑包（如 Unity 2026 Mega Bundle、Indie Metroidvania Mayhem 等）提供「自願付酬」選項，用戶可自行決定支付金額（通常最低可為 0 美元或極低價格，視具體捆绑包條款而定，頁面標註了每個捆绑包的總價值供參考）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇任一標註為 'Pay What You Want' 的捆绑包",
+      "設置支付金額（部分可能允許 0 美元或極低金額，需視具體商品頁面詳細條款）",
+      "完成購買"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-24T06:47:35.194Z",
+    "lastVerified": "2026-12-24",
+    "risks": "「Pay What You Want」通常意味著可以支付較低價格，但不一定完全免費（視特定活動條款，部分 PWYW 商品最低消費額可能不為零，頁面未明確寫出每個商品的最低金額，僅顯示價值）。",
+    "status": "pending"
+  },
+  {
+    "id": "humble-bundle-20261224-3",
+    "sourceId": "humble-bundle",
+    "name": "Humble Holidays Sale 遊戲折扣",
+    "category": "software",
+    "summary": "多款遊戲進行限時折扣促銷，例如 Enshrouded (-20%, $31.99), Hollow Knight: Silksong (-25%, $14.99), Microsoft Flight Simulator 2020 (-65%, $21.00), God of War Ragnarök Deluxe (-40%, $41.99) 等。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "瀏覽 Humble Bundle 商店中的遊戲列表",
+      "購買標有折扣標籤的遊戲"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-24T06:47:35.194Z",
+    "lastVerified": "2026-12-24",
+    "risks": "折扣價格會隨時間或促銷結束而恢復原價。",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261224-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 限時折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用費用享 30% 折扣，持續至 12 月 31 日。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "開啟頁面 https://github.com/features/copilot/plans",
+      "點擊「Learn more」連結以了解詳情"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-24T06:48:59.810Z",
+    "lastVerified": "2026-12-24",
+    "risks": "折扣僅限至 12 月 31 日，過期後可能恢復原價。",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20261224-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生專屬方案",
+    "category": "ai",
+    "summary": "經驗證的學生可存取 GitHub Copilot 學生方案（頁面未提供具體金額或額度差異，僅提及資格）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是經驗證的學生身分。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-24T06:48:59.810Z",
+    "lastVerified": "2026-12-24",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
   }
 ]
