@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T00:05:20.126Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T02:05:35.036Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,18 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS 短期試用](https://aws.amazon.com/free/) | VPS/雲服務 | 可透過短期試用體驗選定的付費方案服務，開始使用時計時，符合資格的信用額度會自動用於試用額度外的使用量。 | 約 TWD 148,200（AI 估） | 長期活動 | AI 預審通過 |
-| [AWS 永恆免費服務](https://aws.amazon.com/free/) | VPS/雲服務 | 在免費與付費方案下，有超過 30 項 AWS 服務每月享有免費使用額度。若超過額度或使用付費功能，信用額度將自動應用以支付費用。 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 0 美元，適用於非商業關鍵的個人或愛好者項目。包含：快速 DNS、無限制的 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久 0 美元，適用於 50 人以下團隊或企業概念驗證測試。包含：最多 50 名用戶、社群論壇與 Discord 支援、標準日誌保留最長 2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日免費 100k 請求，每請求 10 ms CPU 時間。 | 約 TWD 249,728（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路出站流量（北美/歐洲 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 請求、每日 13,000 GB-s 持續時間、每日 50M SQL 讀取、每日 100K SQL 寫入、5 GB 儲存 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器小時，3 個並行瀏覽器。 | 約 TWD 4,450（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100k 請求，每次調用 10 ms CPU 時間，1 GB 儲存空間。 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存、100 萬次標準 Class A 操作、1000 萬次標準 Class B 操作。 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
-| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 月費 $0，提供有限的 AI 使用量、有限的聊天請求、有限的 Grok Build agent 請求，以及 X 平台的貼文、回覆與追蹤功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Grok 網頁/行動版免費試玩](https://cursor.com/pricing) | AI 工具 | 在網頁、iOS 和 Android 上免費試用 Grok 聊天功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [KuCoin Earn Wednesday Week 143](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、CFX、ATOM 最高可獲得 19% APR 年化報酬 | 約 TWD 57,450（AI 估） | 長期活動 | AI 預審通過 |
 | [KuCoin NewEra (NEA) Listing Campaign](https://www.kucoin.com/announcement) | Crypto | 新幣 NewEra (NEA) 上幣活動，總計 27,000,000 枚 NEA 贈送 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd 專屬伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI，所有專屬伺服器（dedicated servers）終身享有 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -86,3 +74,20 @@
 | [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或其等值金額時，Wise 會對其費用進行折扣（原文：We'll discount our fee）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 開戶免月費](https://wise.com/) | 海外銀行/卡 | 頁面強調可「Open a free account」（開立免費帳戶），暗示基礎帳戶無月租費或開戶費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise Assets 定存收益](https://wise.com/) | 海外銀行/卡 | 提供 3.47% 的變動利率收益（基於 2026 年 10 月 11 日 7 日績效），透過選擇加入 Wise Assets 來賺取日常餘額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare 網路與 CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的免費方案，適用於個人或嗜好專案，包含無限 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、Web 應用防火牆等 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供永久免費（$0 forever）方案，適用於 50 人以下的團隊或企業概念驗證測試，包含最多 24 小時的標準日誌留存。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 100,000 次請求（$0）及每請求 10ms CPU 時間的免費額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs 磁碟空間及 1 TB 網絡出站流量（N | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 100,000 次請求、13,000 GB-s 持續時間、50M SQL 讀取行、100K SQL 寫入行、5 GB SQL 存儲 | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 10 分鐘的瀏覽器時間及 3 個並發瀏覽器的免費額度。 | 約 TWD 90,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 100,000 次請求、每次調用 10ms CPU 時間及 1 GB 存儲空間的免費額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月提供 10 GB-month 標準存儲、100 萬次 Class A 操作及 1,000 萬次 Class B 操作的免費額度。 | 約 TWD 144（AI 估） | 長期活動 | 待核實 |
+| [Heroku 學生信用額度](https://education.github.com/pack) | 軟體/數位服務 | 每月獲得 13 美元信用額度，持續 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [MongoDB Atlas 學生優惠](https://education.github.com/pack) | 軟體/數位服務 | 獲得 50 美元 MongoDB Atlas 信用額度，以及 MongoDB Compass 和 MongoDB University 的存 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 學生雲服務與信用額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 種以上 Microsoft Azure 雲端服務，以及 100 美元 Azure 信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 青少年雲服務 (13-17歲)](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 Azure App Services, Azure Functions, Notification Hubs, MySQL dat | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Namecheap 學生網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年的 .me 網域註冊費全免，以及 1 年的免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 1 個標準 .TECH 網域免費使用 1 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 在超過 25 種網域後綴（如 .live, .studio, .software, .app, .dev 等）中選擇一個免費網域。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Datadog Pro 學生方案](https://education.github.com/pack) | 軟體/數位服務 | Datadog Pro 帳戶（包含 10 台伺服器）免費使用 2 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
