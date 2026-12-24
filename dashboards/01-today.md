@@ -1,13 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T02:05:35.036Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T04:05:30.902Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [KuCoin Earn Wednesday Week 143](https://www.kucoin.com/announcement) | Crypto | 使用 USDT、CFX、ATOM 最高可獲得 19% APR 年化報酬 | 約 TWD 57,450（AI 估） | 長期活動 | AI 預審通過 |
-| [KuCoin NewEra (NEA) Listing Campaign](https://www.kucoin.com/announcement) | Crypto | 新幣 NewEra (NEA) 上幣活動，總計 27,000,000 枚 NEA 贈送 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [RackNerd 專屬伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI，所有專屬伺服器（dedicated servers）終身享有 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供 VPS 特價套餐，1 GB RAM 方案年費 $21.99（20 GB SSD, 3 TB 流量），2 GB RAM 方案年費 $35 | 約 TWD 704（AI 估） | 長期活動 | AI 預審通過 |
 | [Bitget Omnibus Custody 零成本安全升級](https://www.bitget.com/support/sections/360007868532) | Crypto | 為VIP用戶及小型機構提供零成本（zero-cost）的安全升級服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Bitget Playbook AI 現金回贈活動](https://www.bitget.com/support/sections/360007868532) | Crypto | 提供最高100萬USDT獎金，以及100%存款現金回贈（以優惠券形式發放）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可參加抽獎，獎項包含 Apple Vision Pro (NS2)、戴森吹風機、Marshall 喇叭等好禮。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -44,12 +40,19 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 10 分鐘的瀏覽器時間及 3 個並發瀏覽器的免費額度。 | 約 TWD 90,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 100,000 次請求、每次調用 10ms CPU 時間及 1 GB 存儲空間的免費額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月提供 10 GB-month 標準存儲、100 萬次 Class A 操作及 1,000 萬次 Class B 操作的免費額度。 | 約 TWD 144（AI 估） | 長期活動 | 待核實 |
-| [Heroku 學生信用額度](https://education.github.com/pack) | 軟體/數位服務 | 每月獲得 13 美元信用額度，持續 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [MongoDB Atlas 學生優惠](https://education.github.com/pack) | 軟體/數位服務 | 獲得 50 美元 MongoDB Atlas 信用額度，以及 MongoDB Compass 和 MongoDB University 的存 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 學生雲服務與信用額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 種以上 Microsoft Azure 雲端服務，以及 100 美元 Azure 信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 青少年雲服務 (13-17歲)](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 Azure App Services, Azure Functions, Notification Hubs, MySQL dat | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Namecheap 學生網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年的 .me 網域註冊費全免，以及 1 年的免費 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 1 個標準 .TECH 網域免費使用 1 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 在超過 25 種網域後綴（如 .live, .studio, .software, .app, .dev 等）中選擇一個免費網域。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 學生信用額度](https://education.github.com/pack) | 軟體/數位服務 | 每月獲得 13 美元信用額度，持續 24 個月。 | 約 TWD 416（AI 估） | 長期活動 | AI 預審通過 |
+| [MongoDB Atlas 學生優惠](https://education.github.com/pack) | 軟體/數位服務 | 獲得 50 美元 MongoDB Atlas 信用額度，以及 MongoDB Compass 和 MongoDB University 的存 | 約 TWD 1,600（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft Azure 學生雲服務與信用額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 種以上 Microsoft Azure 雲端服務，以及 100 美元 Azure 信用額度。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft Azure 青少年雲服務 (13-17歲)](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 Azure App Services, Azure Functions, Notification Hubs, MySQL dat | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap 學生網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年的 .me 網域註冊費全免，以及 1 年的免費 SSL 憑證。 | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
+| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 1 個標準 .TECH 網域免費使用 1 年。 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
+| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 在超過 25 種網域後綴（如 .live, .studio, .software, .app, .dev 等）中選擇一個免費網域。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
 | [Datadog Pro 學生方案](https://education.github.com/pack) | 軟體/數位服務 | Datadog Pro 帳戶（包含 10 台伺服器）免費使用 2 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [ElevenLabs 首月優惠](https://elevenlabs.io/pricing) | AI 工具 | 訂閱 ElevenLabs 方案的首月僅需 $1，此優惠結束時間為 1 月 12 日。 | 免費（價值視使用而定） | 2024-01-12 | 待核實 |
+| [KuCoin Earn Wednesday Week 143](https://www.kucoin.com/announcement) | Crypto | 透過 USDT、CFX、ATOM 賺取最高 19% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin NewEra (NEA) Listing Campaign](https://www.kucoin.com/announcement) | Crypto | 27,000,000 NEA  giveaway 活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 15%  Dedicated Server 專屬折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有專有伺服器（dedicated servers）終身 85 折（省 15%）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Pro 年度訂閱方案](https://claude.com/pricing) | AI 工具 | Pro 方案年費 $17/月（$200 預付），較月費 $20/月 為便宜。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Max 方案內含 API 信用額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）每月獲得 $100 的 API 信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Ultra 方案內含 API 信用額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）每月獲得 $200 的 API 信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
