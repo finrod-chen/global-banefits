@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T14:05:21.952Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T14:28:01.644Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -28,3 +28,4 @@
 | [Claude Max 方案內含 API 信用額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）每月獲得 $100 的 API 信用額度。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Claude Ultra 方案內含 API 信用額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）每月獲得 $200 的 API 信用額度。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案（頁面未提供具體金額或額度差異，僅提及資格）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Grok 免費方案](https://cursor.com/pricing) | AI 工具 | 每月 0 美元，提供有限的 AI 使用量、有限的聊天請求數與有限的 Grok Build agent 請求數，並包含 X 功能（發文、回覆、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
