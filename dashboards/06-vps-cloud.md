@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T22:05:22.740Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T23:16:23.210Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -23,4 +23,4 @@
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的初創公司最高可獲得 $200K 的 AWS 額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 100 個專案、每月 100 CU-hrs、每專案 1 GB 儲存空間、5 GB 流量、無需信用卡 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 初創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 最多 10 萬美元的點數 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 50,000 個月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 外洩流量 (Egress)、1 GB 檔案儲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 50,000 個月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 外洩流量 (Egress)、1 GB 檔案儲 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

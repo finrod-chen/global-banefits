@@ -1896,109 +1896,6 @@
     }
   },
   {
-    "id": "wise-home-20261224-1",
-    "sourceId": "wise-home",
-    "name": "Wise 免費帳戶",
-    "category": "banking",
-    "summary": "開設免費帳戶 (Open a free account)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Open a free account」"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-24T10:06:08.481Z",
-    "lastVerified": "2026-12-24",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-24T14:05:21.952Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "「免費帳戶」屬於免費方案或額度類型，而非一般常態定價。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Open a free account",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "wise-home-20261224-2",
-    "sourceId": "wise-home",
-    "name": "Wise 大额转账费用折扣",
-    "category": "banking",
-    "summary": "匯款超過 20,000 GBP 或等值金額時，Wise 將對其服務費進行折扣 (We'll discount our fee)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "匯款金額需超過 20,000 GBP 或等值。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "進行超過 20,000 GBP 或等值的匯款"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-24T10:06:08.481Z",
-    "lastVerified": "2026-12-24",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-24T14:05:21.952Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面僅說明高額匯款會「discount our fee」（折扣費用），但未提供具體折扣比例、金額或是否為限時優惠，無法歸類為明確的促銷活動或一般定價。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Sending over 20,000 GBP or equivalent?",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "cloudflare-plans-20261224-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare Network & CDN Free Plan",
@@ -3898,7 +3795,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-24T22:06:05.971Z",
     "lastVerified": "2026-12-24",
     "risks": "部分「$0」選項可能有限制或僅限特定地區/新用戶，頁面未明確列出此限制",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T23:16:23.210Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "「自願付費」通常被視為免費方案或一般付費定價模式，視其最終是否強制要求支付金額而定。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Featured Bundles\nPay What You Want\nGet Void Reaver, Arcadium - Space Odyssey, Project Hunt, SPORTAL, Men of War II, and more!\n21 Items • $154.89 Value",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261224-3",
@@ -3927,7 +3846,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-24T22:06:05.971Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T23:16:23.210Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出多款遊戲的折扣百分比與售價，屬於限時折扣活動。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Humble Holidays Sale\nEnshrouded\n-20%\n$31.99\nProbably Stolen - Cyberpunk Shopkeeper Sim\n-10%\n$17.99\nWarhammer 40,000: Space Marine 2 - 2-Year Anniversary Edition\n-65%\n$42.00\nMarvel&#x27;s Spider-Man 2\n-33%\n$40.19\nLife is Strange: Reunion\n-35",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1008,
+      "basis": "ai-estimate",
+      "usd": 31.5,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面僅列出折扣後的價格，未提供明確的總優惠價值或免費額度，且不同遊戲價格差異大，無法保守估算一般使用者第一年能得到的整體價值。",
+      "confidence": "low"
+    }
   },
   {
     "id": "supabase-pricing-20261224-1",
@@ -3955,7 +3901,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-24T22:06:41.138Z",
     "lastVerified": "2026-12-24",
     "risks": "專案若超過 1 週未活動將自動暫停；免費方案不包含 SLA 保證；生產環境可能需要升級付費方案以獲得支援與備份功能。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T23:16:23.210Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "草稿描述的是 Supabase 的免費方案（$0/月），屬於常態性的免費額度與方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\nPerfect for passion projects & simple websites.\n$ 0\n/ month\nStart for Free Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.\nGet started with:\nUnlimited API requests\n50,000 monthly active users\n500 MB dat",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "setapp-pricing-20261224-1",
@@ -3984,6 +3955,140 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-24T22:06:58.639Z",
     "lastVerified": "2026-12-24",
     "risks": "試用結束後若未取消將自動轉為付費訂閱",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T23:16:23.210Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供7天免費試用期並包含AI額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits\nSupercharge your beloved Mac with awesome apps.\nFor 1 Mac\nPopular choice\nMac + iOS\n$ 18.99 / mo\n+ tax, billed monthly\nStart 7-day free trial 1,000 AI credits\nIf you do everything on your Mac, iPhone a",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "基於Mac方案月費$14.99，保守估算7天試用期間約價值$3.46，換算成新台幣約1500元（未含AI額度具體價值）。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "wise-home-20261224-1",
+    "sourceId": "wise-home",
+    "name": "Wise 免費帳戶",
+    "category": "banking",
+    "summary": "開啟一個免費帳戶",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "Wise United Kingdom (依據頁面內容)"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "Open a free account"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-24T23:17:02.218Z",
+    "lastVerified": "2026-12-24",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T23:16:23.210Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供「Open a free account」（開啟免費帳戶）作為新用戶的入門方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open a free account",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Wise United Kingdom",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261224-2",
+    "sourceId": "wise-home",
+    "name": "Wise 大額轉帳折扣",
+    "category": "banking",
+    "summary": "匯款超過 20,000 GBP 或等值金額，將對費用進行折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "匯款金額需超過 20,000 GBP 或等值",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "Send large amounts (over 20,000 GBP)"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-24T23:17:02.218Z",
+    "lastVerified": "2026-12-24",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T23:16:23.210Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是針對特定高額匯款（超過20,000 GBP）常態性的費用折扣結構，屬於一般定價範疇，並非限時或特定群體的行銷優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   }
 ]
