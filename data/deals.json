@@ -5063,7 +5063,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-24T08:06:22.780Z",
     "lastVerified": "2026-12-24",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T14:05:21.952Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "此內容為Notion常態的免費訂閱方案，並非限時優惠、折扣或額外的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261224-2",
@@ -5091,7 +5124,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-24T08:06:22.780Z",
     "lastVerified": "2026-12-24",
     "risks": "年繳方案通常需一次性支付全年費用，若中途中途取消可能無法退還剩餘月份費用（頁面未明確說明退款政策，建議注意付款模式）",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T14:05:21.952Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是年繳方案相對月繳方案的常態性折扣機制，屬於一般定價規則。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "依據 Notion Plus 方案月費 $10，年繳最高 8 折，每月節省 $2，一年節省 $24。以保守匯率 1 美元 = 30 台幣計算，約 720 台幣；若考量 Business 方案 ($20/月) 節省更多，或一般使用者通常使用 Plus 方案，取中間值保守估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "supabase-pricing-20261224-1",
@@ -5120,7 +5181,31 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-24T08:06:41.270Z",
     "lastVerified": "2026-12-24",
     "risks": "專案在一週無活動後會暫停 (Paused)",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T14:05:21.952Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為供應商提供的免費方案與基本額度（Free Plan）。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unlimited API requests\n50,000 monthly active users\n500 MB database size\nShared CPU • 500 MB RAM\n5 GB egress\n5 GB cached egress\n1 GB file storage\nCommunity support",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "2000000"
+      ]
+    }
   },
   {
     "id": "supabase-pricing-20261224-2",
@@ -5149,7 +5234,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-24T08:06:41.270Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T14:05:21.952Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是一般 Pro 付費方案的常態定價與包含額度，並非限時或特殊群體的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance or offset the cost of any other instance.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance or offset the cost of any other instance.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "$10 /month in compute credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "supabase-pricing-20261224-3",
@@ -5177,7 +5297,43 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-24T08:06:41.270Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T14:05:21.952Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是付費方案的標準定價與包含額度（首個專案及首台 Micro 實例免費），屬於常態性定價結構，並非限時折扣或新戶專屬獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "From $ 25 / month ... First project included. ... First instance free on paid plans ... Micro $10",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "Get Started First project included. Additional from $10/mo.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "Micro $10",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "wise-home-20261224-1",
@@ -5205,7 +5361,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-24T10:06:08.481Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T14:05:21.952Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "「免費帳戶」屬於免費方案或額度類型，而非一般常態定價。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open a free account",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "wise-home-20261224-2",
@@ -5233,6 +5409,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-24T10:06:08.481Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T14:05:21.952Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅說明高額匯款會「discount our fee」（折扣費用），但未提供具體折扣比例、金額或是否為限時優惠，無法歸類為明確的促銷活動或一般定價。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sending over 20,000 GBP or equivalent?",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   }
 ]

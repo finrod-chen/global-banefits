@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T12:05:23.606Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T14:05:21.952Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -36,5 +36,5 @@
 | [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種頂級網域（如 .xyz, .work, .blog, .tech, .app 等）提供首年低價優惠，價格遠低於常規價。例如 .xyz 首 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun .com 網域 .web 優先註冊權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 上的 .com 網域用戶，其對應的 .web 網域已被保留，並可在 2027 年 1 月 12 日 04:00 UTC | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 名月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出站流量、5 GB 快取出站流量、1 GB 檔 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase Pro 方案計算資源信用額度](https://supabase.com/pricing) | VPS/雲服務 | 付費 Pro 方案每月包含 $10 的計算資源信用額度 (Compute Credits)，足以覆蓋一個 Micro 實例 (1 GB RA | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase Pro 方案首個專案包含額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案起價 $25/月，包含首個專案。此外專案中的第一台計算實例 (Micro) 在付費方案中免費 (First instance f | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase Pro 方案計算資源信用額度](https://supabase.com/pricing) | VPS/雲服務 | 付費 Pro 方案每月包含 $10 的計算資源信用額度 (Compute Credits)，足以覆蓋一個 Micro 實例 (1 GB RA | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Supabase Pro 方案首個專案包含額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案起價 $25/月，包含首個專案。此外專案中的第一台計算實例 (Micro) 在付費方案中免費 (First instance f | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
