@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T18:05:23.891Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T20:05:22.813Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,15 +42,9 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon Free 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，不限專案數量限制，無需信用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最多 100k 美金的額度 (credits) 給早期新創企業。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費工具與功能](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email Forwarding、免費 WHOIS Privacy、免費 SSL Certificates、免費 URL Forw | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種頂級網域（如 .xyz, .work, .blog, .tech, .app 等）提供首年低價優惠，價格遠低於常規價。例如 .xyz 首 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .com 網域 .web 優先註冊權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 上的 .com 網域用戶，其對應的 .web 網域已被保留，並可在 2027 年 1 月 12 日 04:00 UTC | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Choice 一年訂閱限時優惠 (WINTER26)](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 以 $114.99 購買一年 Humble Choice 訂閱（原月費 $14.99）。包含 DOOM: The | 約 TWD 5,350（AI 估） | 2026-12-25 | AI 預審通過 |
 | [Humble Bundle 自願付酬 (Pay What You Want) 機制](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體捆绑包（如 Unity 2026 Mega Bundle、Indie Metroidvania Mayhem 等）提供「 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Humble Holidays Sale 遊戲折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣促銷，例如 Enshrouded (-20%, $31.99), Hollow Knight: Silksong (-2 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生專屬方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案（頁面未提供具體金額或額度差異，僅提及資格）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間可獲得 1,000 點 AI 積分（Mac 與 Mac + iOS 方案）或 2,000 點 AI 積分（P | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每個座位每月 0 美元，包含 512 MB 檔案儲存空間、最多 5 MB 的單個檔案上傳限制、7 天頁面歷史記錄、有限量的 AI 試用額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可享 20% 折扣。 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
@@ -78,14 +72,18 @@
 | [Gate 2026 VIP Futures Elite Challenge Year-End Celebration](https://www.gate.com/announcements) | Crypto | Share 50,000 USDT in Cash, Past Top Performers eligible | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate New User Futures Rewards](https://www.gate.com/announcements) | Crypto | 2 USDT for Your First Futures Trade, Up to 312 USDT in Total | 約 TWD 9,984（AI 估） | 長期活動 | 待核實 |
 | [Gate Year End Sprint U.S. Stock Trading Challenge](https://www.gate.com/announcements) | Crypto | Participate in U.S. stock trading challenge for year-end rewards | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate ETF Apple Bonuses](https://www.gate.com/announcements) | Crypto | Bonuses for New ETF Traders, Futures Points Users, Stock Traders & VIP | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Holiday Season Carnival](https://www.gate.com/announcements) | Crypto | Help Santa Unlock Up to 100,000 USDT in Cash | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
+| [Gate ETF Apple Bonuses](https://www.gate.com/announcements) | Crypto | Bonuses for New ETF Traders, Futures Points Users, Stock Traders & VIP | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Holiday Season Carnival](https://www.gate.com/announcements) | Crypto | Help Santa Unlock Up to 100,000 USDT in Cash | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
+| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | AI 預審通過 |
 | [玉山信用卡年末犒賞計畫](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 年末優惠活動（頁面未提供具體數字或回饋細節） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山JCB卡日本訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
+| [玉山JCB卡日本訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山Visa卡Trip.com訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [繳學費玉山信用卡優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的初創公司最高可獲得 $200K 的 AWS 額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 100 個專案、每月 100 CU-hrs、每專案 1 GB 儲存空間、5 GB 流量、無需信用卡 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 初創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 最多 10 萬美元的點數 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 使用量限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | GitHub Copilot Fusion 使用量享有 30% 折扣，期限至 12 月 31 日。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GOG 新用戶歡迎優惠 (Welcome Offer)](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 針對新用戶提供的限時折扣交易，包含多款遊戲的折扣價格，並有倒數計時顯示。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

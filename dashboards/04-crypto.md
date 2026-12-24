@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T18:05:23.891Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T20:05:22.813Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,5 +21,5 @@
 | [Gate 2026 VIP Futures Elite Challenge Year-End Celebration](https://www.gate.com/announcements) | Crypto | Share 50,000 USDT in Cash, Past Top Performers eligible | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate New User Futures Rewards](https://www.gate.com/announcements) | Crypto | 2 USDT for Your First Futures Trade, Up to 312 USDT in Total | 約 TWD 9,984（AI 估） | 長期活動 | 待核實 |
 | [Gate Year End Sprint U.S. Stock Trading Challenge](https://www.gate.com/announcements) | Crypto | Participate in U.S. stock trading challenge for year-end rewards | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate ETF Apple Bonuses](https://www.gate.com/announcements) | Crypto | Bonuses for New ETF Traders, Futures Points Users, Stock Traders & VIP | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Holiday Season Carnival](https://www.gate.com/announcements) | Crypto | Help Santa Unlock Up to 100,000 USDT in Cash | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate ETF Apple Bonuses](https://www.gate.com/announcements) | Crypto | Bonuses for New ETF Traders, Futures Points Users, Stock Traders & VIP | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Holiday Season Carnival](https://www.gate.com/announcements) | Crypto | Help Santa Unlock Up to 100,000 USDT in Cash | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |

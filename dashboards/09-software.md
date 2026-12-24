@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T18:05:23.891Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T20:05:22.813Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,3 +13,4 @@
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每個座位每月 0 美元，包含 512 MB 檔案儲存空間、最多 5 MB 的單個檔案上傳限制、7 天頁面歷史記錄、有限量的 AI 試用額 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳方案最高可享 20% 折扣。 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [Epic 每週免費遊戲](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取 Sea of Stars: Sunset Edition 或 Mystery Game 10 - Holiday Sale 202 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG 新用戶歡迎優惠 (Welcome Offer)](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 針對新用戶提供的限時折扣交易，包含多款遊戲的折扣價格，並有倒數計時顯示。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
