@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T04:05:30.902Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T06:05:23.842Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,24 +42,9 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Bitget Omnibus Custody 零成本安全升級](https://www.bitget.com/support/sections/360007868532) | Crypto | 為VIP用戶及小型機構提供零成本（zero-cost）的安全升級服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Bitget Playbook AI 現金回贈活動](https://www.bitget.com/support/sections/360007868532) | Crypto | 提供最高100萬USDT獎金，以及100%存款現金回贈（以優惠券形式發放）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可參加抽獎，獎項包含 Apple Vision Pro (NS2)、戴森吹風機、Marshall 喇叭等好禮。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費最高可享 5,875 元回饋。 | 約 TWD 6,085（AI 估） | 2026-12-31 | 待核實 |
-| [玉山信用卡出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山 e point 10,000 點。 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用指定萬事達卡享最高 20% 現金回饋。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高 6 期 0 利率。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 綁定全支付並繳稅費，享 3% 全點回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡 Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山 JCB 卡訂日本飯店最高享 14% 折扣；玉山 Visa 卡訂房享 8% 折扣無上限。 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供100個專案、每月每專案100 CU-hr計算資源、1 GB儲存空間、5 GB出站流量。無需信用卡，無時間限制。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 新創公司方案](https://neon.com/pricing) | VPS/雲服務 | 針對早期階段新創公司，提供最高10萬美元的額度（credits）以加速上線。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供給合資格新創公司的 AWS 使用額度，最高可達 200,000 美元 (Up to $200K)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 個月度活躍用戶、500 MB 資料庫大小、共享 CPU、500 MB RAM、5 GB 出口流量、5 GB  | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案計算積分](https://supabase.com/pricing) | VPS/雲服務 | Pro 和 Team 等付費方案每月包含 $10 的計算積分，足以覆蓋一個 Micro 實例（$10）的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個實例免費](https://supabase.com/pricing) | VPS/雲服務 | 在付費方案中，第一個 Micro 計算實例（通常價格為 $10/月）是免費的。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [Porkbun 網域第一年年費促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多個網域後綴（如 .xyz, .work, .one, .blog, .tech, .online, .dev, .app, .info,  | 約 TWD 50（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域轉讓免費活動](https://porkbun.com/products/domains) | VPS/雲服務 | 部分網域轉讓費用為 $0.00，例如 .au 網域的轉讓費用為 $0.00。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .web 網域優先存取權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 的 .com 網域可免費獲得配對的 .web 網域保留權，並享有優先註冊權（Priority Access），該功能於 | 免費（價值視使用而定） | 2027-01-12 | AI 預審通過 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0 元的遊戲，標示為 "Free"。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 歡迎優惠 (Welcome Offer)](https://www.gog.com/en) | 軟體/數位服務 | 新用戶或特定用戶可獲得限時特別折扣交易 (special limited-time deals)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Choice 年費冬季優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用折扣代碼 WINTER26 購買一年的 Humble Choice 訂閱，價格為 114.99 美元。此價格包含 12 月的遊戲 DOO | 約 TWD 5,000（AI 估） | 2026-12-25 | 待核實 |
@@ -87,10 +72,37 @@
 | [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 在超過 25 種網域後綴（如 .live, .studio, .software, .app, .dev 等）中選擇一個免費網域。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [1Password 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
 | [Datadog Pro 學生方案](https://education.github.com/pack) | 軟體/數位服務 | Datadog Pro 帳戶（包含 10 台伺服器）免費使用 2 年。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs 首月優惠](https://elevenlabs.io/pricing) | AI 工具 | 訂閱 ElevenLabs 方案的首月僅需 $1，此優惠結束時間為 1 月 12 日。 | 免費（價值視使用而定） | 2024-01-12 | 待核實 |
-| [KuCoin Earn Wednesday Week 143](https://www.kucoin.com/announcement) | Crypto | 透過 USDT、CFX、ATOM 賺取最高 19% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [KuCoin NewEra (NEA) Listing Campaign](https://www.kucoin.com/announcement) | Crypto | 27,000,000 NEA  giveaway 活動 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 15%  Dedicated Server 專屬折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有專有伺服器（dedicated servers）終身 85 折（省 15%）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Pro 年度訂閱方案](https://claude.com/pricing) | AI 工具 | Pro 方案年費 $17/月（$200 預付），較月費 $20/月 為便宜。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Max 方案內含 API 信用額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）每月獲得 $100 的 API 信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Claude Ultra 方案內含 API 信用額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）每月獲得 $200 的 API 信用額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [KuCoin Earn Wednesday Week 143](https://www.kucoin.com/announcement) | Crypto | 透過 USDT、CFX、ATOM 賺取最高 19% APR | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [KuCoin NewEra (NEA) Listing Campaign](https://www.kucoin.com/announcement) | Crypto | 27,000,000 NEA  giveaway 活動 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd 15%  Dedicated Server 專屬折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有專有伺服器（dedicated servers）終身 85 折（省 15%）。 | 約 TWD 50,000（AI 估） | 長期活動 | 待核實 |
+| [Claude Pro 年度訂閱方案](https://claude.com/pricing) | AI 工具 | Pro 方案年費 $17/月（$200 預付），較月費 $20/月 為便宜。 | 約 TWD 1,152（AI 估） | 長期活動 | 待核實 |
+| [Claude Max 方案內含 API 信用額度](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案（$100/月）每月獲得 $100 的 API 信用額度。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
+| [Claude Ultra 方案內含 API 信用額度](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案（$200/月）每月獲得 $200 的 API 信用額度。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [Bitget Omnibus Custody 零成本安全升級](https://www.bitget.com/support/sections/360007868532) | Crypto | 提供零成本（zero-cost）的託管安全升級服務 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Bitget Playbook AI 存款回贈活動](https://www.bitget.com/support/sections/360007868532) | Crypto | 總獎金 1,000,000 USDT，存款可獲得 100% 現金回饋（以代金券形式發放） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 新用戶註冊獎勵 10,000+ USDT](https://www.gate.com/announcements) | Crypto | 註冊並領取超過 10,000 USDT 的獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Collectibles 首次開箱現金獎勵](https://www.gate.com/announcements) | Crypto | 參與 Gate 收藏品活動，首次開箱可獲得最高 1,000 USDT 現金獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches Solana 幸運神秘盒](https://www.gate.com/announcements) | Crypto | Solana 幸運神秘盒第三階段活動，保證中獎，最高可贏 100 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 免費（價值視使用而定） | 2026-12-31 | 待核實 |
+| [玉山環球賞萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com玉山JCB卡日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com玉山Visa卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [冬日旅行季玉山e point回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds 的運算資源，且函式調用本身不收取額外費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Droplets 免費出向頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 方案包含免費的出向資料傳輸額度，起訖點為每月 500 GiB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean VPC 免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立無限數量的 VPC；資料中心內的 VPC 對等連線免費；進入 VPC 的資料傳輸免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費的控制平面（control plane）及免費的頻寬額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的容器註冊表，包含 1 個儲存庫及 500 MiB 的儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Insights 每月免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費帳戶每月包含 5 GB 的日誌與追蹤（logs and traces）用量額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費帳戶每月包含 25 個 secret-month 當量及 10 萬次成功檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費 DNS 管理](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費雲端防火牆](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的雲端防火牆功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供符合資格的啟動公司最多 200,000 美元的雲端資源額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Free 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，不限專案數量限制，無需信用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最多 100k 美金的額度 (credits) 給早期新創企業。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費工具與功能](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email Forwarding、免費 WHOIS Privacy、免費 SSL Certificates、免費 URL Forw | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種頂級網域（如 .xyz, .work, .blog, .tech, .app 等）提供首年低價優惠，價格遠低於常規價。例如 .xyz 首 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun .com 網域 .web 優先註冊權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 上的 .com 網域用戶，其對應的 .web 網域已被保留，並可在 2027 年 1 月 12 日 04:00 UTC | 免費（價值視使用而定） | 長期活動 | 待核實 |
