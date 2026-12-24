@@ -1896,188 +1896,6 @@
     }
   },
   {
-    "id": "wise-home-20261223-1",
-    "sourceId": "wise-home",
-    "name": "Wise 大額匯款費用折扣",
-    "category": "banking",
-    "summary": "匯款超過 20,000 GBP 或其等值金額時，Wise 會對其費用進行折扣（原文：We'll discount our fee）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "單筆匯款金額需超過 20,000 GBP 或其等值金額。",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "匯款金額超過 20,000 GBP 或其等值金額"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-23T20:06:04.574Z",
-    "lastVerified": "2026-12-23",
-    "risks": "null",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-23T20:05:23.360Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供特定門檻下的費用折扣，屬於限時或條件性優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "wise-home-20261223-2",
-    "sourceId": "wise-home",
-    "name": "Wise 開戶免月費",
-    "category": "banking",
-    "summary": "頁面強調可「Open a free account」（開立免費帳戶），暗示基礎帳戶無月租費或開戶費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "null",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊並開立 Wise 帳戶"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-23T20:06:04.574Z",
-    "lastVerified": "2026-12-23",
-    "risks": "null",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-23T20:05:23.360Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面僅宣稱開戶免費，未提及特定新戶獎勵、限時折扣或特殊優惠方案，屬於常態的產品特性說明。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Open a free account",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": "Wise United Kingdom",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "wise-home-20261223-3",
-    "sourceId": "wise-home",
-    "name": "Wise Assets 定存收益",
-    "category": "banking",
-    "summary": "提供 3.47% 的變動利率收益（基於 2026 年 10 月 11 日 7 日績效），透過選擇加入 Wise Assets 來賺取日常餘額回報。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需選取加入（opt-in）Wise Assets 服務；利率為變動，過去績效不保證未來表現，可能有稅務。",
-    "regions": [
-      "null"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "開立帳戶並加入 Wise Assets 服務"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-23T20:06:04.574Z",
-    "lastVerified": "2026-12-23",
-    "risks": "「Money can decrease in value if governments default or interest rates go negative.」「Taxes may apply.」",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-23T20:05:23.360Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是常態的儲蓄/資產管理方案，提供的利率是變動且基於績效的，並明確標示風險，非限時優惠或新戶獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "cloudflare-plans-20261224-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare 網路與 CDN 免費方案",
@@ -4412,7 +4230,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-24T06:07:03.799Z",
     "lastVerified": "2026-12-24",
     "risks": "儲存空間或儲存庫數量超出免費額度後需付費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T10:05:25.281Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面內容顯示此為免費方案，包含特定的免費儲量和儲存空間，屬於一般帳號常態提供的額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free container registry with 1 repository and 500 MiB storage",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261224-6",
@@ -4441,7 +4279,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-24T06:07:03.799Z",
     "lastVerified": "2026-12-24",
     "risks": "超出 5 GB 額度後，依用量每 GB 收取 $0.50",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T10:05:25.281Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示每月包含免費的 5GB 配額，屬於免費額度方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Each billing team receives an included monthly allowance of 5 GB, shared between logs and traces.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261224-7",
@@ -4470,7 +4328,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-24T06:07:03.799Z",
     "lastVerified": "2026-12-24",
     "risks": "超出額度後，每 secret-month 收取 $0.40，每 10,000 次成功檢索收取 $0.05",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T10:05:25.281Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "此為付費服務（Secrets Manager）每月固定包含的標準免費額度，屬於一般定價的一部分。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "25 secret-month equivalents and 100K successful retrieval requests included every month, per billing account.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261224-8",
@@ -4499,7 +4379,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-24T06:07:03.799Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T10:05:25.281Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面將免費 DNS 管理列為常態性的平台基礎功能之一，而非有限期限的推廣活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free DNS management",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261224-9",
@@ -4528,7 +4430,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-24T06:07:03.799Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T10:05:25.281Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示「Free cloud firewalls」，屬於免費提供的功能。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free cloud firewalls",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261224-1",
@@ -4558,7 +4480,36 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-24T06:07:21.074Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-24T10:05:25.281Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供符合資格的啟動公司最多 200K 美元的雲端資源額度。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligible Startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "200000"
+      ]
+    }
   },
   {
     "id": "neon-pricing-20261224-1",
@@ -4586,7 +4537,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-24T06:07:38.630Z",
     "lastVerified": "2026-12-24",
     "risks": "無",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T10:05:25.281Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供無需信用卡、無時間限制的免費方案與固定額度，屬於免費方案類型。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build and learn free with no time limits and no credit card required.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "no credit card required",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20261224-2",
@@ -4612,7 +4588,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-24T06:07:38.630Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-24T10:05:25.281Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為針對特定群體（早期新創企業）提供的額度補貼計畫，屬於新戶獎勵或專屬優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261224-1",
@@ -4987,6 +4983,62 @@
     ],
     "officialUrl": "https://supabase.com/pricing",
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-24T08:06:41.270Z",
+    "lastVerified": "2026-12-24",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261224-1",
+    "sourceId": "wise-home",
+    "name": "Wise 免費帳戶",
+    "category": "banking",
+    "summary": "開設免費帳戶 (Open a free account)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Open a free account」"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-24T10:06:08.481Z",
+    "lastVerified": "2026-12-24",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261224-2",
+    "sourceId": "wise-home",
+    "name": "Wise 大额转账费用折扣",
+    "category": "banking",
+    "summary": "匯款超過 20,000 GBP 或等值金額時，Wise 將對其服務費進行折扣 (We'll discount our fee)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "匯款金額需超過 20,000 GBP 或等值。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "進行超過 20,000 GBP 或等值的匯款"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-24T10:06:08.481Z",
     "lastVerified": "2026-12-24",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"

@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-24T08:05:22.818Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-24T10:05:25.281Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,14 +24,14 @@
 | [DigitalOcean Droplets 免費出向頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 方案包含免費的出向資料傳輸額度，起訖點為每月 500 GiB。 | 約 TWD 880（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 免費資源](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立無限數量的 VPC；資料中心內的 VPC 對等連線免費；進入 VPC 的資料傳輸免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費的控制平面（control plane）及免費的頻寬額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的容器註冊表，包含 1 個儲存庫及 500 MiB 的儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Insights 每月免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費帳戶每月包含 5 GB 的日誌與追蹤（logs and traces）用量額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的容器註冊表，包含 1 個儲存庫及 500 MiB 的儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Insights 每月免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費帳戶每月包含 5 GB 的日誌與追蹤（logs and traces）用量額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費帳戶每月包含 25 個 secret-month 當量及 10 萬次成功檢索請求。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費 DNS 管理](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費雲端防火牆](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的雲端防火牆功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費雲端防火牆](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的雲端防火牆功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供符合資格的啟動公司最多 200,000 美元的雲端資源額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon Free 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，不限專案數量限制，無需信用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最多 100k 美金的額度 (credits) 給早期新創企業。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Free 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，不限專案數量限制，無需信用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計畫 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 提供最多 100k 美金的額度 (credits) 給早期新創企業。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費工具與功能](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費 Email Forwarding、免費 WHOIS Privacy、免費 SSL Certificates、免費 URL Forw | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種頂級網域（如 .xyz, .work, .blog, .tech, .app 等）提供首年低價優惠，價格遠低於常規價。例如 .xyz 首 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun .com 網域 .web 優先註冊權](https://porkbun.com/products/domains) | VPS/雲服務 | 擁有 Porkbun 上的 .com 網域用戶，其對應的 .web 網域已被保留，並可在 2027 年 1 月 12 日 04:00 UTC | 免費（價值視使用而定） | 長期活動 | 待核實 |
