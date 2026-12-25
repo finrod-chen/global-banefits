@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-25T02:05:21.684Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-25T04:05:24.469Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -12,3 +12,14 @@
 | [Humble Bundle Pay What You Want (自願付費) 系列](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體組合提供「自願付費」(Pay What You Want) 模式，使用者可自行決定出價（包括 $0，視平台政策與限制而定 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Holidays Sale 遊戲限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如 Warhammer 40,000: Space Marine 2 減 65%（$42.00）、Life is S | 約 TWD 1,008（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間包含 1,000 AI 額度（Mac 與 Mac + iOS 方案）或 2,000 AI 額度（Power  | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 提供超過 25 種網域後綴（如 .live, .studio, .software, .app, .dev）的免費註冊資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Namecheap 免費網域與 SSL](https://education.github.com/pack) | 軟體/數位服務 | .me 網域註冊 1 年免費；1 張 SSL 憑證免費 1 年 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 雲服務與點數](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25+ 種 Azure 雲端服務，外加 100 美元 Azure 點數 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | .TECH 標準網域免費 1 年 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft 365 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣存取具 AI 生產力應用程式、1TB 雲端儲存空間及進階安全防護 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 包含 Notion Education 方案所有功能（Plus 方案 + 增加共享協作能力與更長頁面歷史）及額外 AI 回應 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 月費點數](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元點數，共 24 個月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Student](https://education.github.com/pack) | 軟體/數位服務 | 無限代碼補全、GitHub AI 點數額度、有限制的聊天與代理使用（僅限自動模型選擇） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [JetBrains 學生訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，需每年續約 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [1Password 免費使用](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools | 免費（價值視使用而定） | 長期活動 | 待核實 |
