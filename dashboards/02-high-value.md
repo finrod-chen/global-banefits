@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-25T18:05:22.425Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-25T19:03:08.361Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,15 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Claude Max 方案 API 代金券獎勵](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案可每月獲得價值 100 美元的 API 代金券，用於在 Claude Platform 上進行開發。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude Ultra 方案 API 代金券獎勵](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案可每月獲得價值 200 美元的 API 代金券，金額高於 Max 方案的 100 美元。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
-| [Bitget Omnibus Custody 零成本安全升級](https://www.bitget.com/support/sections/360007868532) | Crypto | 為 VIP 用戶和小型機構提供零成本的安全升級 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Bitget Playbook AI 100萬 USDT 獎勵及 100% 存款返現券活動](https://www.bitget.com/support/sections/360007868532) | Crypto | 參與 Bitget Playbook AI 活動可贏取 100萬 USDT 獎勵，並享有 100% 存款返現券 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate 新戶獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵；首筆期貨交易送 2 USDT，總計最高可領 312 USDT | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Zero-Fee Mode 活動](https://www.gate.com/announcements) | Crypto | 交易可獲得 200 USDx 獎勵，單一使用者最高可獲 6,200 USDx | 約 TWD 198,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Collectibles Launch Rewards](https://www.gate.com/announcements) | Crypto | 首次購買收藏品包可得最高 1,000 USDT 現金回饋 | 約 TWD 75,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate VIP Futures Elite Challenge Year-End Celebration](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵，過去表現優異者有額外獎勵 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Trenches 7-Day Check-in Sprint Phase 8](https://www.gate.com/announcements) | Crypto | 在 Robinhood Chain 交易，最高可領 101 USDT | 約 TWD 3,232（AI 估） | 長期活動 | AI 預審通過 |
 | [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山雙12購物盛典回饋活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高可享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
 | [出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 10,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -71,8 +62,17 @@
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含無限 DDoS 防護、CDN、Universal SSL 憑證、免費 Managed Ruleset 及 Web Appli | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0 forever），包含最多 50 名使用者、社群論壇支援、Discord 支援及最多 24 小時的標準日誌保留。適用於小於  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含每日 100,000 次請求（Requests）及每次請求 10 ms 的 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間及 1 TB 網路出站流量（北美 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間及 1 TB 網路出站流量（北美 | 約 TWD 2,250（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含每日 100,000 次請求、13,000 GB-s 執行時間、50M 行 SQL 讀取、100K 行 SQL 寫入、5 GB  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含每日 10 分鐘的瀏覽器運行時間及 3 個並行瀏覽器。 | 約 TWD 77（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含每日 100,000 次請求、每次調用 10 ms 的 CPU 時間及 1 GB 儲存空間。 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費額度包含 10 GB-month 標準儲存空間、100 萬次 Class A 操作及 1,000 萬次 Class B 操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Bitget Omnibus Custody](https://www.bitget.com/support/sections/360007868532) | Crypto | 零成本安全性升級 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Bitget Playbook AI 1M USDT 獎金與存款回饋](https://www.bitget.com/support/sections/360007868532) | Crypto | 總獎金池100萬 USDT，提供100%存款等額代金券回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate 新用戶獎勵](https://www.gate.com/announcements) | Crypto | 首次期货交易可獲得 2 USDT，總計最高可獲得 312 USDT | 約 TWD 9,984（AI 估） | 長期活動 | 待核實 |
+| [Gate 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊後可領取 10,000+ USDT 獎勵 | 約 TWD 100,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD 零手續費模式](https://www.gate.com/announcements) | Crypto | 交易可獲得 200 USDx 獎勵，單用戶最高可獲得 6,200 USDx | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 收藏品首包現金獎勵](https://www.gate.com/announcements) | Crypto | 購買首個數字收藏品包裹最高可獲得 1,000 USDT 現金 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Trenches Solana 幸運盲盒（第三階段）](https://www.gate.com/announcements) | Crypto | 保證中獎，最高可贏取 100 USDT | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate CFD 金季活動](https://www.gate.com/announcements) | Crypto | 解鎖總計 500,000 USDT 獎金池，最高可賺取 81,200 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 2026 VIP 期貨精英挑戰賽（年底慶典）](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵，過去頂級表現者可獲得額外獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
