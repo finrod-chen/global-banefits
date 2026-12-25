@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-25T04:05:24.469Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-25T06:05:33.328Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -44,16 +44,6 @@
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd 專用伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可獲得所有專用伺服器 (dedicated servers) 終身 15% 折扣。 | 約 TWD 5（AI 估） | 長期活動 | AI 預審通過 |
 | [Epic 每週免費遊戲](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取 Sea of Stars: Sunset Edition 或 Mystery Game 10 - Holiday Sale 202 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Sign-up USDT Rewards](https://www.gate.com/announcements) | Crypto | Sign up to claim 10,000+ USDT rewards | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Zero-Fee Mode Rewards](https://www.gate.com/announcements) | Crypto | Trade for 200 USDx in Rewards, Up to 6,200 USDx per User | 約 TWD 198,400（AI 估） | 長期活動 | 待核實 |
-| [Gate Collectibles Launch Rewards](https://www.gate.com/announcements) | Crypto | Get Up to 1,000 USDT in Cash on Your First Pack | 約 TWD 32,000（AI 估） | 長期活動 | 待核實 |
-| [Gate Trenches Solana Lucky Mystery Box Phase 3](https://www.gate.com/announcements) | Crypto | Guaranteed Win, Win Up to 100 USDT | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | Unlock 500,000 USDT, Earn Up to 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 2026 VIP Futures Elite Challenge Year-End Celebration](https://www.gate.com/announcements) | Crypto | Share 50,000 USDT in Cash, Past Top Performers eligible | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate New User Futures Rewards](https://www.gate.com/announcements) | Crypto | 2 USDT for Your First Futures Trade, Up to 312 USDT in Total | 約 TWD 9,984（AI 估） | 長期活動 | 待核實 |
-| [Gate Year End Sprint U.S. Stock Trading Challenge](https://www.gate.com/announcements) | Crypto | Participate in U.S. stock trading challenge for year-end rewards | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate ETF Apple Bonuses](https://www.gate.com/announcements) | Crypto | Bonuses for New ETF Traders, Futures Points Users, Stock Traders & VIP | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Holiday Season Carnival](https://www.gate.com/announcements) | Crypto | Help Santa Unlock Up to 100,000 USDT in Cash | 約 TWD 3,200,000（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | AI 預審通過 |
 | [玉山信用卡年末犒賞計畫](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 年末優惠活動（頁面未提供具體數字或回饋細節） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -81,14 +71,25 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 10 分鐘瀏覽器運行時間，以及 3 個並行瀏覽器。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100k 次請求，每次 10 ms CPU 時間，以及 1 GB 儲存空間。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間，每月 100 萬次 Class A 操作，每月 1000 萬次 Class B 操作。 | 約 TWD 660（AI 估） | 長期活動 | 待核實 |
-| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 提供超過 25 種網域後綴（如 .live, .studio, .software, .app, .dev）的免費註冊資格 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Namecheap 免費網域與 SSL](https://education.github.com/pack) | 軟體/數位服務 | .me 網域註冊 1 年免費；1 張 SSL 憑證免費 1 年 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft Azure 雲服務與點數](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25+ 種 Azure 雲端服務，外加 100 美元 Azure 點數 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | .TECH 標準網域免費 1 年 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft 365 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣存取具 AI 生產力應用程式、1TB 雲端儲存空間及進階安全防護 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 包含 Notion Education 方案所有功能（Plus 方案 + 增加共享協作能力與更長頁面歷史）及額外 AI 回應 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 月費點數](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元點數，共 24 個月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 提供超過 25 種網域後綴（如 .live, .studio, .software, .app, .dev）的免費註冊資格 | 約 TWD 450（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap 免費網域與 SSL](https://education.github.com/pack) | 軟體/數位服務 | .me 網域註冊 1 年免費；1 張 SSL 憑證免費 1 年 | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft Azure 雲服務與點數](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25+ 種 Azure 雲端服務，外加 100 美元 Azure 點數 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | .TECH 標準網域免費 1 年 | 約 TWD 150（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Pro 免費方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft 365 學生方案](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣存取具 AI 生產力應用程式、1TB 雲端儲存空間及進階安全防護 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 包含 Notion Education 方案所有功能（Plus 方案 + 增加共享協作能力與更長頁面歷史）及額外 AI 回應 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Heroku 月費點數](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元點數，共 24 個月 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot Student](https://education.github.com/pack) | 軟體/數位服務 | 無限代碼補全、GitHub AI 點數額度、有限制的聊天與代理使用（僅限自動模型選擇） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [JetBrains 學生訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，需每年續約 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [1Password 免費使用](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Max 方案 API 代金券獎勵](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案可每月獲得價值 100 美元的 API 代金券，用於在 Claude Platform 上進行開發。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Claude Ultra 方案 API 代金券獎勵](https://claude.com/pricing) | AI 工具 | 訂閱 Ultra 方案可每月獲得價值 200 美元的 API 代金券，金額高於 Max 方案的 100 美元。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Bitget Omnibus Custody 零成本安全升級](https://www.bitget.com/support/sections/360007868532) | Crypto | 為 VIP 用戶和小型機構提供零成本的安全升級 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Bitget Playbook AI 100萬 USDT 獎勵及 100% 存款返現券活動](https://www.bitget.com/support/sections/360007868532) | Crypto | 參與 Bitget Playbook AI 活動可贏取 100萬 USDT 獎勵，並享有 100% 存款返現券 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 新戶獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵；首筆期貨交易送 2 USDT，總計最高可領 312 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Zero-Fee Mode 活動](https://www.gate.com/announcements) | Crypto | 交易可獲得 200 USDx 獎勵，單一使用者最高可獲 6,200 USDx | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Collectibles Launch Rewards](https://www.gate.com/announcements) | Crypto | 首次購買收藏品包可得最高 1,000 USDT 現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches Solana Lucky Mystery Box Phase 3](https://www.gate.com/announcements) | Crypto | 保證獲獎，最高可贏 100 USDT | 免費（價值視使用而定） | 2026-12-21 | 待核實 |
+| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，單人最高可得 81,200 USDT | 免費（價值視使用而定） | 2026-12-09 | 待核實 |
+| [Gate VIP Futures Elite Challenge Year-End Celebration](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵，過去表現優異者有額外獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches 7-Day Check-in Sprint Phase 8](https://www.gate.com/announcements) | Crypto | 在 Robinhood Chain 交易，最高可領 101 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
