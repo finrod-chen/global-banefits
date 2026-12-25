@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-25T10:05:20.099Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-25T12:05:37.153Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -43,13 +43,6 @@
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [Epic 每週免費遊戲](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW) | 軟體/數位服務 | 免費領取 Sea of Stars: Sunset Edition 或 Mystery Game 10 - Holiday Sale 202 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Choice 年度訂閱冬季優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 WINTER26 購買一年 Humble Choice 訂閱，售價 $114.99，比原價每月 $14.99 的常態價格節省。 | 約 TWD 25,880（AI 估） | 2026-12-25 | AI 預審通過 |
-| [Humble Bundle Pay What You Want (自願付費) 系列](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體組合提供「自願付費」(Pay What You Want) 模式，使用者可自行決定出價（包括 $0，視平台政策與限制而定 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Holidays Sale 遊戲限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如 Warhammer 40,000: Space Marine 2 減 65%（$42.00）、Life is S | 約 TWD 1,008（AI 估） | 長期活動 | AI 預審通過 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含 50,000 個月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 外洩流量 (Egress)、1 GB 檔案儲 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，試用期間包含 1,000 AI 額度（Mac 與 Mac + iOS 方案）或 2,000 AI 額度（Power  | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開啟一個免費帳戶 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 大額轉帳折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值金額，將對費用進行折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，適用於個人或興趣專案。包含無限 DDoS 防護、CDN、Universal SSL 憑證、免費 Managed Ruleset  | 約 TWD 30,000（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費（$0），適用於 50 人以下的團隊或企業概念驗證。包含社群論壇與 Discord 支援、最多 24 小時的標準日誌留存。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100k 次請求，每次 10 ms 的 CPU 時間。 | 約 TWD 42,460（AI 估） | 長期活動 | AI 預審通過 |
@@ -91,3 +84,7 @@
 | [Neon 新創企業信用點計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可获得 $100,000 的信用點。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域價格 首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域擴充字元首年註冊促銷價，如 .inc 首年 $257.98（原價 $2,060.25）、.xyz 首年 $2.04（原價 $14.2 | 約 TWD 65,863（AI 估） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0,0 的遊戲清單，即免費遊戲。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含無限制 API 請求、50,000 名每月活躍使用者 (MAU)、500 MB 資料庫空間、5 GB 流量、5 GB 快取流 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的 Compute 額度，足以覆蓋一個 Micro 實例或抵銷其他實例的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Supabase Pro 方案首個專案包含](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 方案 (從 $25/月) 時，包含首個專案。額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7-day free trial](https://setapp.com/pricing) | 軟體/數位服務 | Start 7-day free trial for Mac, Mac + iOS, and Power User plans. Inclu | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
