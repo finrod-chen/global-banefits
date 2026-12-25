@@ -1,13 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-25T20:05:23.969Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-25T22:05:33.916Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費額度包含 100 個專案，每個專案提供 100 CU-hours 計算資源、1 GB 儲存空間、5 GB 外部流量，支援最大 2 C | 約 TWD 512（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業信用點計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可获得 $100,000 的信用點。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 網域價格 首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域擴充字元首年註冊促銷價，如 .inc 首年 $257.98（原價 $2,060.25）、.xyz 首年 $2.04（原價 $14.2 | 約 TWD 65,863（AI 估） | 長期活動 | 待核實 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0,0 的遊戲清單，即免費遊戲。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含無限制 API 請求、50,000 名每月活躍使用者 (MAU)、500 MB 資料庫空間、5 GB 流量、5 GB 快取流 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的 Compute 額度，足以覆蓋一個 Micro 實例或抵銷其他實例的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase Pro 方案首個專案包含](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 方案 (從 $25/月) 時，包含首個專案。額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -35,7 +33,10 @@
 | [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
 | [繳學費 就愛刷玉山信用卡](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡就抽，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Trip.com 日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費額度與內含功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含：免費建立最多 3 個靜態網站；資料中心內及跨 VPC 資料傳輸免費；Ingress 資料傳輸免費；無限制免費建立 VPC；分配給 Dr | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd VPS 年度特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多檔 KVM VPS 年度特價，最低價為 1GB RAM/1 vCPU/20GB SSD 方案 $21.99/年；熱門方案為 2GB R | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com 日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
+| [DigitalOcean 免費額度與內含功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含：免費建立最多 3 個靜態網站；資料中心內及跨 VPC 資料傳輸免費；Ingress 資料傳輸免費；無限制免費建立 VPC；分配給 Dr | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
+| [RackNerd VPS 年度特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多檔 KVM VPS 年度特價，最低價為 1GB RAM/1 vCPU/20GB SSD 方案 $21.99/年；熱門方案為 2GB R | 約 TWD 900（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（Up to $200K）的 AWS 額度給符合條件的新創公司。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot 限時 30% 折扣促銷](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student plan | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GOG 免費遊戲（Free Games）](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0,0 的免費遊戲供玩家領取，頁面標示為「Play for free」及「Free」。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
