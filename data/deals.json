@@ -4183,7 +4183,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-25T07:02:30.753Z",
     "lastVerified": "2026-12-25",
     "risks": "",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-25T10:05:20.099Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對特定卡片啟用的現金回饋獎勵屬於新戶或特定產品獎勵性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山指定萬事達卡啟用優惠",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261225-6",
@@ -4212,7 +4237,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-25T07:02:30.753Z",
     "lastVerified": "2026-12-25",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-25T10:05:20.099Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "這是一個需要綁定特定支付平台並針對稅費消費的常態性回饋活動，不屬於限時的限時折扣或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山信用卡綁定全支付\n繳稅費享3%全點回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山信用卡綁定全支付\n繳稅費享3%全點回饋",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261225-7",
@@ -4241,7 +4293,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-25T07:02:30.753Z",
     "lastVerified": "2026-12-25",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-25T10:05:20.099Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對特定合作平台（Trip.com）與特定卡別（JCB、Visa）提供的訂房折扣優惠，屬於限時/條件性消費獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": "日本",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "racknerd-specials-20261225-1",
@@ -4270,7 +4354,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-25T07:03:06.277Z",
     "lastVerified": "2026-12-25",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-25T10:05:20.099Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供促銷代碼享有專有伺服器永久15%折扣，屬於限時或持續性折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261225-1",
@@ -4300,36 +4404,36 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-25T07:03:23.833Z",
     "lastVerified": "2026-12-25",
     "risks": "額度有效期與使用條款需依照 AWS 啟動公司計畫規定，過期未使用可能失效；需持續符合啟動公司資格的追蹤要求。",
-    "status": "pending"
-  },
-  {
-    "id": "copilot-plans-20261225-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 30% Fusion 用量折扣",
-    "category": "ai",
-    "summary": "Copilot Fusion 使用量享 30% 折扣",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2024-12-31",
-    "ongoing": false,
-    "steps": [
-      "前往 GitHub Copilot 方案頁面",
-      "選擇並訂閱 Copilot 付費方案"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-25T08:06:55.503Z",
-    "lastVerified": "2026-12-25",
-    "risks": "折扣僅限至 12 月 31 日,需訂閱付費方案方可享受",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-25T10:05:20.099Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對特定對象（啟動公司）提供的雲端額度優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligible Startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "200000"
+      ]
+    }
   },
   {
     "id": "neon-pricing-20261225-1",
@@ -4357,7 +4461,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-25T08:07:13.585Z",
     "lastVerified": "2026-12-25",
     "risks": "超過免費額度後將依用量計費；部分功能（如 AI Gateway）在 Beta 階段免費，正式上線後可能收費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-25T10:05:20.099Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供無限制時間的免費產品使用額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$0\nBuild and learn free with no time limits and no credit card required.\nTry Neon\nLakebase Postgres\n100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nUnlimite",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "no credit card required",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 512,
+      "basis": "explicit-amount",
+      "usd": 16,
+      "quote": "Estimated cost: $ 16 /mo\nBased on: Side project or MVP",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "neon-pricing-20261225-2",
@@ -4385,7 +4522,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-25T08:07:13.585Z",
     "lastVerified": "2026-12-25",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-25T10:05:20.099Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一種針對特定族群（早期新創）提供的額度獎勵計畫，屬於新戶或特定對象獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Startup Program Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20261225-1",
@@ -4414,7 +4576,36 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-25T08:07:31.838Z",
     "lastVerified": "2026-12-25",
     "risks": "促銷僅適用於首年，後續續約將恢復至一般價格,部分高價值網域（如 .auto, .game）無首年促銷，價格維持高價",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-25T10:05:20.099Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出多種網域擴充字元的第一年註冊優惠價，標示為 'first year sale'，屬於限時折扣優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".inc\n257.98 first year sale\n$2,060.25 regular price\n.xyz\n2.04 first year sale\n$14.21 regular price\n.tech\n6.99 first year sale\n$50.98 regular price",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 65863,
+      "basis": "ai-estimate",
+      "usd": 2058.21,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
+      "confidence": "low"
+    }
   },
   {
     "id": "gog-free-games-20261225-1",

@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-25T08:05:23.600Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-25T10:05:20.099Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -20,8 +20,8 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 10 分鐘瀏覽器運行時間，以及 3 個並行瀏覽器。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100k 次請求，每次 10 ms CPU 時間，以及 1 GB 儲存空間。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間，每月 100 萬次 Class A 操作，每月 1000 萬次 Class B 操作。 | 約 TWD 660（AI 估） | 長期活動 | 待核實 |
-| [RackNerd 專有伺服器終身 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享有所有專有伺服器（Dedicated Servers）永久 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專有伺服器終身 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享有所有專有伺服器（Dedicated Servers）永久 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的啟動公司提供最高 200,000 美元的 AWS Credits（雲端額度）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費額度包含 100 個專案，每個專案提供 100 CU-hours 計算資源、1 GB 儲存空間、5 GB 外部流量，支援最大 2 C | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業信用點計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可获得 $100,000 的信用點。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域價格 首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域擴充字元首年註冊促銷價，如 .inc 首年 $257.98（原價 $2,060.25）、.xyz 首年 $2.04（原價 $14.2 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費額度包含 100 個專案，每個專案提供 100 CU-hours 計算資源、1 GB 儲存空間、5 GB 外部流量，支援最大 2 C | 約 TWD 512（AI 估） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業信用點計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可获得 $100,000 的信用點。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域價格 首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域擴充字元首年註冊促銷價，如 .inc 首年 $257.98（原價 $2,060.25）、.xyz 首年 $2.04（原價 $14.2 | 約 TWD 65,863（AI 估） | 長期活動 | 待核實 |
