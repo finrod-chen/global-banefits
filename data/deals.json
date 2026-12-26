@@ -4089,7 +4089,36 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-26T12:06:09.640Z",
     "lastVerified": "2026-12-26",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-26T13:46:40.490Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示提供最高 200,000 美元的額度給合資格的創新企業。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Up to $200K for Eligible Startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "200000"
+      ]
+    }
   },
   {
     "id": "porkbun-domains-20261226-1",
@@ -4118,7 +4147,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-26T12:06:27.371Z",
     "lastVerified": "2026-12-26",
     "risks": "部分服務可能綁定於特定網域註冊或帳戶狀態",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-26T13:46:40.490Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "草稿列出的多項服務皆為免費提供，屬於產品組合中的免費方案（額度/方案）。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Email Forwarding\nFree WHOIS Privacy\nFree SSL Certificates\nFree URL Forwarding\nFree API & MCP",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "假設這些通常是網域註冊商額外付費的附加服務（如 SSL 憑證約 100-200 USD/年, WHOIS 隱私及轉發通常免費或低額），保守估算其總市場價值約為 50 USD，換算成 1500 新台幣。",
+      "confidence": "low"
+    }
   },
   {
     "id": "gog-free-games-20261226-1",
@@ -4148,6 +4203,26 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-26T12:06:44.620Z",
     "lastVerified": "2026-12-26",
     "risks": "",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-26T13:46:40.490Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供「Free」（免費）遊戲選項。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Games\nNo results found\nTry adjusting the terms of your search, you can search by game titles, publishers, developers and tags.\nBrowse all games\nClose, but not an exact hit\nWe couldn’t find an exact match for your search. Check out these sim",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   }
 ]

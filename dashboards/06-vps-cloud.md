@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T12:05:26.774Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-26T13:46:40.490Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,4 +26,4 @@
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費提供 10 GB-月標準儲存、100 萬次標準 A 類操作及 1,000 萬次標準 B 類操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 专用服务器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促销代码 15OFFDEDI 可在所有专用服务器（dedicated servers）上终身享受 15% 的折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創新的公司可獲得最高 200,000 美元的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費服務專案](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發 (Free Email Forwarding)、免費 WHOIS 隱私保護 (Free WHOIS Privacy)、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費服務專案](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發 (Free Email Forwarding)、免費 WHOIS 隱私保護 (Free WHOIS Privacy)、 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |

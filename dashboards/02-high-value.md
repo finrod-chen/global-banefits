@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T12:05:26.774Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-26T13:46:40.490Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -82,5 +82,5 @@
 | [玉山信用卡年末犒賞計畫](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 年末活動（具體優惠內容未在標題中明確，標記為寵愛自己的活動） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 专用服务器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促销代码 15OFFDEDI 可在所有专用服务器（dedicated servers）上终身享受 15% 的折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創新的公司可獲得最高 200,000 美元的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費服務專案](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發 (Free Email Forwarding)、免費 WHOIS 隱私保護 (Free WHOIS Privacy)、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 美元的免費遊戲，包含「Free」標籤的產品。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費服務專案](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發 (Free Email Forwarding)、免費 WHOIS 隱私保護 (Free WHOIS Privacy)、 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 美元的免費遊戲，包含「Free」標籤的產品。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
