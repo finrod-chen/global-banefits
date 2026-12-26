@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T10:05:34.356Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-26T12:05:26.774Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -27,5 +27,4 @@
 | [ElevenLabs Free 免費方案](https://elevenlabs.io/pricing) | AI 工具 | 每月 $0 方案，包含 10,000 點額度，每月 3 個專案，支援文字轉語音、語音轉文字、音效、聲音設計、音樂等基礎功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [ElevenLabs 年繳方案限時優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可享受「2 個月免費」的折扣。例如 Starter 年費 $60（原 $72），Creator 年費 $220（原 $264）， | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [ElevenLabs 首次生成免費重新生成](https://elevenlabs.io/pricing) | AI 工具 | 在網頁端進行內容生成時，若文字、聲音和模型保持一致，可在 2 小時內免費重新生成 2 次（不扣額點）。此優惠不適用於 ElevenAPI 或 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 使用量 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享受 30% 折扣，期限至 12 月 31 日。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

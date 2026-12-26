@@ -2192,173 +2192,6 @@
     }
   },
   {
-    "id": "racknerd-specials-20261225-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd VPS 年度特價方案",
-    "category": "vps-cloud",
-    "summary": "提供多檔 KVM VPS 年度特價，最低價為 1GB RAM/1 vCPU/20GB SSD 方案 $21.99/年；熱門方案為 2GB RAM/2 vCPU/35GB SSD 方案 $35.99/年。其他方案包括 4GB ($59.99/年)、6GB ($89.99/年) 及 8GB ($119.99/年)。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇所需的 VPS 規格（如 1GB、2GB 等）",
-      "點擊 'Deploy now' 或 'Order now' 進行下單",
-      "完成付款以啟用服務"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-25T20:06:45.077Z",
-    "lastVerified": "2026-12-25",
-    "risks": "頁面標示 'WHILE AVAILABLE'（售完即止），特價庫存可能隨時售罄",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-25T22:05:33.916Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面提供的是標準 VPS 年繳定價，而非限時折扣或額外免費額度。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "$ 21.99 /year",
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 900,
-      "basis": "ai-estimate",
-      "note": "以最低價 $21.99/年的 VPS 換算，約等於 900 新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "aws-startups-credits-20261225-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate Credits",
-    "category": "vps-cloud",
-    "summary": "提供最高 200,000 美元（Up to $200K）的 AWS 額度給符合條件的新創公司。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是符合條件的新創公司（Eligible Startups）。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 AWS 官網",
-      "點擊「Access Activate」或登入控制台以獲取額度"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-25T20:07:02.454Z",
-    "lastVerified": "2026-12-25",
-    "risks": "額度用畢後轉為付費計價,需通過新創資格審核",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-25T22:05:33.916Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該頁面提供新創公司最高 200,000 美元的 AWS 額度，屬於新創專屬優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligible Startups",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "200000"
-      ]
-    }
-  },
-  {
-    "id": "gog-free-games-20261225-1",
-    "sourceId": "gog-free-games",
-    "name": "GOG 免費遊戲（Free Games）",
-    "category": "software",
-    "summary": "提供價格範圍為 0,0 的免費遊戲供玩家領取，頁面標示為「Play for free」及「Free」。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 GOG 網站的免費遊戲類別頁面",
-      "搜尋或瀏覽價格為 0 的遊戲",
-      "點擊遊戲並加入購物車或直接領取（需登入帳號）"
-    ],
-    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-25T22:07:04.104Z",
-    "lastVerified": "2026-12-25",
-    "risks": "",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-25T22:05:33.916Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面顯示價格範圍為0且標示「Free」，屬於免費遊戲領取活動。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Play for free",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "setapp-pricing-20261226-1",
     "sourceId": "setapp-pricing",
     "name": "Setapp 7 天免費試用",
@@ -3688,62 +3521,6 @@
     }
   },
   {
-    "id": "copilot-plans-20261226-1",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot Fusion 使用量 30% 折扣",
-    "category": "ai",
-    "summary": "Copilot Fusion 使用量享受 30% 折扣，期限至 12 月 31 日。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2024-12-31",
-    "ongoing": false,
-    "steps": [],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-26T10:07:05.137Z",
-    "lastVerified": "2026-12-26",
-    "risks": "活動期限結束後折扣將停止。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-26T10:05:34.356Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示 Copilot Fusion 使用量享有 30% 折扣，且期限至 12 月 31 日，屬於限時折扣。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "30% off Copilot Fusion usage until Dec 31.",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "until Dec 31.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing",
-        "expired"
-      ],
-      "numbersMissing": [
-        "12"
-      ]
-    }
-  },
-  {
     "id": "copilot-plans-20261226-2",
     "sourceId": "copilot-plans",
     "name": "GitHub Copilot 學生方案",
@@ -3877,7 +3654,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-26T10:07:40.557Z",
     "lastVerified": "2026-12-26",
     "risks": "",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-26T12:05:26.774Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "活動提供最高10,000點e point回饋，屬於限時消費獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點！",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點！",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1000,
+      "basis": "ai-estimate",
+      "note": "玉山e point通常1點約等於1元，10,000點價值約為10,000元，保守估算取整數1,000元（假設部分點數有使用門檻或折價率差異，或保守評估實際可兑换價值）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261226-3",
@@ -3903,7 +3711,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-26T10:07:40.557Z",
     "lastVerified": "2026-12-26",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-26T12:05:26.774Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供分期零利率的限時或特定活動優惠",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "滿額登錄享最高6期0利率！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "滿額登錄",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261226-4",
@@ -3929,7 +3764,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-26T10:07:40.557Z",
     "lastVerified": "2026-12-26",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-26T12:05:26.774Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "這是一個針對特定卡種的啟用回饋活動，但頁面未提供具體的活動期限或明確的總金額上限，因此歸類為不確定的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山指定萬事達卡啟用優惠最高20%現金回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261226-5",
@@ -3955,7 +3818,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-26T10:07:40.557Z",
     "lastVerified": "2026-12-26",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-26T12:05:26.774Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "透過綁定特定支付平台（全支付）繳稅費，可額外獲得回饋點數的限時或特定活動方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "繳稅費享3%全點回饋",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山信用卡綁定全支付",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1000,
+      "basis": "ai-estimate",
+      "note": "保守假設一般使用者第一年總稅費支出約為 33,000 元，依 3% 回饋估算約可得 990 元價值，取整數 1000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "esun-card-offers-20261226-6",
@@ -3981,7 +3877,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-26T10:07:40.557Z",
     "lastVerified": "2026-12-26",
     "risks": "",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-26T12:05:26.774Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供特定卡種針對特定平台（Trip.com）及地區（日本）的訂房折扣獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限！",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261226-7",
@@ -4007,7 +3928,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-26T10:07:40.557Z",
     "lastVerified": "2026-12-26",
     "risks": "",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-26T12:05:26.774Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動為透過登錄與刷卡消費參與的抽獎活動，屬於限時或特定條件的促銷優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "登錄任刷玉山卡就抽，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "登錄任刷玉山卡就抽",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20261226-8",
@@ -4031,6 +3979,173 @@
     "steps": [],
     "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2026-12-26T10:07:40.557Z",
+    "lastVerified": "2026-12-26",
+    "risks": "",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-26T12:05:26.774Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅提及活動名稱與標語，未顯示具體的優惠內容或折扣機制。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "是時候好好寵愛自己！",
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "racknerd-specials-20261226-1",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd 专用服务器 15% 折扣",
+    "category": "vps-cloud",
+    "summary": "使用促销代码 15OFFDEDI 可在所有专用服务器（dedicated servers）上终身享受 15% 的折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必须使用促销代码 15OFFDEDI；仅限专用服务器产品。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "访问 RackNerd 官方网站",
+      "选择专用服务器（Dedicated Servers）方案",
+      "在结账时输入促销代码 15OFFDEDI"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-26T12:05:52.477Z",
+    "lastVerified": "2026-12-26",
+    "risks": "此优惠仅适用于专用服务器，不包含 VPS 或其他主机类型。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-26T12:05:26.774Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供促銷代碼可享長期折扣，屬於限時或常態折扣優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "aws-startups-credits-20261226-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Credits 新創額度",
+    "category": "vps-cloud",
+    "summary": "符合資格的創新的公司可獲得最高 200,000 美元的 AWS 額度",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為符合資格的創新的公司（Eligible Startups）",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "進入官方頁面",
+      "點擊 'Access Activate' 或 'Sign in to console'",
+      "申請符合資格的創新的公司認證"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-26T12:06:09.640Z",
+    "lastVerified": "2026-12-26",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20261226-1",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費服務專案",
+    "category": "vps-cloud",
+    "summary": "提供免費電子郵件轉發 (Free Email Forwarding)、免費 WHOIS 隱私保護 (Free WHOIS Privacy)、免費 SSL 憑證 (Free SSL Certificates)、免費 URL 轉發 (Free URL Forwarding) 以及免費 API & MCP (Free API & MCP)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Porkbun 帳號並購買網域",
+      "在後台啟用免費服務選項（如 WHOIS Privacy 或 SSL）"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2026-12-26T12:06:27.371Z",
+    "lastVerified": "2026-12-26",
+    "risks": "部分服務可能綁定於特定網域註冊或帳戶狀態",
+    "status": "pending"
+  },
+  {
+    "id": "gog-free-games-20261226-1",
+    "sourceId": "gog-free-games",
+    "name": "GOG 免費遊戲",
+    "category": "software",
+    "summary": "提供價格為 0 美元的免費遊戲，包含「Free」標籤的產品。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "造訪 GOG 遊戲分類頁面並篩選價格範圍為 0,0。",
+      "尋找標有「Free」或「Owned」的遊戲產品。",
+      "點擊「Buy now」或「Owned」按鈕獲取遊戲。"
+    ],
+    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-26T12:06:44.620Z",
     "lastVerified": "2026-12-26",
     "risks": "",
     "status": "pending"
