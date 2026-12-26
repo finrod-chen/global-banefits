@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T13:46:40.490Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-26T14:05:24.584Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,9 +47,6 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含無限制 API 請求、50,000 名每月活躍使用者 (MAU)、500 MB 資料庫空間、5 GB 流量、5 GB 快取流 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的 Compute 額度，足以覆蓋一個 Micro 實例或抵銷其他實例的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase Pro 方案首個專案包含](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 方案 (從 $25/月) 時，包含首個專案。額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期間，期間內包含 1,000 或 2,000 的 AI 積分。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | Notion 提供免費方案，每席每月 $0。包含有限的儲存空間、AI 功能試用品（如生成文件、自動填寫資料庫）、基本表單、發布頁面至網路、基 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳省 20% 優惠](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式可節省最高 20% 的费用（相較於月繳）。 | 約 TWD 2,378（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含無限制 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、WAF 及角色帳戶控制。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供永久免費方案（$0/forever），限制 50 名使用者以下，支援社群論壇與 Discord 支援，標準日誌保留最長 24 小時。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 100,000 次請求與 10 毫秒/請求的 CPU 時間免費使用。 | 約 TWD 4,380（AI 估） | 長期活動 | AI 預審通過 |
@@ -84,3 +81,8 @@
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創新的公司可獲得最高 200,000 美元的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費服務專案](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發 (Free Email Forwarding)、免費 WHOIS 隱私保護 (Free WHOIS Privacy)、 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 美元的免費遊戲，包含「Free」標籤的產品。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle December Choice 會員方案](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員每月可獲得精選 PC 遊戲組合，會員在商店消費可享最高 20% 折扣，且會員費用的 5% 將用於慈善捐款，可 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
+| [Humble Bundle 聖誕節促銷（Humble Holidays Sale）](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，包括 Enshrouded (-20%), Microsoft Flight Simulator 2024 (-30% | 約 TWD 1,043（AI 估） | 長期活動 | 待核實 |
+| [Humble Bundle Pay What You Want 慈善捆綁包](https://www.humblebundle.com/) | 軟體/數位服務 | 提供多個類別的遊戲、書籍及軟體捆綁包（如 Unity 2026 Mega Bundle, Humble Book Bundle 等），採用「 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Send 2026 out with a bang 禮物包](https://www.humblebundle.com/) | 軟體/數位服務 | 提供以 $14.99 價格購買包含 DOOM: The Dark Ages 及其他 8 款遊戲的組合，作為跨年禮物。 | 約 TWD 480（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 針對 Mac、Mac + iOS、Power User 三種訂閱方案提供 7 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
