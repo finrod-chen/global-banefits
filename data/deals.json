@@ -2192,60 +2192,6 @@
     }
   },
   {
-    "id": "setapp-pricing-20261225-1",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 7-day free trial",
-    "category": "software",
-    "summary": "Start 7-day free trial for Mac, Mac + iOS, and Power User plans. Includes 1,000 or 2,000 AI credits depending on plan.",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "Must select a specific plan (Mac, Mac + iOS, or Power User).",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "Select a plan (Mac, Mac + iOS, or Power User).",
-      "Click 'Start 7-day free trial'."
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-25T12:07:42.164Z",
-    "lastVerified": "2026-12-25",
-    "risks": "Requires payment method for trial; automatically converts to paid subscription after 7 days if not cancelled.",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-25T12:05:37.153Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供7天免費試用期與一定額度的AI credits，符合試用與額度類別。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Start 7-day free trial 1,000 AI credits",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "For 1 Mac\nPopular choice\nMac + iOS\n$ 18.99 / mo\n+ tax, billed monthly\nStart 7-day free trial 1,000 AI credits\nIf you do everything on your Mac, iPhone and iPad.\nFor 1 Mac\nFor 4 iOS devices\nPower User\n$ 22.99 / mo\n+ tax, billed monthly\nStart",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "cloudflare-plans-20261225-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare Network & CDN 免費方案",
@@ -3885,6 +3831,245 @@
       ],
       "flags": [],
       "numbersMissing": []
+    }
+  },
+  {
+    "id": "humble-bundle-20261226-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle Humble Choice 一年期冬季促銷",
+    "category": "software",
+    "summary": "使用代碼 WINTER26 購買一年 Humble Choice 會員資格，價格為 114.99 美元，比每個月 14.99 美元的月費（總計 179.88 美元）更優惠。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須在 2026 年 12 月 25 日太平洋時間晚上 11:59 前使用代碼 WINTER26。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-25",
+    "ongoing": false,
+    "steps": [
+      "前往 Humble Bundle 網站",
+      "使用代碼 WINTER26",
+      "購買 114.99 美元的 Humble Choice 一年期方案"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-26T02:07:02.884Z",
+    "lastVerified": "2026-12-26",
+    "risks": "會員資格為付費訂閱，可能產生自動續費（視 Humble Choice 條款而定）,代碼有明確的到期時間（2026年12月25日）",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-26T02:05:21.787Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供了特定的優惠代碼 WINTER26，並設定了明確的過期時間 2026-12-25。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "expired"
+      ],
+      "numbersMissing": [
+        "179.88"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 3680,
+      "basis": "explicit-amount",
+      "usd": 114.99,
+      "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "setapp-pricing-20261226-1",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 7 天免費試用",
+    "category": "software",
+    "summary": "提供 7 天免費試用期間，期間內包含 1,000 或 2,000 的 AI 積分。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇任一付費方案（如 Mac、Mac + iOS 或 Power User）",
+      "點擊「開始 7 天免費試用」",
+      "完成訂閱程序"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-26T02:07:20.490Z",
+    "lastVerified": "2026-12-26",
+    "risks": "自動轉為付費訂閱,需要綁定信用卡或支付資料",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-26T02:05:21.787Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供明確的7天免費試用期。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2000,
+      "basis": "ai-estimate",
+      "note": "若試用後訂閱最便宜的 Mac 方案 ($14.99/mo)，第一年價值約為 $179.88，換算約 NT$5,500 以上；但若僅計算試用期本身（7天），價值約為該月費的 7/30，即 $3.49，約 NT$110。草稿未提及是否會轉為付費，因此保守估算以「避免直接購買單一高價值軟體」的價值計算，或單純計算試用天數價值。此處以一般首年訂閱的保守低標價值估算，但因未確定轉付費，估值具有不確定性。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "notion-pricing-20261226-1",
+    "sourceId": "notion-pricing",
+    "name": "Notion 免費方案",
+    "category": "software",
+    "summary": "Notion 提供免費方案，每席每月 $0。包含有限的儲存空間、AI 功能試用品（如生成文件、自動填寫資料庫）、基本表單、發布頁面至網路、基本網站、Notion 日曆、資料庫（含子任務、依賴關係、自訂屬性）、協作區塊、檔案上傳（單檔限制可能適用）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Notion 定價頁面"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-26T02:07:38.308Z",
+    "lastVerified": "2026-12-26",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-26T02:05:21.787Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案標示為 Free（免費），符合免費方案或額度的定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free $0 per seat / month",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "notion-pricing-20261226-2",
+    "sourceId": "notion-pricing",
+    "name": "Notion 年繳省 20% 優惠",
+    "category": "software",
+    "summary": "選擇年繳付款模式可節省最高 20% 的费用（相較於月繳）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "選擇年繳付款模式",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在定價頁面選擇 'Pay yearly' 選項"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-26T02:07:38.308Z",
+    "lastVerified": "2026-12-26",
+    "risks": "年繳需一次性支付年度費用",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-26T02:05:21.787Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該條款描述的是年繳相對於月繳的定價差異與省幅，屬於常態性的計費模式選擇，而非特定期限的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pay yearly",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2378,
+      "basis": "ai-estimate",
+      "note": "假設一般個人使用者購買1個座位，月繳費$10，年繳省20%約為$24美元，換算為約2378新台幣。",
+      "confidence": "medium"
     }
   }
 ]
