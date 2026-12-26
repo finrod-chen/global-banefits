@@ -8072,5 +8072,80 @@
     },
     "archivedAt": "2026-12-26T00:05:22.039Z",
     "archiveReason": "endDate passed"
+  },
+  {
+    "id": "humble-bundle-20261226-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle Humble Choice 一年期冬季促銷",
+    "category": "software",
+    "summary": "使用代碼 WINTER26 購買一年 Humble Choice 會員資格，價格為 114.99 美元，比每個月 14.99 美元的月費（總計 179.88 美元）更優惠。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須在 2026 年 12 月 25 日太平洋時間晚上 11:59 前使用代碼 WINTER26。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-25",
+    "ongoing": false,
+    "steps": [
+      "前往 Humble Bundle 網站",
+      "使用代碼 WINTER26",
+      "購買 114.99 美元的 Humble Choice 一年期方案"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-26T02:07:02.884Z",
+    "lastVerified": "2026-12-26",
+    "risks": "會員資格為付費訂閱，可能產生自動續費（視 Humble Choice 條款而定）,代碼有明確的到期時間（2026年12月25日）",
+    "status": "expired",
+    "review": {
+      "at": "2026-12-26T02:05:21.787Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供了特定的優惠代碼 WINTER26，並設定了明確的過期時間 2026-12-25。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Coupon expires on December 25, 2026, at 11:59pm PT",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "expired"
+      ],
+      "numbersMissing": [
+        "179.88"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 3680,
+      "basis": "explicit-amount",
+      "usd": 114.99,
+      "quote": "Get one year of Humble Choice for $114.99 with code WINTER26",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    },
+    "archivedAt": "2026-12-26T04:05:21.877Z",
+    "archiveReason": "endDate passed"
   }
 ]

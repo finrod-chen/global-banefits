@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T02:05:21.787Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-26T04:05:21.877Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -188,3 +188,4 @@
 | [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | endDate passed | 2026-12-25T07:01:48.857Z |
 | [GitHub Copilot 30% Fusion 用量折扣](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-25T10:05:20.099Z |
 | [GitHub Copilot 限時 30% 折扣促銷](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2026-12-26T00:05:22.039Z |
+| [Humble Bundle Humble Choice 一年期冬季促銷](https://www.humblebundle.com/) | 軟體/數位服務 | endDate passed | 2026-12-26T04:05:21.877Z |
