@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T20:05:23.532Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-26T22:05:33.587Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,19 +45,6 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含無限制 API 請求、50,000 名每月活躍使用者 (MAU)、500 MB 資料庫空間、5 GB 流量、5 GB 快取流 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的 Compute 額度，足以覆蓋一個 Micro 實例或抵銷其他實例的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase Pro 方案首個專案包含](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 方案 (從 $25/月) 時，包含首個專案。額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [ElevenLabs Free 免費方案](https://elevenlabs.io/pricing) | AI 工具 | 每月 $0 方案，包含 10,000 點額度，每月 3 個專案，支援文字轉語音、語音轉文字、音效、聲音設計、音樂等基礎功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [ElevenLabs 年繳方案限時優惠](https://elevenlabs.io/pricing) | AI 工具 | 選擇年繳方案可享受「2 個月免費」的折扣。例如 Starter 年費 $60（原 $72），Creator 年費 $220（原 $264）， | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
-| [ElevenLabs 首次生成免費重新生成](https://elevenlabs.io/pricing) | AI 工具 | 在網頁端進行內容生成時，若文字、聲音和模型保持一致，可在 2 小時內免費重新生成 2 次（不扣額點）。此優惠不適用於 ElevenAPI 或 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Bitget Playbook AI 活動](https://www.bitget.com/support/sections/360007868532) | Crypto | 1M USDT 獎金池 + 100% 存款現金回饋券（100% Deposit Cashback in Vouchers） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Bitget Omnibus Custody VIP 活動](https://www.bitget.com/support/sections/360007868532) | Crypto | 針對 VIP 用戶與小型機構提供零成本的安全升級（zero-cost security upgrade） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 新用戶註冊 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD 零手續費模式獎勵活動](https://www.gate.com/announcements) | Crypto | 交易 200 USDx 獎勵，每位用戶最高可獲得 6,200 USDx。 | 約 TWD 198,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Collectibles 首購現金獎勵](https://www.gate.com/announcements) | Crypto | 首次購買首個數位藏品包可獲得最高 1,000 USDT 現金獎勵。 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Trenches Solana Lucky Mystery Box 第三階段](https://www.gate.com/announcements) | Crypto | 保證中獎，最高可贏 100 USDT。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 活動總獎金 500,000 USDT，個人最高可賺取 81,200 USDT。 | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 2026 VIP Futures Elite Challenge 年度尾聲活動](https://www.gate.com/announcements) | Crypto | 分派 50,000 USDT 現金獎勵，針對過去的高績效交易者。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 新用戶期貨首單獎勵](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲得 312 USDT。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 新 Bot 用戶幸運抽獎](https://www.gate.com/announcements) | Crypto | 針對新 Bot 用戶提供的幸運抽獎活動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間（2026/12/1~2026/12/31）消費最高可享5,875元回饋 | 約 TWD 18,000（AI 估） | 2026-12-31 | 待核實 |
 | [玉山信用卡冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -80,3 +67,9 @@
 | [Neon 創投公司方案](https://neon.com/pricing) | VPS/雲服務 | 提供高達 10 萬美元的額度 (credits) 給早期創投公司。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案贊助](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助支持 (sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的 Network & CDN 免費方案，包含 100k/day 的 Workers 請求、10 ms/請求 的 CPU 時 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 新戶獎勵：首筆期貨交易 2 USDT 及總計 312 USDT](https://www.gate.com/announcements) | Crypto | 新用戶進行首筆期貨交易可獲 2 USDT，總計最高可領 312 USDT 獎勵 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD Zero-Fee Mode 免手續費交易與獎勵](https://www.gate.com/announcements) | Crypto | 參與 CFD 交易活動，最高可获得 6,200 USDx 獎勵，並享受 Zero-Fee Mode（免手續費） | 約 TWD 198,400（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Trenches Solana Lucky Mystery Box 神秘盒子活動](https://www.gate.com/announcements) | Crypto | Trenches 平台 Solana Lucky Mystery Box 第三期活動，保證中獎，最高可獲 100 USDT | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD Golden Season 黃金季節活動](https://www.gate.com/announcements) | Crypto | CFD 交易活動，總獎池 500,000 USDT，單人最高可獲 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 2026 VIP Futures Elite Challenge 年末慶祝活動](https://www.gate.com/announcements) | Crypto | VIP 期貨精英挑戰賽年末慶祝，共享 50,000 USDT 現金獎勵 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
+| [Gate Master Grid Bots 新用戶抽獎活動](https://www.gate.com/announcements) | Crypto | 新 Bot 用戶參與 Master Grid Bots 可參加抽獎活動 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
