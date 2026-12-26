@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T08:05:23.602Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-26T10:05:34.356Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -47,17 +47,8 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含無限制 API 請求、50,000 名每月活躍使用者 (MAU)、500 MB 資料庫空間、5 GB 流量、5 GB 快取流 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的 Compute 額度，足以覆蓋一個 Micro 實例或抵銷其他實例的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase Pro 方案首個專案包含](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 方案 (從 $25/月) 時，包含首個專案。額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,930（AI 估） | 2026-12-31 | 待核實 |
-| [出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 10,000（AI 估） | 長期活動 | 待核實 |
-| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
-| [繳學費 就愛刷玉山信用卡](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡就抽，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Trip.com 日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
-| [DigitalOcean 免費額度與內含功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含：免費建立最多 3 個靜態網站；資料中心內及跨 VPC 資料傳輸免費；Ingress 資料傳輸免費；無限制免費建立 VPC；分配給 Dr | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 年度特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多檔 KVM VPS 年度特價，最低價為 1GB RAM/1 vCPU/20GB SSD 方案 $21.99/年；熱門方案為 2GB R | 約 TWD 900（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（Up to $200K）的 AWS 額度給符合條件的新創公司。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student plan | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GOG 免費遊戲（Free Games）](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0,0 的免費遊戲供玩家領取，頁面標示為「Play for free」及「Free」。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期間，期間內包含 1,000 或 2,000 的 AI 積分。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | Notion 提供免費方案，每席每月 $0。包含有限的儲存空間、AI 功能試用品（如生成文件、自動填寫資料庫）、基本表單、發布頁面至網路、基 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -78,8 +69,18 @@
 | [Gate 新用戶註冊 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD 零手續費模式獎勵活動](https://www.gate.com/announcements) | Crypto | 交易 200 USDx 獎勵，每位用戶最高可獲得 6,200 USDx。 | 約 TWD 198,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Collectibles 首購現金獎勵](https://www.gate.com/announcements) | Crypto | 首次購買首個數位藏品包可獲得最高 1,000 USDT 現金獎勵。 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Trenches Solana Lucky Mystery Box 第三階段](https://www.gate.com/announcements) | Crypto | 保證中獎，最高可贏 100 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 活動總獎金 500,000 USDT，個人最高可賺取 81,200 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 2026 VIP Futures Elite Challenge 年度尾聲活動](https://www.gate.com/announcements) | Crypto | 分派 50,000 USDT 現金獎勵，針對過去的高績效交易者。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 新用戶期貨首單獎勵](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲得 312 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches Solana Lucky Mystery Box 第三階段](https://www.gate.com/announcements) | Crypto | 保證中獎，最高可贏 100 USDT。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 活動總獎金 500,000 USDT，個人最高可賺取 81,200 USDT。 | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 2026 VIP Futures Elite Challenge 年度尾聲活動](https://www.gate.com/announcements) | Crypto | 分派 50,000 USDT 現金獎勵，針對過去的高績效交易者。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 新用戶期貨首單獎勵](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲得 312 USDT。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 新 Bot 用戶幸運抽獎](https://www.gate.com/announcements) | Crypto | 針對新 Bot 用戶提供的幸運抽獎活動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 使用量 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享受 30% 折扣，期限至 12 月 31 日。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [玉山信用卡雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間（2026/12/1~2026/12/31）消費最高可享5,875元回饋 | 約 TWD 18,000（AI 估） | 2026-12-31 | 待核實 |
+| [玉山信用卡冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡繳學費活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡綁定全支付活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com 玉山信用卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡年末犒賞計畫](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 年末活動（具體優惠內容未在標題中明確，標記為寵愛自己的活動） | 免費（價值視使用而定） | 長期活動 | 待核實 |

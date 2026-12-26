@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T08:05:23.602Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-26T10:05:34.356Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -18,8 +18,8 @@
 | [Gate 新用戶註冊 10,000+ USDT 獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD 零手續費模式獎勵活動](https://www.gate.com/announcements) | Crypto | 交易 200 USDx 獎勵，每位用戶最高可獲得 6,200 USDx。 | 約 TWD 198,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Collectibles 首購現金獎勵](https://www.gate.com/announcements) | Crypto | 首次購買首個數位藏品包可獲得最高 1,000 USDT 現金獎勵。 | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Trenches Solana Lucky Mystery Box 第三階段](https://www.gate.com/announcements) | Crypto | 保證中獎，最高可贏 100 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 活動總獎金 500,000 USDT，個人最高可賺取 81,200 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 2026 VIP Futures Elite Challenge 年度尾聲活動](https://www.gate.com/announcements) | Crypto | 分派 50,000 USDT 現金獎勵，針對過去的高績效交易者。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 新用戶期貨首單獎勵](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲得 312 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches Solana Lucky Mystery Box 第三階段](https://www.gate.com/announcements) | Crypto | 保證中獎，最高可贏 100 USDT。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 活動總獎金 500,000 USDT，個人最高可賺取 81,200 USDT。 | 約 TWD 4,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 2026 VIP Futures Elite Challenge 年度尾聲活動](https://www.gate.com/announcements) | Crypto | 分派 50,000 USDT 現金獎勵，針對過去的高績效交易者。 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 新用戶期貨首單獎勵](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲得 312 USDT。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 新 Bot 用戶幸運抽獎](https://www.gate.com/announcements) | Crypto | 針對新 Bot 用戶提供的幸運抽獎活動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

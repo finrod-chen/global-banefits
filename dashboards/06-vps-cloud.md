@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T08:05:23.602Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-26T10:05:34.356Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -16,7 +16,6 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含無限制 API 請求、50,000 名每月活躍使用者 (MAU)、500 MB 資料庫空間、5 GB 流量、5 GB 快取流 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的 Compute 額度，足以覆蓋一個 Micro 實例或抵銷其他實例的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase Pro 方案首個專案包含](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 方案 (從 $25/月) 時，包含首個專案。額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費額度與內含功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含：免費建立最多 3 個靜態網站；資料中心內及跨 VPC 資料傳輸免費；Ingress 資料傳輸免費；無限制免費建立 VPC；分配給 Dr | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 年度特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多檔 KVM VPS 年度特價，最低價為 1GB RAM/1 vCPU/20GB SSD 方案 $21.99/年；熱門方案為 2GB R | 約 TWD 900（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（Up to $200K）的 AWS 額度給符合條件的新創公司。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，包含無限制 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、WAF 及角色帳戶控制。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
