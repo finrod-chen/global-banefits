@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-25T22:05:33.916Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-26T00:05:22.039Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -37,6 +37,5 @@
 | [DigitalOcean 免費額度與內含功能](https://www.digitalocean.com/pricing) | VPS/雲服務 | 包含：免費建立最多 3 個靜態網站；資料中心內及跨 VPC 資料傳輸免費；Ingress 資料傳輸免費；無限制免費建立 VPC；分配給 Dr | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 年度特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | 提供多檔 KVM VPS 年度特價，最低價為 1GB RAM/1 vCPU/20GB SSD 方案 $21.99/年；熱門方案為 2GB R | 約 TWD 900（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元（Up to $200K）的 AWS 額度給符合條件的新創公司。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot 限時 30% 折扣促銷](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student plan | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GOG 免費遊戲（Free Games）](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0,0 的免費遊戲供玩家領取，頁面標示為「Play for free」及「Free」。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
