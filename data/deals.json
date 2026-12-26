@@ -3976,6 +3976,29 @@
     "lastVerified": "2026-12-26",
     "risks": "超出免費額度後將按 GB-月、每百萬次操作計費。",
     "status": "pending",
-    "reviewAttempts": 1
+    "review": {
+      "at": "2026-12-26T06:44:18.257Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出 R2 的免費額度（Free tier），提供特定儲存空間與操作次數給所有用戶。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Standard Storage\n10 GB-month",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "1000"
+      ]
+    }
   }
 ]
