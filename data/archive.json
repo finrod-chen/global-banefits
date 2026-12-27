@@ -8330,5 +8330,66 @@
     },
     "archivedAt": "2026-12-27T14:00:21.773Z",
     "archiveReason": "endDate passed"
+  },
+  {
+    "id": "humble-bundle-20261227-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle 12月 Humble Choice 訂閱方案",
+    "category": "software",
+    "summary": "12月 Humble Choice 訂閱費 $14.99，包含 DOOM: The Dark Ages 與 Echo Point Nova 等遊戲；會員在商店享有最高 20% 折扣；5% 會員費支持慈善",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2025-12-01",
+    "endDate": "2025-12-31",
+    "ongoing": false,
+    "steps": [
+      "訪問 Humble Bundle 首頁",
+      "點選 'Get December's Games' 或相關按鈕",
+      "選擇訂閱 Humble Choice 方案"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-27T18:06:53.286Z",
+    "lastVerified": "2026-12-27",
+    "risks": "訂閱制，需自行管理跳過或取消訂閱",
+    "status": "expired",
+    "review": {
+      "at": "2026-12-27T18:05:23.794Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的 Humble Choice 訂閱服務，提供每月遊戲與商店折扣，並非限時免費優惠或特殊折扣活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Send 2026 out with a bang for only   $14.99\nRing in the new year with Doom: The Dark Ages, plus eight more great games in December.\nGet a curated mix of PC games every month\nMembers save up to 20% in our store, including hot new releases\n5%",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "expired",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "archivedAt": "2026-12-27T20:05:22.745Z",
+    "archiveReason": "endDate passed"
   }
 ]

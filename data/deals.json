@@ -3266,65 +3266,6 @@
     }
   },
   {
-    "id": "humble-bundle-20261227-1",
-    "sourceId": "humble-bundle",
-    "name": "Humble Bundle 12月 Humble Choice 訂閱方案",
-    "category": "software",
-    "summary": "12月 Humble Choice 訂閱費 $14.99，包含 DOOM: The Dark Ages 與 Echo Point Nova 等遊戲；會員在商店享有最高 20% 折扣；5% 會員費支持慈善",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2025-12-01",
-    "endDate": "2025-12-31",
-    "ongoing": false,
-    "steps": [
-      "訪問 Humble Bundle 首頁",
-      "點選 'Get December's Games' 或相關按鈕",
-      "選擇訂閱 Humble Choice 方案"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-27T18:06:53.286Z",
-    "lastVerified": "2026-12-27",
-    "risks": "訂閱制，需自行管理跳過或取消訂閱",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-27T18:05:23.794Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是常態的 Humble Choice 訂閱服務，提供每月遊戲與商店折扣，並非限時免費優惠或特殊折扣活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Send 2026 out with a bang for only   $14.99\nRing in the new year with Doom: The Dark Ages, plus eight more great games in December.\nGet a curated mix of PC games every month\nMembers save up to 20% in our store, including hot new releases\n5%",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "expired",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "humble-bundle-20261227-2",
     "sourceId": "humble-bundle",
     "name": "Humble Bundle Pay What You Want 遊戲捆綁包",
@@ -3721,6 +3662,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-27T18:07:29.188Z",
     "lastVerified": "2026-12-27",
     "risks": "需預付一年費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-27T20:05:22.745Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的年繳比月繳便宜的定價策略，非限時特優。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Select a custom notion.site domain for your published pages.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 642,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者選擇 Plus 方案月繳 $10，年繳省 20% 即每月省 $2，一年節省 $24。以 1 美元約 32 臺幣計算，約 768 臺幣；保守估計約 642 臺幣。",
+      "confidence": "medium"
+    }
   }
 ]
