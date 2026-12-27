@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T22:27:32.440Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-27T00:05:26.806Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -14,10 +14,15 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含無限制 API 請求、50,000 名每月活躍使用者 (MAU)、500 MB 資料庫空間、5 GB 流量、5 GB 快取流 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的 Compute 額度，足以覆蓋一個 Micro 實例或抵銷其他實例的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase Pro 方案首個專案包含](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 方案 (從 $25/月) 時，包含首個專案。額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 专用服务器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促销代码 15OFFDEDI 可在所有专用服务器（dedicated servers）上终身享受 15% 的折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創新的公司可獲得最高 200,000 美元的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費服務專案](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發 (Free Email Forwarding)、免費 WHOIS 隱私保護 (Free WHOIS Privacy)、 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：每專案 100 小時計算資源 (CU-hrs)、1 GB 儲存空間、5 GB 外流量，最多可建立 100 個專案，支援無限團隊成員 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 創投公司方案](https://neon.com/pricing) | VPS/雲服務 | 提供高達 10 萬美元的額度 (credits) 給早期創投公司。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源專案贊助](https://neon.com/pricing) | VPS/雲服務 | 為維護的開源專案提供贊助支持 (sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的 Network & CDN 免費方案，包含 100k/day 的 Workers 請求、10 ms/請求 的 CPU 時 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI，所有專用伺服器（Dedicated Servers）享受 15% 的終身折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創業公司最高可獲得 20 萬美元的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 WHOIS 隱私保護 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 SSL 憑證 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供郵件轉發功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 URL 轉發功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 及 MCP 工具 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 首年限時折扣](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域首年註冊享有大幅折扣，例如 .xyz 首年 $2.04（原價 $14.21）、.online 首年 $1.96（原價 $28.84） | 約 TWD 52（AI 估） | 長期活動 | AI 預審通過 |

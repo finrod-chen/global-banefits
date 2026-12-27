@@ -1,16 +1,12 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-26T22:27:32.440Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-27T00:05:26.806Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含無限制 API 請求、50,000 名每月活躍使用者 (MAU)、500 MB 資料庫空間、5 GB 流量、5 GB 快取流 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的 Compute 額度，足以覆蓋一個 Micro 實例或抵銷其他實例的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase Pro 方案首個專案包含](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 方案 (從 $25/月) 時，包含首個專案。額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 专用服务器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促销代码 15OFFDEDI 可在所有专用服务器（dedicated servers）上终身享受 15% 的折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創新的公司可獲得最高 200,000 美元的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費服務專案](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費電子郵件轉發 (Free Email Forwarding)、免費 WHOIS 隱私保護 (Free WHOIS Privacy)、 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 美元的免費遊戲，包含「Free」標籤的產品。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Humble Bundle December Choice 會員方案](https://www.humblebundle.com/) | 軟體/數位服務 | Humble Choice 會員每月可獲得精選 PC 遊戲組合，會員在商店消費可享最高 20% 折扣，且會員費用的 5% 將用於慈善捐款，可 | 約 TWD 480（AI 估） | 長期活動 | 待核實 |
 | [Humble Bundle 聖誕節促銷（Humble Holidays Sale）](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，包括 Enshrouded (-20%), Microsoft Flight Simulator 2024 (-30% | 約 TWD 1,043（AI 估） | 長期活動 | 待核實 |
 | [Humble Bundle Pay What You Want 慈善捆綁包](https://www.humblebundle.com/) | 軟體/數位服務 | 提供多個類別的遊戲、書籍及軟體捆綁包（如 Unity 2026 Mega Bundle, Humble Book Bundle 等），採用「 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -26,5 +22,12 @@
 | [Gate CFD Golden Season 黃金季節活動](https://www.gate.com/announcements) | Crypto | CFD 交易活動，總獎池 500,000 USDT，單人最高可獲 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 2026 VIP Futures Elite Challenge 年末慶祝活動](https://www.gate.com/announcements) | Crypto | VIP 期貨精英挑戰賽年末慶祝，共享 50,000 USDT 現金獎勵 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
 | [Gate Master Grid Bots 新用戶抽獎活動](https://www.gate.com/announcements) | Crypto | 新 Bot 用戶參與 Master Grid Bots 可參加抽獎活動 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot Fusion 限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | GitHub Copilot Fusion 使用量享 30% 折扣。 | 約 TWD 4,000（AI 估） | 2024-12-31 | 待核實 |
 | [GitHub Copilot 學生優惠方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI，所有專用伺服器（Dedicated Servers）享受 15% 的終身折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創業公司最高可獲得 20 萬美元的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 WHOIS 隱私保護 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 SSL 憑證 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供郵件轉發功能 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 URL 轉發功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 及 MCP 工具 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 首年限時折扣](https://porkbun.com/products/domains) | VPS/雲服務 | 多款網域首年註冊享有大幅折扣，例如 .xyz 首年 $2.04（原價 $14.21）、.online 首年 $1.96（原價 $28.84） | 約 TWD 52（AI 估） | 長期活動 | AI 預審通過 |
