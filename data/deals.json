@@ -3567,6 +3567,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-27T04:07:33.840Z",
     "lastVerified": "2026-12-27",
     "risks": "年繳費用通常為一次性預付，退費政策依官方條款而定",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-27T06:05:22.981Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面描述的是常態的年度付費定價模式，年繳比月繳便宜，非限時或新戶專屬折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pay yearly",
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3600,
+      "basis": "ai-estimate",
+      "note": "以 Plus 方案 ($10/月) 計算，20% 折扣約為 $2/月，一年節省 $24，換算成新台幣約 800 元；若以 Business 方案 ($20/月) 計算，20% 折扣約為 $4/月，一年節省 $48，換算成新台幣約 1600 元。保守取 Plus 方案的節省金額乘以匯率 (約 30-33) 進行估算，實際節省會因方案與匯率而異，此處給出一個基於 Plus 方案且較保守的估算範圍上緣或特定情境。若按 Business 算，$48 * 30 = $1440。若按 Plus 算，$24 * 30 = $720。取一個中間值或較高的保守值，例如假設使用者為 Business 方案，一年省",
+      "confidence": "medium"
+    }
   }
 ]

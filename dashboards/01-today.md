@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-27T04:05:26.370Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-27T06:05:22.981Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -34,4 +34,4 @@
 | [Humble Bundle 節日促銷 (Humble Holidays Sale)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，例如 SILENT HILL f 72% _off ($19.60)、Life is Strange Remaster | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Setapp 7日免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用。Mac方案含1,000 AI credits；Mac + iOS方案含1,000 AI credits；Power Use | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每月每人 0 美元。功能包含：512MB 檔案空間、7 天頁面歷史、10 位外部訪客、基本表格與網頁發布功能（1 個 notion.site | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳方案折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年度付費模式可獲得最高 20% 折扣。例如 Plus 方案月付 $10，Business 方案月付 $20，年繳價格將低於月繳總額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳方案折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年度付費模式可獲得最高 20% 折扣。例如 Plus 方案月付 $10，Business 方案月付 $20，年繳價格將低於月繳總額。 | 約 TWD 3,600（AI 估） | 長期活動 | 待核實 |
