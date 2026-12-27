@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-27T10:05:21.541Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-27T12:05:21.999Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -16,7 +16,6 @@
 | [Gate CFD Golden Season 黃金季節活動](https://www.gate.com/announcements) | Crypto | CFD 交易活動，總獎池 500,000 USDT，單人最高可獲 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 2026 VIP Futures Elite Challenge 年末慶祝活動](https://www.gate.com/announcements) | Crypto | VIP 期貨精英挑戰賽年末慶祝，共享 50,000 USDT 現金獎勵 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
 | [Gate Master Grid Bots 新用戶抽獎活動](https://www.gate.com/announcements) | Crypto | 新 Bot 用戶參與 Master Grid Bots 可參加抽獎活動 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生優惠方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot Student 方案。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd 專用伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI，所有專用伺服器（Dedicated Servers）享受 15% 的終身折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創業公司最高可獲得 20 萬美元的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 WHOIS 隱私保護 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -36,3 +35,6 @@
 | [Notion 年繳方案折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年度付費模式可獲得最高 20% 折扣。例如 Plus 方案月付 $10，Business 方案月付 $20，年繳價格將低於月繳總額。 | 約 TWD 3,600（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare SASE/Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | SASE / Zero Trust 產品提供永久免費方案，適用於 50 人以下團隊或企業概念驗證測試。包含最多 24 小時的標準日誌保留、社 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Compute & Storage Free 額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Compute & Storage 產品提供免費額度：Workers 每月 100,000 請求及 10ms CPU 時間；Containe | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量 30% 折扣，持續到 12 月 31 日 | 約 TWD 4,758（AI 估） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 約 TWD 3,600（AI 估） | 長期活動 | AI 預審通過 |
+| [Claude Pro 年繳優惠](https://claude.com/pricing) | AI 工具 | Pro 方案年繳每月 $17，需一次性支付 $200；月繳價格為每月 $20 | 約 TWD 1,100（AI 估） | 長期活動 | 待核實 |

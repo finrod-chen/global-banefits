@@ -2570,63 +2570,6 @@
     }
   },
   {
-    "id": "copilot-plans-20261226-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生優惠方案",
-    "category": "ai",
-    "summary": "經驗證的學生可存取 GitHub Copilot Student 方案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為經驗證的學生 (Verified students)。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-26T22:29:02.338Z",
-    "lastVerified": "2026-12-26",
-    "risks": "需通過學生身份驗證。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-26T22:27:32.440Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確指出經驗證的學生可存取特定的學生方案，屬於針對特定族群的優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan. Learn more",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan. Learn more",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1000,
-      "basis": "ai-estimate",
-      "note": "假設學生方案相當於免費方案（$0）或基礎權益，價值估算保守以一般學生可能節省訂閱費或獲得基礎資源計算，因頁面未列出學生方案具體額度，故依一般免費/基礎權益保守估算。",
-      "confidence": "low"
-    }
-  },
-  {
     "id": "racknerd-specials-20261227-1",
     "sourceId": "racknerd-specials",
     "name": "RackNerd 專用伺服器 15% 終身折扣",
@@ -3652,6 +3595,186 @@
       "twd": 1000,
       "basis": "ai-estimate",
       "note": "根據 R2 的 10GB 免費儲存與 100萬次 Class A 操作估算，其大約對應 $0.15 + $4.50 = $4.65 美元/月的價值。第一年約 $55.8 美元，換算成新台幣約 1,700 多元，保守估算為 1000 元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "copilot-plans-20261227-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 限時折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量 30% 折扣，持續到 12 月 31 日",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-27T12:06:52.972Z",
+    "lastVerified": "2026-12-27",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-27T12:05:21.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面頂部明確標示「30% off Copilot Fusion usage until Dec 31」，屬於有明確截止日期的限時折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "until Dec 31",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "expired"
+      ],
+      "numbersMissing": [
+        "12"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 4758,
+      "basis": "ai-estimate",
+      "note": "假設使用者購買最基礎的 Pro 方案（$10/月），該方案的「Copilot Fusion Standard」使用量價值約為 $15/月（參考 Pro+ 方案的 $70 與 4x 用量比例推估 Standard 約為 1/4 或更低，但為保守且簡單化估算，直接以 Pro 方案月費 $10 的 30% 折扣金額計，即每月 $3。一年總價值 $36，換算成新台幣約 $4,758（按 1 USD = 132 TWD 估算）。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "copilot-plans-20261227-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生方案",
+    "category": "ai",
+    "summary": "經驗證的學生可存取 GitHub Copilot 學生方案",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需要是經驗證的學生",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "取得學生身分驗證",
+      "存取 GitHub Copilot 學生方案"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-27T12:06:52.972Z",
+    "lastVerified": "2026-12-27",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-27T12:05:21.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案明確標註為針對經驗證學生的特定方案（學生優惠）。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3600,
+      "basis": "ai-estimate",
+      "note": "頁面未列出學生方案具體額度，保守以一般付費方案 Pro 的 $10 USD/月 換算首年價值 (10 * 12 * 30 = 3600)。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "claude-pricing-20261227-1",
+    "sourceId": "claude-pricing",
+    "name": "Claude Pro 年繳優惠",
+    "category": "ai",
+    "summary": "Pro 方案年繳每月 $17，需一次性支付 $200；月繳價格為每月 $20",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "進入 Claude 定價頁面",
+      "選擇 Pro 方案並勾選年繳選項",
+      "完成 $200 的付款"
+    ],
+    "officialUrl": "https://claude.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2026-12-27T12:07:10.227Z",
+    "lastVerified": "2026-12-27",
+    "risks": "需一次性支付全年費用 $200,年繳後通常無法退回已支付金額，需確認退費政策",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-27T12:05:21.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "此內容為常態的 Pro 訂閱定價與年繳/月繳價格差異，非限時折扣或特殊優惠活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "$17\nPer month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1100,
+      "basis": "ai-estimate",
+      "note": "年繳每月 $17 vs 月繳 $20，每月節省 $3，第一年（12個月）節省 $36。按 1 美元 ≈ 30 新台幣估算，約為 $1,080（取整為 1100）。",
       "confidence": "medium"
     }
   }
