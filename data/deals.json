@@ -2237,62 +2237,6 @@
     }
   },
   {
-    "id": "cloudflare-plans-20261226-1",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare 免費方案",
-    "category": "vps-cloud",
-    "summary": "提供 $0/月 的 Network & CDN 免費方案，包含 100k/day 的 Workers 請求、10 ms/請求 的 CPU 時間、100,000 請求/天的 Durable Objects、10 分鐘/天的 Browser Rendering、3 個並列瀏覽器、100k/天的 Workflows 請求、1 GB 儲存空間、10 GB/月 的 R2 標準儲存、100 萬次 R2 標準 A 類操作、1000 萬次 R2 標準 B 類操作、100,000 請求/天的 R2 KV 儲存讀取請求、1 GB 的 R2 KV 儲存資料，以及最多 50 名使用者的 SASE/Zero Trust 免費方案（含最多 24 小時的標準日誌留存）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Cloudflare 帳戶",
-      "選擇並啟用 Network & CDN 的 Free 方案",
-      "選擇並啟用 SASE/Zero Trust 的 Free 方案（適用於 50 人以下團隊）",
-      "根據需求設定 Workers、R2、Durable Objects 等服務"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-26T20:06:43.812Z",
-    "lastVerified": "2026-12-26",
-    "risks": "超過免費額度後會自動轉為付費計費（如 Workers 請求超過 100k/天、R2 儲存超過 10 GB/月等），可能產生費用,SASE/Zero Trust 免費方案限制在 50 名使用者內，超過後需升級至 Pay-as-you-go 或 Contract 方案",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-26T20:05:23.532Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供 $0/月 的 Network & CDN 免費方案，以及包含多項服務配額的 Compute & Storage 免費額度，屬於免費方案或額度優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "numbers-missing",
-        "quote-missing"
-      ],
-      "numbersMissing": [
-        "1000"
-      ]
-    }
-  },
-  {
     "id": "gate-announce-20261226-1",
     "sourceId": "gate-announce",
     "name": "Gate 新戶獎勵：首筆期貨交易 2 USDT 及總計 312 USDT",
@@ -3600,6 +3544,114 @@
       "twd": 3600,
       "basis": "ai-estimate",
       "note": "以 Plus 方案 ($10/月) 計算，20% 折扣約為 $2/月，一年節省 $24，換算成新台幣約 800 元；若以 Business 方案 ($20/月) 計算，20% 折扣約為 $4/月，一年節省 $48，換算成新台幣約 1600 元。保守取 Plus 方案的節省金額乘以匯率 (約 30-33) 進行估算，實際節省會因方案與匯率而異，此處給出一個基於 Plus 方案且較保守的估算範圍上緣或特定情境。若按 Business 算，$48 * 30 = $1440。若按 Plus 算，$24 * 30 = $720。取一個中間值或較高的保守值，例如假設使用者為 Business 方案，一年省",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "cloudflare-plans-20261227-1",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare SASE/Zero Trust Free 方案",
+    "category": "vps-cloud",
+    "summary": "SASE / Zero Trust 產品提供永久免費方案，適用於 50 人以下團隊或企業概念驗證測試。包含最多 24 小時的標準日誌保留、社群論壇及 Discord 支援。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訪問 Cloudflare 方案頁面",
+      "選擇 SASE / Zero Trust 類別下的 Free 方案",
+      "點擊 'Get started' 註冊並啟用"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-27T10:05:47.087Z",
+    "lastVerified": "2026-12-27",
+    "risks": "此為長期免費方案，無自動付費轉換風險，但超出用戶數限制（50人）或日誌保留時間（24小時）需升級付費方案。",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-27T10:05:21.541Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案為永久免費（$0 forever），屬於免費方案或額度類別。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\nTeams under 50 users or enterprise proof-of-concept tests.\n$0\nforever\nGet started",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "cloudflare-plans-20261227-2",
+    "sourceId": "cloudflare-plans",
+    "name": "Cloudflare Compute & Storage Free 額度",
+    "category": "vps-cloud",
+    "summary": "Compute & Storage 產品提供免費額度：Workers 每月 100,000 請求及 10ms CPU 時間；Containers 包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟及 1 TB 網路輸出；Durable Objects 每日 100,000 請求及 1GB 儲存；R2 標準儲存 10 GB-month 及每月 100 萬次 Class A 操作。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Cloudflare 帳戶",
+      "使用 Compute & Storage 產品",
+      "自動計費，未超出免費額度部分費用為 $0"
+    ],
+    "officialUrl": "https://www.cloudflare.com/plans/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2026-12-27T10:05:47.087Z",
+    "lastVerified": "2026-12-27",
+    "risks": "超過免費額度將自動開始計費（如 Workers 請求 $0.30/百萬次，R2 儲存 $0.015/GB-month），需監控用量避免意外費用。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-27T10:05:21.541Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面詳細列出各項 Compute & Storage 產品提供的免費額度（如 Workers 100k 請求/天、R2 10GB 等），屬於免費方案。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Workers\nServerless functions that run everywhere, instantly\nComponent\nFree\nPaid\nRequests\n100k / day\n$0.30 / million requests\nCPU Time\n10 ms / request\n$0.02 / million CPU ms\nContainers\nRun any language in secure, global containers (also appl",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1000,
+      "basis": "ai-estimate",
+      "note": "根據 R2 的 10GB 免費儲存與 100萬次 Class A 操作估算，其大約對應 $0.15 + $4.50 = $4.65 美元/月的價值。第一年約 $55.8 美元，換算成新台幣約 1,700 多元，保守估算為 1000 元。",
       "confidence": "medium"
     }
   }
