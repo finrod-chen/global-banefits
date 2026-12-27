@@ -8266,5 +8266,69 @@
     },
     "archivedAt": "2026-12-27T00:05:26.806Z",
     "archiveReason": "endDate passed"
+  },
+  {
+    "id": "copilot-plans-20261227-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 限時折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量 30% 折扣，持續到 12 月 31 日",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-27T12:06:52.972Z",
+    "lastVerified": "2026-12-27",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "expired",
+    "review": {
+      "at": "2026-12-27T12:05:21.999Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面頂部明確標示「30% off Copilot Fusion usage until Dec 31」，屬於有明確截止日期的限時折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "until Dec 31",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "expired"
+      ],
+      "numbersMissing": [
+        "12"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 4758,
+      "basis": "ai-estimate",
+      "note": "假設使用者購買最基礎的 Pro 方案（$10/月），該方案的「Copilot Fusion Standard」使用量價值約為 $15/月（參考 Pro+ 方案的 $70 與 4x 用量比例推估 Standard 約為 1/4 或更低，但為保守且簡單化估算，直接以 Pro 方案月費 $10 的 30% 折扣金額計，即每月 $3。一年總價值 $36，換算成新台幣約 $4,758（按 1 USD = 132 TWD 估算）。",
+      "confidence": "medium"
+    },
+    "archivedAt": "2026-12-27T14:00:21.773Z",
+    "archiveReason": "endDate passed"
   }
 ]
