@@ -2078,280 +2078,6 @@
     }
   },
   {
-    "id": "humble-bundle-20261226-1",
-    "sourceId": "humble-bundle",
-    "name": "Humble Bundle December Choice 會員方案",
-    "category": "software",
-    "summary": "Humble Choice 會員每月可獲得精選 PC 遊戲組合，會員在商店消費可享最高 20% 折扣，且會員費用的 5% 將用於慈善捐款，可隨時跳過月份。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Humble Choice 會員",
-      "每月獲取遊戲組合",
-      "在商店消費以享受折扣"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-26T14:07:01.303Z",
-    "lastVerified": "2026-12-26",
-    "risks": "會員費用的 5% 用於慈善捐款,可隨時跳過月份，意味著訂閱持續中除非取消或跳過",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-26T14:05:24.584Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是常態的訂閱制付費方案（Humble Choice），非限時免費或折扣活動。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Get a curated mix of PC games every month\nMembers save up to 20% in our store, including hot new releases\n5% of your Humble Choice membership supports charity\nSkip a month anytime",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 480,
-      "basis": "explicit-amount",
-      "usd": 14.99,
-      "quote": "Send 2026 out with a bang for only  $14.99",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "humble-bundle-20261226-2",
-    "sourceId": "humble-bundle",
-    "name": "Humble Bundle 聖誕節促銷（Humble Holidays Sale）",
-    "category": "software",
-    "summary": "多款遊戲提供限時折扣，包括 Enshrouded (-20%), Microsoft Flight Simulator 2024 (-30%), SILENT HILL f (-72%), Life is Strange Remastered Collection (-80%) 等。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Humble Bundle 商店頁面",
-      "選擇參與促銷的遊戲並購買"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-26T14:07:01.303Z",
-    "lastVerified": "2026-12-26",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-26T14:05:24.584Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標題為Humble Holidays Sale，且列出多款遊戲的限時折扣價格與折扣百分比。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Humble Holidays Sale\nEnshrouded\n-20%\n$31.99\nMicrosoft Flight Simulator 2024\n-30%\n$48.99\nMicrosoft Flight Simulator 2024 - Deluxe Edition\n-30%\n$69.99\nProbably Stolen - Cyberpunk Shopkeeper Sim\n-10%\n$17.99\nSILENT HILL f\n-72%\n$19.60\nLife is St",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1043,
-      "basis": "ai-estimate",
-      "note": "以SILENT HILL f折後價$19.60為例，估算其原價約$70.35 (19.60/0.28)，約折合新台幣1043元，此為單一遊戲的保守估算價值。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "humble-bundle-20261226-3",
-    "sourceId": "humble-bundle",
-    "name": "Humble Bundle Pay What You Want 慈善捆綁包",
-    "category": "software",
-    "summary": "提供多個類別的遊戲、書籍及軟體捆綁包（如 Unity 2026 Mega Bundle, Humble Book Bundle 等），採用「自訂價格」模式，用戶可選擇任意金額購買，部分捆綁包包含慈善捐款選項。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇一個捆綁包",
-      "輸入自訂價格（可選擇包含慈善捐款）",
-      "完成購買"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-26T14:07:01.303Z",
-    "lastVerified": "2026-12-26",
-    "risks": "若選擇包含慈善捐款，實際支付金額高於純軟體價格",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-26T14:05:24.584Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面展示的是常態的「自訂價格」捆綁包銷售模式，而非限時折扣、免費額度或新戶專屬獎勵，屬於一般付費與定價機制。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Featured Bundles\nPay What You Want\nGet Void Reaver, Arcadium - Space Odyssey, Project Hunt, SPORTAL, Men of War II, and more!\n21 Items • $154.89 Value",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "humble-bundle-20261226-4",
-    "sourceId": "humble-bundle",
-    "name": "Send 2026 out with a bang 禮物包",
-    "category": "software",
-    "summary": "提供以 $14.99 價格購買包含 DOOM: The Dark Ages 及其他 8 款遊戲的組合，作為跨年禮物。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "購買該特定組合包",
-      "作為禮物發送或自行保留"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-26T14:07:01.303Z",
-    "lastVerified": "2026-12-26",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-26T14:05:24.584Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供特定的遊戲組合並以低於總和原價的固定價格出售，屬於限時折扣活動。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Send 2026 out with a bang for only   $14.99\nRing in the new year with Doom: The Dark Ages, plus eight more great games in December.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 480,
-      "basis": "ai-estimate",
-      "usd": 14.99,
-      "note": "金額沒有在頁面原文逐字找到，僅供參考；",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "setapp-pricing-20261226-1",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 7 天免費試用",
-    "category": "software",
-    "summary": "針對 Mac、Mac + iOS、Power User 三種訂閱方案提供 7 天免費試用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇所需的訂閱方案 (Mac, Mac + iOS, 或 Power User)",
-      "點擊「Start 7-day free trial」"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-26T14:07:18.698Z",
-    "lastVerified": "2026-12-26",
-    "risks": "試用結束後若未取消，將自動轉為付費訂閱,付費方案需每月繳費",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-26T14:05:24.584Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "草稿與頁面內容明確提及提供7天免費試用。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Start 7-day free trial 1,000 AI credits",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "neon-pricing-20261226-1",
     "sourceId": "neon-pricing",
     "name": "Neon 免費方案",
@@ -3366,5 +3092,481 @@
       "note": "保守取摘要中 .lat/.homes/.help/.lol 首年最低價 $1.54，換算約 52 新台幣。",
       "confidence": "medium"
     }
+  },
+  {
+    "id": "wise-home-20261227-1",
+    "sourceId": "wise-home",
+    "name": "Wise 免費帳戶",
+    "category": "banking",
+    "summary": "免費開立帳戶（Open a free account）",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "United Kingdom"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "瀏覽 Wise 官網",
+      "點擊「Open a free account」或「Sign up」"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-27T04:06:06.432Z",
+    "lastVerified": "2026-12-27",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-27T04:05:26.370Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示「Open a free account」，屬於免費開戶的優惠方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open a free account",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Wise United Kingdom",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261227-2",
+    "sourceId": "wise-home",
+    "name": "Wise 高額匯款費用折扣",
+    "category": "banking",
+    "summary": "匯款超過 20,000 GBP 或其等額貨幣時，將降低其服務費用（discount our fee）",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "匯款金額超過 20,000 GBP 或其等額",
+    "regions": [
+      "United Kingdom"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "發起超過 20,000 GBP 的匯款",
+      "系統自動應用折扣"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-27T04:06:06.432Z",
+    "lastVerified": "2026-12-27",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-27T04:05:26.370Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示這是一種針對特定金額的常態性費用折扣，而非限時優惠或特定族群的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "regular-pricing",
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "wise-home-20261227-3",
+    "sourceId": "wise-home",
+    "name": "Wise Assets 投資收益",
+    "category": "banking",
+    "summary": "選擇加入 Wise Assets 可獲得 3.47% 的可變利率收益",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需選擇加入（opting in）Wise Assets；收益為可變利率，基於過去7天表現；貨幣價值可能下降",
+    "regions": [
+      "United Kingdom"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Wise 帳戶",
+      "選擇加入 Wise Assets 服務"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-27T04:06:06.432Z",
+    "lastVerified": "2026-12-27",
+    "risks": "貨幣可能因政府違約或負利率而貶值；當前利率不保證未來表現；可能涉及稅務",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-27T04:05:26.370Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的資產收益功能，並非常見的促銷或限時折扣活動",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Earn a return on your everyday balance by opting in to Wise Assets. 1",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Current rates do not guarantee future performance. Variable rate is based on 7 day performance as of 11/10/2026.",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "Offered by Wise Assets UK",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 34500,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者第一年存入約3,000美元（約100,000新台幣）的本金，依3.47%的年化收益計算。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "humble-bundle-20261227-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle Humble Choice 會員資格",
+    "category": "software",
+    "summary": "會員在商店中最高可享 20% 折扣，且會員費用的 5% 將用於慈善機構。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Humble Choice 會員服務",
+      "在 Humble Store 購物時自動享受折扣"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-27T04:06:58.120Z",
+    "lastVerified": "2026-12-27",
+    "risks": "自動續約風險：頁面提及可隨時跳過月份，暗示為訂閱制服務，需注意取消方式以免持續扣款。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-27T04:05:26.370Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面介紹的是常態的 Humble Choice 訂閱方案及其常規福利（商店折扣與慈善捐款），並非限時優惠或免費額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Members save up to 20% in our store, including hot new releases\n5% of your Humble Choice membership supports charity",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 480,
+      "basis": "explicit-amount",
+      "usd": 14.99,
+      "quote": "Send 2026 out with a bang for only   $14.99",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "humble-bundle-20261227-2",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle 12月 Humble Choice 遊戲包促銷",
+    "category": "software",
+    "summary": "以 $14.99 的價格獲得 DOOM: The Dark Ages 與 Echo Point Nova 等共九款遊戲。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Get December's Games」進行購買"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-27T04:06:58.120Z",
+    "lastVerified": "2026-12-27",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-27T04:05:26.370Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目標註了「only」及具體價格 $14.99，並作為當月（12月）的宣傳主軸，屬於限時或特定促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Send 2026 out with a bang for only   \n$14.99\nRing in the new year with Doom: The Dark Ages, plus eight more great games in December.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 480,
+      "basis": "explicit-amount",
+      "usd": 14.99,
+      "quote": "Send 2026 out with a bang for only   \n$14.99",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "humble-bundle-20261227-3",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle 節日促銷 (Humble Holidays Sale)",
+    "category": "software",
+    "summary": "多款遊戲提供限時折扣，例如 SILENT HILL f 72% _off ($19.60)、Life is Strange Remastered Collection 80% off ($8.00)、Hollow Knight 50% off ($7.50) 等。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "瀏覽 Humble Holidays Sale 區塊",
+      "選購符合折扣條件的遊戲並結帳"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-27T04:06:58.120Z",
+    "lastVerified": "2026-12-27",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-27T04:05:26.370Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示「Humble Holidays Sale」區塊，並列出多款遊戲的百分比折扣與折後價格。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Hollow Knight\n-50%\n$7.50",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "setapp-pricing-20261227-1",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 7日免費試用",
+    "category": "software",
+    "summary": "提供7天免費試用。Mac方案含1,000 AI credits；Mac + iOS方案含1,000 AI credits；Power User方案含2,000 AI credits。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇欲試用的方案（Mac、Mac + iOS 或 Power User）",
+      "點擊「Start 7-day free trial」"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-27T04:07:15.628Z",
+    "lastVerified": "2026-12-27",
+    "risks": "自動續約風險：頁面顯示「Cancel anytime」及「Secure payment encryption」，暗示試用期後可能自動轉為付費訂閱，需留意取消期限",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-27T04:05:26.370Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供7天免費試用期，屬於試用促銷類型。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "notion-pricing-20261227-1",
+    "sourceId": "notion-pricing",
+    "name": "Notion 免費方案",
+    "category": "software",
+    "summary": "每月每人 0 美元。功能包含：512MB 檔案空間、7 天頁面歷史、10 位外部訪客、基本表格與網頁發布功能（1 個 notion.site 域名）、有限度的 AI 功能試用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "在 Notion 官方定價頁面點選「Sign up」註冊免費帳戶"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-27T04:07:33.840Z",
+    "lastVerified": "2026-12-27",
+    "risks": "部分進階功能需付費升級,檔案上傳每個檔案上限為 5 MB,不支援自訂域名與移除 Notion 品牌標誌",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-27T04:05:26.370Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面主要展示的是各方案的常態定價與功能比較表，Free 方案為常態的免費方案，非限時優惠或促銷。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "On the Free plan, you can upload images, videos and file attachments up to 5 MB each. Upgrade to a paid plan to upload files up to 5 GB each.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "notion-pricing-20261227-2",
+    "sourceId": "notion-pricing",
+    "name": "Notion 年繳方案折扣",
+    "category": "software",
+    "summary": "選擇年度付費模式可獲得最高 20% 折扣。例如 Plus 方案月付 $10，Business 方案月付 $20，年繳價格將低於月繳總額。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須選擇「Pay yearly」選項",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇付費方案（Plus、Business 或 Enterprise）",
+      "切換付費模式為「Pay yearly」",
+      "完成註冊與付款"
+    ],
+    "officialUrl": "https://www.notion.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-27T04:07:33.840Z",
+    "lastVerified": "2026-12-27",
+    "risks": "年繳費用通常為一次性預付，退費政策依官方條款而定",
+    "status": "pending"
   }
 ]
