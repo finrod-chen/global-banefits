@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-27T14:05:23.568Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-27T16:05:23.462Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -36,4 +36,4 @@
 | [Neon Open Source Program 開源專案贊助](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助（Sponsorship）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 专属服务器限时折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用优惠码 15OFFDEDI 可永久享受所有专属服务器（dedicated servers）9折（15% off）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元的 AWS 額度（credits）給符合資格的新創公司。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 限時折扣：特殊限定時間的遊戲交易，提供首件與第二件遊戲的折扣百分比及額外商品優惠。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 限時折扣：特殊限定時間的遊戲交易，提供首件與第二件遊戲的折扣百分比及額外商品優惠。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
