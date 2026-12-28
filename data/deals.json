@@ -2505,333 +2505,6 @@
     }
   },
   {
-    "id": "neon-pricing-20261227-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案",
-    "category": "vps-cloud",
-    "summary": "免費使用 Lakebase Postgres，每月 100 個項目、每個項目 100 CU-hrs、1 GB 儲存空間、5 GB 外傳流量、最大 2 CU (8 GB RAM)、5 GB Object Storage、無限制團隊成員，無時間限制且無需信用卡。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無需信用卡",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Try Neon」或「Get started」開始免費使用"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-27T14:05:46.366Z",
-    "lastVerified": "2026-12-27",
-    "risks": "免費額度有限，超出後需轉至 Launch 或 Scale 付費方案。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-27T14:05:23.568Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供免費方案（Free plan），包含免費額度且無需信用卡，屬於免費試用或額度優惠。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nUnlimited team members\nBackend\nManaged Better Auth\n5 GB of Object Storage",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "no credit card required",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 500,
-      "basis": "ai-estimate",
-      "note": "估算依據為免費方案提供的100 CU-hrs計算資源、1GB儲存空間及5GB Object Storage與外傳流量之保守市場價值，未包含API調用次數。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261227-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon Startup Program 創業公司計畫",
-    "category": "vps-cloud",
-    "summary": "針對早期創業公司提供最高 10 萬美元的信用額度（up to $100k in credits），加速產品上線。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為早期創業公司",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Learn more about Early-stage startups」了解更多並申請"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-27T14:05:46.366Z",
-    "lastVerified": "2026-12-27",
-    "risks": "需提供創業公司資格證明。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-27T14:05:23.568Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該項目提供最高 10 萬美元的額度，屬於針對特定對象（早期創業公司）的獎勵計劃。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Launch faster with up to $100k in credits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Startup Program Early-stage startups",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "neon-pricing-20261227-3",
-    "sourceId": "neon-pricing",
-    "name": "Neon Open Source Program 開源專案贊助",
-    "category": "vps-cloud",
-    "summary": "為您維護的開源專案提供贊助（Sponsorship）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需維護開源專案",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Learn more about Open source projects」了解更多並申請"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-27T14:05:46.366Z",
-    "lastVerified": "2026-12-27",
-    "risks": "需證明開源專案維護者身份。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-27T14:05:23.568Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面僅列出該方案的存在與連結，未說明具體贊助金額或條件，無法歸類為明確的優惠或定價模式。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sponsorship for the open source you maintain.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Open source projects",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "racknerd-specials-20261227-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd 专属服务器限时折扣",
-    "category": "vps-cloud",
-    "summary": "使用优惠码 15OFFDEDI 可永久享受所有专属服务器（dedicated servers）9折（15% off）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "购买专属服务器（Dedicated Servers）",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "购买 RackNerd 专属服务器",
-      "在结账时使用优惠码 15OFFDEDI"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-27T14:06:03.619Z",
-    "lastVerified": "2026-12-27",
-    "risks": "优惠码可能随时失效，页面未明确说明有效期",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-27T14:05:23.568Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供特定的 Promo Code 用於購買指定產品類別時的永久折扣，屬於限時或持續性的促銷優惠活動。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "aws-startups-credits-20261227-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate Credits 新創額度",
-    "category": "vps-cloud",
-    "summary": "提供最高 200,000 美元的 AWS 額度（credits）給符合資格的新創公司。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是符合資格的新創公司（Eligible Startups）。頁面未提供具體的資格定義（如成立年限、融資額度等），僅提及「Eligible」。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訪問 AWS Activate 頁面",
-      "檢查新創公司資格並申請"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-27T14:06:21.141Z",
-    "lastVerified": "2026-12-27",
-    "risks": "額度使用後可能產生費用；需留意額度的有效期限與使用限制（頁面未顯示具體期限，僅提及是 credits）。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-27T14:05:23.568Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該方案提供特定對象（新創公司）最高 200,000 美元的金額額度，屬於明確的權益給付。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligible Startups",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "200000"
-      ]
-    }
-  },
-  {
-    "id": "gog-free-games-20261227-1",
-    "sourceId": "gog-free-games",
-    "name": "GOG Welcome Offer",
-    "category": "software",
-    "summary": "限時折扣：特殊限定時間的遊戲交易，提供首件與第二件遊戲的折扣百分比及額外商品優惠。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "瀏覽 GOG.com 上的 Welcome Offer 頁面"
-    ],
-    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-27T14:06:55.133Z",
-    "lastVerified": "2026-12-27",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-27T16:05:23.462Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提及「Welcome Offer」與「special limited-time deals」，屬於新戶獎勵與限時折扣。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Don’t miss your Welcome Offer!\nStart your game collection with these special limited-time deals!",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "humble-bundle-20261227-2",
     "sourceId": "humble-bundle",
     "name": "Humble Bundle Pay What You Want 遊戲捆綁包",
@@ -4260,6 +3933,323 @@
       "numbersMissing": [
         "200"
       ]
+    }
+  },
+  {
+    "id": "racknerd-specials-20261228-1",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd 專用伺服器 15% 折扣",
+    "category": "vps-cloud",
+    "summary": "使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（Dedicated Servers）終身 15% 折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需輸入促銷代碼 15OFFDEDI",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇專用伺服器方案",
+      "在結帳時輸入促銷代碼 15OFFDEDI"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-28T04:05:43.341Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T04:05:22.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供促銷代碼以換取特定類別產品的永久折扣。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "aws-startups-credits-20261228-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate Credits 新創額度",
+    "category": "vps-cloud",
+    "summary": "提供合格新創企業最高 200,000 美元的 AWS 額度（Up to $200K for Eligible Startups）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為合格的新創企業（Eligible Startups）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊頁面上的「Access Activate」或「Sign in to console」進入系統以申請或查看額度。"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-28T04:06:00.793Z",
+    "lastVerified": "2026-12-28",
+    "risks": "僅限合格新創企業使用，需通過 AWS 的資格審查。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T04:05:22.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供合資格新創企業的雲端額度，屬於針對特定對象的免費額度方案。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Eligible Startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "200000"
+      ]
+    }
+  },
+  {
+    "id": "neon-pricing-20261228-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案 (Free Plan)",
+    "category": "vps-cloud",
+    "summary": "每月免費提供 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，支援無限團隊成員與 Managed Better Auth、Functions 與 AI Gateway 等 Backend 功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點選頁面上的 'Try Neon' 或 'Get started' 連結以註冊帳號"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-28T04:06:38.225Z",
+    "lastVerified": "2026-12-28",
+    "risks": "超過免費配額後將依照付費方案的用量價格（如 Launch 方案的每小時 CU 價格）計費",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T04:05:22.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為無限期、無需信用卡的免費使用額度，屬於免費方案。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nUnlimited team members\nManaged Better Auth\nFunctions\nAI Gateway",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1000,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者每月使用免費額度，根據同級付費方案每單位價格估算，每月價值約 $3 USD，第一年約 $36 USD，換算成新台幣約 1000 元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "neon-pricing-20261228-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon Startup Program 啟動方案",
+    "category": "vps-cloud",
+    "summary": "提供早期創業公司最高 10 萬美元（$100k）的帳戶點數（credits），協助較快啟動。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Startup Program 專屬頁面了解詳情並提交申請"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-28T04:06:38.225Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T04:05:22.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供針對早期創業公司的最高 100,000 美元帳戶點數（credits）方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Startup Program Early-stage startups\nLaunch faster with up to $100k in credits.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "neon-pricing-20261228-3",
+    "sourceId": "neon-pricing",
+    "name": "Neon Open Source Program 開源專案贊助",
+    "category": "vps-cloud",
+    "summary": "提供開源專案維護者的贊助，內容包含支援開源專案所需的資源。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Open Source Program 專屬頁面了解詳情並提交申請"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-28T04:06:38.225Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T04:05:22.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "該項目描述為對開源專案維護者的贊助，但未明確指出是現金補貼、技術資源額度或免費使用權，且未定義使用者可獲得的具體利益。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open Source Program Open source projects Sponsorship for the open source you maintain.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "gog-free-games-20261228-1",
+    "sourceId": "gog-free-games",
+    "name": "GOG 免費遊戲",
+    "category": "software",
+    "summary": "提供價格為0的遊戲，可免費擁有並下載（DRM-free）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訪問 GOG 商店",
+      "篩選價格為 0 的遊戲",
+      "點擊「Free」或「Play for free」領取遊戲"
+    ],
+    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-28T04:07:12.574Z",
+    "lastVerified": "2026-12-28",
+    "risks": "部分免費遊戲可能需要建立帳戶或登入。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T04:05:22.904Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面僅為遊戲商店總覽，並未具體說明「提供價格為0的遊戲」或特定的免費額度、試用方案等優惠機制。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "GOG.com is a digital distribution platform – an online store with a curated selection of games, an optional gaming client giving you freedom of choice, and a vivid community of gamers.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
     }
   }
 ]
