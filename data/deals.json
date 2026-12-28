@@ -1896,188 +1896,6 @@
     }
   },
   {
-    "id": "supabase-pricing-20261225-1",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 $0。包含無限制 API 請求、50,000 名每月活躍使用者 (MAU)、500 MB 資料庫空間、5 GB 流量、5 GB 快取流量、1 GB 檔案儲存、共享 CPU 與 500 MB RAM。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "免費專案在 1 週無活動後會暫停；最多同時進行 2 個專案。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "造訪 Supabase 定價頁面",
-      "選擇 Free 方案",
-      "點擊 Start for Free 開始建立專案"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-25T12:06:50.551Z",
-    "lastVerified": "2026-12-25",
-    "risks": "若專案 1 週內無活動會自動暫停；最多只能有 2 個活躍專案。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-25T12:05:37.153Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供永久免費的專案額度與功能（Free Plan），符合免費方案的定義。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Unlimited API requests\n50,000 monthly active users\n500 MB database size\nShared CPU • 500 MB RAM\n5 GB egress\n5 GB cached egress\n1 GB file storage",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Free projects are paused after 1 week of inactivity.\nLimit of 2 active projects.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1500,
-      "basis": "ai-estimate",
-      "note": "假設一般使用者使用最基礎的 Micro 實例（每月 $10）與少量儲存空間，一年價值約 $120；轉成新台幣約 3800，但考慮到免費額度可能覆蓋多數輕量需求，保守估計價值約 1500 台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "supabase-pricing-20261225-2",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase 付費方案 Compute 額度",
-    "category": "vps-cloud",
-    "summary": "Pro 與 Team 方案每月包含 $10 的 Compute 額度，足以覆蓋一個 Micro 實例或抵銷其他實例的成本。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Pro ($25/月) 或 Team ($599/月) 方案。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Supabase Pro 或 Team 方案",
-      "建立或調整專案 Compute 規格以使用額度"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-25T12:06:50.551Z",
-    "lastVerified": "2026-12-25",
-    "risks": "需按月付費訂閱方案；若 Compute 使用量超過 $10 額度將產生額外費用。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-25T12:05:37.153Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是常態付費方案中包含的標準資源額度與價格資訊，非限時或新戶專屬優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance or offset the cost of any other instance.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 320,
-      "basis": "explicit-amount",
-      "usd": 10,
-      "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance or offset the cost of any other instance.",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "supabase-pricing-20261225-3",
-    "sourceId": "supabase-pricing",
-    "name": "Supabase Pro 方案首個專案包含",
-    "category": "vps-cloud",
-    "summary": "訂閱 Pro 方案 (從 $25/月) 時，包含首個專案。額外專案每月 $10 起。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Pro 方案。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇並訂閱 Pro 方案",
-      "建立首個專案（已包含在訂閱內）"
-    ],
-    "officialUrl": "https://supabase.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-25T12:06:50.551Z",
-    "lastVerified": "2026-12-25",
-    "risks": "額外專案需付費；超過包含配額 (如 100,000 MAU, 8GB 磁碟, 250GB 流量) 會按量計費。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-25T12:05:37.153Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是 Supabase Pro 付費方案的常態定價規則，並非限時優惠或新戶獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "First project included. Additional from $10/mo.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "From\n$ 25\n/ month\nGet Started First project included.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "github-education-20261227-1",
     "sourceId": "github-education",
     "name": "GitHub Student Developer Pack - Microsoft Azure 優惠",
@@ -3789,6 +3607,124 @@
       "basis": "ai-estimate",
       "note": "假設免費方案使用者一年需要 1200 美元等值的 AI 或儲存服務，保守換算約 36000 新台幣，這裡保守取低約 16800 元（依 1 USD = 14 TWD 估算，每年120美元*14*... 或直接以 512MB 儲存與 AI 試用保守估值）。更精確地說，若以 Plus 方案 $10/月 為基準，一年 $120，換算成新臺幣約 $1800。此處採用極保守估值。",
       "confidence": "low"
+    }
+  },
+  {
+    "id": "supabase-pricing-20261228-1",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 免費方案",
+    "category": "vps-cloud",
+    "summary": "每月 $0，包含 50,000 月活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存空間、500,000 次 Edge Functions 調用、200 個並發峰值連接、200 萬條每月訊息。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無活躍專案限制為 2 個；專案在 1 週不活躍後會暫停。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Start for Free」開始使用"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-28T08:05:50.325Z",
+    "lastVerified": "2026-12-28",
+    "risks": "專案若 1 週無活動將自動暫停。",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T08:05:20.891Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為 Supabase 提供的免費方案（Free Plan），包含基礎額度與功能，符合免費方案或額度的定義。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "50,000 monthly active users\n500 MB database size\n5 GB egress\n5 GB cached egress\n1 GB file storage",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "Limit of 2 active projects.\nGet started with:...",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "supabase-pricing-20261228-2",
+    "sourceId": "supabase-pricing",
+    "name": "Supabase 付費方案計算機額度",
+    "category": "vps-cloud",
+    "summary": "Pro、Team 及 Enterprise 方案包含每月 $10 的計算資源額度 (compute credits)，足以覆蓋一個 Micro 實例的成本。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須訂閱付費方案。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "訂閱 Pro、Team 或 Enterprise 方案"
+    ],
+    "officialUrl": "https://supabase.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2026-12-28T08:05:50.325Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T08:05:20.891Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面內容描述的是 Supabase 標準定價計畫中付費方案的包含條款與計算機信用額度，非限時優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Paid plans include $10/mo in compute credits, enough to cover one Micro instance.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Paid plans include $10/mo in compute credits",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 320,
+      "basis": "explicit-amount",
+      "usd": 10,
+      "quote": "$10/mo in compute credits",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
     }
   }
 ]
