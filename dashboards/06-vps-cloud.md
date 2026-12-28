@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-28T00:05:22.357Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-28T02:05:25.027Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -24,5 +24,6 @@
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 免費層包含每日 100k 請求，以及每請求 10 ms CPU 時間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Containers 免費層包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間，以及 1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Durable Objects 免費層包含每日 100,000 請求、13,000 GB-s 持續時間、50M SQL 讀取行、100K S | 約 TWD 31,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 免費層包含每日 10 分鐘瀏覽器時數，以及 3 個並發瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 免費層包含每日 100k 請求、10 ms 調用 CPU 時間，以及 1 GB 存儲空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 免費層包含每日 10 分鐘瀏覽器時數，以及 3 個並發瀏覽器。 | 約 TWD 430（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 免費層包含每日 100k 請求、10 ms 調用 CPU 時間，以及 1 GB 存儲空間。 | 約 TWD 210（AI 估） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Droplets 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新用戶可獲得 $200 額度，可使用 60 天。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
