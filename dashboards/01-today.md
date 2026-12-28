@@ -1,24 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-28T04:05:22.904Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-28T06:05:24.462Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,996（AI 估） | 2026-12-31 | 待核實 |
-| [出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
-| [繳學費 就愛刷玉山信用卡](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
-| [Trip.com 訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle Pay What You Want 遊戲捆綁包](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲捆綁包（如 Void Reaver、Unity 2026 Mega Bundle 等）採用「自願付費」模式，可免費或付費獲得遊戲 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Holidays Sale 限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如 Microsoft Flight Simulator 2024 折扣 30%，SILENT HILL f 折扣  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 Mac、Mac + iOS 及 Power User 方案 7 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 1,000 AI 點數贈送](https://setapp.com/pricing) | 軟體/數位服務 | Mac 及 Mac + iOS 方案訂閱可獲得 1,000 AI 點數。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 2,000 AI 點數贈送](https://setapp.com/pricing) | 軟體/數位服務 | Power User 方案訂閱可獲得 2,000 AI 點數。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳可節省最高 40%。 | 約 TWD 2,900（AI 估） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每月 $0，適合個人整理專案與生活。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳可節省最高 20%。 | 約 TWD 642（AI 估） | 長期活動 | 待核實 |
 | [GitHub Student Developer Pack - Microsoft Azure 優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 25 項以上 Microsoft Azure 雲端服務，並獲得 $100 Azure 信用點 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Student Developer Pack - Name.com 優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費獲得一個特定網域（如 .live, .studio, .software, .app, .dev 等 25 種以上） | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Student Developer Pack - Namecheap 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 網域註冊免費，以及 1 張 SSL 證書免費 1 年 | 約 TWD 800（AI 估） | 長期活動 | AI 預審通過 |
@@ -43,3 +28,10 @@
 | [Neon Startup Program 啟動方案](https://neon.com/pricing) | VPS/雲服務 | 提供早期創業公司最高 10 萬美元（$100k）的帳戶點數（credits），協助較快啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon Open Source Program 開源專案贊助](https://neon.com/pricing) | VPS/雲服務 | 提供開源專案維護者的贊助，內容包含支援開源專案所需的資源。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為0的遊戲，可免費擁有並下載（DRM-free）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | AI 預審通過 |
+| [繳學費玉山信用卡優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [玉山信用卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com 玉山信用卡訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 約 TWD 2,000（AI 估） | 長期活動 | 待核實 |
+| [Setapp 免費試用方案](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，適用方案包括 Mac ($14.99/月)、Mac + iOS ($18.99/月)、Power User ($22. | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每月 0 美元的免費方案，包含 512 MB 總儲存空間、單檔上傳限 5 MB、7 天頁面歷史記錄、1 個外部訪客限額、1 個 noti | 約 TWD 16,800（AI 估） | 長期活動 | AI 預審通過 |
