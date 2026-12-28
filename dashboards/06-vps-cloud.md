@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-28T18:05:21.024Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-28T20:05:22.614Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -18,13 +18,13 @@
 | [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 起始價格為每月 $0，包含 1 個倉庫和 500 MiB 的免費儲存空間。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費的控制平面（Control Plane）及免費頻寬額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | 虛擬私人網路（VPC）可免費創建無限制數量，數據中心內的 VPC 內部數據傳輸免費，且 Ingress（入站）數據傳輸免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Droplets 免費出站數據傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的出站數據傳輸，起始額度為每月 500 GiB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費 DNS 管理](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費雲端防火牆](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的雲端防火牆功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 免費預留 IP](https://www.digitalocean.com/pricing) | VPS/雲服務 | 分配給 Droplet 的預留 IP 地址是免費的。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Droplets 免費出站數據傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的出站數據傳輸，起始額度為每月 500 GiB。 | 約 TWD 160（AI 估） | 長期活動 | AI 預審通過 |
+| [DigitalOcean 免費 DNS 管理](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理功能。 | 約 TWD 100（AI 估） | 長期活動 | AI 預審通過 |
+| [DigitalOcean 免費雲端防火牆](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的雲端防火牆功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean 免費預留 IP](https://www.digitalocean.com/pricing) | VPS/雲服務 | 分配給 Droplet 的預留 IP 地址是免費的。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 免費監控告警](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費收集指標以監控 Droplet 效能，並在基礎設施出現問題時獲得免費告警。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 專用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可在所有專用伺服器上享受 15% 的永久折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可在所有專用伺服器上享受 15% 的永久折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供符合資格的新創公司最高 20 萬美元（Up to $200K）的 AWS 額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費建立與學習，無時間限制。包含 100 個專案、每個專案每月 100 CU-hrs、每個專案 1 GB 儲存空間、每個專案 5 GB 流量 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費建立與學習，無時間限制。包含 100 個專案、每個專案每月 100 CU-hrs、每個專案 1 GB 儲存空間、每個專案 5 GB 流量 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計劃 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 $100k 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護者提供開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

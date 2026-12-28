@@ -2182,118 +2182,6 @@
     }
   },
   {
-    "id": "setapp-pricing-20261228-1",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 免費試用方案",
-    "category": "software",
-    "summary": "提供 7 天免費試用，適用方案包括 Mac ($14.99/月)、Mac + iOS ($18.99/月)、Power User ($22.99/月)。試用期間內可包含 AI 點數（Mac 方案 1,000 點，Power User 方案 2,000 點）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需綁定信用卡或支付資訊以啟動試用，試用結束前可取消。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇訂閱方案（Mac、Mac + iOS 或 Power User）",
-      "點擊 'Start 7-day free trial' 按鈕",
-      "完成支付資訊輸入與註冊"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-28T06:07:29.274Z",
-    "lastVerified": "2026-12-28",
-    "risks": "若未在試用期結束後取消，將自動轉為付費訂閱。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-28T06:05:24.462Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提供「Start 7-day free trial」的7天免費試用方案。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "notion-pricing-20261228-1",
-    "sourceId": "notion-pricing",
-    "name": "Notion 免費方案",
-    "category": "software",
-    "summary": "提供每月 0 美元的免費方案，包含 512 MB 總儲存空間、單檔上傳限 5 MB、7 天頁面歷史記錄、1 個外部訪客限額、1 個 notion.site 網域，以及有限的 Notion AI 試用功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "造訪 Notion 定價頁面",
-      "選擇免費方案並註冊帳戶"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-28T06:07:47.320Z",
-    "lastVerified": "2026-12-28",
-    "risks": "上傳檔案大小受限為 5 MB,總儲存空間受限為 512 MB,外部協作者人數受限為 1 人,頁面歷史記錄保留僅 7 天",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-28T06:05:24.462Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "Notion 的免費方案提供每月 0 美元的永久使用額度，屬於免費額度類型。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\n$0 per seat / month",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 16800,
-      "basis": "ai-estimate",
-      "note": "假設免費方案使用者一年需要 1200 美元等值的 AI 或儲存服務，保守換算約 36000 新台幣，這裡保守取低約 16800 元（依 1 USD = 14 TWD 估算，每年120美元*14*... 或直接以 512MB 儲存與 AI 試用保守估值）。更精確地說，若以 Plus 方案 $10/月 為基準，一年 $120，換算成新臺幣約 $1800。此處採用極保守估值。",
-      "confidence": "low"
-    }
-  },
-  {
     "id": "supabase-pricing-20261228-1",
     "sourceId": "supabase-pricing",
     "name": "Supabase 免費方案",
@@ -3408,7 +3296,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
     "lastVerified": "2026-12-28",
     "risks": "超過每月 500 GiB 的出站數據傳輸額度後，將以每 GiB $0.01 計費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T20:05:22.614Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示 Droplets 包含免費的出站數據傳輸額度，屬於免費額度方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Droplets include free outbound data transfer, starting at 500 GiB / mo",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160,
+      "basis": "ai-estimate",
+      "usd": 5,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；由於是包含在方案內的免費額度，不直接產生額外現金價值，故估算為 0 元。",
+      "confidence": "low"
+    }
   },
   {
     "id": "digitalocean-pricing-20261228-7",
@@ -3437,7 +3352,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
     "lastVerified": "2026-12-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T20:05:22.614Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該功能作為平台權益包含在內，明確標示為免費，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free DNS management",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 100,
+      "basis": "ai-estimate",
+      "note": "一般使用者通常只需管理少量 DNS 紀錄，市售 DNS 解析服務年費約在新台币 100 至 300 元之間，保守估算為 100 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20261228-8",
@@ -3466,7 +3407,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
     "lastVerified": "2026-12-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T20:05:22.614Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供常態性的免費產品功能，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free cloud firewalls",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261228-9",
@@ -3495,7 +3456,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
     "lastVerified": "2026-12-28",
     "risks": "若 IP 未分配至 Droplet 可能產生費用（頁面僅提及分配至 Droplet 時免費）",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T20:05:22.614Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示特定服務（預留 IP）在滿足條件下免費提供，屬於免費額度或方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Reserved IPs when assigned to a Droplet",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Free Reserved IPs when assigned to a Droplet",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20261228-10",
@@ -3524,7 +3510,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
     "lastVerified": "2026-12-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T20:05:22.614Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面將此功能列於「Platform benefits」區塊，宣稱「included at no additional cost」，屬於產品基本功能或常態定價策略，而非特定促銷或限時優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Collect metrics on visibility, monitor Droplet performance, and get free alerts when problems arise in your infrastructure",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "racknerd-specials-20261228-1",
@@ -3553,7 +3561,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-28T18:06:25.740Z",
     "lastVerified": "2026-12-28",
     "risks": "代碼可能隨時失效，以頁面顯示為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T20:05:22.614Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供透過特定代碼獲得永久折扣的促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261228-1",
@@ -3582,7 +3615,36 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-28T18:06:43.164Z",
     "lastVerified": "2026-12-28",
     "risks": "額度通常有時效性，過期未使用可能失效；具體使用限制需參考 AWS Activate 條款。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T20:05:22.614Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供最高 20 萬美元的新創額度，屬於針對特定族群的額度獎勵",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "20"
+      ]
+    }
   },
   {
     "id": "neon-pricing-20261228-1",
@@ -3610,7 +3672,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-28T18:07:18.438Z",
     "lastVerified": "2026-12-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T20:05:22.614Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供了包含具體額度（100專案、100 CU-hrs等）的永久免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Build and learn free with no time limits and no credit card required.\nTry Neon\nLakebase Postgres\n100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "no credit card required",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1000,
+      "basis": "ai-estimate",
+      "note": "保守估算。免費方案的計算與儲存額度較小（每月100 CU-hrs及1GB儲存），主要適合開發與學習，無法支撐商業級負載，故給予基礎的價值估算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "neon-pricing-20261228-2",
@@ -3695,6 +3788,93 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-28T18:07:52.299Z",
     "lastVerified": "2026-12-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261228-1",
+    "sourceId": "wise-home",
+    "name": "Wise 高額匯款費率折扣",
+    "category": "banking",
+    "summary": "匯款超過 20,000 英鎊（GBP）或等值金額時，Wise 將降低服務費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "匯款金額需超過 20,000 GBP 或等值外幣",
+    "regions": [
+      "United Kingdom"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "開啟 Wise 帳戶",
+      "發起超過 20,000 GBP 或等值的匯款"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-28T20:06:03.982Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "wise-home-20261228-2",
+    "sourceId": "wise-home",
+    "name": "Wise 免費開戶",
+    "category": "banking",
+    "summary": "頁面標示「Open a free account」，開立個人帳戶不需費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "United Kingdom"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Sign up」或「Open a free account」",
+      "完成帳戶註冊流程"
+    ],
+    "officialUrl": "https://wise.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2026-12-28T20:06:03.982Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "setapp-pricing-20261228-1",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 7 天免費試用",
+    "category": "software",
+    "summary": "提供 7 天免費試用期，期間內 Mac 與 Mac + iOS 方案可獲得 1,000 AI credits，Power User 方案可獲得 2,000 AI credits。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇訂閱方案（Mac、Mac + iOS 或 Power User）",
+      "點擊「Start 7-day free trial」按鈕開始試用"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-28T20:07:28.449Z",
+    "lastVerified": "2026-12-28",
+    "risks": "頁面標示可隨時取消（Cancel anytime），但未明確說明試用後是否自動轉為付費訂閱，建議注意試用期結束後扣款風險。",
     "status": "pending"
   }
 ]
