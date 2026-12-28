@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-28T10:05:22.363Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-28T12:05:26.046Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | [GitHub Student Developer Pack - Heroku 優惠](https://education.github.com/pack) | 軟體/數位服務 | 24 個月內每月獲得 $13 USD 的 Heroku 信用額度 | 約 TWD 9,360（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Student Developer Pack - Notion 優惠](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Notion Education 方案（包含 Plus 方案所有功能、增加分享與協作功能、更長頁面歷史）並額外提供 AI 回應額度 | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Student Developer Pack - GitHub Copilot Student 優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 GitHub Copilot Student，包含無限次程式碼自動完成、一定額度的 GitHub AI Credits，以及透過自 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot 學生認證優惠](https://github.com/features/copilot/plans) | AI 工具 | 經認證的學生可存取 GitHub Copilot 學生方案（頁面提及存在該方案，但未提供具體價格或額度數字）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的免費方案，適用於個人或愛好項目。包含 Fast DNS、無限制 DDoS 防護、CDN、Universal SSL 憑證、 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0 永久免費方案，適用於 50 人以下團隊或企業概念驗證測試。包含 SSO 支援、角色帳戶控制、社群論壇與 Discord 支援。標 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 免費層包含每日 100k 請求，以及每請求 10 ms CPU 時間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -37,3 +36,5 @@
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 提供每月 0 美元的免費方案，包含 512 MB 總儲存空間、單檔上傳限 5 MB、7 天頁面歷史記錄、1 個外部訪客限額、1 個 noti | 約 TWD 16,800（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍用戶 (MAUs)、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 付費方案計算機額度](https://supabase.com/pricing) | VPS/雲服務 | Pro、Team 及 Enterprise 方案包含每月 $10 的計算資源額度 (compute credits)，足以覆蓋一個 Micr | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 使用量限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生教育方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 約 TWD 900（AI 估） | 長期活動 | AI 預審通過 |
