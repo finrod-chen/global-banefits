@@ -1896,377 +1896,6 @@
     }
   },
   {
-    "id": "digitalocean-pricing-20261228-1",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Droplets 免費試用額度",
-    "category": "vps-cloud",
-    "summary": "新用戶可獲得 $200 額度，可使用 60 天。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 DigitalOcean 帳戶",
-      "綁定信用卡或 PayPal"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T02:07:42.731Z",
-    "lastVerified": "2026-12-28",
-    "risks": "試用期結束後會自動開始計費，需手動取消訂閱以避免扣款。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-28T02:05:25.027Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該優惠草稿宣稱提供免費額度與試用天數，屬於促銷活動性質，而非一般付費定價。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "numbers-missing",
-        "quote-missing"
-      ],
-      "numbersMissing": [
-        "200"
-      ]
-    }
-  },
-  {
-    "id": "racknerd-specials-20261228-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd 專用伺服器 15% 折扣",
-    "category": "vps-cloud",
-    "summary": "使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（Dedicated Servers）終身 15% 折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需輸入促銷代碼 15OFFDEDI",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇專用伺服器方案",
-      "在結帳時輸入促銷代碼 15OFFDEDI"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-28T04:05:43.341Z",
-    "lastVerified": "2026-12-28",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-28T04:05:22.904Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提供促銷代碼以換取特定類別產品的永久折扣。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "aws-startups-credits-20261228-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate Credits 新創額度",
-    "category": "vps-cloud",
-    "summary": "提供合格新創企業最高 200,000 美元的 AWS 額度（Up to $200K for Eligible Startups）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為合格的新創企業（Eligible Startups）。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊頁面上的「Access Activate」或「Sign in to console」進入系統以申請或查看額度。"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-28T04:06:00.793Z",
-    "lastVerified": "2026-12-28",
-    "risks": "僅限合格新創企業使用，需通過 AWS 的資格審查。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-28T04:05:22.904Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供合資格新創企業的雲端額度，屬於針對特定對象的免費額度方案。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Eligible Startups",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "200000"
-      ]
-    }
-  },
-  {
-    "id": "neon-pricing-20261228-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案 (Free Plan)",
-    "category": "vps-cloud",
-    "summary": "每月免費提供 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，支援無限團隊成員與 Managed Better Auth、Functions 與 AI Gateway 等 Backend 功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點選頁面上的 'Try Neon' 或 'Get started' 連結以註冊帳號"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-28T04:06:38.225Z",
-    "lastVerified": "2026-12-28",
-    "risks": "超過免費配額後將依照付費方案的用量價格（如 Launch 方案的每小時 CU 價格）計費",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-28T04:05:22.904Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "此為無限期、無需信用卡的免費使用額度，屬於免費方案。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nUnlimited team members\nManaged Better Auth\nFunctions\nAI Gateway",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 1000,
-      "basis": "ai-estimate",
-      "note": "假設一般使用者每月使用免費額度，根據同級付費方案每單位價格估算，每月價值約 $3 USD，第一年約 $36 USD，換算成新台幣約 1000 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261228-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon Startup Program 啟動方案",
-    "category": "vps-cloud",
-    "summary": "提供早期創業公司最高 10 萬美元（$100k）的帳戶點數（credits），協助較快啟動。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Startup Program 專屬頁面了解詳情並提交申請"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-28T04:06:38.225Z",
-    "lastVerified": "2026-12-28",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-28T04:05:22.904Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確提供針對早期創業公司的最高 100,000 美元帳戶點數（credits）方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Startup Program Early-stage startups\nLaunch faster with up to $100k in credits.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "neon-pricing-20261228-3",
-    "sourceId": "neon-pricing",
-    "name": "Neon Open Source Program 開源專案贊助",
-    "category": "vps-cloud",
-    "summary": "提供開源專案維護者的贊助，內容包含支援開源專案所需的資源。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Open Source Program 專屬頁面了解詳情並提交申請"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-28T04:06:38.225Z",
-    "lastVerified": "2026-12-28",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-28T04:05:22.904Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "該項目描述為對開源專案維護者的贊助，但未明確指出是現金補貼、技術資源額度或免費使用權，且未定義使用者可獲得的具體利益。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Open Source Program Open source projects Sponsorship for the open source you maintain.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gog-free-games-20261228-1",
-    "sourceId": "gog-free-games",
-    "name": "GOG 免費遊戲",
-    "category": "software",
-    "summary": "提供價格為0的遊戲，可免費擁有並下載（DRM-free）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訪問 GOG 商店",
-      "篩選價格為 0 的遊戲",
-      "點擊「Free」或「Play for free」領取遊戲"
-    ],
-    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-28T04:07:12.574Z",
-    "lastVerified": "2026-12-28",
-    "risks": "部分免費遊戲可能需要建立帳戶或登入。",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-28T04:05:22.904Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面僅為遊戲商店總覽，並未具體說明「提供價格為0的遊戲」或特定的免費額度、試用方案等優惠機制。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "GOG.com is a digital distribution platform – an online store with a curated selection of games, an optional gaming client giving you freedom of choice, and a vivid community of gamers.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "esun-card-offers-20261228-1",
     "sourceId": "esun-card-offers",
     "name": "玉山雙12購物盛典",
@@ -3346,7 +2975,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-28T16:06:58.031Z",
     "lastVerified": "2026-12-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T18:05:21.024Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動標示為「Now Live」的獨家權益，提供交易保護及最高 1,110 USDT 的獎勵，屬於限時或特定活動推廣，非常態定價。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Stock Futures Trading Protection: Exclusive Benefits Now Live, Earn Up to 1,110 USDT per User",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Stock Futures Trading Protection: Exclusive Benefits Now Live, Earn Up to 1,110 USDT per User",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 35520,
+      "basis": "explicit-amount",
+      "usd": 1110,
+      "quote": "Earn Up to 1,110 USDT per User",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261228-10",
@@ -3374,7 +3036,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-28T16:06:58.031Z",
     "lastVerified": "2026-12-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T18:05:21.024Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了「Share 20,000 USDT」的活動，屬於限時抽獎與新舊戶獎勵性質。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Trenches Solana Lucky Mystery Box Phase 4: New Year Draws, New & Existing Users Share 20,000 USDT",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20261228-11",
@@ -3400,6 +3089,610 @@
     ],
     "officialUrl": "https://www.gate.com/announcements",
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-28T16:06:58.031Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T18:05:21.024Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個有總獎金池（20,000 USDT）的限時期貨交易競賽，參與者可分得獎勵，屬於限時活動/比賽獎賞。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Weekly Futures Lead Trading: 4 Weeks to Win, 20,000 USDT Beyond the Top 5",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Weekly Futures Lead Trading: 4 Weeks to Win, 20,000 USDT Beyond the Top 5",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "explicit-amount",
+      "usd": 20000,
+      "quote": "Weekly Futures Lead Trading: 4 Weeks to Win, 20,000 USDT Beyond the Top 5",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261228-1",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean App Platform 免費方案",
+    "category": "vps-cloud",
+    "summary": "App Platform 起始價格為每月 $0，提供簡單的全託管基礎架構解決方案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "部署應用至 App Platform"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
+    "lastVerified": "2026-12-28",
+    "risks": "超出免費額度或使用付費功能將產生費用",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T18:05:21.024Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面標示 App Platform 起始價格為 $0/month，屬於常態定價結構而非限時優惠或試用額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Simple, fully-managed infrastructure solution",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261228-2",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Functions 免費方案",
+    "category": "vps-cloud",
+    "summary": "Functions 起始價格為每月 $0，提供無伺服器計算解決方案，每月可使用 90,000 GiB-seconds 的免費配額，且對函式調用次數不額外收費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "部署無伺服器函式"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
+    "lastVerified": "2026-12-28",
+    "risks": "超過 90,000 GiB-seconds 配額後將按用量計費",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T18:05:21.024Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該內容提供免費的伺服器less計算服務額度與免調用次數費，屬於免費方案或額度。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Functions\nStarting at\n$0 /month Serverless computing solution\nFocus on building great apps\nPay for what you use\nScale automatically\nView Functions pricing",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261228-3",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Container Registry 免費方案",
+    "category": "vps-cloud",
+    "summary": "Container Registry 起始價格為每月 $0，包含 1 個倉庫和 500 MiB 的免費儲存空間。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "啟用 Container Registry 服務"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
+    "lastVerified": "2026-12-28",
+    "risks": "超過免費倉庫數量或儲存空間限制後需訂閱付費方案",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T18:05:21.024Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為一般客戶免費獲取的容器倉庫方案與儲存額度",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free container registry with 1 repository and 500 MiB storage",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "假設一般使用者若使用付費方案（如每月$5），500MiB 的儲存空間一年價值約為 $60，換算成新台幣約 1500 元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261228-4",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Kubernetes 免費控制平面",
+    "category": "vps-cloud",
+    "summary": "Kubernetes 服務提供免費的控制平面（Control Plane）及免費頻寬額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "建立 Kubernetes 叢集"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
+    "lastVerified": "2026-12-28",
+    "risks": "節點（Nodes）及超過額度的頻寬將按定價計費",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-28T18:05:21.024Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面描述的是常態服務包含的功能與免費額度，非限時或特定群體的促銷活動",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free control plane, free bandwidth allowance, and more",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261228-5",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean VPC 免費配額",
+    "category": "vps-cloud",
+    "summary": "虛擬私人網路（VPC）可免費創建無限制數量，數據中心內的 VPC 內部數據傳輸免費，且 Ingress（入站）數據傳輸免費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "在控制台中創建 VPC"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
+    "lastVerified": "2026-12-28",
+    "risks": "Egress（出站）數據傳輸及跨數據中心 Peering 超過配額後將收費",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-28T18:05:21.024Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出 VPC 相關功能（無限數量、內部傳輸、入站流量）為免費，屬於免費額度或方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Create unlimited VPCs at no additional cost. Ingress data transfer to VPCs is free.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "digitalocean-pricing-20261228-6",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Droplets 免費出站數據傳輸",
+    "category": "vps-cloud",
+    "summary": "Droplets 包含免費的出站數據傳輸，起始額度為每月 500 GiB。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "創建新 Droplet 並選擇包含免費配額的計費方案"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
+    "lastVerified": "2026-12-28",
+    "risks": "超過每月 500 GiB 的出站數據傳輸額度後，將以每 GiB $0.01 計費",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20261228-7",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean 免費 DNS 管理",
+    "category": "vps-cloud",
+    "summary": "提供免費的 DNS 管理功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "在控制台中配置 DNS 記錄"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20261228-8",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean 免費雲端防火牆",
+    "category": "vps-cloud",
+    "summary": "提供免費的雲端防火牆功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "在防火牆設置中啟用免費功能"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20261228-9",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean 免費預留 IP",
+    "category": "vps-cloud",
+    "summary": "分配給 Droplet 的預留 IP 地址是免費的。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "IP 必須分配至 Droplet",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "為 Droplet 分配預留 IP"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
+    "lastVerified": "2026-12-28",
+    "risks": "若 IP 未分配至 Droplet 可能產生費用（頁面僅提及分配至 Droplet 時免費）",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20261228-10",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean 免費監控告警",
+    "category": "vps-cloud",
+    "summary": "可免費收集指標以監控 Droplet 效能，並在基礎設施出現問題時獲得免費告警。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "設置監控與告警規則"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2026-12-28T18:05:50.957Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "racknerd-specials-20261228-1",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd 專用伺服器 15% 永久折扣",
+    "category": "vps-cloud",
+    "summary": "使用促銷代碼 15OFFDEDI 可在所有專用伺服器上享受 15% 的永久折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需使用促銷代碼 15OFFDEDI",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇專用伺服器服務",
+      "在結帳時輸入促銷代碼 15OFFDEDI"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-28T18:06:25.740Z",
+    "lastVerified": "2026-12-28",
+    "risks": "代碼可能隨時失效，以頁面顯示為準",
+    "status": "pending"
+  },
+  {
+    "id": "aws-startups-credits-20261228-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate 新創額度",
+    "category": "vps-cloud",
+    "summary": "提供符合資格的新創公司最高 20 萬美元（Up to $200K）的 AWS 額度（Credits）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是符合資格的「新創公司」（Eligible Startups）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "確認公司為符合資格的新創公司",
+      "前往 AWS Activate 頁面申請額度"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-28T18:06:43.164Z",
+    "lastVerified": "2026-12-28",
+    "risks": "額度通常有時效性，過期未使用可能失效；具體使用限制需參考 AWS Activate 條款。",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261228-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案",
+    "category": "vps-cloud",
+    "summary": "免費建立與學習，無時間限制。包含 100 個專案、每個專案每月 100 CU-hrs、每個專案 1 GB 儲存空間、每個專案 5 GB 流量（egress）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無需信用卡 (no credit card required)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊 'Try Neon' 或 'Get started' 按鈕註冊帳戶"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-28T18:07:18.438Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261228-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon 新創企業計劃 (Startup Program)",
+    "category": "vps-cloud",
+    "summary": "早期新創企業可獲得最高 $100k 的額度 (credits)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為早期新創企業 (Early-stage startups)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊 'Learn more about Early-stage startups' 連結以了解詳情並申請"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-28T18:07:18.438Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261228-3",
+    "sourceId": "neon-pricing",
+    "name": "Neon 開源計劃 (Open Source Program)",
+    "category": "vps-cloud",
+    "summary": "為維護者提供開源專案的贊助 (Sponsorship)。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "需為開源專案維護者 (Open source projects)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊 'Learn more about Open source projects' 連結以了解詳情並申請"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-28T18:07:18.438Z",
+    "lastVerified": "2026-12-28",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "gog-free-games-20261228-1",
+    "sourceId": "gog-free-games",
+    "name": "GOG 免費遊戲",
+    "category": "software",
+    "summary": "提供免費的數位遊戲下載，價格為 $0。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "瀏覽 GOG 免費遊戲頁面",
+      "將免費遊戲加入購物車或直接領取"
+    ],
+    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-28T18:07:52.299Z",
     "lastVerified": "2026-12-28",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"

@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-28T16:05:22.378Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-28T18:05:21.024Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,6 +21,6 @@
 | [Gate ETF 新年回歸獎勵](https://www.gate.com/announcements) | Crypto | 再次交易即可解鎖 3 項獎勵，最高可賺 160 USDT | 約 TWD 5,120（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD 推薦獎勵二期](https://www.gate.com/announcements) | Crypto | 邀請朋友交易，每次抽獎贏取 XAUT 或其他獎品 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate 半導體多空交易季](https://www.gate.com/announcements) | Crypto | SOXL & SOXS 期貨挑戰賽，總獎金 65,000 USDT | 約 TWD 253,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 股票期貨交易保護權益](https://www.gate.com/announcements) | Crypto | 獨家權益上線，每位用戶最高可賺 1,110 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 股票期貨交易保護權益](https://www.gate.com/announcements) | Crypto | 獨家權益上線，每位用戶最高可賺 1,110 USDT | 約 TWD 35,520（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Trenches Solana 神秘盒子第四期](https://www.gate.com/announcements) | Crypto | 新年抽獎活動，新舊用戶共分 20,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 周期貨領銜交易挑戰](https://www.gate.com/announcements) | Crypto | 4 週贏取，前 5 名以外仍可分得 20,000 USDT 獎金池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 周期貨領銜交易挑戰](https://www.gate.com/announcements) | Crypto | 4 週贏取，前 5 名以外仍可分得 20,000 USDT 獎金池 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |

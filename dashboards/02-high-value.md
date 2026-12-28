@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-28T16:05:22.378Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-28T18:05:21.024Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,13 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Droplets 免費試用額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新用戶可獲得 $200 額度，可使用 60 天。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 專用伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可獲得所有專用伺服器（Dedicated Servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供合格新創企業最高 200,000 美元的 AWS 額度（Up to $200K for Eligible Startups）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案 (Free Plan)](https://neon.com/pricing) | VPS/雲服務 | 每月免費提供 100 個專案，每個專案每月 100 CU-hrs，每個專案 1 GB 儲存空間，每個專案 5 GB 流量，支援無限團隊成員與 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
-| [Neon Startup Program 啟動方案](https://neon.com/pricing) | VPS/雲服務 | 提供早期創業公司最高 10 萬美元（$100k）的帳戶點數（credits），協助較快啟動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon Open Source Program 開源專案贊助](https://neon.com/pricing) | VPS/雲服務 | 提供開源專案維護者的贊助，內容包含支援開源專案所需的資源。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為0的遊戲，可免費擁有並下載（DRM-free）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | AI 預審通過 |
 | [繳學費玉山信用卡優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -67,6 +60,22 @@
 | [Gate ETF 新年回歸獎勵](https://www.gate.com/announcements) | Crypto | 再次交易即可解鎖 3 項獎勵，最高可賺 160 USDT | 約 TWD 5,120（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD 推薦獎勵二期](https://www.gate.com/announcements) | Crypto | 邀請朋友交易，每次抽獎贏取 XAUT 或其他獎品 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate 半導體多空交易季](https://www.gate.com/announcements) | Crypto | SOXL & SOXS 期貨挑戰賽，總獎金 65,000 USDT | 約 TWD 253,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 股票期貨交易保護權益](https://www.gate.com/announcements) | Crypto | 獨家權益上線，每位用戶最高可賺 1,110 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 股票期貨交易保護權益](https://www.gate.com/announcements) | Crypto | 獨家權益上線，每位用戶最高可賺 1,110 USDT | 約 TWD 35,520（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Trenches Solana 神秘盒子第四期](https://www.gate.com/announcements) | Crypto | 新年抽獎活動，新舊用戶共分 20,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 周期貨領銜交易挑戰](https://www.gate.com/announcements) | Crypto | 4 週贏取，前 5 名以外仍可分得 20,000 USDT 獎金池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 周期貨領銜交易挑戰](https://www.gate.com/announcements) | Crypto | 4 週贏取，前 5 名以外仍可分得 20,000 USDT 獎金池 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
+| [DigitalOcean App Platform 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起始價格為每月 $0，提供簡單的全託管基礎架構解決方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Functions 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Functions 起始價格為每月 $0，提供無伺服器計算解決方案，每月可使用 90,000 GiB-seconds 的免費配額，且對函式調 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 起始價格為每月 $0，包含 1 個倉庫和 500 MiB 的免費儲存空間。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費的控制平面（Control Plane）及免費頻寬額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean VPC 免費配額](https://www.digitalocean.com/pricing) | VPS/雲服務 | 虛擬私人網路（VPC）可免費創建無限制數量，數據中心內的 VPC 內部數據傳輸免費，且 Ingress（入站）數據傳輸免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Droplets 免費出站數據傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費的出站數據傳輸，起始額度為每月 500 GiB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費 DNS 管理](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費雲端防火牆](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的雲端防火牆功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費預留 IP](https://www.digitalocean.com/pricing) | VPS/雲服務 | 分配給 Droplet 的預留 IP 地址是免費的。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 免費監控告警](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費收集指標以監控 Droplet 效能，並在基礎設施出現問題時獲得免費告警。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可在所有專用伺服器上享受 15% 的永久折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供符合資格的新創公司最高 20 萬美元（Up to $200K）的 AWS 額度（Credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費建立與學習，無時間限制。包含 100 個專案、每個專案每月 100 CU-hrs、每個專案 1 GB 儲存空間、每個專案 5 GB 流量 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計劃 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 $100k 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護者提供開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供免費的數位遊戲下載，價格為 $0。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
