@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-27T22:40:12.318Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-28T00:05:22.357Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -45,10 +45,6 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0。包含無限制 API 請求、50,000 名每月活躍使用者 (MAU)、500 MB 資料庫空間、5 GB 流量、5 GB 快取流 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 付費方案 Compute 額度](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 方案每月包含 $10 的 Compute 額度，足以覆蓋一個 Micro 實例或抵銷其他實例的成本。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase Pro 方案首個專案包含](https://supabase.com/pricing) | VPS/雲服務 | 訂閱 Pro 方案 (從 $25/月) 時，包含首個專案。額外專案每月 $10 起。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare SASE/Zero Trust Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | SASE / Zero Trust 產品提供永久免費方案，適用於 50 人以下團隊或企業概念驗證測試。包含最多 24 小時的標準日誌保留、社 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Compute & Storage Free 額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Compute & Storage 產品提供免費額度：Workers 每月 100,000 請求及 10ms CPU 時間；Containe | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 約 TWD 3,600（AI 估） | 長期活動 | AI 預審通過 |
-| [Claude Pro 年繳優惠](https://claude.com/pricing) | AI 工具 | Pro 方案年繳每月 $17，需一次性支付 $200；月繳價格為每月 $20 | 約 TWD 1,100（AI 估） | 長期活動 | 待核實 |
 | [Gate 新戶期貨交易獎勵](https://www.gate.com/announcements) | Crypto | 首次期貨交易獲贈 2 USDT，總獎勵最高 312 USDT。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD 零手續費活動](https://www.gate.com/announcements) | Crypto | 交易可獲得 200 USDx 獎勵，單用戶最高 6,200 USDx。 | 約 TWD 198,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD 黃金季活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎勵池，單用戶最高可賺 81,200 USDT。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -83,3 +79,12 @@
 | [GitHub Student Developer Pack - Heroku 優惠](https://education.github.com/pack) | 軟體/數位服務 | 24 個月內每月獲得 $13 USD 的 Heroku 信用額度 | 約 TWD 9,360（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Student Developer Pack - Notion 優惠](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Notion Education 方案（包含 Plus 方案所有功能、增加分享與協作功能、更長頁面歷史）並額外提供 AI 回應額度 | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Student Developer Pack - GitHub Copilot Student 優惠](https://education.github.com/pack) | 軟體/數位服務 | 免費使用 GitHub Copilot Student，包含無限次程式碼自動完成、一定額度的 GitHub AI Credits，以及透過自 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Fusion 限時 7 折優惠](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用費用享有 30% 折扣（即 7 折），活動期限至 12 月 31 日。 | 約 TWD 675（AI 估） | 2025-12-31 | 待核實 |
+| [GitHub Copilot 學生認證優惠](https://github.com/features/copilot/plans) | AI 工具 | 經認證的學生可存取 GitHub Copilot 學生方案（頁面提及存在該方案，但未提供具體價格或額度數字）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0/月 的免費方案，適用於個人或愛好項目。包含 Fast DNS、無限制 DDoS 防護、CDN、Universal SSL 憑證、 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0 永久免費方案，適用於 50 人以下團隊或企業概念驗證測試。包含 SSO 支援、角色帳戶控制、社群論壇與 Discord 支援。標 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workers 免費層包含每日 100k 請求，以及每請求 10 ms CPU 時間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Containers 免費層包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間，以及 1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Durable Objects 免費層包含每日 100,000 請求、13,000 GB-s 持續時間、50M SQL 讀取行、100K S | 約 TWD 31,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Browser Rendering 免費層包含每日 10 分鐘瀏覽器時數，以及 3 個並發瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | Workflows 免費層包含每日 100k 請求、10 ms 調用 CPU 時間，以及 1 GB 存儲空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
