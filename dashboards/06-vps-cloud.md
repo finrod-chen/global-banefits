@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-28T22:05:24.273Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-28T23:01:13.781Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -26,6 +26,6 @@
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費建立與學習，無時間限制。包含 100 個專案、每個專案每月 100 CU-hrs、每個專案 1 GB 儲存空間、每個專案 5 GB 流量 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業計劃 (Startup Program)](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業可獲得最高 $100k 的額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 開源計劃 (Open Source Program)](https://neon.com/pricing) | VPS/雲服務 | 為維護者提供開源專案的贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活躍專案、無上限 API 請求、50,000 月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase Pro 方案計算資源補貼](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案 ($25/月起) 每月包含 $10 的計算資源額度 (Compute Credits)，可涵蓋一個 Micro 實例 (1 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案首個專案免費計算資源](https://supabase.com/pricing) | VPS/雲服務 | 在所有付費方案 (Pro, Team, Enterprise) 中，第一台 Micro 規格的計算實例 (原價 $10/月) 免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活躍專案、無上限 API 請求、50,000 月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase Pro 方案計算資源補貼](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案 ($25/月起) 每月包含 $10 的計算資源額度 (Compute Credits)，可涵蓋一個 Micro 實例 (1 G | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Supabase 付費方案首個專案免費計算資源](https://supabase.com/pricing) | VPS/雲服務 | 在所有付費方案 (Pro, Team, Enterprise) 中，第一台 Micro 規格的計算實例 (原價 $10/月) 免費。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
