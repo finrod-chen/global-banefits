@@ -1,12 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T07:42:13.431Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T08:05:25.310Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Wise 高額匯款費率折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 英鎊（GBP）或等值金額時，Wise 將降低服務費用。 | 約 TWD 3,500（AI 估） | 長期活動 | 待核實 |
-| [Wise 免費開戶](https://wise.com/) | 海外銀行/卡 | 頁面標示「Open a free account」，開立個人帳戶不需費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，期間內 Mac 與 Mac + iOS 方案可獲得 1,000 AI credits，Power User 方案可獲 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山雙12購物盛典最高5,875元回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間內消費最高可獲5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | AI 預審通過 |
 | [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄即可享有最高6期0利率分期付款 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用指定萬事達卡享有最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -32,11 +29,15 @@
 | [DigitalOcean DNS 與防火牆免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理服務與雲端防火牆 (Free cloud firewalls)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Insights 每月 5GB 額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的日誌與追蹤 (logs and traces) 流量額度，與平台指標儀表板免費使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Uptime Monitoring 免費次數](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check (端點監控)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month 當量與 100,000 次成功擷取請求 (successful retrieval reque | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 專用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有專用伺服器 15% 的永久折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 控制代碼，可享受 30 天免費試用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month 當量與 100,000 次成功擷取請求 (successful retrieval reque | 約 TWD 420（AI 估） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有專用伺服器 15% 的永久折扣 | 約 TWD 1,150（AI 估） | 長期活動 | AI 預審通過 |
+| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 控制代碼，可享受 30 天免費試用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 針對符合條件的新創公司提供最多 200,000 美元的 AWS 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每個月可免費使用 100 個專案，每個專案每月 100 CU-hrs，每專案 1 GB 儲存空間，每專案 5 GB 流量。包含 AI Gat | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 針對早期創業公司提供最高 $100k 的額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 針對早期創業公司提供最高 $100k 的額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon Agent Plan](https://neon.com/pricing) | VPS/雲服務 | 為應用生成平台提供自訂費率與限制，適合數千個資料庫。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 提供開源維護者的贊助。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以 8 美元購買 Humble Choice 會員方案，通常月費為 14.99 美元，此優惠可節省月費價格。 | 免費（價值視使用而定） | 2027-01-05 | 待核實 |
+| [Humble Bundle 假日銷售折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲與軟體享有限時折扣，例如 Microsoft Flight Simulator 2024 八折至七五折、Resident Evil  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用 Setapp 訂閱服務，試用期間包含 AI 額度：Mac 方案含 1,000 AI credits，Mac + iOS | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳方案折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年度付款模式（Pay yearly）可節省最多 20% 費用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
