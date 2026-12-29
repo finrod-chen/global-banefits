@@ -1,20 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T04:40:33.565Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T06:05:19.791Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Gate 新戶首筆期貨交易獎勵](https://www.gate.com/announcements) | Crypto | 首筆期貨交易送 2 USDT，總額最高 312 USDT | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD 零手續費交易獎勵](https://www.gate.com/announcements) | Crypto | 交易 200 USDx 價值商品，每位用戶最高可獲 6,200 USDx 獎勵 | 約 TWD 198,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 總獎金池 500,000 USDT，個人最高可贏 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 2026 VIP 期貨精英挑戰賽](https://www.gate.com/announcements) | Crypto | 年底慶祝活動，分發 50,000 USDT 現金獎金給過去頂尖表現者 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Convert 幸運抽獎活動](https://www.gate.com/announcements) | Crypto | 100% 中獎率，最高贏取 0.01 BTC | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate ETF 新年回歸獎勵](https://www.gate.com/announcements) | Crypto | 再次交易即可解鎖 3 項獎勵，最高可賺 160 USDT | 約 TWD 5,120（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD 推薦獎勵二期](https://www.gate.com/announcements) | Crypto | 邀請朋友交易，每次抽獎贏取 XAUT 或其他獎品 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate 半導體多空交易季](https://www.gate.com/announcements) | Crypto | SOXL & SOXS 期貨挑戰賽，總獎金 65,000 USDT | 約 TWD 253,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 股票期貨交易保護權益](https://www.gate.com/announcements) | Crypto | 獨家權益上線，每位用戶最高可賺 1,110 USDT | 約 TWD 35,520（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Trenches Solana 神秘盒子第四期](https://www.gate.com/announcements) | Crypto | 新年抽獎活動，新舊用戶共分 20,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 周期貨領銜交易挑戰](https://www.gate.com/announcements) | Crypto | 4 週贏取，前 5 名以外仍可分得 20,000 USDT 獎金池 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean App Platform 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起始價格為每月 $0，提供簡單的全託管基礎架構解決方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Functions 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Functions 起始價格為每月 $0，提供無伺服器計算解決方案，每月可使用 90,000 GiB-seconds 的免費配額，且對函式調 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 起始價格為每月 $0，包含 1 個倉庫和 500 MiB 的免費儲存空間。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
@@ -44,7 +33,7 @@
 | [Supabase 付費方案首個專案免費計算資源](https://supabase.com/pricing) | VPS/雲服務 | 在所有付費方案 (Pro, Team, Enterprise) 中，第一台 Micro 規格的計算實例 (原價 $10/月) 免費。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案 (Free Plan)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含不限量的 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、Web 應用防火牆 (WAF) 以及 50 個使用者帳 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次請求 10ms 的 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs 磁碟空間以及 1 TB 網路出口流量（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs 磁碟空間以及 1 TB 網路出口流量（ | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求、13,000 GB-s 持續時間、50M SQL 行讀取、100K SQL 行寫入、5 GB SQL 儲存數據 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 10 分鐘瀏覽時間，最多 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次調用 10ms CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
