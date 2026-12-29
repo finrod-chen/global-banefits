@@ -1,16 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T16:05:19.376Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T18:05:19.978Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [Cloudflare 免費方案 (Free Plan)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含不限量的 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、Web 應用防火牆 (WAF) 以及 50 個使用者帳 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次請求 10ms 的 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs 磁碟空間以及 1 TB 網路出口流量（ | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求、13,000 GB-s 持續時間、50M SQL 行讀取、100K SQL 行寫入、5 GB SQL 儲存數據 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 10 分鐘瀏覽時間，最多 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次調用 10ms CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存、100 萬次 Class A 操作、1000 萬次 Class B 操作。 | 約 TWD 2,300（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Droplets 免費外傳流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 方案包含每月 500 GiB 的免費外傳資料流量 (free outbound data transfer)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds 的運算資源，且不收取函式呼叫 (invocations) 費用。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案提供免費的控制平面 (free control plane) 與免費頻寬額度 (free bandwidth al | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -33,4 +26,11 @@
 | [Humble Bundle 假日銷售折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲與軟體享有限時折扣，例如 Microsoft Flight Simulator 2024 八折至七五折、Resident Evil  | 約 TWD 2,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用 Setapp 訂閱服務，試用期間包含 AI 額度：Mac 方案含 1,000 AI credits，Mac + iOS | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳方案折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年度付款模式（Pay yearly）可節省最多 20% 費用 | 約 TWD 600（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 使用量限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，適用於個人或業餘專案。包含不限量的 DDoS 防護、CDN、Universal SSL 憑證、免費受管規則集以及 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供永久免費的團隊方案，適用於 50 人以下的團隊或企業概念驗證測試。包含社群論壇及 Discord 支援，標準日誌保留最長 24 小時。 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 100,000 次請求，每次請求 10 毫秒的 CPU 時間。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每月 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間以及 1 TB 網絡流量 ( | 約 TWD 130（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 100,000 次請求、每日 13,000 GB-s 持續時間、每日 50M 行 SQL 讀取、每日 100K 行 SQL | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 10 分鐘瀏覽器時數以及 3 個並行瀏覽器。 | 約 TWD 16,650（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 100,000 次請求、每次調用 10 毫秒 CPU 時間以及 1 GB 儲存空間。 | 約 TWD 1,900（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每月 10 GB 標準儲存空間、每月 100 萬次標準 Class A 操作以及每月 1,000 萬次標準 Class B 操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
