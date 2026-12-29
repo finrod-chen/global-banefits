@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T02:05:23.276Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T04:40:33.565Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -80,4 +80,10 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活躍專案、無上限 API 請求、50,000 月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase Pro 方案計算資源補貼](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案 ($25/月起) 每月包含 $10 的計算資源額度 (Compute Credits)，可涵蓋一個 Micro 實例 (1 G | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個專案免費計算資源](https://supabase.com/pricing) | VPS/雲服務 | 在所有付費方案 (Pro, Team, Enterprise) 中，第一台 Micro 規格的計算實例 (原價 $10/月) 免費。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
+| [Cloudflare 免費方案 (Free Plan)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含不限量的 DDoS 防護、CDN、通用 SSL 憑證、免費管理規則集、Web 應用防火牆 (WAF) 以及 50 個使用者帳 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次請求 10ms 的 CPU 時間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs 磁碟空間以及 1 TB 網路出口流量（ | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求、13,000 GB-s 持續時間、50M SQL 行讀取、100K SQL 行寫入、5 GB SQL 儲存數據 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 10 分鐘瀏覽時間，最多 3 個並行瀏覽器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求，每次調用 10ms CPU 時間，1 GB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存、100 萬次 Class A 操作、1000 萬次 Class B 操作。 | 約 TWD 2,300（AI 估） | 長期活動 | 待核實 |
