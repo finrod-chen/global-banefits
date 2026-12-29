@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T20:29:33.477Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T22:05:30.499Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -22,6 +22,6 @@
 | [RackNerd 專屬伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專屬伺服器（Dedicated Servers）15% 終身折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 低至 $21.99/年（1GB RAM），$35.99/年（2GB RAM）等特價方案 | 約 TWD 800（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 合資格的新創公司可獲得最高 20 萬美元（$200K）的 AWS 信貸額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：100個項目、每月每個項目100 CU-小時、每個項目1 GB儲存空間、每個項目5 GB網路流量、最多2 CU（8 GB RAM） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段創投公司最高可獲得 $100k 的額度點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案維護者的贊助。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：100個項目、每月每個項目100 CU-小時、每個項目1 GB儲存空間、每個項目5 GB網路流量、最多2 CU（8 GB RAM） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段創投公司最高可獲得 $100k 的額度點數。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案維護者的贊助。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

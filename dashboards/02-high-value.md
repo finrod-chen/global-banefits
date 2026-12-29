@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T20:29:33.477Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T22:05:30.499Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,10 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以 8 美元購買 Humble Choice 會員方案，通常月費為 14.99 美元，此優惠可節省月費價格。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
-| [Humble Bundle 假日銷售折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲與軟體享有限時折扣，例如 Microsoft Flight Simulator 2024 八折至七五折、Resident Evil  | 約 TWD 2,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用 Setapp 訂閱服務，試用期間包含 AI 額度：Mac 方案含 1,000 AI credits，Mac + iOS | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Notion 年繳方案折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年度付款模式（Pay yearly）可節省最多 20% 費用 | 約 TWD 600（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，適用於個人或業餘專案。包含不限量的 DDoS 防護、CDN、Universal SSL 憑證、免費受管規則集以及 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供永久免費的團隊方案，適用於 50 人以下的團隊或企業概念驗證測試。包含社群論壇及 Discord 支援，標準日誌保留最長 24 小時。 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 100,000 次請求，每次請求 10 毫秒的 CPU 時間。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
@@ -71,8 +67,11 @@
 | [RackNerd 專屬伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專屬伺服器（Dedicated Servers）15% 終身折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 低至 $21.99/年（1GB RAM），$35.99/年（2GB RAM）等特價方案 | 約 TWD 800（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 合資格的新創公司可獲得最高 20 萬美元（$200K）的 AWS 信貸額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：100個項目、每月每個項目100 CU-小時、每個項目1 GB儲存空間、每個項目5 GB網路流量、最多2 CU（8 GB RAM） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段創投公司最高可獲得 $100k 的額度點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案維護者的贊助。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的免費遊戲供玩家下載或擁有。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：100個項目、每月每個項目100 CU-小時、每個項目1 GB儲存空間、每個項目5 GB網路流量、最多2 CU（8 GB RAM） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段創投公司最高可獲得 $100k 的額度點數。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案維護者的贊助。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的免費遊戲供玩家下載或擁有。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開立個人帳戶（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以 $8 購買 Humble Choice（原月費 $14.99 USD）。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
+| [Humble Bundle 聖誕節遊戲折扣促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲享有 -15% 至 -65% 的折扣，例如 Microsoft Flight Simulator 2024 (-30%)、Warha | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期間，可獲得 AI 額度（依方案不同分別為 1,000 或 2,000 點）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
