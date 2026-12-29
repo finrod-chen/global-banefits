@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T20:05:24.525Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T20:29:33.477Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 | [Gate Web3 TradFi New Year 活動](https://www.gate.com/announcements) | Crypto | 交易科技股最高可獲得 30% 手續費現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 註冊獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊即可領取超過 10,000 USDT 的獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
 | [Gate Stock Newcomer Kickoff Challenge 活動](https://www.gate.com/announcements) | Crypto | 股票新手挑戰活動，頁面未列出具體獎勵金額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Rewards 10% APR 活動](https://www.gate.com/announcements) | Crypto | 賺取 10% 年利率（APR）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Rewards 10% APR 活動](https://www.gate.com/announcements) | Crypto | 賺取 10% 年利率（APR）。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
 | [Gate Activity Center 活動中心](https://www.gate.com/announcements) | Crypto | 參與活動以賺取獎勵，頁面未列出具體活動內容或金額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Affiliate Program 聯盟獎勵](https://www.gate.com/announcements) | Crypto | 賺取專享佣金獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Booster 活動](https://www.gate.com/announcements) | Crypto | 增加影響力並賺取空投獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

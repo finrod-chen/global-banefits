@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T20:05:24.525Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T20:29:33.477Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -10,3 +10,4 @@
 | [Humble Bundle 假日銷售折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲與軟體享有限時折扣，例如 Microsoft Flight Simulator 2024 八折至七五折、Resident Evil  | 約 TWD 2,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用 Setapp 訂閱服務，試用期間包含 AI 額度：Mac 方案含 1,000 AI credits，Mac + iOS | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Notion 年繳方案折扣](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年度付款模式（Pay yearly）可節省最多 20% 費用 | 約 TWD 600（AI 估） | 長期活動 | 待核實 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的免費遊戲供玩家下載或擁有。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

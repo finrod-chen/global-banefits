@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T20:05:24.525Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T20:29:33.477Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,13 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [RackNerd 專用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有專用伺服器 15% 的永久折扣 | 約 TWD 1,150（AI 估） | 長期活動 | AI 預審通過 |
-| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 控制代碼，可享受 30 天免費試用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 針對符合條件的新創公司提供最多 200,000 美元的 AWS 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每個月可免費使用 100 個專案，每個專案每月 100 CU-hrs，每專案 1 GB 儲存空間，每專案 5 GB 流量。包含 AI Gat | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 針對早期創業公司提供最高 $100k 的額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon Agent Plan](https://neon.com/pricing) | VPS/雲服務 | 為應用生成平台提供自訂費率與限制，適合數千個資料庫。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 提供開源維護者的贊助。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare 免費方案 (Network & CDN)](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費方案，適用於個人或業餘專案。包含不限量的 DDoS 防護、CDN、Universal SSL 憑證、免費受管規則集以及 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供永久免費的團隊方案，適用於 50 人以下的團隊或企業概念驗證測試。包含社群論壇及 Discord 支援，標準日誌保留最長 24 小時。 | 約 TWD 20,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 100,000 次請求，每次請求 10 毫秒的 CPU 時間。 | 約 TWD 15,000（AI 估） | 長期活動 | 待核實 |
@@ -26,3 +19,9 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 10 分鐘瀏覽器時數以及 3 個並行瀏覽器。 | 約 TWD 16,650（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 100,000 次請求、每次調用 10 毫秒 CPU 時間以及 1 GB 儲存空間。 | 約 TWD 1,900（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每月 10 GB 標準儲存空間、每月 100 萬次標準 Class A 操作以及每月 1,000 萬次標準 Class B 操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專屬伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專屬伺服器（Dedicated Servers）15% 終身折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 低至 $21.99/年（1GB RAM），$35.99/年（2GB RAM）等特價方案 | 約 TWD 800（AI 估） | 長期活動 | 待核實 |
+| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 合資格的新創公司可獲得最高 20 萬美元（$200K）的 AWS 信貸額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：100個項目、每月每個項目100 CU-小時、每個項目1 GB儲存空間、每個項目5 GB網路流量、最多2 CU（8 GB RAM） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段創投公司最高可獲得 $100k 的額度點數。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案維護者的贊助。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
