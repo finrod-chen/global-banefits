@@ -1896,65 +1896,6 @@
     }
   },
   {
-    "id": "copilot-plans-20261228-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生教育方案",
-    "category": "ai",
-    "summary": "經驗證的學生可存取 GitHub Copilot 學生方案",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須為經驗證的學生",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "驗證學生身分"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-28T12:06:55.262Z",
-    "lastVerified": "2026-12-28",
-    "risks": "需要通過學生身分驗證",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-28T12:05:26.046Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提到經驗證的學生可存取特定的學生方案，符合學生優惠的分類。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 900,
-      "basis": "ai-estimate",
-      "note": "頁面未提供學生方案具體價格，依據常態 Pro 方案價格 $10 USD 換算（約 315 TWD/月 × 12 個月 × 1.0 保守估算係數，或考慮學生方案可能較少功能/額度，保守估算一年約 900 台幣）。",
-      "confidence": "medium"
-    }
-  },
-  {
     "id": "gate-announce-20261228-1",
     "sourceId": "gate-announce",
     "name": "Gate 新戶首筆期貨交易獎勵",
@@ -4104,6 +4045,59 @@
       "quote": "Paid Plans come with $10 /month in compute credits to cover one Micro instance",
       "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
       "confidence": "high"
+    }
+  },
+  {
+    "id": "copilot-plans-20261229-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 30% 折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量享 30% 折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2025-12-31",
+    "ongoing": false,
+    "steps": [],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-29T02:06:56.812Z",
+    "lastVerified": "2026-12-29",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-29T02:05:23.276Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面頂部標註了限時 30% 折扣活動",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "expired"
+      ],
+      "numbersMissing": []
     }
   }
 ]

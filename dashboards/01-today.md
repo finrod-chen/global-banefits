@@ -1,10 +1,9 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T00:05:22.570Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T02:05:23.276Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
-| [GitHub Copilot 學生教育方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 約 TWD 900（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 新戶首筆期貨交易獎勵](https://www.gate.com/announcements) | Crypto | 首筆期貨交易送 2 USDT，總額最高 312 USDT | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD 零手續費交易獎勵](https://www.gate.com/announcements) | Crypto | 交易 200 USDx 價值商品，每位用戶最高可獲 6,200 USDx 獎勵 | 約 TWD 198,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 總獎金池 500,000 USDT，個人最高可贏 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
@@ -43,3 +42,4 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活躍專案、無上限 API 請求、50,000 月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase Pro 方案計算資源補貼](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案 ($25/月起) 每月包含 $10 的計算資源額度 (Compute Credits)，可涵蓋一個 Micro 實例 (1 G | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個專案免費計算資源](https://supabase.com/pricing) | VPS/雲服務 | 在所有付費方案 (Pro, Team, Enterprise) 中，第一台 Micro 規格的計算實例 (原價 $10/月) 免費。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot Fusion 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣 | 免費（價值視使用而定） | 2025-12-31 | 待核實 |
