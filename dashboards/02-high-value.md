@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T18:05:19.978Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T20:05:24.525Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,17 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Droplets 免費外傳流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 方案包含每月 500 GiB 的免費外傳資料流量 (free outbound data transfer)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds 的運算資源，且不收取函式呼叫 (invocations) 費用。 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
-| [DigitalOcean Kubernetes 免費控制平面與頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 方案提供免費的控制平面 (free control plane) 與免費頻寬額度 (free bandwidth al | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean VPC 免費創建與內部流量](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費創建無限量的虛擬私人網路 (VPC)，同資料中心內的 VPC 內部流量 (Intra-datacenter VPC peering)  | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 保留 IP 免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 當保留 IP (Reserved IPs) 指派給 Droplet 時，不收取額外費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 容器註冊表免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的容器註冊表 (Free container registry)，包含 1 個倉庫 (repository) 與 500 MiB 的 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 靜態網站免費託管](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建置與部署 3 個靜態網站 (static sites)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean DNS 與防火牆免費](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理服務與雲端防火牆 (Free cloud firewalls)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Insights 每月 5GB 額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個計費團隊每月包含 5 GB 的日誌與追蹤 (logs and traces) 流量額度，與平台指標儀表板免費使用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Uptime Monitoring 免費次數](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check (端點監控)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Secrets Manager 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月包含 25 個 secret-month 當量與 100,000 次成功擷取請求 (successful retrieval reque | 約 TWD 420（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 專用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷碼 15OFFDEDI 可享受所有專用伺服器 15% 的永久折扣 | 約 TWD 1,150（AI 估） | 長期活動 | AI 預審通過 |
 | [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板一鍵安裝 AdminBolt 控制代碼，可享受 30 天免費試用 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 針對符合條件的新創公司提供最多 200,000 美元的 AWS 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -72,3 +61,17 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 10 分鐘瀏覽器時數以及 3 個並行瀏覽器。 | 約 TWD 16,650（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每日 100,000 次請求、每次調用 10 毫秒 CPU 時間以及 1 GB 儲存空間。 | 約 TWD 1,900（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費方案包含每月 10 GB 標準儲存空間、每月 100 萬次標準 Class A 操作以及每月 1,000 萬次標準 Class B 操作 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Zero-Fee Mode 交易獎勵](https://www.gate.com/announcements) | Crypto | 交易可獲得 200 USDx 獎勵，單一使用者最高可獲 6,200 USDx。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
+| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 總獎勵池 500,000 USDT，單一使用者最高可獲 81,200 USDT。 | 約 TWD 2,598,400（AI 估） | 長期活動 | 待核實 |
+| [Gate 2026 VIP Futures Elite Challenge Year-End Celebration 活動](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵，獎勵給過表現最佳者。 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
+| [Gate 新戶期貨交易獎勵](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲 312 USDT。 | 約 TWD 9,984（AI 估） | 長期活動 | 待核實 |
+| [Gate New Year Gold Airdrop 活動](https://www.gate.com/announcements) | Crypto | 交易 CFD 可賺取 XAUT 以及 2,027 USDx 禮券。 | 約 TWD 64,864（AI 估） | 長期活動 | 待核實 |
+| [Gate ETF Grid Trading Challenge 活動](https://www.gate.com/announcements) | Crypto | 賺取網格機器 rewards 並競爭總額 10,000 USDT 的獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
+| [Gate Web3 TradFi New Year 活動](https://www.gate.com/announcements) | Crypto | 交易科技股最高可獲得 30% 手續費現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 註冊獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊即可領取超過 10,000 USDT 的獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
+| [Gate Stock Newcomer Kickoff Challenge 活動](https://www.gate.com/announcements) | Crypto | 股票新手挑戰活動，頁面未列出具體獎勵金額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Rewards 10% APR 活動](https://www.gate.com/announcements) | Crypto | 賺取 10% 年利率（APR）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Activity Center 活動中心](https://www.gate.com/announcements) | Crypto | 參與活動以賺取獎勵，頁面未列出具體活動內容或金額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Affiliate Program 聯盟獎勵](https://www.gate.com/announcements) | Crypto | 賺取專享佣金獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Booster 活動](https://www.gate.com/announcements) | Crypto | 增加影響力並賺取空投獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Broker Program 經紀人返佣活動](https://www.gate.com/announcements) | Crypto | 提供寬鬆的 API 返佣機制。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
