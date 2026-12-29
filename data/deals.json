@@ -3609,7 +3609,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-29T07:43:52.624Z",
     "lastVerified": "2026-12-29",
     "risks": "需為應用生成平台。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-29T10:05:31.538Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是提供給特定客群（應用生成平台）的自訂費率方案，而非限時或免費優惠活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Custom rates and limits for thousands of databases.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "App generation platforms",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20261229-4",
@@ -3637,7 +3664,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-29T07:43:52.624Z",
     "lastVerified": "2026-12-29",
     "risks": "需符合開源專案資格。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-29T10:05:31.538Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是針對特定對象（開源專案）的贊助方案，非限時促銷或新戶專屬獎勵，屬於產品服務的一部分。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sponsorship for the open source you maintain.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Open source projects",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20261229-1",
@@ -3667,7 +3721,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-29T08:06:56.463Z",
     "lastVerified": "2026-12-29",
     "risks": "代碼於 2027 年 1 月 5 日 9:59 AM PST 後失效,訂閱服務可能涉及自動續約，頁面提及「隨時可跳過月份」暗示訂閱性質",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-29T10:05:31.538Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個提供折扣代碼的限時優惠，且限新會員。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Get Humble Choice for $8 with code NEWYEAR27\nGet ready for 2027 with with Doom: The Dark Ages, plus eight more great games in December&#x27;s Humble Choice.\nSave over the monthly price of $14.99 USD",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Coupon expires on January 5th at 9:59AM PST, and is available to new members only",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Coupon expires on January 5th at 9:59AM PST, and is available to new members only",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 256,
+      "basis": "explicit-amount",
+      "usd": 8,
+      "quote": "Get Humble Choice for $8 with code NEWYEAR27",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "humble-bundle-20261229-2",
@@ -3696,7 +3788,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-29T08:06:56.463Z",
     "lastVerified": "2026-12-29",
     "risks": "折扣價格可能隨時變動",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-29T10:05:31.538Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題為 'Humble Holidays Sale'，並列出多款遊戲的固定折扣率與售價，屬於限時折扣。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Humble Holidays Sale\nEnshrouded\n-20%\n$31.99\nMicrosoft Flight Simulator 2024\n-30%\n$48.99\nMicrosoft Flight Simulator 2024 - Deluxe Edition\n-30%\n$69.99\nMicrosoft Flight Simulator 2024 - Premium Deluxe Edition\n-30%\n$90.99\nMicrosoft Flight Simul",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2200,
+      "basis": "ai-estimate",
+      "note": "保守估算，以單款遊戲 'Deep Rock Galactic: Rogue Core' 折後價 $15.00 USD 計算，約折合新台幣 450 元；若考慮多款遊戲組合價值，保守估計單一使用者可能購買多項，但依要求保守估算一般使用者第一年能得到的價值，取單一高價項目 'Resident Evil Requiem' $39.89 USD (約 1196 TWD) 或更高價項目如 'Microsoft Flight Simulator 2024' $48.99 (約 1470 TWD)。這裡取中間值或保守值，約 2200 TWD 對應約 $70 USD 的多款遊戲總值，或簡單以單款熱門遊戲 $15",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261229-1",
@@ -3725,7 +3843,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-29T08:07:14.121Z",
     "lastVerified": "2026-12-29",
     "risks": "試用期後將自動轉為付費訂閱（月付 $14.99、$18.99 或 $22.99，另加稅金），可隨時取消。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-29T10:05:31.538Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供 7 天免費試用及 AI credits 額度，屬於試用獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261229-1",
@@ -3754,6 +3892,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-29T08:07:31.288Z",
     "lastVerified": "2026-12-29",
     "risks": "年繳通常需一次付清全年費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-29T10:05:31.538Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是常態的年度付款模式，提供固定的折扣比例，而非限時促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 20% with yearly",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 600,
+      "basis": "ai-estimate",
+      "note": "假設使用者訂閱 1 個月 Plus 方案（月費 $10，年費折扣後約 $8），節省 2 個月費用即 $20 (約 NT$600)；若為 Business 方案則節省更多，但保守以最低門檻 Plus 方案計算。",
+      "confidence": "medium"
+    }
   }
 ]
