@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T10:05:31.538Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-29T12:05:19.786Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,11 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [玉山雙12購物盛典最高5,875元回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間內消費最高可獲5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | AI 預審通過 |
-| [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄即可享有最高6期0利率分期付款 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [玉山環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用指定萬事達卡享有最高20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山信用卡綁定全支付回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山信用卡綁定全支付並繳納稅費，可享3%全點回饋 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [玉山信用卡 Trip.com 訂房優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 使用玉山JCB卡預訂日本飯店最高享14%折扣；使用玉山Visa卡訂房享8%折扣且無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活躍專案、無上限 API 請求、50,000 月活躍使用者 (MAU)、500 MB 資料庫大小、5 GB 出站流量 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase Pro 方案計算資源補貼](https://supabase.com/pricing) | VPS/雲服務 | Pro 方案 ($25/月起) 每月包含 $10 的計算資源額度 (Compute Credits)，可涵蓋一個 Micro 實例 (1 G | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Supabase 付費方案首個專案免費計算資源](https://supabase.com/pricing) | VPS/雲服務 | 在所有付費方案 (Pro, Team, Enterprise) 中，第一台 Micro 規格的計算實例 (原價 $10/月) 免費。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
