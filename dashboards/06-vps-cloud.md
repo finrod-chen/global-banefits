@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-30T07:21:15.068Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-30T08:05:24.736Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -25,5 +25,7 @@
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 10 分鐘瀏覽器使用時數及 3 個並行瀏覽器的免費額度。 | 約 TWD 240（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 100,000 次請求、10 ms 調用 CPU 時間及 1 GB 儲存空間的免費額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月提供 10 GB 標準儲存空間、1 百萬次標準 Class A 操作及 10 百萬次標準 Class B 操作的免費額度，且無輸出費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫空間、5 GB 出口流量、1 GB 檔案儲存、500,000 Edge F | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算信用額度](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro 及 Team）每月包含 $10 的計算信用額度，可覆蓋一個 Micro 執行個體（$10/月）或抵銷其他執行個體的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫空間、5 GB 出口流量、1 GB 檔案儲存、500,000 Edge F | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算信用額度](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro 及 Team）每月包含 $10 的計算信用額度，可覆蓋一個 Micro 執行個體（$10/月）或抵銷其他執行個體的費用。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [DigitalOcean 各產品免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 控制平面與頻寬額度免費；Functions 每月 90,000 GiB-秒使用量免費；Uptime Monitorin | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean App Platform 與 Functions 零元起](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起價 $0/月；Functions 起價 $0/月，採用按使用量計費模式。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

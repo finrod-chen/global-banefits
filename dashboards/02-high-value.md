@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-30T07:21:15.068Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-30T08:05:24.736Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,20 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Zero-Fee Mode 交易獎勵](https://www.gate.com/announcements) | Crypto | 交易可獲得 200 USDx 獎勵，單一使用者最高可獲 6,200 USDx。 | 約 TWD 6,400（AI 估） | 長期活動 | 待核實 |
-| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 總獎勵池 500,000 USDT，單一使用者最高可獲 81,200 USDT。 | 約 TWD 2,598,400（AI 估） | 長期活動 | 待核實 |
-| [Gate 2026 VIP Futures Elite Challenge Year-End Celebration 活動](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵，獎勵給過表現最佳者。 | 約 TWD 1,600,000（AI 估） | 長期活動 | 待核實 |
-| [Gate 新戶期貨交易獎勵](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲 312 USDT。 | 約 TWD 9,984（AI 估） | 長期活動 | 待核實 |
-| [Gate New Year Gold Airdrop 活動](https://www.gate.com/announcements) | Crypto | 交易 CFD 可賺取 XAUT 以及 2,027 USDx 禮券。 | 約 TWD 64,864（AI 估） | 長期活動 | 待核實 |
-| [Gate ETF Grid Trading Challenge 活動](https://www.gate.com/announcements) | Crypto | 賺取網格機器 rewards 並競爭總額 10,000 USDT 的獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
-| [Gate Web3 TradFi New Year 活動](https://www.gate.com/announcements) | Crypto | 交易科技股最高可獲得 30% 手續費現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 註冊獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊即可領取超過 10,000 USDT 的獎勵。 | 約 TWD 320,000（AI 估） | 長期活動 | 待核實 |
-| [Gate Stock Newcomer Kickoff Challenge 活動](https://www.gate.com/announcements) | Crypto | 股票新手挑戰活動，頁面未列出具體獎勵金額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Rewards 10% APR 活動](https://www.gate.com/announcements) | Crypto | 賺取 10% 年利率（APR）。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
-| [Gate Activity Center 活動中心](https://www.gate.com/announcements) | Crypto | 參與活動以賺取獎勵，頁面未列出具體活動內容或金額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Affiliate Program 聯盟獎勵](https://www.gate.com/announcements) | Crypto | 賺取專享佣金獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Booster 活動](https://www.gate.com/announcements) | Crypto | 增加影響力並賺取空投獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Broker Program 經紀人返佣活動](https://www.gate.com/announcements) | Crypto | 提供寬鬆的 API 返佣機制。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 專屬伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專屬伺服器（Dedicated Servers）15% 終身折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 低至 $21.99/年（1GB RAM），$35.99/年（2GB RAM）等特價方案 | 約 TWD 800（AI 估） | 長期活動 | 待核實 |
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 合資格的新創公司可獲得最高 20 萬美元（$200K）的 AWS 信貸額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -82,5 +68,17 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 100,000 次請求、10 ms 調用 CPU 時間及 1 GB 儲存空間的免費額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月提供 10 GB 標準儲存空間、1 百萬次標準 Class A 操作及 10 百萬次標準 Class B 操作的免費額度，且無輸出費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫空間、5 GB 出口流量、1 GB 檔案儲存、500,000 Edge F | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案計算信用額度](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro 及 Team）每月包含 $10 的計算信用額度，可覆蓋一個 Micro 執行個體（$10/月）或抵銷其他執行個體的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫空間、5 GB 出口流量、1 GB 檔案儲存、500,000 Edge F | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案計算信用額度](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro 及 Team）每月包含 $10 的計算信用額度，可覆蓋一個 Micro 執行個體（$10/月）或抵銷其他執行個體的費用。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Gate Sign up Claim 10,000+ USDT Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取超過 10,000 USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD Zero-Fee Mode Trade for Rewards](https://www.gate.com/announcements) | Crypto | 交易 200 USDx 可獲得獎勵，每人最高 6,200 USDx | 約 TWD 198,400（AI 估） | 長期活動 | 待核實 |
+| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 2026 VIP Futures Elite Challenge Year-End Celebration](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵，面向過去頂尖表現者 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate New User Rewards](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲 312 USDT | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Futures Loss Support](https://www.gate.com/announcements) | Crypto | 分享 200,000 USDT 獎勵池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Staking New User Rewards Phase 12](https://www.gate.com/announcements) | Crypto | USDT 享 100% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Social New Year Carnival](https://www.gate.com/announcements) | Crypto | 迎接 2027 新年，獲得精彩獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Crazy Wednesday Golden Fortune](https://www.gate.com/announcements) | Crypto | 解鎖 XRP、年末黃金寶藏及高收益賺取計畫 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches Surprise Scratch Card Phase 5](https://www.gate.com/announcements) | Crypto | 刮刮卡贏取新年好運，最高可獲 100 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 各產品免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 控制平面與頻寬額度免費；Functions 每月 90,000 GiB-秒使用量免費；Uptime Monitorin | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean App Platform 與 Functions 零元起](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起價 $0/月；Functions 起價 $0/月，採用按使用量計費模式。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
