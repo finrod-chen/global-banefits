@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-30T20:05:23.948Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-30T22:05:23.005Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -31,6 +31,6 @@
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每日 13,000 GB-s 持續時間；每日 50M 行 SQL 讀取；每日 100K 行 SQL 寫入；5  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時間；3 個並行瀏覽器。 | 約 TWD 43（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每調用 10 ms CPU 時間；1 GB 儲存空間。 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間；100 萬次標準 A 類操作；1000 萬次標準 B 類操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活躍項目、無限 API 請求、50,000 個月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出口流量、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案首個項目計算資源贈送](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 付費方案包含 $10/月的計算資源信貸 (compute credits)，足夠覆蓋一個 Micro 執行個體 (1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間；100 萬次標準 A 類操作；1000 萬次標準 B 類操作。 | 約 TWD 177（AI 估） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活躍項目、無限 API 請求、50,000 個月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出口流量、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案首個項目計算資源贈送](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 付費方案包含 $10/月的計算資源信貸 (compute credits)，足夠覆蓋一個 Micro 執行個體 (1  | 約 TWD 320（AI 估） | 長期活動 | 待核實 |

@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-30T20:05:23.948Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-30T22:05:23.005Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -43,21 +43,8 @@
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Sign up Claim 10,000+ USDT Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取超過 10,000 USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Zero-Fee Mode Trade for Rewards](https://www.gate.com/announcements) | Crypto | 交易 200 USDx 可獲得獎勵，每人最高 6,200 USDx | 約 TWD 198,400（AI 估） | 長期活動 | 待核實 |
-| [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 2026 VIP Futures Elite Challenge Year-End Celebration](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵，面向過去頂尖表現者 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate New User Rewards](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲 312 USDT | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Futures Loss Support](https://www.gate.com/announcements) | Crypto | 分享 200,000 USDT 獎勵池 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Staking New User Rewards Phase 12](https://www.gate.com/announcements) | Crypto | USDT 享 100% APR | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Social New Year Carnival](https://www.gate.com/announcements) | Crypto | 迎接 2027 新年，獲得精彩獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Crazy Wednesday Golden Fortune](https://www.gate.com/announcements) | Crypto | 解鎖 XRP、年末黃金寶藏及高收益賺取計畫 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Trenches Surprise Scratch Card Phase 5](https://www.gate.com/announcements) | Crypto | 刮刮卡贏取新年好運，最高可獲 100 USDT | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 各產品免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 控制平面與頻寬額度免費；Functions 每月 90,000 GiB-秒使用量免費；Uptime Monitorin | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean App Platform 與 Functions 零元起](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起價 $0/月；Functions 起價 $0/月，採用按使用量計費模式。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 免費開戶](https://wise.com/) | 海外銀行/卡 | 免費开立账户，可在数分钟内完成。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 大额转账手续费折扣](https://wise.com/) | 海外銀行/卡 | 转账超过 20,000 英镑或等值货币时，Wise 将提供手续费折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 多币种借记卡](https://wise.com/) | 海外銀行/卡 | 提供多币种借记卡，适用于 150 多个国家及全球 200 万台 ATM。 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
 | [RackNerd 専用伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可獲得所有專用伺服器（Dedicated Servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創投資助新創公司最高可獲得 20 萬美元的 AWS 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月提供100個專案、每個專案每月100 CU-hrs、每個專案1 GB儲存空間、每個專案5 GB出站流量、最大2 CU (8 GB RAM | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -91,6 +78,20 @@
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每日 13,000 GB-s 持續時間；每日 50M 行 SQL 讀取；每日 100K 行 SQL 寫入；5  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時間；3 個並行瀏覽器。 | 約 TWD 43（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每調用 10 ms CPU 時間；1 GB 儲存空間。 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間；100 萬次標準 A 類操作；1000 萬次標準 B 類操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活躍項目、無限 API 請求、50,000 個月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出口流量、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 付費方案首個項目計算資源贈送](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 付費方案包含 $10/月的計算資源信貸 (compute credits)，足夠覆蓋一個 Micro 執行個體 (1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間；100 萬次標準 A 類操作；1000 萬次標準 B 類操作。 | 約 TWD 177（AI 估） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活躍項目、無限 API 請求、50,000 個月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出口流量、 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Supabase 付費方案首個項目計算資源贈送](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 付費方案包含 $10/月的計算資源信貸 (compute credits)，足夠覆蓋一個 Micro 執行個體 (1  | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
+| [Microsoft Azure 學生免費額度](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25+ Microsoft Azure 雲端服務，並提供 $100 Azure 點數。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 提供一個特定的免費網域，超過 25 種網域后缀如 .live, .studio, .software, .app, .dev 等可選。 | 約 TWD 1,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Namecheap 網域與 SSL 優惠](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 網域註冊優惠；1 張 SSL 憑證免費 1 年。 | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
+| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 1 個標準 .TECH 網域免費 1 年。 | 約 TWD 350（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub 免費 Pro 方案](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro。 | 約 TWD 1,494（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft 365 學生免費或折扣](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣使用強大的生產力應用程式（含 AI）、1TB 雲端儲存空間與進階數據/裝置安全性。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 包含 Notion Education 方案的所有功能，額外提供 AI 回應。Education 方案包含 Plus 方案的所有功能及增強的 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Heroku 每月點數](https://education.github.com/pack) | 軟體/數位服務 | 每月 $13 USD 點數，為期 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GitHub Copilot Student](https://education.github.com/pack) | 軟體/數位服務 | 無限制程式碼補全，包含 GitHub AI 點數額度，以及有限制的聊天與代理使用量。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DataCamp 免費體驗](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號簽署 DataCamp 訂閱時，提供 3 個月的免費存取權限。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [1Password 免費 2 年](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開啟免費帳戶 (Open a free account) | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值金額時，將對費用進行折扣 (We'll discount our fee) | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Mistral Vibe 免費方案](https://mistral.ai/pricing) | AI 工具 | 提供日常任務個人AI代理，包含有限的訊息與網頁搜尋、有限的編碼會議、基礎圖片生成與編輯，以及100多種連接器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
