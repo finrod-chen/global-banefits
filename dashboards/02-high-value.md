@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-30T10:05:20.011Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-30T12:05:24.246Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,9 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以 $8 購買 Humble Choice（原月費 $14.99 USD）。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
-| [Humble Bundle 聖誕節遊戲折扣促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲享有 -15% 至 -65% 的折扣，例如 Microsoft Flight Simulator 2024 (-30%)、Warha | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期間，可獲得 AI 額度（依方案不同分別為 1,000 或 2,000 點）。 | 約 TWD 420（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山環球賞指定萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 啟用指定萬事達卡最高享20%現金回饋 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳學費滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -75,16 +72,19 @@
 | [DigitalOcean 各產品免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 控制平面與頻寬額度免費；Functions 每月 90,000 GiB-秒使用量免費；Uptime Monitorin | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean App Platform 與 Functions 零元起](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起價 $0/月；Functions 起價 $0/月，採用按使用量計費模式。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 免費開戶](https://wise.com/) | 海外銀行/卡 | 免費开立账户，可在数分钟内完成。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 大额转账手续费折扣](https://wise.com/) | 海外銀行/卡 | 转账超过 20,000 英镑或等值货币时，Wise 将提供手续费折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 多币种借记卡](https://wise.com/) | 海外銀行/卡 | 提供多币种借记卡，适用于 150 多个国家及全球 200 万台 ATM。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 専用伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可獲得所有專用伺服器（Dedicated Servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 大额转账手续费折扣](https://wise.com/) | 海外銀行/卡 | 转账超过 20,000 英镑或等值货币时，Wise 将提供手续费折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 多币种借记卡](https://wise.com/) | 海外銀行/卡 | 提供多币种借记卡，适用于 150 多个国家及全球 200 万台 ATM。 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
+| [RackNerd 専用伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可獲得所有專用伺服器（Dedicated Servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創投資助新創公司最高可獲得 20 萬美元的 AWS 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月提供100個專案、每個專案每月100 CU-hrs、每個專案1 GB儲存空間、每個專案5 GB出站流量、最大2 CU (8 GB RAM | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 100,000 美元額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月提供100個專案、每個專案每月100 CU-hrs、每個專案1 GB儲存空間、每個專案5 GB出站流量、最大2 CU (8 GB RAM | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 100,000 美元額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的郵件轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的遊戲供用戶領取，頁面上標示為「Free」且網址參數限制 priceRange=0,0。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Oracle Cloud 免費培訓與認證](https://www.oracle.com/cloud/free/) | VPS/雲服務 | Oracle Learning Explorer 計畫提供入門級培訓課程及認證，涵蓋 Oracle 全產品組合，內容免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 新會員新年優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 以 8 美元訂閱 Humble Choice，原價每月 14.99 美元。包含 12 月的遊戲組合（含 DOO | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，包含1,000或2,000個AI點數（視方案而定），月費方案價格為$14.99、$18.99或$22.99 | 免費（價值視使用而定） | 長期活動 | 待核實 |
