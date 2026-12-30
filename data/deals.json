@@ -4120,5 +4120,123 @@
       "note": "假設一般使用者每年透過 Trip.com 使用玉山 Visa 卡訂房一次，單次消費約 NT$5,000，依 8% 折扣計算，約可節省 NT$400；若假設較高的旅遊頻率與花費（例如年旅遊支出 NT$25,000），則估算價值為 NT$2,000~NT$2,500。",
       "confidence": "low"
     }
+  },
+  {
+    "id": "copilot-plans-20261230-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 使用量限時 30% 折扣",
+    "category": "ai",
+    "summary": "在 12 月 31 日前，Copilot Fusion 使用量享有 30% 折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "點擊頁面上的「Learn more」連結以了解詳情或啟用優惠"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-30T06:07:00.017Z",
+    "lastVerified": "2026-12-30",
+    "risks": "優惠期限截至 12 月 31 日，逾期後價格可能恢復原價",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-30T06:05:32.275Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標註限時折扣優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "30% off Copilot Fusion usage until Dec 31.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "expired"
+      ],
+      "numbersMissing": [
+        "12"
+      ]
+    }
+  },
+  {
+    "id": "copilot-plans-20261230-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生方案",
+    "category": "ai",
+    "summary": "經驗證的學生可取得 GitHub Copilot 學生方案。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是經驗證的學生",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身分驗證",
+      "前往「Learn more」連結查看更多資訊"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-30T06:07:00.017Z",
+    "lastVerified": "2026-12-30",
+    "risks": "身分驗證可能隨時失效，導致無法繼續使用該方案",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-30T06:05:32.275Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對經驗證學生提供的特定方案，屬於學生優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 74800,
+      "basis": "ai-estimate",
+      "note": "保守估算，假設學生方案包含與 Free 方案相當的每月 2,000 次補全與模型存取，其價值約相當於 Pro 方案的 $10 USD 月費，一年 12 個月總計 $120 USD，換算成台幣約 74800。",
+      "confidence": "low"
+    }
   }
 ]

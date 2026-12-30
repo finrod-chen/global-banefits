@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-30T04:05:18.577Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-30T06:05:32.275Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -80,3 +80,5 @@
 | [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Trip.com玉山JCB卡日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂日本飯店最高享14%折扣 | 約 TWD 168（AI 估） | 長期活動 | AI 預審通過 |
 | [Trip.com玉山Visa卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂房享8%折扣無上限 | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Fusion 使用量限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | 在 12 月 31 日前，Copilot Fusion 使用量享有 30% 折扣。 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可取得 GitHub Copilot 學生方案。 | 約 TWD 74,800（AI 估） | 長期活動 | AI 預審通過 |
