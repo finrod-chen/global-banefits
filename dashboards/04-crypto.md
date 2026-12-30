@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-30T08:05:24.736Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-30T10:05:20.011Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -18,8 +18,8 @@
 | [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 2026 VIP Futures Elite Challenge Year-End Celebration](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵，面向過去頂尖表現者 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate New User Rewards](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲 312 USDT | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Futures Loss Support](https://www.gate.com/announcements) | Crypto | 分享 200,000 USDT 獎勵池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Staking New User Rewards Phase 12](https://www.gate.com/announcements) | Crypto | USDT 享 100% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Social New Year Carnival](https://www.gate.com/announcements) | Crypto | 迎接 2027 新年，獲得精彩獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Futures Loss Support](https://www.gate.com/announcements) | Crypto | 分享 200,000 USDT 獎勵池 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Staking New User Rewards Phase 12](https://www.gate.com/announcements) | Crypto | USDT 享 100% APR | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Social New Year Carnival](https://www.gate.com/announcements) | Crypto | 迎接 2027 新年，獲得精彩獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate Crazy Wednesday Golden Fortune](https://www.gate.com/announcements) | Crypto | 解鎖 XRP、年末黃金寶藏及高收益賺取計畫 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Trenches Surprise Scratch Card Phase 5](https://www.gate.com/announcements) | Crypto | 刮刮卡贏取新年好運，最高可獲 100 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches Surprise Scratch Card Phase 5](https://www.gate.com/announcements) | Crypto | 刮刮卡贏取新年好運，最高可獲 100 USDT | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |

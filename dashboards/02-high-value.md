@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-30T08:05:24.736Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-30T10:05:20.011Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,14 +42,6 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [RackNerd 專屬伺服器 15% 終身折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可享所有專屬伺服器（Dedicated Servers）15% 終身折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [RackNerd VPS 特價方案](https://www.racknerd.com/specials/) | VPS/雲服務 | KVM VPS 低至 $21.99/年（1GB RAM），$35.99/年（2GB RAM）等特價方案 | 約 TWD 800（AI 估） | 長期活動 | 待核實 |
-| [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 合資格的新創公司可獲得最高 20 萬美元（$200K）的 AWS 信貸額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費額度：100個項目、每月每個項目100 CU-小時、每個項目1 GB儲存空間、每個項目5 GB網路流量、最多2 CU（8 GB RAM） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon Startup Program](https://neon.com/pricing) | VPS/雲服務 | 早期階段創投公司最高可獲得 $100k 的額度點數。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon Open Source Program](https://neon.com/pricing) | VPS/雲服務 | 提供給開源專案維護者的贊助。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的免費遊戲供玩家下載或擁有。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開立個人帳戶（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以 $8 購買 Humble Choice（原月費 $14.99 USD）。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
 | [Humble Bundle 聖誕節遊戲折扣促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲享有 -15% 至 -65% 的折扣，例如 Microsoft Flight Simulator 2024 (-30%)、Warha | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期間，可獲得 AI 額度（依方案不同分別為 1,000 或 2,000 點）。 | 約 TWD 420（AI 估） | 長期活動 | AI 預審通過 |
@@ -75,10 +67,24 @@
 | [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 2026 VIP Futures Elite Challenge Year-End Celebration](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵，面向過去頂尖表現者 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate New User Rewards](https://www.gate.com/announcements) | Crypto | 首次期貨交易獎勵 2 USDT，總計最高可獲 312 USDT | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Futures Loss Support](https://www.gate.com/announcements) | Crypto | 分享 200,000 USDT 獎勵池 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Staking New User Rewards Phase 12](https://www.gate.com/announcements) | Crypto | USDT 享 100% APR | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Social New Year Carnival](https://www.gate.com/announcements) | Crypto | 迎接 2027 新年，獲得精彩獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Futures Loss Support](https://www.gate.com/announcements) | Crypto | 分享 200,000 USDT 獎勵池 | 約 TWD 6,400,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Staking New User Rewards Phase 12](https://www.gate.com/announcements) | Crypto | USDT 享 100% APR | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Gate Social New Year Carnival](https://www.gate.com/announcements) | Crypto | 迎接 2027 新年，獲得精彩獎勵 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Gate Crazy Wednesday Golden Fortune](https://www.gate.com/announcements) | Crypto | 解鎖 XRP、年末黃金寶藏及高收益賺取計畫 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Trenches Surprise Scratch Card Phase 5](https://www.gate.com/announcements) | Crypto | 刮刮卡贏取新年好運，最高可獲 100 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean 各產品免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 控制平面與頻寬額度免費；Functions 每月 90,000 GiB-秒使用量免費；Uptime Monitorin | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches Surprise Scratch Card Phase 5](https://www.gate.com/announcements) | Crypto | 刮刮卡贏取新年好運，最高可獲 100 USDT | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [DigitalOcean 各產品免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 控制平面與頻寬額度免費；Functions 每月 90,000 GiB-秒使用量免費；Uptime Monitorin | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean App Platform 與 Functions 零元起](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 起價 $0/月；Functions 起價 $0/月，採用按使用量計費模式。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 免費開戶](https://wise.com/) | 海外銀行/卡 | 免費开立账户，可在数分钟内完成。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Wise 大额转账手续费折扣](https://wise.com/) | 海外銀行/卡 | 转账超过 20,000 英镑或等值货币时，Wise 将提供手续费折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Wise 多币种借记卡](https://wise.com/) | 海外銀行/卡 | 提供多币种借记卡，适用于 150 多个国家及全球 200 万台 ATM。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 専用伺服器 15% 折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠代碼 15OFFDEDI 可獲得所有專用伺服器（Dedicated Servers）終身 15% 折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創投資助新創公司最高可獲得 20 萬美元的 AWS 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月提供100個專案、每個專案每月100 CU-hrs、每個專案1 GB儲存空間、每個專案5 GB出站流量、最大2 CU (8 GB RAM | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 為早期新創企業提供最高 100,000 美元額度 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 開源計畫](https://neon.com/pricing) | VPS/雲服務 | 為您維護的開源專案提供贊助 (Sponsorship)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費郵件轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的郵件轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 存取。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 的遊戲供用戶領取，頁面上標示為「Free」且網址參數限制 priceRange=0,0。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
