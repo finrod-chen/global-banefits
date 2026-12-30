@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-29T22:05:30.499Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-30T00:05:19.865Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -36,4 +36,9 @@
 | [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 免費開立個人帳戶（Open a free account）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以 $8 購買 Humble Choice（原月費 $14.99 USD）。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
 | [Humble Bundle 聖誕節遊戲折扣促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲享有 -15% 至 -65% 的折扣，例如 Microsoft Flight Simulator 2024 (-30%)、Warha | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期間，可獲得 AI 額度（依方案不同分別為 1,000 或 2,000 點）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期間，可獲得 AI 額度（依方案不同分別為 1,000 或 2,000 點）。 | 約 TWD 420（AI 估） | 長期活動 | AI 預審通過 |
+| [玉山環球賞指定萬事達卡啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 啟用指定萬事達卡最高享20%現金回饋 | 約 TWD 5,000（AI 估） | 長期活動 | AI 預審通過 |
+| [玉山信用卡繳學費分期優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳學費滿額登錄享最高6期0利率 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [玉山信用卡綁定全支付繳稅費回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 繳稅費享3%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Trip.com玉山JCB卡日本訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂日本飯店最高享14%折扣 | 約 TWD 168（AI 估） | 長期活動 | AI 預審通過 |
+| [Trip.com玉山Visa卡訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 訂房享8%折扣無上限 | 約 TWD 2,500（AI 估） | 長期活動 | AI 預審通過 |
