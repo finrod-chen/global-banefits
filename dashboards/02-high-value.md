@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-30T19:55:30.113Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-30T20:05:23.948Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,17 +42,7 @@
 | [Gate Crypto Loan 0 Fee 免手續費借貸](https://www.gate.com/announcements) | Crypto | 抵押一種加密貨幣借出另一種，免手續費 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供每月 $0 的免費訂閱，包含快取、CDN、Universal SSL 憑證、無計量 DDoS 防護、WAF 等核心功能，適用於個人或愛好 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 $0 永久的免費方案，適用於 50 名以內的團隊或企業概念驗證測試，支援社群論壇與 Discord 支援。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 100,000 次請求及 10 毫秒 CPU 時間的免費額度。 | 約 TWD 250（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間及 1 TB 網路輸出（北美/歐洲） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 100,000 次請求、13,000 GB-s 持續時間、50M 行 SQL 讀取、100K 行 SQL 寫入、5 GB SQL  | 約 TWD 28,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 10 分鐘瀏覽器使用時數及 3 個並行瀏覽器的免費額度。 | 約 TWD 240（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日提供 100,000 次請求、10 ms 調用 CPU 時間及 1 GB 儲存空間的免費額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月提供 10 GB 標準儲存空間、1 百萬次標準 Class A 操作及 10 百萬次標準 Class B 操作的免費額度，且無輸出費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫空間、5 GB 出口流量、1 GB 檔案儲存、500,000 Edge F | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Supabase 付費方案計算信用額度](https://supabase.com/pricing) | VPS/雲服務 | 付費方案（Pro 及 Team）每月包含 $10 的計算信用額度，可覆蓋一個 Micro 執行個體（$10/月）或抵銷其他執行個體的費用。 | 約 TWD 320（AI 估） | 長期活動 | 待核實 |
 | [Gate Sign up Claim 10,000+ USDT Rewards](https://www.gate.com/announcements) | Crypto | 註冊即可領取超過 10,000 USDT 獎勵 | 約 TWD 320,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD Zero-Fee Mode Trade for Rewards](https://www.gate.com/announcements) | Crypto | 交易 200 USDx 可獲得獎勵，每人最高 6,200 USDx | 約 TWD 198,400（AI 估） | 長期活動 | 待核實 |
 | [Gate CFD Golden Season](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
@@ -91,6 +81,16 @@
 | [Anthropic Claude 新戶 API 額度獎勵](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Max 方案可獲得每月 $100 的 API 額度；訂閱 Ultra 方案可獲得每月 $200 的 API 額度，可用於在 Claud | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案，無需額外付費。 | 約 TWD 13,168（AI 估） | 長期活動 | AI 預審通過 |
 | [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，無需額外付費，最多可共享給5位同住者。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium 個人化健身、睡眠及健康教練服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium 個人化健身、睡眠及健康教練服務。 | 約 TWD 11,400（AI 估） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium 個人化健身、睡眠及健康教練服務。 | 約 TWD 4,080（AI 估） | 長期活動 | 待核實 |
 | [Gemini agent 免費體驗](https://one.google.com/about/google-ai-plans/) | AI 工具 | 符合資格的用戶可免費使用 Gemini agent 功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含 DNS、無限制 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集及 WAF。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費 ($0 forever)，適用於 50 名使用者以下的團隊或企業概念驗證測試。包含社群論壇、Discord 支援、標準日誌保留 ( | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每請求 10 ms CPU 時間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路出口流量 (北美/歐 | 約 TWD 100（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每日 13,000 GB-s 持續時間；每日 50M 行 SQL 讀取；每日 100K 行 SQL 寫入；5  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時間；3 個並行瀏覽器。 | 約 TWD 43（AI 估） | 長期活動 | AI 預審通過 |
+| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每調用 10 ms CPU 時間；1 GB 儲存空間。 | 約 TWD 12,000（AI 估） | 長期活動 | 待核實 |
+| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB 標準儲存空間；100 萬次標準 A 類操作；1000 萬次標準 B 類操作。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 2 個活躍項目、無限 API 請求、50,000 個月活躍用戶 (MAU)、500 MB 資料庫大小、5 GB 出口流量、 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 付費方案首個項目計算資源贈送](https://supabase.com/pricing) | VPS/雲服務 | Pro 與 Team 付費方案包含 $10/月的計算資源信貸 (compute credits)，足夠覆蓋一個 Micro 執行個體 (1  | 免費（價值視使用而定） | 長期活動 | 待核實 |
