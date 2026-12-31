@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-31T16:05:17.806Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-31T18:05:19.807Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -21,10 +21,10 @@
 | [Cloudflare Network & CDN Free 方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 免費 DNS、不受限的 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集、WAF、單向登入（SSO）支援、角色化帳戶 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 专用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有專用伺服器 15% 永久折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合條件的新創公司最高可獲得 20 萬美元（$200K）的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務（Free WHOIS Privacy） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證（Free SSL Certificates） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務（Free Email Forwarding） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務（Free URL Forwarding） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 及 MCP 服務（Free API & MCP） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費使用 Neon Lakebase Postgres，包含 100 個專案、每個專案每月 100 CU-hrs 運算資源、每個專案 1 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務（Free WHOIS Privacy） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證（Free SSL Certificates） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務（Free Email Forwarding） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務（Free URL Forwarding） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 及 MCP 服務（Free API & MCP） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費使用 Neon Lakebase Postgres，包含 100 個專案、每個專案每月 100 CU-hrs 運算資源、每個專案 1 G | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 創投企業特別方案](https://neon.com/pricing) | VPS/雲服務 | 針對早期創投企業（Early-stage startups）提供最高 10 萬美元（$100k）的代幣/點數獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
