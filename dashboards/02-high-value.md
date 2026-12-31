@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-31T02:05:26.625Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-31T04:05:21.926Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -86,7 +86,7 @@
 | [Neon 新創企業信用額度](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GOG Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 特殊限時折扣，具體折扣百分比與金額未明確標示，僅顯示為歡迎新遊戲收藏的特別交易 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Humble Bundle Humble Choice 新年新會員促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 以 $8 價格獲得 Humble Choice（月費 $14.99 USD），可保存超過月費價差。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
-| [Humble Bundle Humble 節日特賣會 (Humble Holidays Sale)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，例如 Warhammer 40,000: Space Marine 2 - 1-Year Anniversary Ed | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，並依方案提供 1,000 或 2,000 個 AI 積分。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle Humble 節日特賣會 (Humble Holidays Sale)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，例如 Warhammer 40,000: Space Marine 2 - 1-Year Anniversary Ed | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
+| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，並依方案提供 1,000 或 2,000 個 AI 積分。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可節省最高 40% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每月 $0 美元。適用於個人整理項目與生活。功能包含：有限儲存空間、Notion AI 試用（如生成文件、自動填充資料庫）、基本表單、發 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每月 $0 美元。適用於個人整理項目與生活。功能包含：有限儲存空間、Notion AI 試用（如生成文件、自動填充資料庫）、基本表單、發 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

@@ -4404,7 +4404,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-31T02:06:47.048Z",
     "lastVerified": "2026-12-31",
     "risks": "部分遊戲可能包含地區限制或數位版限制",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-31T04:05:21.926Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出的「Humble Holidays Sale」區塊包含多款遊戲的百分比折扣，屬於限時折扣促銷。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Warhammer 40,000: Space Marine 2 - 1-Year Anniversary Edition -75% $22.50",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 700,
+      "basis": "ai-estimate",
+      "note": "以摘要中提到的 Warhammer 40,000: Space Marine 2 折扣價 22.5 美元，約折合新台幣 700 元計算。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261231-1",
@@ -4433,7 +4459,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-31T02:07:04.738Z",
     "lastVerified": "2026-12-31",
     "risks": "免費試用結束後將轉為付費訂閱，可能產生扣款。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-31T04:05:21.926Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費試用期及贈送 AI 積分。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Start 7-day free trial 1,000 AI credits",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Start 7-day free trial",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2000,
+      "basis": "ai-estimate",
+      "note": "保守估算 7 天訂閱費約 18 美元，折合台幣約 540-600 元；加上 1,000 AI 積分市場價值約 1,400 元，總值約 2,000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "setapp-pricing-20261231-2",
@@ -4461,7 +4518,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-31T02:07:04.738Z",
     "lastVerified": "2026-12-31",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-31T04:05:21.926Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示的是常態定價方案，年繳比月繳便宜40%是標準的訂閱折扣，非限時促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save up to 40% yearly",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Pick your plan.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "notion-pricing-20261231-1",
@@ -4489,6 +4573,26 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-31T02:07:22.496Z",
     "lastVerified": "2026-12-31",
     "risks": "免費方案的單檔上傳大小限制為 5 MB,總檔案儲存空間限制為 512 MB,頁面歷史記錄保留 7 天,外部訪客上限為 10 人,Notion AI 額度為「Limited Trial」（有限試用），具體額度未明列",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-31T04:05:21.926Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該草稿描述的是每月 0 美元的免費方案，屬於常態性的免費額度提供。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "For individuals to organize personal projects and life.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   }
 ]
