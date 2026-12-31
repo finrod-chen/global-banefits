@@ -1,6 +1,6 @@
 # C. AI 工具免費與折扣專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-31T00:05:34.046Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-31T02:05:26.625Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -30,4 +30,4 @@
 | [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium 個人化健身、睡眠及健康教練服務。 | 約 TWD 11,400（AI 估） | 長期活動 | 待核實 |
 | [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium 個人化健身、睡眠及健康教練服務。 | 約 TWD 4,080（AI 估） | 長期活動 | 待核實 |
 | [Gemini agent 免費體驗](https://one.google.com/about/google-ai-plans/) | AI 工具 | 符合資格的用戶可免費使用 Gemini agent 功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Mistral Vibe 免費方案](https://mistral.ai/pricing) | AI 工具 | 提供日常任務個人AI代理，包含有限的訊息與網頁搜尋、有限的編碼會議、基礎圖片生成與編輯，以及100多種連接器。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Mistral Vibe 免費方案](https://mistral.ai/pricing) | AI 工具 | 提供日常任務個人AI代理，包含有限的訊息與網頁搜尋、有限的編碼會議、基礎圖片生成與編輯，以及100多種連接器。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
