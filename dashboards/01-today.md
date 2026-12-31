@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-31T20:15:10.262Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-31T22:05:16.641Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -55,4 +55,3 @@
 | [玉山 繳學費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率；或持玉山世界卡繳學費最高享 0.5% 玉山 e point 回饋且無上限。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山 環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後，享受最高 20% 現金回饋。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
 | [玉山 玉山卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山卡綁定全支付後，消費可享 5% 全點回饋。 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
-| [GitHub Copilot Fusion 限時折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享有 30% 折扣。 | 約 TWD 10,000（AI 估） | 2024-12-31 | 待核實 |
