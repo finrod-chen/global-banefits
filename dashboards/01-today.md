@@ -1,16 +1,12 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-31T12:05:16.994Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-31T14:05:17.810Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 專屬伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用優惠碼 15OFFDEDI 可獲得所有專屬伺服器（dedicated servers）15% 的終身折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [RackNerd AdminBolt 30 天免費試用](https://www.racknerd.com/specials/) | VPS/雲服務 | 透過 ctrl 面板安裝 AdminBolt 時，提供 30 天免費試用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供符合條件的新創公司最高 200,000 美元（$200K）的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費提供100個專案、每個專案每月100 CU-hrs、每個專案1 GB儲存空間、5 GB出站流量、無限制團隊成員，且無需信用卡。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
 | [Neon 新創企業信用額度](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GOG Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 特殊限時折扣，具體折扣百分比與金額未明確標示，僅顯示為歡迎新遊戲收藏的特別交易 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Humble Bundle Humble Choice 新年新會員促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 以 $8 價格獲得 Humble Choice（月費 $14.99 USD），可保存超過月費價差。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
 | [Humble Bundle Humble 節日特賣會 (Humble Holidays Sale)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，例如 Warhammer 40,000: Space Marine 2 - 1-Year Anniversary Ed | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
 | [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，並依方案提供 1,000 或 2,000 個 AI 積分。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -40,17 +36,26 @@
 | [Namecheap 1 年 .me 域名與 SSL 憑證](https://education.github.com/pack) | 軟體/數位服務 | 1 年 .me 頂級域名註冊費用減免，以及 1 年免費 SSL 憑證 | 約 TWD 1,500（AI 估） | 長期活動 | 待核實 |
 | [.TECH 免費域名](https://education.github.com/pack) | 軟體/數位服務 | 免費取得 1 年標準 .TECH 域名 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Microsoft 365 免費或折扣方案](https://education.github.com/pack) | 軟體/數位服務 | 免費或折扣存取 Microsoft 365 生產力應用（含 AI Copilot）、1TB 雲端儲存空間及進階安全性 | 約 TWD 5,000（AI 估） | 長期活動 | 待核實 |
-| [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion Education 方案，包含 Plus 方案所有功能，增加分享與協作能力，更長頁面歷史記錄，並額外提供 AI 回應 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 每月信用額度](https://education.github.com/pack) | 軟體/數位服務 | 每月 $13 USD 的 Heroku 信用額度，持續 24 個月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 無限代碼補全建議，包含 GitHub AI 積分額度，有限的聊天與代理使用（僅限自動模型選擇） | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DataCamp 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 時，前 3 個月免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺取 81,200 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 2026 VIP Futures Elite Challenge](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 提供 Notion Education 方案，包含 Plus 方案所有功能，增加分享與協作能力，更長頁面歷史記錄，並額外提供 AI 回應 | 約 TWD 1,800（AI 估） | 長期活動 | AI 預審通過 |
+| [Heroku 每月信用額度](https://education.github.com/pack) | 軟體/數位服務 | 每月 $13 USD 的 Heroku 信用額度，持續 24 個月 | 約 TWD 416（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot Student 方案](https://education.github.com/pack) | 軟體/數位服務 | 無限代碼補全建議，包含 GitHub AI 積分額度，有限的聊天與代理使用（僅限自動模型選擇） | 約 TWD 5,500（AI 估） | 長期活動 | AI 預審通過 |
+| [DataCamp 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳戶訂閱 DataCamp 時，前 3 個月免費 | 約 TWD 1,000（AI 估） | 長期活動 | AI 預審通過 |
+| [1Password 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包含 1Password Developer Tools | 約 TWD 3,600（AI 估） | 長期活動 | 待核實 |
+| [Gate 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 850,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺取 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 2026 VIP Futures Elite Challenge](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 新用戶期貨獎勵](https://www.gate.com/announcements) | Crypto | 首筆期貨交易獲 2 USDT，總計最高可獲 312 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Futures Trading Challenge](https://www.gate.com/announcements) | Crypto | 從 5,000 USDT 獎池中贏得最多 1,200 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate 集章贏現金活動](https://www.gate.com/announcements) | Crypto | 打開盲盒、收集印章，分享 5,000 USDT 現金獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Futures Copy Trading Badge Challenge](https://www.gate.com/announcements) | Crypto | 各榜單前 10 名分享 1,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate U.S. Stocks × Stock Options Round 3](https://www.gate.com/announcements) | Crypto | 賺取最多 140 USDT 股票試用水資金 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate BTC vs. ETH Market Momentum](https://www.gate.com/announcements) | Crypto | 分享價值 30,000 USDT 的 NVDAG 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 专用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有專用伺服器 15% 永久折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合條件的新創公司最高可獲得 20 萬美元（$200K）的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務（Free WHOIS Privacy） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證（Free SSL Certificates） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 Email 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 Email 轉發服務（Free Email Forwarding） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發服務（Free URL Forwarding） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 及 MCP 服務（Free API & MCP） | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 美元的遊戲。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG 歡迎優惠](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 針對新會員提供限定時間的特別折扣，頁面未顯示具體折扣數字。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
