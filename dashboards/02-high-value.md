@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-31T07:26:06.905Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-31T08:05:35.995Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -43,12 +43,6 @@
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Anthropic Claude 新戶 API 額度獎勵](https://www.anthropic.com/pricing) | AI 工具 | 訂閱 Max 方案可獲得每月 $100 的 API 額度；訂閱 Ultra 方案可獲得每月 $200 的 API 額度，可用於在 Claud | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 YouTube Premium Lite 個人方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案，無需額外付費。 | 約 TWD 13,168（AI 估） | 長期活動 | AI 預審通過 |
-| [Google AI Ultra 贈送 YouTube Premium 家庭方案](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，無需額外付費，最多可共享給5位同住者。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Google AI Pro 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Pro 方案可免費獲得 Google Health Premium 個人化健身、睡眠及健康教練服務。 | 約 TWD 11,400（AI 估） | 長期活動 | 待核實 |
-| [Google AI Ultra 贈送 Google Health Premium](https://one.google.com/about/google-ai-plans/) | AI 工具 | 訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium 個人化健身、睡眠及健康教練服務。 | 約 TWD 4,080（AI 估） | 長期活動 | 待核實 |
-| [Gemini agent 免費體驗](https://one.google.com/about/google-ai-plans/) | AI 工具 | 符合資格的用戶可免費使用 Gemini agent 功能。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Network & CDN 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含 DNS、無限制 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集及 WAF。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 永久免費 ($0 forever)，適用於 50 名使用者以下的團隊或企業概念驗證測試。包含社群論壇、Discord 支援、標準日誌保留 ( | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求；每請求 10 ms CPU 時間。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -91,3 +85,5 @@
 | [玉山環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
 | [玉山卡綁定全支付回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 消費享5%全點回饋 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
 | [Trip.com訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot 30% Copilot Fusion 使用量限時折扣](https://github.com/features/copilot/plans) | AI 工具 | 30% off Copilot Fusion usage until Dec 31 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot 學生方案存取權 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |

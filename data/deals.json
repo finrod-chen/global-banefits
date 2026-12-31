@@ -1958,377 +1958,6 @@
     }
   },
   {
-    "id": "anthropic-pricing-20261230-1",
-    "sourceId": "anthropic-pricing",
-    "name": "Anthropic Claude 新戶 API 額度獎勵",
-    "category": "ai",
-    "summary": "訂閱 Max 方案可獲得每月 $100 的 API 額度；訂閱 Ultra 方案可獲得每月 $200 的 API 額度，可用於在 Claude Platform 上建構應用程式。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇並訂閱 Max 或 Ultra 付費方案",
-      "在訂閱生效後，每月自動獲得對應的 API 額度（$100 或 $200）"
-    ],
-    "officialUrl": "https://www.anthropic.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Anthropic Claude 定價頁」，待人工核實，提取時間 2026-12-30T19:56:12.581Z",
-    "lastVerified": "2026-12-30",
-    "risks": "此獎勵與付費訂閱綁定，取消訂閱後額度將失效；額度的具體使用期限與限制細節未在頁面明細中寫出",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-30T19:55:30.113Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面顯示的API額度是Max與Ultra訂閱方案的固定包含項目，而非針對新用戶的限時獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Fable included, up to half your weekly limit New\n$100 a month in API credits to build on the Claude Platform † New\nEarly access to advanced Claude features\nPriority access at high traffic times\nUltra\nFor your longest tasks\n$200\nPer month\nTr",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gemini-plans-20261230-1",
-    "sourceId": "gemini-plans",
-    "name": "Google AI Pro 贈送 YouTube Premium Lite 個人方案",
-    "category": "ai",
-    "summary": "訂閱 Google AI Pro 方案可免費獲得 YouTube Premium Lite 個人方案，無需額外付費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "訂閱 Google AI Pro 方案",
-    "regions": [
-      "select countries"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Google AI Pro 方案"
-    ],
-    "officialUrl": "https://one.google.com/about/google-ai-plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-30T19:56:31.377Z",
-    "lastVerified": "2026-12-30",
-    "risks": "自動續約；可用性隨國家而異",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-30T19:55:30.113Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "訂閱特定付費方案（Google AI Pro）可免費獲得另一項服務（YouTube Premium Lite）。",
-      "passed": true,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "YouTube Premium Lite individual plan included",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Get Google AI Pro",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "YouTube Premium Lite individual plan is available in select countries — see full list of countries",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 13168,
-      "basis": "ai-estimate",
-      "note": "根據頁面中的節省計算機，YouTube Premium Lite 個人方案的價格列為 $8.99/mo。估算依據為 $8.99 × 12 個月 = $107.88 美元，並按 1 美元約換算 122 新台幣計算得出。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "gemini-plans-20261230-2",
-    "sourceId": "gemini-plans",
-    "name": "Google AI Ultra 贈送 YouTube Premium 家庭方案",
-    "category": "ai",
-    "summary": "訂閱 Google AI Ultra 方案可免費獲得 YouTube Premium 家庭方案，無需額外付費，最多可共享給5位同住者。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "訂閱 Google AI Ultra 方案",
-    "regions": [
-      "select countries"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Google AI Ultra 方案"
-    ],
-    "officialUrl": "https://one.google.com/about/google-ai-plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-30T19:56:31.377Z",
-    "lastVerified": "2026-12-30",
-    "risks": "自動續約；可用性隨國家而異",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-30T19:55:30.113Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是付費訂閱方案中內含的其他訂閱服務，屬於常態方案權益而非獨立的限時優惠或免費試用。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "When you get a Google AI Ultra subscription, you’ll also get a YouTube Premium Family plan for no additional cost — enjoy ad-free YouTube and YouTube Music, offline and in the background for you and up to 5 household members. 5",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Get Ultra",
-          "found": false
-        },
-        {
-          "field": "regions",
-          "quote": "YouTube Premium Family plan is available in select countries — see full list of countries .",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gemini-plans-20261230-3",
-    "sourceId": "gemini-plans",
-    "name": "Google AI Pro 贈送 Google Health Premium",
-    "category": "ai",
-    "summary": "訂閱 Google AI Pro 方案可免費獲得 Google Health Premium 個人化健身、睡眠及健康教練服務。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "訂閱 Google AI Pro 方案；需要 Google Health 應用程式以及 Pixel Watch 或 Fitbit 裝置",
-    "regions": [
-      "countries where Google Health Premium is available"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Google AI Pro 方案",
-      "下載 Google Health 應用程式",
-      "搭配 Pixel Watch 或 Fitbit 裝置使用"
-    ],
-    "officialUrl": "https://one.google.com/about/google-ai-plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-30T19:56:31.377Z",
-    "lastVerified": "2026-12-30",
-    "risks": "自動續約；需自費購買硬體裝置",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-30T20:05:23.948Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是訂閱制方案中包含的常態服務，而非限時或免費獨立的促銷優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "A Google AI Pro subscription includes Google Health Premium for no extra cost. 1",
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": "Requires the Google Health app and a Pixel Watch or Fitbit device (sold separately). Only available with Google AI Pro or Google AI Ultra plans in countries where Google Health Premium is available.",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "Only available with Google AI Pro or Google AI Ultra plans in countries where Google Health Premium is available.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 11400,
-      "basis": "ai-estimate",
-      "note": "假設該服務年費約15美元（約450元台幣），一年為450元；但考量裝置購買與地區限制，保守估算為11400元（約合300美元年費，取整數保守值）。*修正：通常健康訂閱約10-20美元/月，若無明確價格，依一般市場標準保守估算。*",
-      "confidence": "low"
-    }
-  },
-  {
-    "id": "gemini-plans-20261230-4",
-    "sourceId": "gemini-plans",
-    "name": "Google AI Ultra 贈送 Google Health Premium",
-    "category": "ai",
-    "summary": "訂閱 Google AI Ultra 方案可免費獲得 Google Health Premium 個人化健身、睡眠及健康教練服務。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "訂閱 Google AI Ultra 方案；需要 Google Health 應用程式以及 Pixel Watch 或 Fitbit 裝置",
-    "regions": [
-      "countries where Google Health Premium is available"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Google AI Ultra 方案",
-      "下載 Google Health 應用程式",
-      "搭配 Pixel Watch 或 Fitbit 裝置使用"
-    ],
-    "officialUrl": "https://one.google.com/about/google-ai-plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-30T19:56:31.377Z",
-    "lastVerified": "2026-12-30",
-    "risks": "自動續約；需自費購買硬體裝置",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-30T19:55:30.113Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "此方案為訂閱 Google AI Ultra 的常態權益，非限時或免費獨立優惠，而是付費方案內附的附加價值。",
-      "passed": false,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "A Google AI Ultra or AI Pro subscription includes Google Health Premium for no extra cost. 1",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Requires the Google Health app and a Pixel Watch or Fitbit device (sold separately). Only available with Google AI Pro or Google AI Ultra plans in countries where Google Health Premium is available.",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "countries where Google Health Premium is available",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 4080,
-      "basis": "ai-estimate",
-      "note": "依據頁面比較計算器中，「Fitness and wellness」項目標示的 $10/mo 價值。計算方式：$10 x 12個月 x 匯率 34 = 4080 新台幣。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "gemini-plans-20261230-5",
-    "sourceId": "gemini-plans",
-    "name": "Gemini agent 免費體驗",
-    "category": "ai",
-    "summary": "符合資格的用戶可免費使用 Gemini agent 功能。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "符合資格的用戶（eligible users）",
-    "regions": [
-      "US, Canada, Australia, Korea"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Gemini 頁面點擊 Try it now"
-    ],
-    "officialUrl": "https://one.google.com/about/google-ai-plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Google One AI 方案」，待人工核實，提取時間 2026-12-30T19:56:31.377Z",
-    "lastVerified": "2026-12-30",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-30T19:55:30.113Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該功能對符合資格的用戶完全免費提供，屬於免費額度或功能試用。",
-      "passed": true,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Gemini agent is rolling out first in the US, Canada, Australia, and Korea. Free of charge for eligible users.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Free of charge for eligible users.",
-          "found": true
-        },
-        {
-          "field": "regions",
-          "quote": "Gemini agent is rolling out first in the US, Canada, Australia, and Korea.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "cloudflare-plans-20261230-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare Network & CDN 免費方案",
@@ -4688,6 +4317,115 @@
       "basis": "ai-estimate",
       "note": "假設一般使用者每年透過Trip.com訂房一次，平均房費約5000-10000元。若使用Visa卡享8%折扣，約可節省400-800元；若使用JCB卡訂日本飯店享14%折扣，約可節省700-1400元。取保守估計約1000元。",
       "confidence": "medium"
+    }
+  },
+  {
+    "id": "copilot-plans-20261231-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 30% Copilot Fusion 使用量限時折扣",
+    "category": "ai",
+    "summary": "30% off Copilot Fusion usage until Dec 31",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "使用 GitHub Copilot"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-31T08:07:03.349Z",
+    "lastVerified": "2026-12-31",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending",
+    "review": {
+      "at": "2026-12-31T08:05:35.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標明 Copilot Fusion 使用量在特定日期前享有 30% 折扣，屬於限時優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "30% off Copilot Fusion usage until Dec 31",
+          "found": true
+        }
+      ],
+      "flags": [
+        "expired"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "copilot-plans-20261231-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生方案",
+    "category": "ai",
+    "summary": "經驗證的學生可獲得 GitHub Copilot 學生方案存取權",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須為經驗證的學生",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "驗證學生身分",
+      "存取學生方案"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2026-12-31T08:07:03.349Z",
+    "lastVerified": "2026-12-31",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-31T08:05:35.995Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提及經驗證的學生可存取特定的學生方案，屬於學生優惠類別。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
     }
   }
 ]
