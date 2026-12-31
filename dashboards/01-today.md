@@ -1,17 +1,10 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-31T18:05:19.807Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-31T20:05:16.300Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
-| [冬日旅行季海外實體消費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
-| [繳學費玉山e point回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率，或持玉山世界卡繳學費最高享0.5%玉山e point回饋無上限 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
-| [玉山環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用優惠最高20%現金回饋 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
-| [玉山卡綁定全支付回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 消費享5%全點回饋 | 約 TWD 500（AI 估） | 長期活動 | 待核實 |
-| [Trip.com訂房折扣](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山JCB卡訂日本飯店最高享14%折扣；玉山Visa卡訂房享8%折扣無上限 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可獲得 GitHub Copilot 學生方案存取權 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 100,000 次請求，每次請求 10 ms CPU 時間 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路輸出流量（北美/歐洲） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -53,7 +46,13 @@
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 美元的遊戲。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 歡迎優惠](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 針對新會員提供限定時間的特別折扣，頁面未顯示具體折扣數字。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費使用 Neon Lakebase Postgres，包含 100 個專案、每個專案每月 100 CU-hrs 運算資源、每個專案 1 G | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 創投企業特別方案](https://neon.com/pricing) | VPS/雲服務 | 針對早期創投企業（Early-stage startups）提供最高 10 萬美元（$100k）的代幣/點數獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle Pay What You Want 免費方案](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體 Bundle（如 Void Reaver、Faceit、Neural Prime 等）提供「Pay What You  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 創投企業特別方案](https://neon.com/pricing) | VPS/雲服務 | 針對早期創投企業（Early-stage startups）提供最高 10 萬美元（$100k）的代幣/點數獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle Pay What You Want 免費方案](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體 Bundle（如 Void Reaver、Faceit、Neural Prime 等）提供「Pay What You  | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
 | [Humble Holidays Sale 限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如 Warhammer 40,000: Space Marine 2 最高 75% off，The Elder Sc | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 7天免費試用與AI額度](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，並依據方案不同提供1,000至2,000點AI額度（Mac與Mac+iOS方案為1,000點，Power User方案為 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山 歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可參與抽獎，獎項包含 NS2、DYSON 吹風機、Marshall 喇叭等好禮。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山 2027迎新購物節](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間內刷玉山卡開啟新年購物計畫，頁面未列出具体折扣回饋比例或金額。 | 免費（價值視使用而定） | 2027-01-31 | AI 預審通過 |
+| [玉山 出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高可獲得 10,000 點玉山 e point 回饋。 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
+| [玉山 繳學費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率；或持玉山世界卡繳學費最高享 0.5% 玉山 e point 回饋且無上限。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
+| [玉山 環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後，享受最高 20% 現金回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山 玉山卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山卡綁定全支付後，消費可享 5% 全點回饋。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
