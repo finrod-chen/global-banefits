@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2026-12-31T14:05:17.810Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2026-12-31T16:05:17.806Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -43,13 +43,6 @@
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月免費提供100個專案、每個專案每月100 CU-hrs、每個專案1 GB儲存空間、5 GB出站流量、無限制團隊成員，且無需信用卡。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
-| [Neon 新創企業信用額度](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元額度。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Bundle Humble Choice 新年新會員促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 以 $8 價格獲得 Humble Choice（月費 $14.99 USD），可保存超過月費價差。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
-| [Humble Bundle Humble 節日特賣會 (Humble Holidays Sale)](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲提供限時折扣，例如 Warhammer 40,000: Space Marine 2 - 1-Year Anniversary Ed | 約 TWD 700（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用，並依方案提供 1,000 或 2,000 個 AI 積分。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Setapp 年繳折扣](https://setapp.com/pricing) | 軟體/數位服務 | 選擇年繳方案可節省最高 40% 的費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每人每月 $0 美元。適用於個人整理項目與生活。功能包含：有限儲存空間、Notion AI 試用（如生成文件、自動填充資料庫）、基本表單、發 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等好禮 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山雙12購物盛典](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間最高享5,875元回饋 | 約 TWD 5,875（AI 估） | 2026-12-31 | 待核實 |
 | [冬日旅行季海外實體消費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高再享玉山e point 10,000點 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
@@ -82,11 +75,11 @@
 | [Gate 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 850,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺取 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 2026 VIP Futures Elite Challenge](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 新用戶期貨獎勵](https://www.gate.com/announcements) | Crypto | 首筆期貨交易獲 2 USDT，總計最高可獲 312 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Futures Trading Challenge](https://www.gate.com/announcements) | Crypto | 從 5,000 USDT 獎池中贏得最多 1,200 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 集章贏現金活動](https://www.gate.com/announcements) | Crypto | 打開盲盒、收集印章，分享 5,000 USDT 現金獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Futures Copy Trading Badge Challenge](https://www.gate.com/announcements) | Crypto | 各榜單前 10 名分享 1,000 USDT | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate U.S. Stocks × Stock Options Round 3](https://www.gate.com/announcements) | Crypto | 賺取最多 140 USDT 股票試用水資金 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 新用戶期貨獎勵](https://www.gate.com/announcements) | Crypto | 首筆期貨交易獲 2 USDT，總計最高可獲 312 USDT | 約 TWD 9,984（AI 估） | 長期活動 | 待核實 |
+| [Gate Futures Trading Challenge](https://www.gate.com/announcements) | Crypto | 從 5,000 USDT 獎池中贏得最多 1,200 USDT | 約 TWD 38,400（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate 集章贏現金活動](https://www.gate.com/announcements) | Crypto | 打開盲盒、收集印章，分享 5,000 USDT 現金獎勵 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Futures Copy Trading Badge Challenge](https://www.gate.com/announcements) | Crypto | 各榜單前 10 名分享 1,000 USDT | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate U.S. Stocks × Stock Options Round 3](https://www.gate.com/announcements) | Crypto | 賺取最多 140 USDT 股票試用水資金 | 約 TWD 4,480（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate BTC vs. ETH Market Momentum](https://www.gate.com/announcements) | Crypto | 分享價值 30,000 USDT 的 NVDAG 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 专用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有專用伺服器 15% 永久折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合條件的新創公司最高可獲得 20 萬美元（$200K）的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -97,3 +90,9 @@
 | [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 及 MCP 服務（Free API & MCP） | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 美元的遊戲。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 歡迎優惠](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 針對新會員提供限定時間的特別折扣，頁面未顯示具體折扣數字。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費使用 Neon Lakebase Postgres，包含 100 個專案、每個專案每月 100 CU-hrs 運算資源、每個專案 1 G | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 創投企業特別方案](https://neon.com/pricing) | VPS/雲服務 | 針對早期創投企業（Early-stage startups）提供最高 10 萬美元（$100k）的代幣/點數獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Choice 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用優惠碼 NEWYEAR27 可以 $8 購買 Humble Choice（原價 $14.99/月），並可節省超過月價的費用；12月的內容 | 免費（價值視使用而定） | 2026-01-05 | 待核實 |
+| [Humble Bundle Pay What You Want 免費方案](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體 Bundle（如 Void Reaver、Faceit、Neural Prime 等）提供「Pay What You  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Holidays Sale 限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如 Warhammer 40,000: Space Marine 2 最高 75% off，The Elder Sc | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7天免費試用與AI額度](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，並依據方案不同提供1,000至2,000點AI額度（Mac與Mac+iOS方案為1,000點，Power User方案為 | 免費（價值視使用而定） | 長期活動 | 待核實 |

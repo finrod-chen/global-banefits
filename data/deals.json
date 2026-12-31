@@ -1958,404 +1958,6 @@
     }
   },
   {
-    "id": "neon-pricing-20261231-1",
-    "sourceId": "neon-pricing",
-    "name": "Neon 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月免費提供100個專案、每個專案每月100 CU-hrs、每個專案1 GB儲存空間、5 GB出站流量、無限制團隊成員，且無需信用卡。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "無需信用卡。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "造訪 Neon 定價頁面並點擊免費方案的「Get started」。"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-31T00:07:22.974Z",
-    "lastVerified": "2026-12-31",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-31T02:05:26.625Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供一個永久免費方案，包含特定的用量額度且無需信用卡，屬於免費額度/免費方案類型。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nUnlimited team members\nBackend\nManaged Better Auth\n5 GB of Object Storage\nFunctions\nAI Gateway\nRealtime (Beta)",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Build and learn free with no time limits and no credit card required.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 300,
-      "basis": "ai-estimate",
-      "note": "根據免費方案提供的100 CU-hrs計算力與儲存空間，若按Launch方案的每CU-hr $0.106費率估算，純算力價值約為$10.6，加上儲存空間與出站流量價值，保守估算每月價值約$10-12美元，第一年約$120-145美元，換算成新台幣約300元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "neon-pricing-20261231-2",
-    "sourceId": "neon-pricing",
-    "name": "Neon 新創企業信用額度",
-    "category": "vps-cloud",
-    "summary": "早期新創企業最高可獲得 100,000 美元額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "須為早期新創企業。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "造訪 Neon 定價頁面並點擊 Startup Program 的「Learn more about Early-stage startups」。"
-    ],
-    "officialUrl": "https://neon.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-31T00:07:22.974Z",
-    "lastVerified": "2026-12-31",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-31T02:05:26.625Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是針對特定對象（早期新創）提供的特別信用額度優惠專案。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Startup Program Early-stage startups\nLaunch faster with up to $100k in credits.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Startup Program Early-stage startups\nLaunch faster with up to $100k in credits.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "humble-bundle-20261231-1",
-    "sourceId": "humble-bundle",
-    "name": "Humble Bundle Humble Choice 新年新會員促銷",
-    "category": "software",
-    "summary": "使用代碼 NEWYEAR27 以 $8 價格獲得 Humble Choice（月費 $14.99 USD），可保存超過月費價差。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "僅限新會員 (new members only)。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": "2027-01-05",
-    "ongoing": false,
-    "steps": [
-      "前往 Humble Bundle 網站",
-      "輸入代碼 NEWYEAR27",
-      "完成 Humble Choice 訂閱"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-31T02:06:47.048Z",
-    "lastVerified": "2026-12-31",
-    "risks": "優惠券於美西時間 (PST) 2027年1月5日 9:59 過期,訂閱通常涉及自動續費，需在設定中跳過或取消以停止扣款",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-31T02:05:26.625Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面提供特定的促銷代碼 NEWYEAR27，並限定僅對新會員生效，屬於限時折扣/新戶獎勵。",
-      "passed": true,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "New Year&#x27;s new member offer! Get Humble Choice for $8 with code NEWYEAR27",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Coupon expires on January 5th at 9:59AM PST, and is available to new members only",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": "Coupon expires on January 5th at 9:59AM PST",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 256,
-      "basis": "explicit-amount",
-      "usd": 8,
-      "quote": "Get Humble Choice for $8 with code NEWYEAR27",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
-    "id": "humble-bundle-20261231-2",
-    "sourceId": "humble-bundle",
-    "name": "Humble Bundle Humble 節日特賣會 (Humble Holidays Sale)",
-    "category": "software",
-    "summary": "多款遊戲提供限時折扣，例如 Warhammer 40,000: Space Marine 2 - 1-Year Anniversary Edition 折扣 75%（$22.50），Atomic Heart 折扣 80%（$12.00），Life Is Strange™ - Complete Season 折扣 85%（$3.00）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "進入 Humble Holidays Sale 區塊",
-      "選擇遊戲並點擊購買"
-    ],
-    "officialUrl": "https://www.humblebundle.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-31T02:06:47.048Z",
-    "lastVerified": "2026-12-31",
-    "risks": "部分遊戲可能包含地區限制或數位版限制",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-31T04:05:21.926Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出的「Humble Holidays Sale」區塊包含多款遊戲的百分比折扣，屬於限時折扣促銷。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Warhammer 40,000: Space Marine 2 - 1-Year Anniversary Edition -75% $22.50",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 700,
-      "basis": "ai-estimate",
-      "note": "以摘要中提到的 Warhammer 40,000: Space Marine 2 折扣價 22.5 美元，約折合新台幣 700 元計算。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "setapp-pricing-20261231-1",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 免費試用",
-    "category": "software",
-    "summary": "提供 7 天免費試用，並依方案提供 1,000 或 2,000 個 AI 積分。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需啟動免費試用",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇方案（Mac, Mac + iOS, 或 Power User）",
-      "點擊「Start 7-day free trial」"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-31T02:07:04.738Z",
-    "lastVerified": "2026-12-31",
-    "risks": "免費試用結束後將轉為付費訂閱，可能產生扣款。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-31T04:05:21.926Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供免費試用期及贈送 AI 積分。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Start 7-day free trial 1,000 AI credits",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Start 7-day free trial",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 2000,
-      "basis": "ai-estimate",
-      "note": "保守估算 7 天訂閱費約 18 美元，折合台幣約 540-600 元；加上 1,000 AI 積分市場價值約 1,400 元，總值約 2,000 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "setapp-pricing-20261231-2",
-    "sourceId": "setapp-pricing",
-    "name": "Setapp 年繳折扣",
-    "category": "software",
-    "summary": "選擇年繳方案可節省最高 40% 的費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "選擇年繳計費方式",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇年繳方案"
-    ],
-    "officialUrl": "https://setapp.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-31T02:07:04.738Z",
-    "lastVerified": "2026-12-31",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2026-12-31T04:05:21.926Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面顯示的是常態定價方案，年繳比月繳便宜40%是標準的訂閱折扣，非限時促銷活動。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save up to 40% yearly",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Pick your plan.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "notion-pricing-20261231-1",
-    "sourceId": "notion-pricing",
-    "name": "Notion 免費方案",
-    "category": "software",
-    "summary": "每人每月 $0 美元。適用於個人整理項目與生活。功能包含：有限儲存空間、Notion AI 試用（如生成文件、自動填充資料庫）、基本表單、發布 Notion 頁面至網頁、基礎網站功能、Notion Calendar、資料庫（含子任務、依賴性、自訂屬性）、協作區塊、檔案上傳（單檔上限 5 MB）",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊「Sign up」註冊 Notion 帳戶"
-    ],
-    "officialUrl": "https://www.notion.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2026-12-31T02:07:22.496Z",
-    "lastVerified": "2026-12-31",
-    "risks": "免費方案的單檔上傳大小限制為 5 MB,總檔案儲存空間限制為 512 MB,頁面歷史記錄保留 7 天,外部訪客上限為 10 人,Notion AI 額度為「Limited Trial」（有限試用），具體額度未明列",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2026-12-31T04:05:21.926Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該草稿描述的是每月 0 美元的免費方案，屬於常態性的免費額度提供。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "For individuals to organize personal projects and life.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "esun-card-offers-20261231-1",
     "sourceId": "esun-card-offers",
     "name": "歲末迎新玉番賞抽獎活動",
@@ -4234,7 +3836,42 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-31T12:07:10.939Z",
     "lastVerified": "2026-12-31",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-31T16:05:17.806Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對新用戶的期貨交易獎勵活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "New User Rewards: 2 USDT for Your First Futures Trade, Up to 312 USDT in Total",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 9984,
+      "basis": "explicit-amount",
+      "usd": 312,
+      "quote": "Up to 312 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261231-5",
@@ -4262,7 +3899,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-31T12:07:10.939Z",
     "lastVerified": "2026-12-31",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-31T16:05:17.806Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一項透過交易挑戰爭奪現金獎池的限時獎勵活動。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Futures Trading Challenge: Win Up to 1,200 USDT From a 5,000 USDT Prize Pool",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 38400,
+      "basis": "explicit-amount",
+      "usd": 1200,
+      "quote": "Win Up to 1,200 USDT From a 5,000 USDT Prize Pool",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261231-6",
@@ -4291,7 +3956,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-31T12:07:10.939Z",
     "lastVerified": "2026-12-31",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-31T16:05:17.806Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是透過收集印章分享固定金額現金獎勵的活動，屬於限時活動獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Open Packs, Collect Stamps, and Win a Share of 5,000 USDT in Cash Rewards",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 160000,
+      "basis": "explicit-amount",
+      "usd": 5000,
+      "quote": "5,000 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261231-7",
@@ -4319,7 +4012,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-31T12:07:10.939Z",
     "lastVerified": "2026-12-31",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-31T16:05:17.806Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為限定於特定排行榜前10名的現金分賞活動，符合優惠資訊定義。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Futures Copy Trading Badge Challenge: Top 10 on each board share 1,000 USDT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 32000,
+      "basis": "explicit-amount",
+      "usd": 1000,
+      "quote": "1,000 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261231-8",
@@ -4347,7 +4068,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-31T12:07:10.939Z",
     "lastVerified": "2026-12-31",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2026-12-31T16:05:17.806Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該活動提供最高140 USDT的股票試用水資金，屬於限時或特定輪次的獎勵方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "U.S. Stocks × Stock Options Round 3: Earn Up to 140 USDT in Stock Trial Funds",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 4480,
+      "basis": "explicit-amount",
+      "usd": 140,
+      "quote": "U.S. Stocks × Stock Options Round 3: Earn Up to 140 USDT in Stock Trial Funds",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20261231-9",
@@ -4375,7 +4124,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2026-12-31T12:07:10.939Z",
     "lastVerified": "2026-12-31",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-31T16:05:17.806Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "頁面內容僅為 Gate 交易所的通用導覽、最新公告列表及產品推廣，未出現任何關於「BTC vs. ETH Market Momentum」或「NVDAG 獎勵」的特定優惠資訊。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "kind-unclear",
+        "numbers-missing",
+        "quote-missing"
+      ],
+      "numbersMissing": [
+        "30000"
+      ]
+    }
   },
   {
     "id": "racknerd-specials-20261231-1",
@@ -4404,7 +4179,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2026-12-31T14:06:33.639Z",
     "lastVerified": "2026-12-31",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-31T16:05:17.806Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "提供針對所有專用伺服器的固定折扣代碼，屬於常態性的定價優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20261231-1",
@@ -4432,7 +4234,36 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2026-12-31T14:06:50.944Z",
     "lastVerified": "2026-12-31",
     "risks": "頁面未明確提及扣款或自動續約風險，但通常額度過期或用完後可能需承擔費用，請留意具體條款",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2026-12-31T16:05:17.806Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題明確指出這是針對合格新創公司提供最高達 20 萬美元的額度優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "for Eligible Startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "20"
+      ]
+    }
   },
   {
     "id": "porkbun-domains-20261231-1",
@@ -4616,6 +4447,181 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2026-12-31T14:07:26.497Z",
     "lastVerified": "2026-12-31",
     "risks": "限時活動，過了截止日將無法享受優惠。",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261231-1",
+    "sourceId": "neon-pricing",
+    "name": "Neon 免費方案",
+    "category": "vps-cloud",
+    "summary": "免費使用 Neon Lakebase Postgres，包含 100 個專案、每個專案每月 100 CU-hrs 運算資源、每個專案 1 GB 儲存空間、每個專案 5 GB 輸出流量、最大 2 CU (8 GB RAM) 規格，以及無限團隊成員。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無需信用卡",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Neon 定價頁",
+      "點擊「Try Neon」或「Get started」註冊並建立專案"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-31T16:06:13.391Z",
+    "lastVerified": "2026-12-31",
+    "risks": "超出免費額度後將轉為付費計費模式",
+    "status": "pending"
+  },
+  {
+    "id": "neon-pricing-20261231-2",
+    "sourceId": "neon-pricing",
+    "name": "Neon 創投企業特別方案",
+    "category": "vps-cloud",
+    "summary": "針對早期創投企業（Early-stage startups）提供最高 10 萬美元（$100k）的代幣/點數獎勵。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是早期創投企業（Early-stage startups）",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊頁面中的「Learn more about Early-stage startups」連結了解申請細節"
+    ],
+    "officialUrl": "https://neon.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2026-12-31T16:06:13.391Z",
+    "lastVerified": "2026-12-31",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "humble-bundle-20261231-1",
+    "sourceId": "humble-bundle",
+    "name": "Humble Choice 新年新會員優惠",
+    "category": "software",
+    "summary": "使用優惠碼 NEWYEAR27 可以 $8 購買 Humble Choice（原價 $14.99/月），並可節省超過月價的費用；12月的內容包含 DOOM: The Dark Ages 等 9 款遊戲。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "僅限新會員（new members only）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2026-01-05",
+    "ongoing": false,
+    "steps": [
+      "註冊或登入 Humble Bundle 帳戶",
+      "在購物結帳時輸入優惠碼 NEWYEAR27",
+      "訂閱 Humble Choice"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-31T16:07:05.914Z",
+    "lastVerified": "2026-12-31",
+    "risks": "該優惠為月費訂閱（$8 首月或當月），若未取消可能會自動續費。",
+    "status": "pending"
+  },
+  {
+    "id": "humble-bundle-20261231-2",
+    "sourceId": "humble-bundle",
+    "name": "Humble Bundle Pay What You Want 免費方案",
+    "category": "software",
+    "summary": "多個遊戲、書籍及軟體 Bundle（如 Void Reaver、Faceit、Neural Prime 等）提供「Pay What You Want」選項，最低可支付 $0（即免費）獲得內容，並可自選慈善捐款金額。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "無明確限制，但通常為「自願付費」模式，若支付金額為 0 則不捐款或依最低標準處理（視具體 Bundle 規定，頁面僅顯示 Pay What You Want）。",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇標示為「Pay What You Want」的 Bundle",
+      "設定支付金額為 $0",
+      "完成購買流程"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-31T16:07:05.914Z",
+    "lastVerified": "2026-12-31",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "humble-bundle-20261231-3",
+    "sourceId": "humble-bundle",
+    "name": "Humble Holidays Sale 限時折扣",
+    "category": "software",
+    "summary": "多款遊戲進行限時折扣，例如 Warhammer 40,000: Space Marine 2 最高 75% off，The Elder Scrolls V: Skyrim Special Edition 80% off，Life Is Strange™ Complete Season 85% off，Atomic Heart 80% off 等。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "前往 Humble Store",
+      "瀏覽「Humble Holidays Sale」區"
+    ],
+    "officialUrl": "https://www.humblebundle.com/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Humble Bundle 首頁」，待人工核實，提取時間 2026-12-31T16:07:05.914Z",
+    "lastVerified": "2026-12-31",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "setapp-pricing-20261231-1",
+    "sourceId": "setapp-pricing",
+    "name": "Setapp 7天免費試用與AI額度",
+    "category": "software",
+    "summary": "提供7天免費試用期，並依據方案不同提供1,000至2,000點AI額度（Mac與Mac+iOS方案為1,000點，Power User方案為2,000點）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇訂閱方案（Mac、Mac + iOS 或 Power User）",
+      "點擊「Start 7-day free trial」"
+    ],
+    "officialUrl": "https://setapp.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Setapp 定價頁」，待人工核實，提取時間 2026-12-31T16:07:23.997Z",
+    "lastVerified": "2026-12-31",
+    "risks": "免費試用結束後將轉為付費訂閱，需留意取消期限以避免自動扣款",
     "status": "pending"
   }
 ]
