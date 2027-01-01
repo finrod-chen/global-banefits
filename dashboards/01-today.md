@@ -1,15 +1,11 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T18:05:15.502Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T20:05:17.415Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、無限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以以 8 美元購買 Humble Choice 會員，節省超過 14.99 美元的月費價格。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
-| [Humble Bundle 遊戲與書籍打折促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲和書籍提供即時折扣，例如 ELDEN RING 折扣 35%，Hollow Knight 折扣 50%，Life Is Strang | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用，試用期間包含 1,000 或 2,000 個 AI  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月$0，包含有限的儲存空間、Notion AI 的試用功能（如生成文件、自動填寫資料庫）、基本表單、發布至網頁的基本網站功能、Not | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot 學生優惠方案](https://github.com/features/copilot/plans) | AI 工具 | 經核實身份的學生可存取 GitHub Copilot 學生方案 | 約 TWD 5,500（AI 估） | 長期活動 | AI 預審通過 |
 | [Azure 新客戶 12 個月熱門服務免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶可享 20 多項熱門服務每月免費額度長達 12 個月（例如 750 小時 B1s VM、Azure Container Registr | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare SASE 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 50 人以下團隊或企業概念驗證測試，永久免費（$0 forever）。包含最多 24 小時的標準日誌保留、社群論壇與 Discord  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -35,14 +31,14 @@
 | [Gate Live 新星選拔活動](https://www.gate.com/announcements) | Crypto | 每週解鎖獨家禮物。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Live 新主播啟動禮包](https://www.gate.com/announcements) | Crypto | 贏取最高 100 USDT 獎勵及限時推薦加成。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 全球主播成長計劃](https://www.gate.com/announcements) | Crypto | 每週保證獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Square 發文獲獎勵活動](https://www.gate.com/announcements) | Crypto | 發文每週贏現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate Square 新創作者獎勵](https://www.gate.com/announcements) | Crypto | 首次發文獲得 10 USDT，最高可賺取 50 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Square 發文獲獎勵活動](https://www.gate.com/announcements) | Crypto | 發文每週贏現金。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [Gate Square 新創作者獎勵](https://www.gate.com/announcements) | Crypto | 首次發文獲得 10 USDT，最高可賺取 50 USDT。 | 約 TWD 1,600（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 註冊獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 10,000+ USDT 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡 歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即參與抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡 2027迎新購物節](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費可享購物優惠 | 免費（價值視使用而定） | 2027-01-31 | 待核實 |
 | [玉山信用卡 出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費最高可享玉山e point 10,000點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡 繳學費 就愛刷玉山信用卡](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率，或持玉山世界卡繳學費最高享0.5%玉山e point回饋無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後消費，最高可享20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後消費，最高可享20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 消費享5%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月可建立 100 個專案，每個專案每月包含 100 CU-hrs 用量、1 GB 儲存空間及 5 GB 出口流量，支援最高 2 CU (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元的優惠金 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -66,3 +62,7 @@
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發功能。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 接入。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 新年新會員專屬優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以 $8 美元獲得 Humble Choice 訂閱服務。該方案包含 12 月的《DOOM: The Dar | 免費（價值視使用而定） | 2027-01-05 | 待核實 |
+| [Setapp 7 天免費試用與 AI 額度](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，訂閱 Mac、Mac+iOS 或 Power User 方案可分別獲得 1,000 或 2,000 AI 積分額度； | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，限個人使用。提供有限的 AI 功能試用（如生成文件、自動填充數據庫）、基礎表單、資料庫功能、5 MB 文件上傳限制、512 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 年繳折扣促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式最高可節省 20%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
