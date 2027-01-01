@@ -4947,6 +4947,204 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2027-01-01T06:07:10.855Z",
     "lastVerified": "2027-01-01",
     "risks": "免費方案對檔案上傳大小及總儲存空間有限制，升級付費方案方可解除限制",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T10:05:19.772Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案為每席位每月 $0 的免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$0 per seat / month\nFor individuals to organize personal projects and life.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "copilot-plans-20270101-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Fusion 使用量限時 30% 折扣",
+    "category": "ai",
+    "summary": "Copilot Fusion 使用量享 30% 折扣",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "前往 GitHub Copilot 官方頁面",
+      "選擇並訂閱包含 Copilot Fusion 的方案（如 Pro、Pro+ 或 Max）"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2027-01-01T10:06:52.411Z",
+    "lastVerified": "2027-01-01",
+    "risks": "活動截止後將恢復標準定價",
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T10:05:19.772Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示為限時折扣優惠",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "30% off Copilot Fusion usage until Dec 31. Learn more",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "until Dec 31",
+          "found": true
+        }
+      ],
+      "flags": [
+        "expired"
+      ],
+      "numbersMissing": []
+    }
+  },
+  {
+    "id": "copilot-plans-20270101-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 學生優惠方案",
+    "category": "ai",
+    "summary": "經核實身份的學生可存取 GitHub Copilot 學生方案",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是經核實身份的學生（Verified students）",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "完成學生身份核實"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2027-01-01T10:06:52.411Z",
+    "lastVerified": "2027-01-01",
+    "risks": "需通過 GitHub 的學生資格驗證程序",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T10:05:19.772Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對特定群體（學生）的專屬優惠方案，屬於學生優惠類別。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Verified students have access to the GitHub Copilot Student plan.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 5500,
+      "basis": "ai-estimate",
+      "note": "假設學生方案享有與 Pro 方案相當的價值（每月約 10 美元），一年 12 個月總計約 120 美元，換算成新台幣約 5500 元。",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "azure-free-20270101-1",
+    "sourceId": "azure-free",
+    "name": "Azure 新客戶 12 個月熱門服務免費額度",
+    "category": "vps-cloud",
+    "summary": "新客戶可享 20 多項熱門服務每月免費額度長達 12 個月（例如 750 小時 B1s VM、Azure Container Registry、PostgreSQL/MySQL 資料庫等），並提供 65 項以上永遠免費服務。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "僅限新 Azure 客戶,註冊时需進行信用卡驗證（可能有臨時 $1 授權）,無前期承諾",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 Azure 免費帳戶",
+      "完成身分驗證與信用卡檢查",
+      "使用免費額度內的服務"
+    ],
+    "officialUrl": "https://azure.microsoft.com/free/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Azure 免費帳戶」，待人工核實，提取時間 2027-01-01T10:07:44.363Z",
+    "lastVerified": "2027-01-01",
+    "risks": "超過免費額度或 30 天期限後，若未轉為按需計費帳戶則停止服務,轉為按需計費後將按實際使用量收費,信用卡驗證過程可能產生臨時授權",
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T10:05:19.772Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供給新戶長達12個月的服務免費額度與 $200 額度。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free monthly amounts of 20&#43; popular services for 12 months (new Azure customers only)",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "During the signup verification process, there may be a temporary &#36;1 authorization placed on your card, which will be reversed upon verification.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 6400,
+      "basis": "explicit-amount",
+      "usd": 200,
+      "quote": "&#36;200 credit",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   }
 ]

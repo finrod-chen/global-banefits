@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T08:05:18.326Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T10:05:19.772Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -97,4 +97,7 @@
 | [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以以 8 美元購買 Humble Choice 會員，節省超過 14.99 美元的月費價格。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
 | [Humble Bundle 遊戲與書籍打折促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲和書籍提供即時折扣，例如 ELDEN RING 折扣 35%，Hollow Knight 折扣 50%，Life Is Strang | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用，試用期間包含 1,000 或 2,000 個 AI  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月$0，包含有限的儲存空間、Notion AI 的試用功能（如生成文件、自動填寫資料庫）、基本表單、發布至網頁的基本網站功能、Not | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月$0，包含有限的儲存空間、Notion AI 的試用功能（如生成文件、自動填寫資料庫）、基本表單、發布至網頁的基本網站功能、Not | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Fusion 使用量限時 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 使用量享 30% 折扣 | 免費（價值視使用而定） | 2024-12-31 | 待核實 |
+| [GitHub Copilot 學生優惠方案](https://github.com/features/copilot/plans) | AI 工具 | 經核實身份的學生可存取 GitHub Copilot 學生方案 | 約 TWD 5,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Azure 新客戶 12 個月熱門服務免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶可享 20 多項熱門服務每月免費額度長達 12 個月（例如 750 小時 B1s VM、Azure Container Registr | 約 TWD 6,400（AI 估） | 長期活動 | AI 預審通過 |
