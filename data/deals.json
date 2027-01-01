@@ -4263,7 +4263,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
     "lastVerified": "2027-01-01",
     "risks": "資料庫服務本身有起價費用（$15/月）",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T22:05:18.168Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是管理型資料庫服務（$15/month 起）標準功能中包含的每日備份，屬於常態定價方案的一部分，而非獨立的限時優惠或免費額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free daily backups, automated failover, and more!",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-6",
@@ -4292,7 +4314,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
     "lastVerified": "2027-01-01",
     "risks": "超過每月 1 次檢查次數後需訂閱付費方案",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T22:05:18.168Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是帳戶自帶的免費服務額度，屬於免費額度類的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "One Uptime Check/month included with every account",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 10,
+      "basis": "ai-estimate",
+      "note": "假設每月 1 次檢查的價值極低，保守估算年價值約 10 新台幣（接近零值）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-7",
@@ -4321,7 +4369,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
     "lastVerified": "2027-01-01",
     "risks": "跨數據中心的 VPC Peering 需支付費用（$0.01/GiB）,出站數據傳輸超過配額後需計費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T22:05:18.168Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的是產品的一般定價與常態平台福利，並非限時折扣、試用額度或專屬的推廣優惠活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Create unlimited VPCs at no additional cost. Ingress data transfer to VPCs is free.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-8",
@@ -4350,7 +4420,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
     "lastVerified": "2027-01-01",
     "risks": "若使用進階功能或規模擴大，可能會產生額外費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T22:05:18.168Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示 CSPM 的「Starting at $0 /month」為產品定價，並非限時免費試用或新戶額度，而是常態化的免費起價方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Cloud Security Posture Management (CSPM)\nStarting at\n$0 /month Stay secure without adding complexity\nAgentless by design\nPrioritized findings\nGuided remediation\nUnified visibility",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-9",
@@ -4379,7 +4471,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
     "lastVerified": "2027-01-01",
     "risks": "代碼執行及付費工具將分開計費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T22:05:18.168Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是付費服務 Action Gateway 定價條款中的一項免額外費用功能，而非獨立的限時免費方案或額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "*Tool search included at no charge. Code execution and paid tools billed separately.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "racknerd-specials-20270101-1",
@@ -4409,7 +4523,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2027-01-01T18:06:18.509Z",
     "lastVerified": "2027-01-01",
     "risks": "此优惠仅适用于专属服务器（Dedicated Servers），不适用于页面主要展示的 VPS 特价方案",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T22:05:18.168Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供促銷代碼，可換取特定類型的長期折扣。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "aws-startups-credits-20270101-1",
@@ -4438,7 +4572,31 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2027-01-01T18:06:35.719Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T22:05:18.168Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供給符合資格的創新的公司最高 20 萬美元的額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "20"
+      ]
+    }
   },
   {
     "id": "porkbun-domains-20270101-1",
@@ -4468,7 +4626,43 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T22:05:18.168Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個有明確時間範圍（2027-01-12 至 2027-04-05）的優先註冊權利（Priority Access），屬於限時優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".web is coming. Own a .com? Claim its exact .web match first during Priority Access, January 12 to April 5, 2027.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Own a .com at Porkbun? Its .web match is reserved for you.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Priority Access, January 12 to April 5, 2027",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "此優惠為註冊優先權，並非直接現金折扣。保守估計其價值約等同於一個一般 .web 網域的首年註冊費（雖頁面未直接標明 .web 價格，但基於常見新頂級網域定價或保守估算）。",
+      "confidence": "low"
+    }
   },
   {
     "id": "porkbun-domains-20270101-2",

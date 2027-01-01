@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T20:31:45.818Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T22:05:18.168Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -25,13 +25,13 @@
 | [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費容器註冊表，包含 1 個儲存庫及 500 MiB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費控制平面及免費頻寬配額。 | 約 TWD 168,000（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Managed Databases 免費每日備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | 管理型資料庫服務包含免費每日備份及自動故障轉移。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Uptime Monitoring 免費檢查次數](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Uptime Monitoring 免費檢查次數](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check。 | 約 TWD 10（AI 估） | 長期活動 | AI 預審通過 |
 | [DigitalOcean VPC 免費建立與頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立不限數量的 VPC，數據中心內的 VPC 內頻寬傳輸免費，入站數據傳輸免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Cloud Security Posture Management 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | CSPM 服務起價為 $0/月，提供無代理設計、優先級排序發現及引導修復。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Action Gateway 免費工具搜尋](https://www.digitalocean.com/pricing) | VPS/雲服務 | 工具搜尋功能不收取費用（Tool search included at no charge）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [RackNerd 专属服务器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用优惠码 15OFFDEDI 可在所有专属服务器（Dedicated Servers）上享受 15% 的终身折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 专属服务器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用优惠码 15OFFDEDI 可在所有专属服务器（Dedicated Servers）上享受 15% 的终身折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創新的公司可獲得最高 20 萬美元的 AWS 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .web 優先權限時註冊活動](https://porkbun.com/products/domains) | VPS/雲服務 | .com 網域持有者可優先註冊對應的 .web 網域，優先權通道於 2027 年 1 月 12 日開啟，持續至 2027 年 4 月 5 日 | 免費（價值視使用而定） | 2027-04-05 | 待核實 |
+| [Porkbun .web 優先權限時註冊活動](https://porkbun.com/products/domains) | VPS/雲服務 | .com 網域持有者可優先註冊對應的 .web 網域，優先權通道於 2027 年 1 月 12 日開啟，持續至 2027 年 4 月 5 日 | 約 TWD 1,500（AI 估） | 2027-04-05 | AI 預審通過 |
 | [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域後綴提供首年優惠價，例如 .xyz 首年 $2.04（原價 $14.21）、.tech 首年 $6.99（原價 $50.98）、.i | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun .au 與 .ca 網域促銷](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域註冊與續約促銷價 $7.84（原價 $12.67）；.ca 網域註冊促銷價 $8.55（原價 $11.12）、續約促銷價 $9. | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun .bh、.bid 網域促銷](https://porkbun.com/products/domains) | VPS/雲服務 | .bh 網域註冊與續約促銷價 $39.78（原價 $65.31），轉入促銷價 $26.71（原價 $52.25）；.bid 網域註冊促銷價  | 免費（價值視使用而定） | 長期活動 | 待核實 |
