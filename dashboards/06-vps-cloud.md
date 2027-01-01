@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T14:05:19.458Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T16:05:33.628Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -11,8 +11,6 @@
 | [Azure 免費帳戶 30 天免費額度與 $200 贈額](https://azure.microsoft.com/free/) | VPS/雲服務 | 新戶可享 20+ 種熱門服務 12 個月免費額度、65+ 種服務永遠免費，以及 $200 額度供 30 天內使用 Azure 服務。 | 約 TWD 6,400 | 長期活動 | 已核實 |
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費使用 Neon Lakebase Postgres，包含 100 個專案、每個專案每月 100 CU-hrs 運算資源、每個專案 1 G | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 創投企業特別方案](https://neon.com/pricing) | VPS/雲服務 | 針對早期創投企業（Early-stage startups）提供最高 10 萬美元（$100k）的代幣/點數獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、無限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務每個月前 100 GiB 的出站頻寬是免費的，且 Kubernetes 叢集的控制平面（control plane | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Functions 免費執行額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月前 90,000 GiB-seconds 的 Functions 執行時間是免費的，且函式調用（invocations）不另外收費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -35,5 +33,7 @@
 | [Cloudflare SASE 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 50 人以下團隊或企業概念驗證測試，永久免費（$0 forever）。包含最多 24 小時的標準日誌保留、社群論壇與 Discord  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求、每次 10 ms CPU 時間。超過部分需付費（$0.30 / 百萬請求，$0.02 / 百萬 CPU ms） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路傳出流量（北美/歐洲 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求、13,000 GB-s 持續時間、50M SQL 讀取、100K SQL 寫入、5 GB SQL 儲存資料、1 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求、13,000 GB-s 持續時間、50M SQL 讀取、100K SQL 寫入、5 GB SQL 儲存資料、1 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB-month 標準儲存空間、100 萬次 Class A 操作、1,000 萬次 Class B 操作。R2 不收取流出 | 約 TWD 1,362（AI 估） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月可建立 100 個專案，每個專案每月包含 100 CU-hrs 用量、1 GB 儲存空間及 5 GB 出口流量，支援最高 2 CU (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元的優惠金 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

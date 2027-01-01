@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T14:05:19.458Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T16:05:33.628Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -42,20 +42,6 @@
 | [Gate Stocks Activities 股票交易空投](https://www.gate.com/announcements) | Crypto | 交易熱門股票以解鎖豐厚空投獎勵 | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費使用 Neon Lakebase Postgres，包含 100 個專案、每個專案每月 100 CU-hrs 運算資源、每個專案 1 G | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 創投企業特別方案](https://neon.com/pricing) | VPS/雲服務 | 針對早期創投企業（Early-stage startups）提供最高 10 萬美元（$100k）的代幣/點數獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [玉山 歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可參與抽獎，獎項包含 NS2、DYSON 吹風機、Marshall 喇叭等好禮。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [玉山 2027迎新購物節](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間內刷玉山卡開啟新年購物計畫，頁面未列出具体折扣回饋比例或金額。 | 免費（價值視使用而定） | 2027-01-31 | AI 預審通過 |
-| [玉山 出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高可獲得 10,000 點玉山 e point 回饋。 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
-| [玉山 繳學費優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄可享最高 6 期 0 利率；或持玉山世界卡繳學費最高享 0.5% 玉山 e point 回饋且無上限。 | 約 TWD 3,000（AI 估） | 長期活動 | AI 預審通過 |
-| [玉山 環球賞啟用優惠](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後，享受最高 20% 現金回饋。 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
-| [玉山 玉山卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山卡綁定全支付後，消費可享 5% 全點回饋。 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
-| [Gate 新用戶獎勵活動](https://www.gate.com/announcements) | Crypto | 首次期貨交易獲得 2 USDT，總計最高可得 312 USDT。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 參與活動可解鎖 500,000 USDT 獎池，單人最高可賺取 81,200 USDT。 | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate VIP 期貨精英挑戰賽](https://www.gate.com/announcements) | Crypto | 分發 50,000 USDT 現金獎勵，針對過去表現卓越的用戶進行年終慶祝活動。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Gate Live 新主播啟動禮](https://www.gate.com/announcements) | Crypto | 新主播可贏取最高 100 USDT 獎勵，並享受限時推薦加成。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Square 新創作者獎勵](https://www.gate.com/announcements) | Crypto | 發布第一篇文章可获得 10 USDT，總計最高可賺取 50 USDT。 | 約 TWD 1,600（AI 估） | 長期活動 | 待核實 |
-| [Gate 註冊獎金活動](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 約 TWD 408,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、無限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務每個月前 100 GiB 的出站頻寬是免費的，且 Kubernetes 叢集的控制平面（control plane | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Functions 免費執行額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月前 90,000 GiB-seconds 的 Functions 執行時間是免費的，且函式調用（invocations）不另外收費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -85,16 +71,35 @@
 | [Cloudflare SASE 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 提供 50 人以下團隊或企業概念驗證測試，永久免費（$0 forever）。包含最多 24 小時的標準日誌保留、社群論壇與 Discord  | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求、每次 10 ms CPU 時間。超過部分需付費（$0.30 / 百萬請求，$0.02 / 百萬 CPU ms） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路傳出流量（北美/歐洲 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求、13,000 GB-s 持續時間、50M SQL 讀取、100K SQL 寫入、5 GB SQL 儲存資料、1 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求、13,000 GB-s 持續時間、50M SQL 讀取、100K SQL 寫入、5 GB SQL 儲存資料、1 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB-month 標準儲存空間、100 萬次 Class A 操作、1,000 萬次 Class B 操作。R2 不收取流出 | 約 TWD 1,362（AI 估） | 長期活動 | 待核實 |
 | [Name.com 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 可免費建立專案所使用的特定網域，支援超過 25 種網域延伸（如 .live, .studio, .software, .app, .dev  | 約 TWD 500（AI 估） | 長期活動 | AI 預審通過 |
 | [Namecheap .me 網域註冊](https://education.github.com/pack) | 軟體/數位服務 | 1 年的 .me 網域註冊優惠。 | 約 TWD 350（AI 估） | 長期活動 | AI 預審通過 |
 | [Namecheap SSL 憑證](https://education.github.com/pack) | 軟體/數位服務 | 1 年免費的 SSL 憑證。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft Azure 學生雲服務與代金券](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 種以上的 Microsoft Azure 雲端服務，並提供 $100 的 Azure 代金券。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 1 年免費的標準 .TECH 網域。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間可免費使用 GitHub Pro。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft 365 學生生產力工具](https://education.github.com/pack) | 軟體/數位服務 | 學生可免費或享受折扣存取具備 AI 功能的生產力應用程式（如 Word, Excel, PowerPoint）、1TB 雲端儲存空間以及進階 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Notion Education 方案（包含 Plus 方案所有功能、增强的分享與協作功能、更長的頁面歷史）並額外提供額外的 AI 回 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 每月代金券](https://education.github.com/pack) | 軟體/數位服務 | 每個月 $13 美元（USD）的代金券，持續 24 個月。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Student](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼自動完成功能，包含 GitHub AI Credits 額度，以及僅透過自動模型選擇可用的有限聊天和代理使用量。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 學生雲服務與代金券](https://education.github.com/pack) | 軟體/數位服務 | 免費存取 25 種以上的 Microsoft Azure 雲端服務，並提供 $100 的 Azure 代金券。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [.TECH 免費網域](https://education.github.com/pack) | 軟體/數位服務 | 1 年免費的標準 .TECH 網域。 | 約 TWD 800（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Pro 學生免費方案](https://education.github.com/pack) | 軟體/數位服務 | 在學期間可免費使用 GitHub Pro。 | 約 TWD 1,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Microsoft 365 學生生產力工具](https://education.github.com/pack) | 軟體/數位服務 | 學生可免費或享受折扣存取具備 AI 功能的生產力應用程式（如 Word, Excel, PowerPoint）、1TB 雲端儲存空間以及進階 | 約 TWD 32（AI 估） | 長期活動 | AI 預審通過 |
+| [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Notion Education 方案（包含 Plus 方案所有功能、增强的分享與協作功能、更長的頁面歷史）並額外提供額外的 AI 回 | 約 TWD 3,600（AI 估） | 長期活動 | AI 預審通過 |
+| [Heroku 每月代金券](https://education.github.com/pack) | 軟體/數位服務 | 每個月 $13 美元（USD）的代金券，持續 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Student](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼自動完成功能，包含 GitHub AI Credits 額度，以及僅透過自動模型選擇可用的有限聊天和代理使用量。 | 約 TWD 7,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Gemini 學生免費方案（1年 Google AI Pro）](https://gemini.google/students/) | AI 工具 | 免費獲得 1 年的 Google AI Pro 學生方案，包含：4 倍更高的 Gemini 使用上限、5 TB 儲存空間、Gemini Sp | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 新用戶期貨交易獎勵](https://www.gate.com/announcements) | Crypto | 首次期貨交易獲得 2 USDT，總計最高可獲得 312 USDT 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD 金季活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎勵池，最高可賺取 81,200 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 2026 VIP 期貨精英挑戰](https://www.gate.com/announcements) | Crypto | 年末慶祝活動，分享 50,000 USDT 現金獎勵，針對過去表現頂尖的參與者。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Trenches 7 天簽到衝刺活動](https://www.gate.com/announcements) | Crypto | 新年每日簽到，分享 20,000 USDT 三倍獎勵池。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Live 新星選拔活動](https://www.gate.com/announcements) | Crypto | 每週解鎖獨家禮物。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Live 新主播啟動禮包](https://www.gate.com/announcements) | Crypto | 贏取最高 100 USDT 獎勵及限時推薦加成。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 全球主播成長計劃](https://www.gate.com/announcements) | Crypto | 每週保證獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Square 發文獲獎勵活動](https://www.gate.com/announcements) | Crypto | 發文每週贏現金。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Square 新創作者獎勵](https://www.gate.com/announcements) | Crypto | 首次發文獲得 10 USDT，最高可賺取 50 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Live 挖矿計劃獎金](https://www.gate.com/announcements) | Crypto | 12 月 21 日至 12 月 27 日期間的金獎金發放。 | 免費（價值視使用而定） | 2026-12-27 | 待核實 |
+| [Gate 註冊獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 10,000+ USDT 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡 歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即參與抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡 2027迎新購物節](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費可享購物優惠 | 免費（價值視使用而定） | 2027-01-31 | 待核實 |
+| [玉山信用卡 出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費最高可享玉山e point 10,000點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山信用卡 繳學費 就愛刷玉山信用卡](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率，或持玉山世界卡繳學費最高享0.5%玉山e point回饋無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後消費，最高可享20%現金回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [玉山卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 消費享5%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月可建立 100 個專案，每個專案每月包含 100 CU-hrs 用量、1 GB 儲存空間及 5 GB 出口流量，支援最高 2 CU (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元的優惠金 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
