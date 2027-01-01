@@ -1938,996 +1938,6 @@
     }
   },
   {
-    "id": "digitalocean-pricing-20270101-1",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Kubernetes 免費控制平面與頻寬額度",
-    "category": "vps-cloud",
-    "summary": "Kubernetes 服務每個月前 100 GiB 的出站頻寬是免費的，且 Kubernetes 叢集的控制平面（control plane）是免費的。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 DigitalOcean 帳號",
-      "使用 Kubernetes 產品"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
-    "lastVerified": "2027-01-01",
-    "risks": "超過每月 100 GiB 的頻寬額度後會產生費用",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-01T06:05:17.867Z",
-      "model": "agnes-3.0-flash",
-      "kind": "unclear",
-      "kindReason": "頁面僅提供常態定價資訊，未標註為限時優惠或新戶專屬額度。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Simple, managed Kubernetes built for scale\nFree control plane, free bandwidth allowance, and more",
-          "found": true
-        }
-      ],
-      "flags": [
-        "kind-unclear"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20270101-2",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Functions 免費執行額度",
-    "category": "vps-cloud",
-    "summary": "每月前 90,000 GiB-seconds 的 Functions 執行時間是免費的，且函式調用（invocations）不另外收費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 DigitalOcean 帳號",
-      "使用 Functions 產品"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
-    "lastVerified": "2027-01-01",
-    "risks": "超過每月 90,000 GiB-seconds 額度後會產生費用",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-01T06:05:17.867Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是產品定價頁面列出的常態免費額度（Included Quota），而非限時或新戶專屬的優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Use 90,000 GiB-seconds per month for free with DigitalOcean Functions. There are no additional charges for function invocations",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20270101-3",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean App Platform 免費方案",
-    "category": "vps-cloud",
-    "summary": "App Platform 提供每個月 $0 起跳的方案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 DigitalOcean 帳號",
-      "使用 App Platform 產品"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T06:05:17.867Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示 App Platform 的起始定價為每月 $0，屬於免費方案或額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Starting at\n$0 /month Simple, fully-managed infrastructure solution",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20270101-4",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Container Registry 免費儲存",
-    "category": "vps-cloud",
-    "summary": "Container Registry 提供 1 個 repository 和 500 MiB 儲存空間的免費方案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 DigitalOcean 帳號",
-      "使用 Container Registry 產品"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T06:05:17.867Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確列出 Container Registry 包含免費的 1 個 repository 與 500 MiB 儲存空間，屬於免費方案或額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free container registry with 1 repository and 500 MiB storage",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20270101-5",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Droplets 免費出站頻寬",
-    "category": "vps-cloud",
-    "summary": "Droplets 包含每個月 500 GiB 起的免費出站資料傳輸（outbound data transfer）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 DigitalOcean 帳號",
-      "租用 Droplet 虛擬機器"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
-    "lastVerified": "2027-01-01",
-    "risks": "超過包含的 500 GiB 額度後，過量費用為 $0.01 / GiB",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-01T06:05:17.867Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是產品常態定價包含的免費流量額度，非限時或新戶專屬的促銷。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Droplets include free outbound data transfer, starting at 500 GiB / mo",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3000,
-      "basis": "ai-estimate",
-      "note": "每月至少 500 GiB 免費出站頻寬，假設全用盡，超量部分按 $0.01/GiB 計算，每月價值約 $5，一年約 $60，換算成新台幣約 1800 元；考慮到部分使用者可能需求較高，保守估算為 3000 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20270101-6",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean VPC 免費建立與內網傳輸",
-    "category": "vps-cloud",
-    "summary": "建立 VPC 不另外收費，同一資料中心內及跨 VPC 的資料傳輸是免費的，進入 VPC 的資料傳輸也是免費的。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 DigitalOcean 帳號",
-      "建立 VPC"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
-    "lastVerified": "2027-01-01",
-    "risks": "跨資料中心的 VPC Peering 費用為 $0.01/GiB",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T06:05:17.867Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供免費建立 VPC 及特定情境下的免費數據傳輸權益，屬於常態性的免費方案/額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Create unlimited VPCs at no additional cost.\nIngress data transfer to VPCs is free. Egress data transfer from VPCs to the internet counts against bandwidth quotas.\nIntra-datacenter VPC peering is free. Inter-datacenter VPC peering is $0.01/",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20270101-7",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean 免費 DNS 與防火牆",
-    "category": "vps-cloud",
-    "summary": "提供免費的 DNS 管理功能與免費的雲端防火牆。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 DigitalOcean 帳號",
-      "啟用 DNS 或防火牆功能"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-01T06:05:17.867Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出這些為平台內建或標準方案中包含的功能，並非限時的推廣活動或一次性優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free DNS management\nFree cloud firewalls",
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20270101-8",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean 免費保留 IP",
-    "category": "vps-cloud",
-    "summary": "當保留 IP 指派給 Droplet 時是免費的。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須指派給 Droplet",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 DigitalOcean 帳號",
-      "申請保留 IP 並指派給 Droplet"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
-    "lastVerified": "2027-01-01",
-    "risks": "若未指派給 Droplet，保留 IP 可能產生費用",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-01T07:40:51.518Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是一般雲服務的常態定價規則，說明特定條件下不收取費用，並非限時優惠或新戶獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free Reserved IPs when assigned to a Droplet",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "when assigned to a Droplet",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20270101-9",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Databases 免費每日備份",
-    "category": "vps-cloud",
-    "summary": "Managed Databases 提供免費的每日備份與自動故障轉移。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 DigitalOcean 帳號",
-      "租用 Managed Database"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-01T07:40:51.518Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是 Managed Databases 服務標準定價中包含的常態功能特性，而非限時優惠或特定試用額度。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free daily backups, automated failover, and more!",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "digitalocean-pricing-20270101-10",
-    "sourceId": "digitalocean-pricing",
-    "name": "DigitalOcean Uptime Monitoring 免費檢查次數",
-    "category": "vps-cloud",
-    "summary": "每個帳號每月包含 1 次免費的 Uptime Check。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "建立 DigitalOcean 帳號",
-      "使用 Uptime Monitoring 服務"
-    ],
-    "officialUrl": "https://www.digitalocean.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
-    "lastVerified": "2027-01-01",
-    "risks": "超過每月 1 次檢查後會產生費用",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-01T07:40:51.518Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是產品標準定價中包含的常態免費額度，而非限時優惠或新戶專屬獎勵。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "One Uptime Check/month included with every account",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "racknerd-specials-20270101-1",
-    "sourceId": "racknerd-specials",
-    "name": "RackNerd 專屬伺服器 15% 優惠碼",
-    "category": "vps-cloud",
-    "summary": "使用優惠碼 15OFFDEDI 可享所有專屬伺服器（Dedicated Servers）終身 15% 折扣。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需使用指定的優惠碼 15OFFDEDI，僅適用於專屬伺服器產品。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "選擇專屬伺服器方案",
-      "輸入優惠碼 15OFFDEDI",
-      "完成訂購"
-    ],
-    "officialUrl": "https://www.racknerd.com/specials/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2027-01-01T04:06:36.516Z",
-    "lastVerified": "2027-01-01",
-    "risks": "僅適用於專屬伺服器，不適用於 VPS 或其他產品。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T07:40:51.518Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面文字明確標示這是一個使用特定優惠碼可享折扣的活動。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 7150,
-      "basis": "ai-estimate",
-      "note": "保守估算：頁面未提供專屬伺服器的價格。假設最便宜的專屬伺服器月費約為 50 美元，15% 折扣為 7.5 美元，一年為 90 美元。以 79.5 台幣換 1 美元換算，約為 7155 新台幣，取整為 7150。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "aws-startups-credits-20270101-1",
-    "sourceId": "aws-startups-credits",
-    "name": "AWS Activate Credits 新創額度",
-    "category": "vps-cloud",
-    "summary": "符合資格的創科企業最高可獲 $200,000 的 AWS 使用額度",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需為符合資格的創科企業（Eligible Startups）",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "Access Activate"
-    ],
-    "officialUrl": "https://aws.amazon.com/startups/credits/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2027-01-01T04:06:53.611Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-01T07:40:51.518Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供給符合資格的創科企業最高 20 萬美元的雲端使用額度。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Up to $200K for Eligible Startups",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "for Eligible Startups",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "200000"
-      ]
-    }
-  },
-  {
-    "id": "porkbun-domains-20270101-1",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 WHOIS 隱私保護",
-    "category": "vps-cloud",
-    "summary": "免費提供 WHOIS 隱私保護。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊或續約網域"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T04:07:12.162Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T07:40:51.518Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面將「Free WHOIS Privacy」列於免費服務項目中，屬於常態性的免費福利。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free WHOIS Privacy",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 300,
-      "basis": "ai-estimate",
-      "note": "一般付費WHOIS隱私保護服務每年約10-20美元，保守估計其市場價值換算成新臺幣約為300元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "porkbun-domains-20270101-2",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 SSL 憑證",
-    "category": "vps-cloud",
-    "summary": "免費提供 SSL 憑證。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊或續約網域"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T04:07:12.162Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-01T07:40:51.518Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面列出的「Free SSL Certificates」屬於一般常態的網域與託管功能服務，而非限時優惠或促銷折扣。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free SSL Certificates",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20270101-3",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 URL 轉發",
-    "category": "vps-cloud",
-    "summary": "免費提供 URL 轉發。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊或續約網域"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T04:07:12.162Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T08:05:18.326Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示該服務為免費提供，屬於免費方案。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free URL Forwarding",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20270101-4",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun 免費 API 與 MCP",
-    "category": "vps-cloud",
-    "summary": "免費提供 API 與 MCP。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊或續約網域"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T04:07:12.162Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T08:05:18.326Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示提供免費的API與MCP服務。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free API & MCP",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "porkbun-domains-20270101-5",
-    "sourceId": "porkbun-domains",
-    "name": "Porkbun .web 優先存取活動",
-    "category": "vps-cloud",
-    "summary": ".com 持有者可優先註冊相同的 .web 網域。優先存取期間為 2027 年 1 月 12 日至 2027 年 4 月 5 日。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須持有 .com 網域。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2027-01-12",
-    "endDate": "2027-04-05",
-    "ongoing": false,
-    "steps": [
-      "持有 .com 網域",
-      "在優先存取期間登錄以查看並註冊匹配的 .web 網域"
-    ],
-    "officialUrl": "https://porkbun.com/products/domains",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T04:07:12.162Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T08:05:18.326Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是提供特定持有者（.com持有者）在限定期間內優先註冊新網域後綴（.web）的專屬權益活動。",
-      "passed": true,
-      "coverage": {
-        "found": 3,
-        "total": 3
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": ".web is coming. Own a .com? Claim its exact .web match first during Priority Access, January 12 to April 5, 2027.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Own a .com at Porkbun? Its .web match is reserved for you.",
-          "found": true
-        },
-        {
-          "field": "endDate",
-          "quote": ".web is coming. Own a .com? Claim its exact .web match first during Priority Access, January 12 to April 5, 2027.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gog-free-games-20270101-1",
-    "sourceId": "gog-free-games",
-    "name": "GOG 免費遊戲",
-    "category": "software",
-    "summary": "提供價格範圍為 0,0 的遊戲，可免費擁有與下載。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "瀏覽 GOG 免費遊戲頁面",
-      "將遊戲加入願望清單或直接擁有"
-    ],
-    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2027-01-01T04:07:33.646Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T08:05:18.326Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面標示價格範圍為 0,0，且提供免費擁有與下載遊戲。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "OWNED -{{ gamesProduct.price.discountPercentage }}% -{{ gamesProduct.price.omnibus.lowestDiscountPercentage }}% FREE $ Lowest price: $",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "gog-free-games-20270101-2",
-    "sourceId": "gog-free-games",
-    "name": "GOG 新戶 Welcome Offer",
-    "category": "software",
-    "summary": "新用戶歡迎優惠，提供限定時間的特殊交易，具體折扣比例與商品需依動態內容顯示。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊頁面中的 Browse the deals 連結"
-    ],
-    "officialUrl": "https://www.gog.com/en/games?priceRange=0,0",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2027-01-01T04:07:33.646Z",
-    "lastVerified": "2027-01-01",
-    "risks": "優惠具有時效性，需計時器歸零前完成",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T08:05:18.326Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確標示為新戶>Welcome Offer>，並宣稱提供>special limited-time deals<，符合新戶獎勵與限時折扣特徵。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Don’t miss your Welcome Offer! Start your game collection with these special limited-time deals!",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
     "id": "humble-bundle-20270101-1",
     "sourceId": "humble-bundle",
     "name": "Humble Bundle 新年新會員優惠",
@@ -4163,7 +3173,50 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gemini 學生方案」，待人工核實，提取時間 2027-01-01T14:07:31.270Z",
     "lastVerified": "2027-01-01",
     "risks": "除非在試用期結束前取消，否則 Google AI Pro 將自動以每月 19.99 美元扣款；資格需每年重新驗證，否則可能失去存取權。",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T18:05:15.502Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供給符合資格學生的免費 1 年 AI Pro 訂閱方案，屬於學生優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 4
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "And with the free student plan, you can even unlock 4x higher usage limits in Gemini, more storage (5 TB), Gemini Spark, and Gemini Omni for 1 year.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "The free Google AI Pro student offer is available to eligible U.S. college students ages 18+. Both new users and students whose 2025 AI Pro trial has expired can qualify. Eligibility must be verified each year to maintain access. ... Valid ",
+          "found": false
+        },
+        {
+          "field": "endDate",
+          "quote": "Redeem until December 31, 2026.",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "The free Google AI Pro student offer is available to eligible U.S. college students ages 18+.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 15000,
+      "basis": "ai-estimate",
+      "note": "保守估算每年價值：標準訂閱費 $19.99/月 x 12 個月約為 $240 美元，換算成新台幣約 7,500 元；加上 5TB 額外儲存空間與 4 倍使用上限等附加價值，總估價約 15,000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "gate-announce-20270101-1",
@@ -4192,7 +3245,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2027-01-01T16:06:48.995Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T18:05:15.502Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是針對新用戶的首次期貨交易現金獎勵活動，屬於新戶獎勵。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "New User Rewards: 2 USDT for Your First Futures Trade, Up to 312 USDT in Total",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "New User Rewards: 2 USDT for Your First Futures Trade, Up to 312 USDT in Total",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 9984,
+      "basis": "explicit-amount",
+      "usd": 312,
+      "quote": "New User Rewards: 2 USDT for Your First Futures Trade, Up to 312 USDT in Total",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20270101-2",
@@ -4220,7 +3306,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2027-01-01T16:06:48.995Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T18:05:15.502Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示這是一個限時的 CFD 活動，提供總額 500,000 USDT 的獎勵池。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "CFD Golden Season: Unlock 500,000 USDT, Earn Up to 81,200 USDT",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20270101-3",
@@ -4248,7 +3354,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2027-01-01T16:06:48.995Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T18:05:15.502Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個提供大量現金獎勵的限時活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "2026 VIP Futures Elite Challenge Year-End Celebration: Share 50,000 USDT in Cash, Past Top Performer...",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Past Top Performer...",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1600000,
+      "basis": "explicit-amount",
+      "usd": 50000,
+      "quote": "50,000 USDT in Cash",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20270101-4",
@@ -4276,7 +3415,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2027-01-01T16:06:48.995Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T18:05:15.502Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "這是一個簽到賺取 USDT 獎勵池的活動，屬於限時獎勵性質。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Trenches 7-Day Check-in Sprint Phase 9: New Year Daily Check-ins, Share 20,000 USDT in Triple Reward...",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "New Year Daily Check-ins",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 640000,
+      "basis": "explicit-amount",
+      "usd": 20000,
+      "quote": "Share 20,000 USDT in Triple Reward...",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20270101-5",
@@ -4304,7 +3476,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2027-01-01T16:06:48.995Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T18:05:15.502Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該項目被列於 Announcements 下的 Activities 與 Live 類別中，涉及每週解鎖禮物，屬於獎勵性質的活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Live Rising Star Selection: Unlock Exclusive Gifts Every Week",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20270101-6",
@@ -4332,7 +3531,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2027-01-01T16:06:48.995Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T18:05:15.502Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對新加入的主播提供啟動獎勵與限時加成，屬於新戶或特定對象獎勵活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Gate Live New Streamer Launch Gift: Win Up to 100 USDT & Limited-Time Referral Boost",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Gate Live New Streamer Launch Gift",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 3200,
+      "basis": "explicit-amount",
+      "usd": 100,
+      "quote": "Win Up to 100 USDT",
+      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
+      "confidence": "high"
+    }
   },
   {
     "id": "gate-announce-20270101-7",
@@ -4360,7 +3592,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2027-01-01T16:06:48.995Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T18:05:15.502Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標題提及「Global Streamer Growth Program」並承諾「Guaranteed Reward」，屬於活動獎勵性質。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Guaranteed Reward",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gate-announce-20270101-8",
@@ -4412,34 +3671,6 @@
     "steps": [
       "註冊 Gate Square 創作者",
       "完成首次發文"
-    ],
-    "officialUrl": "https://www.gate.com/announcements",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2027-01-01T16:06:48.995Z",
-    "lastVerified": "2027-01-01",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
-  },
-  {
-    "id": "gate-announce-20270101-10",
-    "sourceId": "gate-announce",
-    "name": "Gate Live 挖矿計劃獎金",
-    "category": "crypto",
-    "summary": "12 月 21 日至 12 月 27 日期間的金獎金發放。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "參與 Gate Live 挖矿計劃",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": "2026-12-21",
-    "endDate": "2026-12-27",
-    "ongoing": false,
-    "steps": [
-      "參與挖矿計劃並滿足獎金分配條件"
     ],
     "officialUrl": "https://www.gate.com/announcements",
     "source": "LLM 自動提取（agnes-3.0-flash）自「Gate 官方公告」，待人工核實，提取時間 2027-01-01T16:06:48.995Z",
@@ -4693,6 +3924,583 @@
     ],
     "officialUrl": "https://neon.com/pricing",
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2027-01-01T16:07:41.829Z",
+    "lastVerified": "2027-01-01",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20270101-1",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Droplets 免費出站頻寬",
+    "category": "vps-cloud",
+    "summary": "Droplets 包含免費出站數據傳輸，起訖點為每月 500 GiB。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "建立 Droplet 虛擬機器"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
+    "lastVerified": "2027-01-01",
+    "risks": "超出 500 GiB 的出站流量將依每 GiB $0.01 計費",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20270101-2",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Functions 免費額度",
+    "category": "vps-cloud",
+    "summary": "每月可免費使用 90,000 GiB-seconds，不額外收取函數調用費用。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "部署 Functions 無伺服器應用"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
+    "lastVerified": "2027-01-01",
+    "risks": "超過免費額度的使用將依據用量計費",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20270101-3",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Container Registry 免費方案",
+    "category": "vps-cloud",
+    "summary": "免費容器註冊表，包含 1 個儲存庫及 500 MiB 儲存空間。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "啟用 Container Registry 服務"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
+    "lastVerified": "2027-01-01",
+    "risks": "超出 1 個儲存庫或 500 MiB 儲存空間後可能產生費用",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20270101-4",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Kubernetes 免費控制平面",
+    "category": "vps-cloud",
+    "summary": "Kubernetes 服務提供免費控制平面及免費頻寬配額。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "建立 Managed Kubernetes 叢集"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
+    "lastVerified": "2027-01-01",
+    "risks": "基礎節點費用仍需支付（起價 $12/月）",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20270101-5",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Managed Databases 免費每日備份",
+    "category": "vps-cloud",
+    "summary": "管理型資料庫服務包含免費每日備份及自動故障轉移。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "建立 Managed Database 叢集"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
+    "lastVerified": "2027-01-01",
+    "risks": "資料庫服務本身有起價費用（$15/月）",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20270101-6",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Uptime Monitoring 免費檢查次數",
+    "category": "vps-cloud",
+    "summary": "每個帳戶每月包含 1 次 Uptime Check。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "設定 Uptime Monitoring"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
+    "lastVerified": "2027-01-01",
+    "risks": "超過每月 1 次檢查次數後需訂閱付費方案",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20270101-7",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean VPC 免費建立與頻寬",
+    "category": "vps-cloud",
+    "summary": "可免費建立不限數量的 VPC，數據中心內的 VPC 內頻寬傳輸免費，入站數據傳輸免費。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "在控制台中建立 VPC"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
+    "lastVerified": "2027-01-01",
+    "risks": "跨數據中心的 VPC Peering 需支付費用（$0.01/GiB）,出站數據傳輸超過配額後需計費",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20270101-8",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Cloud Security Posture Management 免費方案",
+    "category": "vps-cloud",
+    "summary": "CSPM 服務起價為 $0/月，提供無代理設計、優先級排序發現及引導修復。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "啟用 CSPM 服務"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
+    "lastVerified": "2027-01-01",
+    "risks": "若使用進階功能或規模擴大，可能會產生額外費用",
+    "status": "pending"
+  },
+  {
+    "id": "digitalocean-pricing-20270101-9",
+    "sourceId": "digitalocean-pricing",
+    "name": "DigitalOcean Action Gateway 免費工具搜尋",
+    "category": "vps-cloud",
+    "summary": "工具搜尋功能不收取費用（Tool search included at no charge）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊 DigitalOcean 帳戶",
+      "使用 Action Gateway 服務"
+    ],
+    "officialUrl": "https://www.digitalocean.com/pricing",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
+    "lastVerified": "2027-01-01",
+    "risks": "代碼執行及付費工具將分開計費",
+    "status": "pending"
+  },
+  {
+    "id": "racknerd-specials-20270101-1",
+    "sourceId": "racknerd-specials",
+    "name": "RackNerd 专属服务器 15% 永久折扣",
+    "category": "vps-cloud",
+    "summary": "使用优惠码 15OFFDEDI 可在所有专属服务器（Dedicated Servers）上享受 15% 的终身折扣。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "选择 RackNerd 专属服务器方案",
+      "在结账或账户设置中输入优惠码 15OFFDEDI",
+      "完成订单以应用 15% 折扣"
+    ],
+    "officialUrl": "https://www.racknerd.com/specials/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2027-01-01T18:06:18.509Z",
+    "lastVerified": "2027-01-01",
+    "risks": "此优惠仅适用于专属服务器（Dedicated Servers），不适用于页面主要展示的 VPS 特价方案",
+    "status": "pending"
+  },
+  {
+    "id": "aws-startups-credits-20270101-1",
+    "sourceId": "aws-startups-credits",
+    "name": "AWS Activate 新創額度",
+    "category": "vps-cloud",
+    "summary": "符合資格的創新的公司可獲得最高 20 萬美元的 AWS 額度。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "點擊「Access Activate」進入管理後台",
+      "確認並申請符合資格的 AWS Activate 額度"
+    ],
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2027-01-01T18:06:35.719Z",
+    "lastVerified": "2027-01-01",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20270101-1",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun .web 優先權限時註冊活動",
+    "category": "vps-cloud",
+    "summary": ".com 網域持有者可優先註冊對應的 .web 網域，優先權通道於 2027 年 1 月 12 日開啟，持續至 2027 年 4 月 5 日。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須擁有 .com 網域",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": "2027-01-12",
+    "endDate": "2027-04-05",
+    "ongoing": false,
+    "steps": [
+      "登入帳戶",
+      "查看 .web 匹配網域",
+      "在優先權期間內註冊"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
+    "lastVerified": "2027-01-01",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20270101-2",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 網域首年促銷",
+    "category": "vps-cloud",
+    "summary": "多種網域後綴提供首年優惠價，例如 .xyz 首年 $2.04（原價 $14.21）、.tech 首年 $6.99（原價 $50.98）、.io 首年 $28.12（原價 $51.80）、.online 首年 $1.96（原價 $28.84）、.rich 首年 $78.99（原價 $1,804.02）等。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇網域後綴",
+      "購買首年網域註冊"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
+    "lastVerified": "2027-01-01",
+    "risks": "僅首年享有優惠價，第二年續約時恢復原價或常態價格",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20270101-3",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun .au 與 .ca 網域促銷",
+    "category": "vps-cloud",
+    "summary": ".au 網域註冊與續約促銷價 $7.84（原價 $12.67）；.ca 網域註冊促銷價 $8.55（原價 $11.12）、續約促銷價 $9.04（原價 $11.62）、轉入促銷價 $8.98（原價 $11.56）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "澳洲 (au)、加拿大 (ca)"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 .au 或 .ca 網域",
+      "完成註冊、續約或轉入手續"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
+    "lastVerified": "2027-01-01",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20270101-4",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun .bh、.bid 網域促銷",
+    "category": "vps-cloud",
+    "summary": ".bh 網域註冊與續約促銷價 $39.78（原價 $65.31），轉入促銷價 $26.71（原價 $52.25）；.bid 網域註冊促銷價 $4.61（原價 $21.09）、續約促銷價 $5.64（原價 $21.09）、轉入促銷價 $4.61（原價 $21.09）。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "選擇 .bh 或 .bid 網域",
+      "完成註冊、續約或轉入手續"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
+    "lastVerified": "2027-01-01",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20270101-5",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun .airforce 網域轉入促銷",
+    "category": "vps-cloud",
+    "summary": ".airforce 網域轉入促銷價 $91.26（原價 $92.17），僅限 10 個使用者。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "限制 10 個使用者",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "轉入 .airforce 網域"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
+    "lastVerified": "2027-01-01",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20270101-6",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 WHOIS 隱私保護",
+    "category": "vps-cloud",
+    "summary": "提供免費的 WHOIS 隱私保護功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊網域後啟用隱私保護"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
+    "lastVerified": "2027-01-01",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20270101-7",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 SSL 憑證",
+    "category": "vps-cloud",
+    "summary": "提供免費的 SSL 憑證。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊網域後申請 SSL 憑證"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
+    "lastVerified": "2027-01-01",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20270101-8",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 URL 轉發",
+    "category": "vps-cloud",
+    "summary": "提供免費的 URL 轉發功能。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "註冊網域後設定 URL 轉發"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
+    "lastVerified": "2027-01-01",
+    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
+    "status": "pending"
+  },
+  {
+    "id": "porkbun-domains-20270101-9",
+    "sourceId": "porkbun-domains",
+    "name": "Porkbun 免費 API 與 MCP",
+    "category": "vps-cloud",
+    "summary": "提供免費的 API 與 MCP 接入。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "使用免費 API 或 MCP 介面"
+    ],
+    "officialUrl": "https://porkbun.com/products/domains",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending"
