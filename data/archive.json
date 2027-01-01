@@ -8837,5 +8837,80 @@
     },
     "archivedAt": "2026-12-31T22:05:16.641Z",
     "archiveReason": "endDate passed"
+  },
+  {
+    "id": "gemini-students-20261110-1",
+    "sourceId": "gemini-students",
+    "name": "Gemini 學生免費方案",
+    "category": "ai",
+    "summary": "提供美國大學生1年免費 Google AI Pro 方案，包含 Gemini 使用量上限提高4倍、5TB 儲存空間、Gemini Spark 以及 Gemini Omni 一年的使用權。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": 8560,
+      "note": "採用 AI 估值（AI 推測），經人工放行"
+    },
+    "requirements": "須為美國合資格的大學生，年滿18歲以上；需綁定有效的付款方式；每年需驗證資格；適用於新用戶或2025年 AI Pro 試用期已屆滿的學生。",
+    "regions": [
+      "美國"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-31",
+    "ongoing": false,
+    "steps": [
+      "點擊「Claim Free Student Plan」",
+      "驗證學生資格與年齡",
+      "綁定有效的付款方式以完成註冊"
+    ],
+    "officialUrl": "https://gemini.google/students/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gemini 學生方案」，提取時間 2026-11-10T23:57:22.960Z；人工核實於 2026-11-11",
+    "lastVerified": "2026-11-11",
+    "risks": "除非提前取消，試用期結束後 Google AI Pro 將自動每月扣款 $19.99；資格每年需重新驗證，否則可能失去存取權。",
+    "status": "expired",
+    "review": {
+      "at": "2026-11-10T23:56:01.864Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供美國大學生一年的免費 Google AI Pro 訂閱方案，屬於針對特定族群的限時免費試用與學生優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 4
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The free Google AI Pro student plan includes 4x higher usage limits in Gemini, more storage (5 TB), Gemini Spark, access to Gemini Omni for 1 year,",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "The free Google AI Pro student offer is available to eligible U.S. college students ages 18+. Both new users and students whose 2025 AI Pro trial has expired can qualify. Eligibility must be verified each year to maintain access. Eligible s",
+          "found": false
+        },
+        {
+          "field": "endDate",
+          "quote": "Redeem until December 31, 2026",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "The free Google AI Pro student offer is available to eligible U.S. college students",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 8560,
+      "basis": "ai-estimate",
+      "note": "頁面指出方案結束後每月費用為 $19.99 USD，一年共 12 個月；以 1 USD ≈ 35 TWD 估算，19.99 × 12 × 35 ≈ 8430，考慮匯率波動與稅費，保守取整為 8560 TWD。",
+      "confidence": "medium"
+    },
+    "archivedAt": "2027-01-01T00:05:20.243Z",
+    "archiveReason": "endDate passed"
   }
 ]
