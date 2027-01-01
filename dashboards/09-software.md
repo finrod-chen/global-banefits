@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T07:40:51.518Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T08:05:18.326Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -17,9 +17,9 @@
 | [1Password 2 年免費](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包括 1Password 開發者工具 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 3 個月免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號註冊 DataCamp 訂閱方案時，提供 3 個月的免費存取 | 約 TWD 900（AI 估） | 長期活動 | AI 預審通過 |
 | [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，每年續訂 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0,0 的遊戲，可免費擁有與下載。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG 新戶 Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 新用戶歡迎優惠，提供限定時間的特殊交易，具體折扣比例與商品需依動態內容顯示。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以以 8 美元購買 Humble Choice 會員，節省超過 14.99 美元的月費價格。 | 免費（價值視使用而定） | 2027-01-05 | 待核實 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0,0 的遊戲，可免費擁有與下載。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GOG 新戶 Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 新用戶歡迎優惠，提供限定時間的特殊交易，具體折扣比例與商品需依動態內容顯示。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以以 8 美元購買 Humble Choice 會員，節省超過 14.99 美元的月費價格。 | 約 TWD 256（AI 估） | 2027-01-05 | AI 預審通過 |
 | [Humble Bundle 遊戲與書籍打折促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲和書籍提供即時折扣，例如 ELDEN RING 折扣 35%，Hollow Knight 折扣 50%，Life Is Strang | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用，試用期間包含 1,000 或 2,000 個 AI  | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月$0，包含有限的儲存空間、Notion AI 的試用功能（如生成文件、自動填寫資料庫）、基本表單、發布至網頁的基本網站功能、Not | 免費（價值視使用而定） | 長期活動 | 待核實 |

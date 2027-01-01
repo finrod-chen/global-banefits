@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T07:40:51.518Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T08:05:18.326Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -34,6 +34,6 @@
 | [AWS Activate Credits 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創科企業最高可獲 $200,000 的 AWS 使用額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 WHOIS 隱私保護。 | 約 TWD 300（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 URL 轉發。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 與 MCP。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .web 優先存取活動](https://porkbun.com/products/domains) | VPS/雲服務 | .com 持有者可優先註冊相同的 .web 網域。優先存取期間為 2027 年 1 月 12 日至 2027 年 4 月 5 日。 | 免費（價值視使用而定） | 2027-04-05 | 待核實 |
+| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 URL 轉發。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 免費提供 API 與 MCP。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun .web 優先存取活動](https://porkbun.com/products/domains) | VPS/雲服務 | .com 持有者可優先註冊相同的 .web 網域。優先存取期間為 2027 年 1 月 12 日至 2027 年 4 月 5 日。 | 免費（價值視使用而定） | 2027-04-05 | AI 預審通過 |
