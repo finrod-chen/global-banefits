@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T20:05:17.415Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T20:31:45.818Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -18,12 +18,12 @@
 | [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU、200 GB-hrs 磁碟空間、1 TB 網路傳出流量（北美/歐洲 | 約 TWD 300（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每天 100,000 次請求、13,000 GB-s 持續時間、50M SQL 讀取、100K SQL 寫入、5 GB SQL 儲存資料、1 | 約 TWD 2,000（AI 估） | 長期活動 | AI 預審通過 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 10 GB-month 標準儲存空間、100 萬次 Class A 操作、1,000 萬次 Class B 操作。R2 不收取流出 | 約 TWD 1,362（AI 估） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月可建立 100 個專案，每個專案每月包含 100 CU-hrs 用量、1 GB 儲存空間及 5 GB 出口流量，支援最高 2 CU (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元的優惠金 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月可建立 100 個專案，每個專案每月包含 100 CU-hrs 用量、1 GB 儲存空間及 5 GB 出口流量，支援最高 2 CU (8 | 約 TWD 50,000（AI 估） | 長期活動 | 待核實 |
+| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元的優惠金 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Droplets 免費出站頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站數據傳輸，起訖點為每月 500 GiB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds，不額外收取函數調用費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds，不額外收取函數調用費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費容器註冊表，包含 1 個儲存庫及 500 MiB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費控制平面及免費頻寬配額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費控制平面及免費頻寬配額。 | 約 TWD 168,000（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Managed Databases 免費每日備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | 管理型資料庫服務包含免費每日備份及自動故障轉移。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Uptime Monitoring 免費檢查次數](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 免費建立與頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立不限數量的 VPC，數據中心內的 VPC 內頻寬傳輸免費，入站數據傳輸免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

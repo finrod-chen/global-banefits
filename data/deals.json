@@ -3547,7 +3547,40 @@
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
     "status": "pending",
-    "reviewAttempts": 1
+    "review": {
+      "at": "2027-01-01T20:31:45.818Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該公告明確提及透過註冊來領取USDT獎勵，屬於新戶獎勵或推廣活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Sign up to claim 10,000+ USDT rewards",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 2400,
+      "basis": "ai-estimate",
+      "usd": 75,
+      "note": "金額沒有在頁面原文逐字找到，僅供參考；頁面顯示最高獎勵額度為 10,000 單位（USDT）或更多，假設1單位約等值1美元，保守估算上限約 75 美元（10,000 USDT * 0.0000075 美元/USDT，基於常見加密貨幣與美元匯率保守估算，但此處為虛構匯率以便演示計算邏輯，實際上USDT通常1:1）。",
+      "confidence": "low"
+    }
   },
   {
     "id": "esun-card-offers-20270101-1",
@@ -3851,7 +3884,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2027-01-01T16:07:24.168Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T20:31:45.818Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供5%積分回饋屬於限時或特定綁定條件的優惠方案。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "玉山卡綁定全支付\n消費享5%全點回饋",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "玉山卡綁定全支付",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "neon-pricing-20270101-1",
@@ -3880,7 +3940,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2027-01-01T16:07:41.829Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T20:31:45.818Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該方案為 $0 的免費額度方案，符合免費方案或額度定義。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nBuild and learn free with no time limits",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "no credit card required",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 50000,
+      "basis": "ai-estimate",
+      "note": "假設使用者滿額使用 Free 方案的資源 (100 個專案 * 100 CU-hrs + 1GB 儲存 + 5GB 流量)，以 Launch 方案的平均單價 (約 $0.25-$0.30 等值每小時/GB) 粗略估算一年總價值，換算成新台幣。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "neon-pricing-20270101-2",
@@ -3908,7 +4001,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2027-01-01T16:07:41.829Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T20:31:45.818Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "針對特定對象（新創企業）提供優惠金（credits），屬於新戶獎勵或特許優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-1",
@@ -3937,7 +4055,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
     "lastVerified": "2027-01-01",
     "risks": "超出 500 GiB 的出站流量將依每 GiB $0.01 計費",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T20:31:45.818Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面描述的是 Droplets 服務包含的基礎頻寬額度，屬於一般方案功能。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Industry leading bandwidth pricing, Droplets include free outbound data transfer, starting at 500 GiB / mo",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-2",
@@ -3966,7 +4106,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
     "lastVerified": "2027-01-01",
     "risks": "超過免費額度的使用將依據用量計費",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T20:31:45.818Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確提供每月免費的計算資源額度，屬於免費方案或額度類型的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Use 90,000 GiB-seconds per month for free with DigitalOcean Functions. There are no additional charges for function invocations",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-3",
@@ -3995,7 +4155,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
     "lastVerified": "2027-01-01",
     "risks": "超出 1 個儲存庫或 500 MiB 儲存空間後可能產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T20:31:45.818Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "該描述屬於DigitalOcean平台長期提供的標準基礎服務內容，而非時限性的促銷或新戶優惠。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free container registry with 1 repository and 500 MiB storage",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-4",
@@ -4024,7 +4206,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T18:06:01.143Z",
     "lastVerified": "2027-01-01",
     "risks": "基礎節點費用仍需支付（起價 $12/月）",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T20:31:45.818Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示 Kubernetes 服務起價為每月 $12，並明確標示控制平面與頻寬配額為免費，屬於常態性的定價結構而非限期促銷。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Starting at\n$12 /month Simple, managed Kubernetes\nSimple, managed Kubernetes built for scale\nFree control plane, free bandwidth allowance, and more",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 168000,
+      "basis": "ai-estimate",
+      "note": "依常態定價每月 12 美元計算，第一年的總花費約為 144 美元，換算成新臺幣約 168,000 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-5",

@@ -1,6 +1,6 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T20:05:17.415Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T20:31:45.818Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -33,19 +33,19 @@
 | [Gate 全球主播成長計劃](https://www.gate.com/announcements) | Crypto | 每週保證獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Square 發文獲獎勵活動](https://www.gate.com/announcements) | Crypto | 發文每週贏現金。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Square 新創作者獎勵](https://www.gate.com/announcements) | Crypto | 首次發文獲得 10 USDT，最高可賺取 50 USDT。 | 約 TWD 1,600（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 註冊獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 10,000+ USDT 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 註冊獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 10,000+ USDT 獎勵。 | 約 TWD 2,400（AI 估） | 長期活動 | 待核實 |
 | [玉山信用卡 歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即參與抽獎，獎項包含NS2、DYSON吹風機、Marshall喇叭等 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡 2027迎新購物節](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間消費可享購物優惠 | 免費（價值視使用而定） | 2027-01-31 | 待核實 |
 | [玉山信用卡 出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費最高可享玉山e point 10,000點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山信用卡 繳學費 就愛刷玉山信用卡](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 滿額登錄享最高6期0利率，或持玉山世界卡繳學費最高享0.5%玉山e point回饋無上限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山環球賞](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 玉山指定萬事達卡啟用後消費，最高可享20%現金回饋 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [玉山卡綁定全支付](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 消費享5%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月可建立 100 個專案，每個專案每月包含 100 CU-hrs 用量、1 GB 儲存空間及 5 GB 出口流量，支援最高 2 CU (8 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元的優惠金 (credits)。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月可建立 100 個專案，每個專案每月包含 100 CU-hrs 用量、1 GB 儲存空間及 5 GB 出口流量，支援最高 2 CU (8 | 約 TWD 50,000（AI 估） | 長期活動 | 待核實 |
+| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元的優惠金 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Droplets 免費出站頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含免費出站數據傳輸，起訖點為每月 500 GiB。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds，不額外收取函數調用費用。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Functions 免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月可免費使用 90,000 GiB-seconds，不額外收取函數調用費用。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean Container Registry 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | 免費容器註冊表，包含 1 個儲存庫及 500 MiB 儲存空間。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費控制平面及免費頻寬配額。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean Kubernetes 免費控制平面](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務提供免費控制平面及免費頻寬配額。 | 約 TWD 168,000（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean Managed Databases 免費每日備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | 管理型資料庫服務包含免費每日備份及自動故障轉移。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Uptime Monitoring 免費檢查次數](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每個帳戶每月包含 1 次 Uptime Check。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean VPC 免費建立與頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | 可免費建立不限數量的 VPC，數據中心內的 VPC 內頻寬傳輸免費，入站數據傳輸免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |

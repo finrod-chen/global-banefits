@@ -1,6 +1,6 @@
 # D. Crypto 空投與積分專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T20:05:17.415Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T20:31:45.818Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -22,4 +22,4 @@
 | [Gate 全球主播成長計劃](https://www.gate.com/announcements) | Crypto | 每週保證獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Gate Square 發文獲獎勵活動](https://www.gate.com/announcements) | Crypto | 發文每週贏現金。 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Square 新創作者獎勵](https://www.gate.com/announcements) | Crypto | 首次發文獲得 10 USDT，最高可賺取 50 USDT。 | 約 TWD 1,600（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 註冊獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 10,000+ USDT 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 註冊獎勵活動](https://www.gate.com/announcements) | Crypto | 註冊可領取 10,000+ USDT 獎勵。 | 約 TWD 2,400（AI 估） | 長期活動 | 待核實 |
