@@ -1,13 +1,11 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T02:05:17.067Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T04:05:16.350Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [GitHub Student Developer Pack（學生開發者大禮包）](https://education.github.com/pack) | 軟體/數位服務 | 經學校身分驗證的學生可免費獲得數十項開發者工具與額度，包括 GitHub Copilot、Codespaces、雲服務抵免額、網域、IDE  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Figma Starter 免費方案](https://www.figma.com/pricing/) | 軟體/數位服務 | 免費享有有限度的 Figma 產品存取權限，包含無限草稿、UI 套件與模板，以及每天 150 點 AI 額度（每月上限 500 點 AI 額 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格為 0 美元的遊戲。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GOG 歡迎優惠](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 針對新會員提供限定時間的特別折扣，頁面未顯示具體折扣數字。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Humble Bundle Pay What You Want 免費方案](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體 Bundle（如 Void Reaver、Faceit、Neural Prime 等）提供「Pay What You  | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
 | [Humble Holidays Sale 限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如 Warhammer 40,000: Space Marine 2 最高 75% off，The Elder Sc | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 7天免費試用與AI額度](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，並依據方案不同提供1,000至2,000點AI額度（Mac與Mac+iOS方案為1,000點，Power User方案為 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -20,5 +18,7 @@
 | [Heroku 13 美元月度額度](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元的額度，期限為 24 個月 | 約 TWD 9,504（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot Student 免費](https://education.github.com/pack) | 軟體/數位服務 | 包括無限制的程式碼補全和 GitHub AI 額度，以及有限的聊天和代理使用 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
 | [1Password 2 年免費](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包括 1Password 開發者工具 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
-| [DataCamp 3 個月免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號註冊 DataCamp 訂閱方案時，提供 3 個月的免費存取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，每年續訂 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DataCamp 3 個月免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號註冊 DataCamp 訂閱方案時，提供 3 個月的免費存取 | 約 TWD 900（AI 估） | 長期活動 | AI 預審通過 |
+| [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，每年續訂 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
+| [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0,0 的遊戲，可免費擁有與下載。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [GOG 新戶 Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 新用戶歡迎優惠，提供限定時間的特殊交易，具體折扣比例與商品需依動態內容顯示。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
