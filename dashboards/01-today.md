@@ -1,19 +1,10 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T00:05:20.243Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T02:05:17.067Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Gate 註冊獎勵](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵 | 約 TWD 850,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 解鎖 500,000 USDT 獎池，最高可賺取 81,200 USDT | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 2026 VIP Futures Elite Challenge](https://www.gate.com/announcements) | Crypto | 分享 50,000 USDT 現金獎勵 | 約 TWD 1,600,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 新用戶期貨獎勵](https://www.gate.com/announcements) | Crypto | 首筆期貨交易獲 2 USDT，總計最高可獲 312 USDT | 約 TWD 9,984（AI 估） | 長期活動 | 待核實 |
-| [Gate Futures Trading Challenge](https://www.gate.com/announcements) | Crypto | 從 5,000 USDT 獎池中贏得最多 1,200 USDT | 約 TWD 38,400（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate 集章贏現金活動](https://www.gate.com/announcements) | Crypto | 打開盲盒、收集印章，分享 5,000 USDT 現金獎勵 | 約 TWD 160,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate Futures Copy Trading Badge Challenge](https://www.gate.com/announcements) | Crypto | 各榜單前 10 名分享 1,000 USDT | 約 TWD 32,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate U.S. Stocks × Stock Options Round 3](https://www.gate.com/announcements) | Crypto | 賺取最多 140 USDT 股票試用水資金 | 約 TWD 4,480（AI 估） | 長期活動 | AI 預審通過 |
-| [Gate BTC vs. ETH Market Momentum](https://www.gate.com/announcements) | Crypto | 分享價值 30,000 USDT 的 NVDAG 獎勵 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 专用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可享所有專用伺服器 15% 永久折扣。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [AWS Activate Credits](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合條件的新創公司最高可獲得 20 萬美元（$200K）的 AWS 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護服務（Free WHOIS Privacy） | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -42,13 +33,20 @@
 | [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日包含 10 萬次請求、13,000 GB-s 持續時間、5,000 萬行 SQL 讀取、10 萬行 SQL 寫入、5 GB SQL 儲存 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 包含 10 GB-month 標準儲存空間、100 萬次標準 Class A 操作及 1,000 萬次標準 Class B 操作。 | 約 TWD 6（AI 估） | 長期活動 | 待核實 |
 | [Namecheap 1年 .me 網域與 1年 SSL 憑證免費](https://education.github.com/pack) | 軟體/數位服務 | 提供 .me 網域註冊 1 年以及 1 年 SSL 憑證免費 | 約 TWD 450（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft Azure 100 美元雲端服務額度](https://education.github.com/pack) | 軟體/數位服務 | 25 種以上的 Azure 雲端服務免費存取，以及 100 美元的 Azure 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 1 年網域免費](https://education.github.com/pack) | 軟體/數位服務 | 標準 .TECH 網域 1 年免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Pro 學生版免費](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft 365 學生版免費或折扣](https://education.github.com/pack) | 軟體/數位服務 | 強大的生產力應用程式、1TB 雲端儲存空間和先進的安全功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion Education 方案免費](https://education.github.com/pack) | 軟體/數位服務 | Notion Education 方案，包含 Plus 方案的所有功能、增強的共享和協作功能、更長的頁面歷史，以及更多的 AI 回應 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 13 美元月度額度](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元的額度，期限為 24 個月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Student 免費](https://education.github.com/pack) | 軟體/數位服務 | 包括無限制的程式碼補全和 GitHub AI 額度，以及有限的聊天和代理使用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 2 年免費](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包括 1Password 開發者工具 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 100 美元雲端服務額度](https://education.github.com/pack) | 軟體/數位服務 | 25 種以上的 Azure 雲端服務免費存取，以及 100 美元的 Azure 額度 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [.TECH 1 年網域免費](https://education.github.com/pack) | 軟體/數位服務 | 標準 .TECH 網域 1 年免費 | 約 TWD 1,200（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Pro 學生版免費](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Microsoft 365 學生版免費或折扣](https://education.github.com/pack) | 軟體/數位服務 | 強大的生產力應用程式、1TB 雲端儲存空間和先進的安全功能 | 約 TWD 6,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Notion Education 方案免費](https://education.github.com/pack) | 軟體/數位服務 | Notion Education 方案，包含 Plus 方案的所有功能、增強的共享和協作功能、更長的頁面歷史，以及更多的 AI 回應 | 約 TWD 6,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Heroku 13 美元月度額度](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元的額度，期限為 24 個月 | 約 TWD 9,504（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Student 免費](https://education.github.com/pack) | 軟體/數位服務 | 包括無限制的程式碼補全和 GitHub AI 額度，以及有限的聊天和代理使用 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
+| [1Password 2 年免費](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包括 1Password 開發者工具 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 3 個月免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號註冊 DataCamp 訂閱方案時，提供 3 個月的免費存取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，每年續訂 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 新用戶獎勵活動](https://www.gate.com/announcements) | Crypto | 首次期貨交易獲得 2 USDT，總計最高可得 312 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate CFD Golden Season 活動](https://www.gate.com/announcements) | Crypto | 參與活動可解鎖 500,000 USDT 獎池，單人最高可賺取 81,200 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate VIP 期貨精英挑戰賽](https://www.gate.com/announcements) | Crypto | 分發 50,000 USDT 現金獎勵，針對過去表現卓越的用戶進行年終慶祝活動。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Live 新主播啟動禮](https://www.gate.com/announcements) | Crypto | 新主播可贏取最高 100 USDT 獎勵，並享受限時推薦加成。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate Square 新創作者獎勵](https://www.gate.com/announcements) | Crypto | 發布第一篇文章可获得 10 USDT，總計最高可賺取 50 USDT。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gate 註冊獎金活動](https://www.gate.com/announcements) | Crypto | 註冊即可領取 10,000+ USDT 獎勵。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、無限 | 免費（價值視使用而定） | 長期活動 | 待核實 |

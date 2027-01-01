@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T00:05:20.243Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T02:05:17.067Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -12,13 +12,13 @@
 | [Humble Holidays Sale 限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如 Warhammer 40,000: Space Marine 2 最高 75% off，The Elder Sc | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 7天免費試用與AI額度](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，並依據方案不同提供1,000至2,000點AI額度（Mac與Mac+iOS方案為1,000點，Power User方案為 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Namecheap 1年 .me 網域與 1年 SSL 憑證免費](https://education.github.com/pack) | 軟體/數位服務 | 提供 .me 網域註冊 1 年以及 1 年 SSL 憑證免費 | 約 TWD 450（AI 估） | 長期活動 | AI 預審通過 |
-| [Microsoft Azure 100 美元雲端服務額度](https://education.github.com/pack) | 軟體/數位服務 | 25 種以上的 Azure 雲端服務免費存取，以及 100 美元的 Azure 額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [.TECH 1 年網域免費](https://education.github.com/pack) | 軟體/數位服務 | 標準 .TECH 網域 1 年免費 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Pro 學生版免費](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Microsoft 365 學生版免費或折扣](https://education.github.com/pack) | 軟體/數位服務 | 強大的生產力應用程式、1TB 雲端儲存空間和先進的安全功能 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion Education 方案免費](https://education.github.com/pack) | 軟體/數位服務 | Notion Education 方案，包含 Plus 方案的所有功能、增強的共享和協作功能、更長的頁面歷史，以及更多的 AI 回應 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Heroku 13 美元月度額度](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元的額度，期限為 24 個月 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [GitHub Copilot Student 免費](https://education.github.com/pack) | 軟體/數位服務 | 包括無限制的程式碼補全和 GitHub AI 額度，以及有限的聊天和代理使用 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [1Password 2 年免費](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包括 1Password 開發者工具 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Microsoft Azure 100 美元雲端服務額度](https://education.github.com/pack) | 軟體/數位服務 | 25 種以上的 Azure 雲端服務免費存取，以及 100 美元的 Azure 額度 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
+| [.TECH 1 年網域免費](https://education.github.com/pack) | 軟體/數位服務 | 標準 .TECH 網域 1 年免費 | 約 TWD 1,200（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Pro 學生版免費](https://education.github.com/pack) | 軟體/數位服務 | 學生期間免費使用 GitHub Pro | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Microsoft 365 學生版免費或折扣](https://education.github.com/pack) | 軟體/數位服務 | 強大的生產力應用程式、1TB 雲端儲存空間和先進的安全功能 | 約 TWD 6,500（AI 估） | 長期活動 | AI 預審通過 |
+| [Notion Education 方案免費](https://education.github.com/pack) | 軟體/數位服務 | Notion Education 方案，包含 Plus 方案的所有功能、增強的共享和協作功能、更長的頁面歷史，以及更多的 AI 回應 | 約 TWD 6,000（AI 估） | 長期活動 | AI 預審通過 |
+| [Heroku 13 美元月度額度](https://education.github.com/pack) | 軟體/數位服務 | 每月 13 美元的額度，期限為 24 個月 | 約 TWD 9,504（AI 估） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Student 免費](https://education.github.com/pack) | 軟體/數位服務 | 包括無限制的程式碼補全和 GitHub AI 額度，以及有限的聊天和代理使用 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
+| [1Password 2 年免費](https://education.github.com/pack) | 軟體/數位服務 | 1Password 免費使用 2 年，包括 1Password 開發者工具 | 約 TWD 2,400（AI 估） | 長期活動 | AI 預審通過 |
 | [DataCamp 3 個月免費存取](https://education.github.com/pack) | 軟體/數位服務 | 使用 GitHub 學生帳號註冊 DataCamp 訂閱方案時，提供 3 個月的免費存取 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，每年續訂 | 免費（價值視使用而定） | 長期活動 | 待核實 |
