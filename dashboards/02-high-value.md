@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T04:05:16.350Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T06:05:17.867Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -44,9 +44,6 @@
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 免費使用 Neon Lakebase Postgres，包含 100 個專案、每個專案每月 100 CU-hrs 運算資源、每個專案 1 G | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Neon 創投企業特別方案](https://neon.com/pricing) | VPS/雲服務 | 針對早期創投企業（Early-stage startups）提供最高 10 萬美元（$100k）的代幣/點數獎勵。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Humble Bundle Pay What You Want 免費方案](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體 Bundle（如 Void Reaver、Faceit、Neural Prime 等）提供「Pay What You  | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
-| [Humble Holidays Sale 限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如 Warhammer 40,000: Space Marine 2 最高 75% off，The Elder Sc | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用與AI額度](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，並依據方案不同提供1,000至2,000點AI額度（Mac與Mac+iOS方案為1,000點，Power User方案為 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山 歲末迎新玉番賞抽獎活動](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 登錄任刷玉山卡即可參與抽獎，獎項包含 NS2、DYSON 吹風機、Marshall 喇叭等好禮。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [玉山 2027迎新購物節](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 活動期間內刷玉山卡開啟新年購物計畫，頁面未列出具体折扣回饋比例或金額。 | 免費（價值視使用而定） | 2027-01-31 | AI 預審通過 |
 | [玉山 出發吧！冬日旅行季](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 海外實體消費刷玉山信用卡，最高可獲得 10,000 點玉山 e point 回饋。 | 約 TWD 1,000（AI 估） | 長期活動 | 待核實 |
@@ -80,10 +77,10 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、無限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務每個月前 100 GiB 的出站頻寬是免費的，且 Kubernetes 叢集的控制平面（control plane | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Functions 免費執行額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月前 90,000 GiB-seconds 的 Functions 執行時間是免費的，且函式調用（invocations）不另外收費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean App Platform 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 提供每個月 $0 起跳的方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Container Registry 免費儲存](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 提供 1 個 repository 和 500 MiB 儲存空間的免費方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Droplets 免費出站頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含每個月 500 GiB 起的免費出站資料傳輸（outbound data transfer）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean VPC 免費建立與內網傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立 VPC 不另外收費，同一資料中心內及跨 VPC 的資料傳輸是免費的，進入 VPC 的資料傳輸也是免費的。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean App Platform 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 提供每個月 $0 起跳的方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Container Registry 免費儲存](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 提供 1 個 repository 和 500 MiB 儲存空間的免費方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Droplets 免費出站頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含每個月 500 GiB 起的免費出站資料傳輸（outbound data transfer）。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
+| [DigitalOcean VPC 免費建立與內網傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立 VPC 不另外收費，同一資料中心內及跨 VPC 的資料傳輸是免費的，進入 VPC 的資料傳輸也是免費的。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 免費 DNS 與防火牆](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理功能與免費的雲端防火牆。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費保留 IP](https://www.digitalocean.com/pricing) | VPS/雲服務 | 當保留 IP 指派給 Droplet 時是免費的。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Databases 免費每日備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | Managed Databases 提供免費的每日備份與自動故障轉移。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -97,3 +94,7 @@
 | [Porkbun .web 優先存取活動](https://porkbun.com/products/domains) | VPS/雲服務 | .com 持有者可優先註冊相同的 .web 網域。優先存取期間為 2027 年 1 月 12 日至 2027 年 4 月 5 日。 | 免費（價值視使用而定） | 2027-04-05 | 待核實 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0,0 的遊戲，可免費擁有與下載。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 新戶 Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 新用戶歡迎優惠，提供限定時間的特殊交易，具體折扣比例與商品需依動態內容顯示。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以以 8 美元購買 Humble Choice 會員，節省超過 14.99 美元的月費價格。 | 免費（價值視使用而定） | 2027-01-05 | 待核實 |
+| [Humble Bundle 遊戲與書籍打折促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲和書籍提供即時折扣，例如 ELDEN RING 折扣 35%，Hollow Knight 折扣 50%，Life Is Strang | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用，試用期間包含 1,000 或 2,000 個 AI  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月$0，包含有限的儲存空間、Notion AI 的試用功能（如生成文件、自動填寫資料庫）、基本表單、發布至網頁的基本網站功能、Not | 免費（價值視使用而定） | 長期活動 | 待核實 |

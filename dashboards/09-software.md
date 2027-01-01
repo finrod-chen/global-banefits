@@ -1,14 +1,11 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T04:05:16.350Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T06:05:17.867Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [GitHub Student Developer Pack（學生開發者大禮包）](https://education.github.com/pack) | 軟體/數位服務 | 經學校身分驗證的學生可免費獲得數十項開發者工具與額度，包括 GitHub Copilot、Codespaces、雲服務抵免額、網域、IDE  | 免費（價值視使用而定） | 長期活動 | 已核實 |
 | [Figma Starter 免費方案](https://www.figma.com/pricing/) | 軟體/數位服務 | 免費享有有限度的 Figma 產品存取權限，包含無限草稿、UI 套件與模板，以及每天 150 點 AI 額度（每月上限 500 點 AI 額 | 免費（價值視使用而定） | 長期活動 | 已核實 |
-| [Humble Bundle Pay What You Want 免費方案](https://www.humblebundle.com/) | 軟體/數位服務 | 多個遊戲、書籍及軟體 Bundle（如 Void Reaver、Faceit、Neural Prime 等）提供「Pay What You  | 約 TWD 1,200（AI 估） | 長期活動 | 待核實 |
-| [Humble Holidays Sale 限時折扣](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲進行限時折扣，例如 Warhammer 40,000: Space Marine 2 最高 75% off，The Elder Sc | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Setapp 7天免費試用與AI額度](https://setapp.com/pricing) | 軟體/數位服務 | 提供7天免費試用期，並依據方案不同提供1,000至2,000點AI額度（Mac與Mac+iOS方案為1,000點，Power User方案為 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Namecheap 1年 .me 網域與 1年 SSL 憑證免費](https://education.github.com/pack) | 軟體/數位服務 | 提供 .me 網域註冊 1 年以及 1 年 SSL 憑證免費 | 約 TWD 450（AI 估） | 長期活動 | AI 預審通過 |
 | [Microsoft Azure 100 美元雲端服務額度](https://education.github.com/pack) | 軟體/數位服務 | 25 種以上的 Azure 雲端服務免費存取，以及 100 美元的 Azure 額度 | 約 TWD 3,200（AI 估） | 長期活動 | AI 預審通過 |
 | [.TECH 1 年網域免費](https://education.github.com/pack) | 軟體/數位服務 | 標準 .TECH 網域 1 年免費 | 約 TWD 1,200（AI 估） | 長期活動 | AI 預審通過 |
@@ -22,3 +19,7 @@
 | [JetBrains 免費訂閱](https://education.github.com/pack) | 軟體/數位服務 | 學生免費訂閱，每年續訂 | 約 TWD 15,000（AI 估） | 長期活動 | AI 預審通過 |
 | [GOG 免費遊戲](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 提供價格範圍為 0,0 的遊戲，可免費擁有與下載。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [GOG 新戶 Welcome Offer](https://www.gog.com/en/games?priceRange=0,0) | 軟體/數位服務 | 新用戶歡迎優惠，提供限定時間的特殊交易，具體折扣比例與商品需依動態內容顯示。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 新年新會員優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以以 8 美元購買 Humble Choice 會員，節省超過 14.99 美元的月費價格。 | 免費（價值視使用而定） | 2027-01-05 | 待核實 |
+| [Humble Bundle 遊戲與書籍打折促銷](https://www.humblebundle.com/) | 軟體/數位服務 | 多款遊戲和書籍提供即時折扣，例如 ELDEN RING 折扣 35%，Hollow Knight 折扣 50%，Life Is Strang | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Setapp 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 所有訂閱方案（Mac、Mac + iOS、Power User）均提供 7 天免費試用，試用期間包含 1,000 或 2,000 個 AI  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每席位每月$0，包含有限的儲存空間、Notion AI 的試用功能（如生成文件、自動填寫資料庫）、基本表單、發布至網頁的基本網站功能、Not | 免費（價值視使用而定） | 長期活動 | 待核實 |

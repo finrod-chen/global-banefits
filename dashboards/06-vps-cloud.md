@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-01T04:05:16.350Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-01T06:05:17.867Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -22,10 +22,10 @@
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、無限 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Kubernetes 免費控制平面與頻寬額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | Kubernetes 服務每個月前 100 GiB 的出站頻寬是免費的，且 Kubernetes 叢集的控制平面（control plane | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Functions 免費執行額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 每月前 90,000 GiB-seconds 的 Functions 執行時間是免費的，且函式調用（invocations）不另外收費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean App Platform 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 提供每個月 $0 起跳的方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Container Registry 免費儲存](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 提供 1 個 repository 和 500 MiB 儲存空間的免費方案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean Droplets 免費出站頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含每個月 500 GiB 起的免費出站資料傳輸（outbound data transfer）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [DigitalOcean VPC 免費建立與內網傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立 VPC 不另外收費，同一資料中心內及跨 VPC 的資料傳輸是免費的，進入 VPC 的資料傳輸也是免費的。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean App Platform 免費方案](https://www.digitalocean.com/pricing) | VPS/雲服務 | App Platform 提供每個月 $0 起跳的方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Container Registry 免費儲存](https://www.digitalocean.com/pricing) | VPS/雲服務 | Container Registry 提供 1 個 repository 和 500 MiB 儲存空間的免費方案。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [DigitalOcean Droplets 免費出站頻寬](https://www.digitalocean.com/pricing) | VPS/雲服務 | Droplets 包含每個月 500 GiB 起的免費出站資料傳輸（outbound data transfer）。 | 約 TWD 3,000（AI 估） | 長期活動 | 待核實 |
+| [DigitalOcean VPC 免費建立與內網傳輸](https://www.digitalocean.com/pricing) | VPS/雲服務 | 建立 VPC 不另外收費，同一資料中心內及跨 VPC 的資料傳輸是免費的，進入 VPC 的資料傳輸也是免費的。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [DigitalOcean 免費 DNS 與防火牆](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供免費的 DNS 管理功能與免費的雲端防火牆。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean 免費保留 IP](https://www.digitalocean.com/pricing) | VPS/雲服務 | 當保留 IP 指派給 Droplet 時是免費的。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [DigitalOcean Databases 免費每日備份](https://www.digitalocean.com/pricing) | VPS/雲服務 | Managed Databases 提供免費的每日備份與自動故障轉移。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
