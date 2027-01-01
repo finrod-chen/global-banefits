@@ -3728,8 +3728,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Supabase 定價頁」，待人工核實，提取時間 2027-01-01T02:07:03.859Z",
     "lastVerified": "2027-01-01",
     "risks": "免費專案在不活躍 1 週後會暫停。",
-    "status": "pending",
-    "reviewAttempts": 1
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T07:40:51.518Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "該草稿描述的是 Supabase 的 Free 方案，提供免費的資源額度，屬於免費方案或額度類型。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Unlimited API requests\n50,000 monthly active users\n500 MB database size\nShared CPU • 500 MB RAM\n5 GB egress\n5 GB cached egress\n1 GB file storage\nCommunity support",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Limit of 2 active projects.",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-1",
@@ -4116,7 +4140,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
     "lastVerified": "2027-01-01",
     "risks": "若未指派給 Droplet，保留 IP 可能產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T07:40:51.518Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是一般雲服務的常態定價規則，說明特定條件下不收取費用，並非限時優惠或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free Reserved IPs when assigned to a Droplet",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "when assigned to a Droplet",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-9",
@@ -4145,7 +4196,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T07:40:51.518Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是 Managed Databases 服務標準定價中包含的常態功能特性，而非限時優惠或特定試用額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free daily backups, automated failover, and more!",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "digitalocean-pricing-20270101-10",
@@ -4174,7 +4247,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「DigitalOcean 定價與試用額度」，待人工核實，提取時間 2027-01-01T04:06:19.225Z",
     "lastVerified": "2027-01-01",
     "risks": "超過每月 1 次檢查後會產生費用",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T07:40:51.518Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "這是產品標準定價中包含的常態免費額度，而非限時優惠或新戶專屬獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "One Uptime Check/month included with every account",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "racknerd-specials-20270101-1",
@@ -4204,7 +4299,38 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「RackNerd 特價 VPS」，待人工核實，提取時間 2027-01-01T04:06:36.516Z",
     "lastVerified": "2027-01-01",
     "risks": "僅適用於專屬伺服器，不適用於 VPS 或其他產品。",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T07:40:51.518Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面文字明確標示這是一個使用特定優惠碼可享折扣的活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Save 15% off for life on all dedicated servers using promo code: 15OFFDEDI",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 7150,
+      "basis": "ai-estimate",
+      "note": "保守估算：頁面未提供專屬伺服器的價格。假設最便宜的專屬伺服器月費約為 50 美元，15% 折扣為 7.5 美元，一年為 90 美元。以 79.5 台幣換 1 美元換算，約為 7155 新台幣，取整為 7150。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "aws-startups-credits-20270101-1",
@@ -4232,7 +4358,36 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2027-01-01T04:06:53.611Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T07:40:51.518Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供給符合資格的創科企業最高 20 萬美元的雲端使用額度。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Up to $200K for Eligible Startups",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "for Eligible Startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "200000"
+      ]
+    }
   },
   {
     "id": "porkbun-domains-20270101-1",
@@ -4260,7 +4415,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T04:07:12.162Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-01T07:40:51.518Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面將「Free WHOIS Privacy」列於免費服務項目中，屬於常態性的免費福利。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free WHOIS Privacy",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 300,
+      "basis": "ai-estimate",
+      "note": "一般付費WHOIS隱私保護服務每年約10-20美元，保守估計其市場價值換算成新臺幣約為300元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20270101-2",
@@ -4288,7 +4469,29 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T04:07:12.162Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-01T07:40:51.518Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面列出的「Free SSL Certificates」屬於一般常態的網域與託管功能服務，而非限時優惠或促銷折扣。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free SSL Certificates",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20270101-3",
