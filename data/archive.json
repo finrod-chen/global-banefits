@@ -9131,5 +9131,83 @@
     },
     "archivedAt": "2027-01-02T07:12:57.799Z",
     "archiveReason": "endDate passed"
+  },
+  {
+    "id": "gemini-students-20270102-1",
+    "sourceId": "gemini-students",
+    "name": "Gemini 學生免費方案",
+    "category": "ai",
+    "summary": "免費獲得 Google AI Pro 學生方案 1 年，內容包含：Gemini 使用上限提高 4 倍、5 TB 儲存空間、Gemini Spark、Gemini Omni。期限至 2026 年 12 月 31 日。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "須為 18 歲以上的美國大學生；須驗證學生資格；需綁定有效支付方式；新用戶及 2025 年 AI Pro 試用期滿的學生皆符合資格。",
+    "regions": [
+      "United States"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-31",
+    "ongoing": false,
+    "steps": [
+      "點擊「Claim Free Student Plan」申請",
+      "驗證美國大學生資格",
+      "輸入有效支付方式"
+    ],
+    "officialUrl": "https://gemini.google/students/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gemini 學生方案」，待人工核實，提取時間 2027-01-02T18:07:30.136Z",
+    "lastVerified": "2027-01-02",
+    "risks": "若未取消，試用期結束後將自動每月扣款 19.99 美元（Google AI Pro）；每年需重新驗證學生資格，若未驗證則將失去存取權。",
+    "status": "expired",
+    "review": {
+      "at": "2027-01-02T18:05:29.463Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費的學生方案以及特定期限內的專屬福利，屬於限時與特定對象的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 4,
+        "total": 4
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The free Google AI Pro student plan includes 4x higher usage limits in Gemini, more storage (5 TB), Gemini Spark, access to Gemini Omni for 1 year,",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "The free Google AI Pro student offer is available to eligible U.S. college students ages 18+. Both new users and students whose 2025 AI Pro trial has expired can qualify. Eligibility must be verified each year to maintain access.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Redeem until December 31, 2026.",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "eligible U.S. college students",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "expired"
+      ],
+      "numbersMissing": [
+        "12"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 115550,
+      "basis": "ai-estimate",
+      "note": "基於方案結束後每月收費19.99美元推算，一年總價值約239.88美元，依保守匯率換算成新台幣約115,550元。",
+      "confidence": "medium"
+    },
+    "archivedAt": "2027-01-02T18:45:20.143Z",
+    "archiveReason": "endDate passed"
   }
 ]

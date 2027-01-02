@@ -1,6 +1,6 @@
 # H. 已結束活動檔案
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-02T18:05:29.463Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-02T18:45:20.143Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 歸檔原因 | 歸檔時間 |
 |---|---|---|---|
@@ -207,3 +207,4 @@
 | [GitHub Copilot 30% off Copilot Fusion Usage Promo](https://github.com/features/copilot/plans) | AI 工具 | endDate passed | 2027-01-02T02:05:19.146Z |
 | [Gemini 學生免費方案](https://gemini.google/students/) | AI 工具 | endDate passed | 2027-01-02T06:05:17.022Z |
 | [Gate 2026 VIP Futures Elite Challenge 年末慶典](https://www.gate.com/announcements) | Crypto | endDate passed | 2027-01-02T07:12:57.799Z |
+| [Gemini 學生免費方案](https://gemini.google/students/) | AI 工具 | endDate passed | 2027-01-02T18:45:20.143Z |

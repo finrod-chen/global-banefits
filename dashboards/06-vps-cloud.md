@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-02T18:05:29.463Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-02T18:45:20.143Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -12,10 +12,12 @@
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、無限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [DigitalOcean 200 美元免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供 200 美元 60 天免費額度，涵蓋雲端計算、資料庫與儲存服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 專用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可在所有專用伺服器（Dedicated Servers）上享有 15% 的永久折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元給合資格的新創公司 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個項目、每月每個項目 100 CU-hrs、每個項目 1 GB 儲存空間、每個項目 5 GB 頻寬（egress）、最大 2  | 約 TWD 44,500（AI 估） | 長期活動 | 待核實 |
 | [Neon 初創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期初創企業提供最高 $100k 的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供多種網域後綴（如 .xyz, .tech, .io, .online, .site 等）的首年註冊折扣價，例如 .xyz 首年 $2.0 | 約 TWD 145（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun .web 優先搶佔活動](https://porkbun.com/products/domains) | VPS/雲服務 | .web 網域即將推出，持有 .com 的所有者可在優先存取期間（Priority Access）搶先註冊其對應的 .web 網域。 | 免費（價值視使用而定） | 2027-04-05 | 待核實 |
+| [DigitalOcean 新戶 $200 額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 新用戶可獲得 200 美元的使用額度，有效期 60 天 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 學生 10 美元額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 經認證的學生或新創企業可額外獲得 10 美元額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [DigitalOcean 教師 25 美元額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 經認證的教師可額外獲得 25 美元額度 | 免費（價值視使用而定） | 長期活動 | 待核實 |
