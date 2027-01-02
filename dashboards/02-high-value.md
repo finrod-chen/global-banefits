@@ -1,6 +1,6 @@
 # B. 高價值優惠排行榜
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-02T12:05:17.754Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-02T14:05:17.645Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -43,7 +43,6 @@
 | [v0 限時折扣](https://v0.app/pricing) | AI 工具 | Plus 方案月費從 $90 降至 $30 | 約 TWD 1,920（AI 估） | 長期活動 | AI 預審通過 |
 | [HSBC mu卡消費現金回贈優惠](https://www.hsbc.com.hk/accounts/) | 海外銀行/卡 | 使用mu卡進行線上或海外消費時可賺取現金回贈 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、無限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [GitHub Copilot Verified Student Plan](https://github.com/features/copilot/plans) | AI 工具 | 經核實的学生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開啟免費帳戶 (Open a free account) | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值貨幣時，Wise 將對其費用進行折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Wise Assets 收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 可賺取日常餘額的 3.47% 可變利率回報 | 免費（價值視使用而定） | 長期活動 | 待核實 |
@@ -79,3 +78,5 @@
 | [玉山銀行 玉山卡綁定全支付 5%全點回饋](https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops) | 海外銀行/卡 | 消費享5%全點回饋 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Setapp 會員 7 天免費試用](https://setapp.com/pricing) | 軟體/數位服務 | 提供 Mac、Mac + iOS 及 Power User 三種方案的新用戶 7 天免費試用。 | 約 TWD 1,150（AI 估） | 長期活動 | AI 預審通過 |
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，包含有限儲存空間、512 MB 檔案總量、5 MB 單檔上傳限制、7 天頁面歷史記錄、10 位外部協作者、基本表單功能，以 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [GitHub Copilot Fusion 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享有 30% 折扣，截至 12 月 31 日 | 約 TWD 960（AI 估） | 長期活動 | 待核實 |
+| [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
