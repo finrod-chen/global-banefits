@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-02T06:05:17.022Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-02T07:12:57.799Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -12,19 +12,6 @@
 | [Azure 65+ 永遠免費服務方案](https://azure.microsoft.com/free/) | VPS/雲服務 | 提供 65 種以上 Azure 服務永遠免費，例如 Azure DevOps（5 名使用者）、Azure Functions（每月 100  | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Azure 12 個月新客戶免費額度](https://azure.microsoft.com/free/) | VPS/雲服務 | 新客戶在註冊後 12 個月內，可享受 20+ 種熱門服務（如 Linux/Windows 虛擬機器、Container Registry、P | 約 TWD 32,000 | 長期活動 | 已核實 |
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、無限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 每月可建立 100 個專案，每個專案每月包含 100 CU-hrs 用量、1 GB 儲存空間及 5 GB 出口流量，支援最高 2 CU (8 | 約 TWD 50,000（AI 估） | 長期活動 | 待核實 |
-| [Neon 新創企業計畫](https://neon.com/pricing) | VPS/雲服務 | 早期新創企業最高可獲得 100,000 美元的優惠金 (credits)。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [RackNerd 专属服务器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用优惠码 15OFFDEDI 可在所有专属服务器（Dedicated Servers）上享受 15% 的终身折扣。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 符合資格的創新的公司可獲得最高 20 萬美元的 AWS 額度。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun .web 優先權限時註冊活動](https://porkbun.com/products/domains) | VPS/雲服務 | .com 網域持有者可優先註冊對應的 .web 網域，優先權通道於 2027 年 1 月 12 日開啟，持續至 2027 年 4 月 5 日 | 約 TWD 1,500（AI 估） | 2027-04-05 | AI 預審通過 |
-| [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 多種網域後綴提供首年優惠價，例如 .xyz 首年 $2.04（原價 $14.21）、.tech 首年 $6.99（原價 $50.98）、.i | 約 TWD 850（AI 估） | 長期活動 | 待核實 |
-| [Porkbun .au 與 .ca 網域促銷](https://porkbun.com/products/domains) | VPS/雲服務 | .au 網域註冊與續約促銷價 $7.84（原價 $12.67）；.ca 網域註冊促銷價 $8.55（原價 $11.12）、續約促銷價 $9. | 約 TWD 279（AI 估） | 長期活動 | 待核實 |
-| [Porkbun .bh、.bid 網域促銷](https://porkbun.com/products/domains) | VPS/雲服務 | .bh 網域註冊與續約促銷價 $39.78（原價 $65.31），轉入促銷價 $26.71（原價 $52.25）；.bid 網域註冊促銷價  | 約 TWD 270（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun .airforce 網域轉入促銷](https://porkbun.com/products/domains) | VPS/雲服務 | .airforce 網域轉入促銷價 $91.26（原價 $92.17），僅限 10 個使用者。 | 約 TWD 400（AI 估） | 長期活動 | 待核實 |
-| [Porkbun 免費 WHOIS 隱私保護](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 WHOIS 隱私保護功能。 | 約 TWD 120（AI 估） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 SSL 憑證](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 SSL 憑證。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Porkbun 免費 URL 轉發](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 URL 轉發功能。 | 約 TWD 120（AI 估） | 長期活動 | 待核實 |
-| [Porkbun 免費 API 與 MCP](https://porkbun.com/products/domains) | VPS/雲服務 | 提供免費的 API 與 MCP 接入。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含不限量的 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集與 WAF，適用於個人或休閒專案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每永久 $0，支援 50 名使用者以下或企業概念驗證測試，包含社群論壇與 Discord 支援，標準日誌保留最多 24 小時。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求與 10ms/請求 的 CPU 時間免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
@@ -34,3 +21,9 @@
 | [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、10ms/呼叫 CPU 時間與 1 GB 儲存空間免費。 | 約 TWD 4,416（AI 估） | 長期活動 | 待核實 |
 | [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB-month 標準儲存、100 萬次 Class A 操作與 1,000 萬次 Class B 操作免費，且無輸出費用。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [DigitalOcean 200 美元免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供 200 美元 60 天免費額度，涵蓋雲端計算、資料庫與儲存服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [RackNerd 專用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可在所有專用伺服器（Dedicated Servers）上享有 15% 的永久折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元給合資格的新創公司 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個項目、每月每個項目 100 CU-hrs、每個項目 1 GB 儲存空間、每個項目 5 GB 頻寬（egress）、最大 2  | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 初創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期初創企業提供最高 $100k 的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供多種網域後綴（如 .xyz, .tech, .io, .online, .site 等）的首年註冊折扣價，例如 .xyz 首年 $2.0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Porkbun .web 優先搶佔活動](https://porkbun.com/products/domains) | VPS/雲服務 | .web 網域即將推出，持有 .com 的所有者可在優先存取期間（Priority Access）搶先註冊其對應的 .web 網域。 | 免費（價值視使用而定） | 2027-04-05 | 待核實 |
