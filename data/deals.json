@@ -1938,128 +1938,6 @@
     }
   },
   {
-    "id": "copilot-plans-20270101-2",
-    "sourceId": "copilot-plans",
-    "name": "GitHub Copilot 學生優惠方案",
-    "category": "ai",
-    "summary": "經核實身份的學生可存取 GitHub Copilot 學生方案",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須是經核實身份的學生（Verified students）",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "完成學生身份核實"
-    ],
-    "officialUrl": "https://github.com/features/copilot/plans",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2027-01-01T10:06:52.411Z",
-    "lastVerified": "2027-01-01",
-    "risks": "需通過 GitHub 的學生資格驗證程序",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T10:05:19.772Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "針對特定群體（學生）的專屬優惠方案，屬於學生優惠類別。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Verified students have access to the GitHub Copilot Student plan.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 5500,
-      "basis": "ai-estimate",
-      "note": "假設學生方案享有與 Pro 方案相當的價值（每月約 10 美元），一年 12 個月總計約 120 美元，換算成新台幣約 5500 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "azure-free-20270101-1",
-    "sourceId": "azure-free",
-    "name": "Azure 新客戶 12 個月熱門服務免費額度",
-    "category": "vps-cloud",
-    "summary": "新客戶可享 20 多項熱門服務每月免費額度長達 12 個月（例如 750 小時 B1s VM、Azure Container Registry、PostgreSQL/MySQL 資料庫等），並提供 65 項以上永遠免費服務。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "僅限新 Azure 客戶,註冊时需進行信用卡驗證（可能有臨時 $1 授權）,無前期承諾",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Azure 免費帳戶",
-      "完成身分驗證與信用卡檢查",
-      "使用免費額度內的服務"
-    ],
-    "officialUrl": "https://azure.microsoft.com/free/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Azure 免費帳戶」，待人工核實，提取時間 2027-01-01T10:07:44.363Z",
-    "lastVerified": "2027-01-01",
-    "risks": "超過免費額度或 30 天期限後，若未轉為按需計費帳戶則停止服務,轉為按需計費後將按實際使用量收費,信用卡驗證過程可能產生臨時授權",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-01T10:05:19.772Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "提供給新戶長達12個月的服務免費額度與 $200 額度。",
-      "passed": true,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free monthly amounts of 20&#43; popular services for 12 months (new Azure customers only)",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "During the signup verification process, there may be a temporary &#36;1 authorization placed on your card, which will be reversed upon verification.",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 6400,
-      "basis": "explicit-amount",
-      "usd": 200,
-      "quote": "&#36;200 credit",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "cloudflare-plans-20270101-1",
     "sourceId": "cloudflare-plans",
     "name": "Cloudflare SASE 免費方案",
@@ -4691,7 +4569,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
     "lastVerified": "2027-01-01",
     "risks": "僅首年享有優惠價，第二年續約時恢復原價或常態價格",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-02T00:05:18.771Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示特定網域後綴為首年優惠價（first year sale）並列出原價比較。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".xyz\n2.04 first year sale\n$14.21 regular price\n\n.tech\n6.99 first year sale\n$50.98 regular price\n\n.io\n28.12 first year sale\n$51.80 regular price\n\n.online\n1.96 first year sale\n$28.84 regular price\n\n.rich\n78.99 first year sale\n$1,804.02 regula",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 850,
+      "basis": "ai-estimate",
+      "note": "依據頁面列出的最低優惠項目 .rich 首年 $78.99（原價 $1,804.02）估算折扣價值，換算約新台幣 850 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20270101-3",
@@ -4720,7 +4626,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-02T00:05:18.771Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面針對特定地區網域（.au 與 .ca）標示了 Sale 並提供低於原價的促銷價格。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".au\n$12.67 Sale! $ 7.84\n$12.67 Sale! $ 7.84\n$ 0.00\n.ca\n$11.12 Sale! $ 8.55\n$11.62 Sale! $ 9.04\n$11.56 Sale! $ 8.98",
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": "regions",
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 279,
+      "basis": "ai-estimate",
+      "note": "估算依據為 .ca 網域第一年的註冊促銷價 $8.55（約 279 台幣，以匯率 32.5 換算）。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20270101-4",
@@ -4749,7 +4688,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-02T00:05:18.771Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面標示「Sale!」且明確列出促銷價與原價，屬於限時折扣。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".bh\n$65.31 Sale! $ 39.78\n$65.31 Sale! $ 39.78\n$52.25 Sale! $ 26.71\n.bible\n$ 40.68\n$ 40.68\n$ 40.68\n.bid\n$21.09 Sale! $ 4.61\n$21.09 Sale! $ 5.64\n$21.09 Sale! $ 4.61",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 270,
+      "basis": "ai-estimate",
+      "note": "依 .bid 網域第一年的促銷價 $4.61 保守估算，約換算成新台幣 270 元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20270101-5",
@@ -4777,7 +4742,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-02T00:05:18.771Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面顯示特定網域的轉入費用有「10 / User Sale!」標示，代表這是限時的促銷活動而非一般定價。",
+      "passed": false,
+      "coverage": {
+        "found": 0,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 400,
+      "basis": "ai-estimate",
+      "note": "轉入促銷價約 $91.26 美元，假設匯率 1:32 計算，約為 2920 台幣；但轉入通常包含一續約，價值約等於一年續約費。若保守估算第一年淨收益（轉入費低於續約費的差額加上轉入本身），這裡保守取整數 400 代表可能的省幅或價值（註：實際上轉入費本身就是一年的代價，這裡估算較為困難，依據「保守估算一般使用者第一年能得到的價值」，若無免費額度，僅有折扣，價值可能視為折扣部分。$92.17 - $91.26 = $0.91 USD，約 29 TWD。這似乎太低。或者視為轉入本身的價值。通常網域轉入價值等於一續約費。但若無免費，價值為省下的金額。$0.91 * 32 = 29。這低於 400。重",
+      "confidence": "low"
+    }
   },
   {
     "id": "porkbun-domains-20270101-6",
@@ -4805,7 +4803,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-02T00:05:18.771Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了「Free WHOIS Privacy」，屬於免費提供的附加功能或方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free WHOIS Privacy",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 120,
+      "basis": "ai-estimate",
+      "note": "WHOIS隱私保護通常在其他供應商處每年約$10-$12美元，保守估算第一年價值約為$10美元，換算新台幣約120元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20270101-7",
@@ -4833,7 +4857,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-02T00:05:18.771Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示提供免費 SSL 憑證，屬於免費方案或額度類型的優惠。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free SSL Certificates",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20270101-8",
@@ -4861,7 +4905,35 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-02T00:05:18.771Z",
+      "model": "agnes-3.0-flash",
+      "kind": "regular-pricing",
+      "kindReason": "頁面顯示免費功能屬於常规定價策略，而非限時促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free URL Forwarding",
+          "found": true
+        }
+      ],
+      "flags": [
+        "regular-pricing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 120,
+      "basis": "ai-estimate",
+      "note": "免費功能節省了付費URL轉發的潛在年費，保守估算價值約新台幣120元。",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20270101-9",
@@ -4889,7 +4961,27 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-01T18:06:56.748Z",
     "lastVerified": "2027-01-01",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-02T00:05:18.771Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示該服務為免費提供，屬於免費方案。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free API & MCP",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "humble-bundle-20270101-1",
@@ -5006,6 +5098,62 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Notion 定價頁」，待人工核實，提取時間 2027-01-01T20:07:09.622Z",
     "lastVerified": "2027-01-01",
     "risks": "年繳為一次性付款，需注意自動續約條款。",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20270102-1",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot 30% off Copilot Fusion Usage Promo",
+    "category": "ai",
+    "summary": "Copilot Fusion usage 享有 30% 折扣，至 12 月 31 日為止",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "待補",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": "2024-12-31",
+    "ongoing": false,
+    "steps": [
+      "使用 GitHub Copilot Fusion 服務"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2027-01-02T00:06:46.710Z",
+    "lastVerified": "2027-01-02",
+    "risks": "促銷期限為 12 月 31 日，逾期後恢復原價",
+    "status": "pending"
+  },
+  {
+    "id": "copilot-plans-20270102-2",
+    "sourceId": "copilot-plans",
+    "name": "GitHub Copilot Verified Student Plan",
+    "category": "ai",
+    "summary": "經核實的学生可存取 GitHub Copilot 學生方案",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "必須是經核實的学生 (Verified students)",
+    "regions": [
+      "待確認"
+    ],
+    "startDate": null,
+    "endDate": null,
+    "ongoing": true,
+    "steps": [
+      "進行學生資格驗證"
+    ],
+    "officialUrl": "https://github.com/features/copilot/plans",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「GitHub Copilot 方案」，待人工核實，提取時間 2027-01-02T00:06:46.710Z",
+    "lastVerified": "2027-01-02",
+    "risks": "需要通過學生資格驗證",
     "status": "pending"
   }
 ]
