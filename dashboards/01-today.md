@@ -1,22 +1,10 @@
 # A. 今日最新優惠
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-02T16:05:16.465Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-02T18:05:29.463Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
 | [Supabase 免費方案](https://supabase.com/pricing) | VPS/雲服務 | 每月 $0，包含 50,000 月活躍使用者、500 MB 資料庫大小、5 GB 出口流量、5 GB 快取出口流量、1 GB 檔案儲存、無限 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Wise 免費帳戶](https://wise.com/) | 海外銀行/卡 | 開啟免費帳戶 (Open a free account) | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise 大額匯款費用折扣](https://wise.com/) | 海外銀行/卡 | 匯款超過 20,000 GBP 或等值貨幣時，Wise 將對其費用進行折扣 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Wise Assets 收益](https://wise.com/) | 海外銀行/卡 | 選擇加入 Wise Assets 可賺取日常餘額的 3.47% 可變利率回報 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 $0，包含不限量的 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集與 WAF，適用於個人或休閒專案。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare SASE / Zero Trust 免費方案](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每永久 $0，支援 50 名使用者以下或企業概念驗證測試，包含社群論壇與 Discord 支援，標準日誌保留最多 24 小時。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Workers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求與 10ms/請求 的 CPU 時間免費。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
-| [Cloudflare Containers 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs 磁碟空間與 1 TB 網路輸出（NA/ | 約 TWD 600（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Durable Objects 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、13,000 GB-s 持續時間、50M 行 SQL 讀取、100K 行 SQL 寫入與 5 GB 儲存資料免費。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Cloudflare Browser Rendering 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 分鐘瀏覽器時間與 3 個並行瀏覽器免費。 | 約 TWD 12,192（AI 估） | 長期活動 | AI 預審通過 |
-| [Cloudflare Workflows 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每日 10 萬次請求、10ms/呼叫 CPU 時間與 1 GB 儲存空間免費。 | 約 TWD 4,416（AI 估） | 長期活動 | 待核實 |
-| [Cloudflare R2 免費額度](https://www.cloudflare.com/plans/) | VPS/雲服務 | 每月 10 GB-month 標準儲存、100 萬次 Class A 操作與 1,000 萬次 Class B 操作免費，且無輸出費用。 | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
-| [Claude API 額度贈送（Max/Ultra）](https://claude.com/pricing) | AI 工具 | 訂閱 Max 方案每月獲得 $100 的 Claude Platform API 額度；訂閱 Ultra 方案每月獲得 $200 的 Cla | 約 TWD 3,200（AI 估） | 長期活動 | 待核實 |
 | [Gate CFD Golden Season 促銷活動](https://www.gate.com/announcements) | Crypto | 解鎖總計 500,000 USDT 獎勵，最高可獲得 81,200 USDT。 | 約 TWD 2,598,400（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate 新用戶期貨獎勵](https://www.gate.com/announcements) | Crypto | 首次期貨交易獲得 2 USDT，總計最高可獲得 312 USDT 獎勵。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [Gate Trenches 7日簽到冲刺活動 (第9階段)](https://www.gate.com/announcements) | Crypto | 新年每日簽到，分享 20,000 USDT 的三倍獎勵。 | 約 TWD 640,000（AI 估） | 長期活動 | AI 預審通過 |
@@ -42,3 +30,4 @@
 | [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，包含有限儲存空間、512 MB 檔案總量、5 MB 單檔上傳限制、7 天頁面歷史記錄、10 位外部協作者、基本表單功能，以 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot Fusion 30% 折扣](https://github.com/features/copilot/plans) | AI 工具 | Copilot Fusion 用量享有 30% 折扣，截至 12 月 31 日 | 約 TWD 960（AI 估） | 長期活動 | 待核實 |
 | [GitHub Copilot 學生方案](https://github.com/features/copilot/plans) | AI 工具 | 經驗證的學生可存取 GitHub Copilot 學生方案 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Gemini 學生免費方案](https://gemini.google/students/) | AI 工具 | 免費獲得 Google AI Pro 學生方案 1 年，內容包含：Gemini 使用上限提高 4 倍、5 TB 儲存空間、Gemini Sp | 約 TWD 115,550（AI 估） | 2026-12-31 | 待核實 |

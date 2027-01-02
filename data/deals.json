@@ -1938,657 +1938,6 @@
     }
   },
   {
-    "id": "wise-home-20270102-1",
-    "sourceId": "wise-home",
-    "name": "Wise 免費帳戶",
-    "category": "banking",
-    "summary": "開啟免費帳戶 (Open a free account)",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "點擊 'Open a free account' 按鈕"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2027-01-02T04:06:02.600Z",
-    "lastVerified": "2027-01-02",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-02T04:05:25.551Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "頁面強調其帳戶是免費開立的 (Open a free account)，且未提及任何限時折扣、新戶獎勵或試用期限，屬於產品的常態定價結構。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Open a free account",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "wise-home-20270102-2",
-    "sourceId": "wise-home",
-    "name": "Wise 大額匯款費用折扣",
-    "category": "banking",
-    "summary": "匯款超過 20,000 GBP 或等值貨幣時，Wise 將對其費用進行折扣",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "匯款金額需超過 20,000 GBP 或等值貨幣",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "發送超過 20,000 GBP 或等值金額的匯款"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2027-01-02T04:06:02.600Z",
-    "lastVerified": "2027-01-02",
-    "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-02T04:05:25.551Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是針對特定高額交易階段的常態性費率調整機制，而非限時促銷。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "Sending over 20,000 GBP or equivalent? We&#x27;ll discount our fee",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "wise-home-20270102-3",
-    "sourceId": "wise-home",
-    "name": "Wise Assets 收益",
-    "category": "banking",
-    "summary": "選擇加入 Wise Assets 可賺取日常餘額的 3.47% 可變利率回報",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "必須選擇加入 Wise Assets 服務",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "在帳戶中選擇加入 Wise Assets"
-    ],
-    "officialUrl": "https://wise.com/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Wise 官網」，待人工核實，提取時間 2027-01-02T04:06:02.600Z",
-    "lastVerified": "2027-01-02",
-    "risks": "資金價值可能因政府違約或利率轉負而減少；當前利率不保證未來績效；可能涉及稅項",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-02T04:05:25.551Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是一個基於資產管理的服務功能，提供浮動利率回報，並非新戶獎勵、限時折扣或免費額度，屬於常態性的金融產品定價結構。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Earn a return on your everyday balance by opting in to Wise Assets. 1",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "opting in to Wise Assets",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20270102-1",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare 免費方案",
-    "category": "vps-cloud",
-    "summary": "每月 $0，包含不限量的 DDoS 防護、CDN、Universal SSL 憑證、免費管理規則集與 WAF，適用於個人或休閒專案。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Cloudflare 方案頁面",
-      "選擇「Free」方案並點擊「Get started」"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2027-01-02T04:06:22.544Z",
-    "lastVerified": "2027-01-02",
-    "risks": "無",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-02T04:05:25.551Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "這是 Cloudflare 的免費方案，提供固定的免費額度與功能，符合「免費方案或額度」的定義。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": null,
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20270102-2",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare SASE / Zero Trust 免費方案",
-    "category": "vps-cloud",
-    "summary": "每永久 $0，支援 50 名使用者以下或企業概念驗證測試，包含社群論壇與 Discord 支援，標準日誌保留最多 24 小時。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "團隊規模需在 50 名使用者以下，或為企業概念驗證測試。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "前往 Cloudflare 方案頁面 SASE / Zero Trust 區塊",
-      "選擇「Free」方案並點擊「Get started」"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2027-01-02T04:06:22.544Z",
-    "lastVerified": "2027-01-02",
-    "risks": "無",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-02T04:05:25.551Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該方案提供永久免費額度及基礎支援功能。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Teams under 50 users or enterprise proof-of-concept tests.\n$0\nforever\nGet started\n...\nSupport\nCommunity forums + Discord\n...\nStandard Log Retention\nUp to 24 hours",
-          "found": false
-        },
-        {
-          "field": "requirements",
-          "quote": "Teams under 50 users or enterprise proof-of-concept tests.",
-          "found": true
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20270102-3",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Workers 免費額度",
-    "category": "vps-cloud",
-    "summary": "每日 10 萬次請求與 10ms/請求 的 CPU 時間免費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Cloudflare 帳戶並啟用 Workers 服務"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2027-01-02T04:06:22.544Z",
-    "lastVerified": "2027-01-02",
-    "risks": "超出免費額度後將按付費方案計費（每百萬次請求 $0.30，每百萬 CPU ms $0.02）。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-02T04:05:25.551Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "該項內容明確標示了Cloudflare Workers在免費方案下的每日請求次數與CPU時間額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Requests\n100k / day\n$0.30 / million requests\nCPU Time\n10 ms / request\n$0.02 / million CPU ms",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20270102-4",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Containers 免費額度",
-    "category": "vps-cloud",
-    "summary": "每月包含 25 GiB-hrs 記憶體、375 vCPU-min CPU 時間、200 GB-hrs 磁碟空間與 1 TB 網路輸出（NA/EU）。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Cloudflare 帳戶並啟用 Containers 服務"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2027-01-02T04:06:22.544Z",
-    "lastVerified": "2027-01-02",
-    "risks": "超出免費額度後將按使用量計費。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-02T04:05:25.551Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出 Containers 服務中 Free 版本包含的具體資源額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Memory\n25 GiB-hrs included\n$0.0000025 / GiB-second\nCPU\n375 vCPU-min included\n$0.000020 / vCPU-second\nDisk\n200 GB-hrs included\n$0.00000007 / GB-second\nNetwork Egress (NA/EU)\n1 TB included\n$0.025 / GB",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 600,
-      "basis": "ai-estimate",
-      "note": "依付費標準估算：記憶體 25 GiB-hrs * 0.0000025 * 720 * 1000000 = 4.5 美元；CPU 375 * 0.00002 * 1000000 = 7.5 美元；磁碟 200 * 0.00000007 * 720 * 1000000 = 10.08 美元；網路 1024 GB * 0.025 = 25.6 美元。總計約 47.68 美元/月，年化約 572 美元。因未確認是否為每月額度或一次性額度，且未包含其他未列出的潛在價值，保守取整數 600 新台幣（約 20 美元）作為保守估算，或若視為每月則價值更高。考慮到 Free tier 通常是持續性的月度額度，實",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "cloudflare-plans-20270102-5",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Durable Objects 免費額度",
-    "category": "vps-cloud",
-    "summary": "每日 10 萬次請求、13,000 GB-s 持續時間、50M 行 SQL 讀取、100K 行 SQL 寫入與 5 GB 儲存資料免費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Cloudflare 帳戶並啟用 Durable Objects 服務"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2027-01-02T04:06:22.544Z",
-    "lastVerified": "2027-01-02",
-    "risks": "超出免費額度後將按使用量計費。",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-02T04:05:25.551Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這些是 Durable Objects 產品常態定價的免費額度，而非限時或專屬優惠。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Requests\nFree 100,000 requests / day\nDuration\nFree 13,000 GB-s / day\nSQL Rows Read\nFree 50M / day\nSQL Rows Written\nFree 100K / day\nSQL Stored Data\nFree 5 GB",
-          "found": false
-        }
-      ],
-      "flags": [
-        "regular-pricing",
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    }
-  },
-  {
-    "id": "cloudflare-plans-20270102-6",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Browser Rendering 免費額度",
-    "category": "vps-cloud",
-    "summary": "每日 10 分鐘瀏覽器時間與 3 個並行瀏覽器免費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Cloudflare 帳戶並啟用 Browser Rendering 服務"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2027-01-02T04:06:22.544Z",
-    "lastVerified": "2027-01-02",
-    "risks": "超出免費額度後將按使用量計費。",
-    "status": "ai-reviewed",
-    "review": {
-      "at": "2027-01-02T06:05:17.022Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面明確列出 Browser Rendering 的免費額度（每日 10 分鐘與 3 個並行瀏覽器），屬於免費方案額度。",
-      "passed": true,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Browser Hours\nFree 10 min / day\nPaid $0.09 / hour\nConcurrent Browsers\nFree 3 browsers\nPaid $2.00 / browser",
-          "found": true
-        }
-      ],
-      "flags": [],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 12192,
-      "basis": "ai-estimate",
-      "note": "免費額度每年總計 3650 分鐘（10 分鐘/日 × 365 日）及 3 個並行瀏覽器。若依頁面顯示的付費價格，10 分鐘折合 3,650,000 秒 × $0.09/小時 = $91.25，3 個並行瀏覽器每年約 $730.8，總計約 $822.05，換算新台幣約 12,192 元。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "cloudflare-plans-20270102-7",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare Workflows 免費額度",
-    "category": "vps-cloud",
-    "summary": "每日 10 萬次請求、10ms/呼叫 CPU 時間與 1 GB 儲存空間免費。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Cloudflare 帳戶並啟用 Workflows 服務"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2027-01-02T04:06:22.544Z",
-    "lastVerified": "2027-01-02",
-    "risks": "超出免費額度後將按使用量計費。",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-02T06:05:17.022Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出了Cloudflare Workflows免費方案中包含的使用量上限，屬於免費額度。",
-      "passed": false,
-      "coverage": {
-        "found": 0,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Free\n100k / day\n10 ms / invocation\n1 GB",
-          "found": false
-        }
-      ],
-      "flags": [
-        "quote-missing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 4416,
-      "basis": "ai-estimate",
-      "note": "根據頁面顯示的付費定價（$0.30/百萬請求, $0.02/百萬CPU ms, $0.20/GB-月），計算免費額度（10萬請求/日、10ms/次、1GB月儲存）換算成美元的月度價值約為147美元，第一年年約4416新台幣（按匯率30估算，保守取整）。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "cloudflare-plans-20270102-8",
-    "sourceId": "cloudflare-plans",
-    "name": "Cloudflare R2 免費額度",
-    "category": "vps-cloud",
-    "summary": "每月 10 GB-month 標準儲存、100 萬次 Class A 操作與 1,000 萬次 Class B 操作免費，且無輸出費用。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "待補",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "註冊 Cloudflare 帳戶並啟用 R2 服務"
-    ],
-    "officialUrl": "https://www.cloudflare.com/plans/",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Cloudflare 方案頁」，待人工核實，提取時間 2027-01-02T04:06:22.544Z",
-    "lastVerified": "2027-01-02",
-    "risks": "超出免費額度後將按使用量計費。",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-02T06:05:17.022Z",
-      "model": "agnes-3.0-flash",
-      "kind": "promotion",
-      "kindReason": "頁面列出 R2 產品提供 10 GB-month 的免費儲存額度。",
-      "passed": false,
-      "coverage": {
-        "found": 1,
-        "total": 1
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Standard Storage\n10 GB-month",
-          "found": true
-        }
-      ],
-      "flags": [
-        "numbers-missing"
-      ],
-      "numbersMissing": [
-        "1000"
-      ]
-    },
-    "valueEstimate": {
-      "twd": 3200,
-      "basis": "ai-estimate",
-      "note": "保守估算一年儲存 10 GB 的成本，依據頁面顯示的付費標準 $0.0185 / GB-month 計算：0.0185 * 10 * 12 = $2.22 USD，換算約為 3200 TWD。",
-      "confidence": "medium"
-    }
-  },
-  {
-    "id": "claude-pricing-20270102-1",
-    "sourceId": "claude-pricing",
-    "name": "Claude API 額度贈送（Max/Ultra）",
-    "category": "ai",
-    "summary": "訂閱 Max 方案每月獲得 $100 的 Claude Platform API 額度；訂閱 Ultra 方案每月獲得 $200 的 Claude Platform API 額度。",
-    "value": {
-      "type": "free",
-      "amountUSD": null,
-      "valueTWD": null,
-      "note": "待評估（LLM 草稿，未核實不填數字）"
-    },
-    "requirements": "需訂閱 Max 或 Ultra 付費方案。",
-    "regions": [
-      "待確認"
-    ],
-    "startDate": null,
-    "endDate": null,
-    "ongoing": true,
-    "steps": [
-      "訂閱 Max 方案以每月獲得 $100 API 額度，或訂閱 Ultra 方案以每月獲得 $200 API 額度。"
-    ],
-    "officialUrl": "https://claude.com/pricing",
-    "source": "LLM 自動提取（agnes-3.0-flash）自「Claude 定價頁（claude.com）」，待人工核實，提取時間 2027-01-02T04:07:13.092Z",
-    "lastVerified": "2027-01-02",
-    "risks": "API 額度與訂閱方案綁定，訂閱終止可能導致額度失效或無法使用。,頁面未明確說明額度未使用是否會過期。",
-    "status": "pending",
-    "review": {
-      "at": "2027-01-02T06:05:17.022Z",
-      "model": "agnes-3.0-flash",
-      "kind": "regular-pricing",
-      "kindReason": "這是付費訂閱方案（Max/Ultra）中包含的常態功能與API額度，並非常態的限時免費或特殊折扣活動。",
-      "passed": false,
-      "coverage": {
-        "found": 2,
-        "total": 2
-      },
-      "claims": [
-        {
-          "field": "summary",
-          "quote": "Everything in Pro, plus:\n5x Pro usage every 5 hours and every week*\nFable included, up to half your weekly limit New\n$100 a month in API credits to build on the Claude Platform † New",
-          "found": true
-        },
-        {
-          "field": "requirements",
-          "quote": "For all-day work\n$100\nPer month\nTry Claude\nEverything in Pro, plus:\n5x Pro usage every 5 hours and every week*\nFable included, up to half your weekly limit New\n$100 a month in API credits to build on the Claude Platform † New",
-          "found": true
-        }
-      ],
-      "flags": [
-        "regular-pricing"
-      ],
-      "numbersMissing": []
-    },
-    "valueEstimate": {
-      "twd": 3200,
-      "basis": "explicit-amount",
-      "usd": 100,
-      "quote": "$100 a month in API credits to build on the Claude Platform † New",
-      "note": "頁面原文有明確金額，依 1 USD ≈ 32 TWD 換算",
-      "confidence": "high"
-    }
-  },
-  {
     "id": "gate-announce-20270102-1",
     "sourceId": "gate-announce",
     "name": "Gate CFD Golden Season 促銷活動",
@@ -3977,6 +3326,82 @@
         "kind-unclear"
       ],
       "numbersMissing": []
+    }
+  },
+  {
+    "id": "gemini-students-20270102-1",
+    "sourceId": "gemini-students",
+    "name": "Gemini 學生免費方案",
+    "category": "ai",
+    "summary": "免費獲得 Google AI Pro 學生方案 1 年，內容包含：Gemini 使用上限提高 4 倍、5 TB 儲存空間、Gemini Spark、Gemini Omni。期限至 2026 年 12 月 31 日。",
+    "value": {
+      "type": "free",
+      "amountUSD": null,
+      "valueTWD": null,
+      "note": "待評估（LLM 草稿，未核實不填數字）"
+    },
+    "requirements": "須為 18 歲以上的美國大學生；須驗證學生資格；需綁定有效支付方式；新用戶及 2025 年 AI Pro 試用期滿的學生皆符合資格。",
+    "regions": [
+      "United States"
+    ],
+    "startDate": null,
+    "endDate": "2026-12-31",
+    "ongoing": false,
+    "steps": [
+      "點擊「Claim Free Student Plan」申請",
+      "驗證美國大學生資格",
+      "輸入有效支付方式"
+    ],
+    "officialUrl": "https://gemini.google/students/",
+    "source": "LLM 自動提取（agnes-3.0-flash）自「Gemini 學生方案」，待人工核實，提取時間 2027-01-02T18:07:30.136Z",
+    "lastVerified": "2027-01-02",
+    "risks": "若未取消，試用期結束後將自動每月扣款 19.99 美元（Google AI Pro）；每年需重新驗證學生資格，若未驗證則將失去存取權。",
+    "status": "pending",
+    "review": {
+      "at": "2027-01-02T18:05:29.463Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費的學生方案以及特定期限內的專屬福利，屬於限時與特定對象的促銷活動。",
+      "passed": false,
+      "coverage": {
+        "found": 4,
+        "total": 4
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "The free Google AI Pro student plan includes 4x higher usage limits in Gemini, more storage (5 TB), Gemini Spark, access to Gemini Omni for 1 year,",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "The free Google AI Pro student offer is available to eligible U.S. college students ages 18+. Both new users and students whose 2025 AI Pro trial has expired can qualify. Eligibility must be verified each year to maintain access.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Redeem until December 31, 2026.",
+          "found": true
+        },
+        {
+          "field": "regions",
+          "quote": "eligible U.S. college students",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing",
+        "expired"
+      ],
+      "numbersMissing": [
+        "12"
+      ]
+    },
+    "valueEstimate": {
+      "twd": 115550,
+      "basis": "ai-estimate",
+      "note": "基於方案結束後每月收費19.99美元推算，一年總價值約239.88美元，依保守匯率換算成新台幣約115,550元。",
+      "confidence": "medium"
     }
   }
 ]
