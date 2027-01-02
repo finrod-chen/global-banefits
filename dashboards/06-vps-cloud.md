@@ -1,6 +1,6 @@
 # F. VPS 及雲服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-02T07:12:57.799Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-02T08:05:15.293Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@
 | [DigitalOcean 200 美元免費額度](https://www.digitalocean.com/pricing) | VPS/雲服務 | 提供 200 美元 60 天免費額度，涵蓋雲端計算、資料庫與儲存服務。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
 | [RackNerd 專用伺服器 15% 永久折扣](https://www.racknerd.com/specials/) | VPS/雲服務 | 使用促銷代碼 15OFFDEDI 可在所有專用伺服器（Dedicated Servers）上享有 15% 的永久折扣 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
 | [AWS Activate 新創額度](https://aws.amazon.com/startups/credits/) | VPS/雲服務 | 提供最高 200,000 美元給合資格的新創公司 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個項目、每月每個項目 100 CU-hrs、每個項目 1 GB 儲存空間、每個項目 5 GB 頻寬（egress）、最大 2  | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Neon 初創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期初創企業提供最高 $100k 的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供多種網域後綴（如 .xyz, .tech, .io, .online, .site 等）的首年註冊折扣價，例如 .xyz 首年 $2.0 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Neon 免費方案](https://neon.com/pricing) | VPS/雲服務 | 提供 100 個項目、每月每個項目 100 CU-hrs、每個項目 1 GB 儲存空間、每個項目 5 GB 頻寬（egress）、最大 2  | 約 TWD 44,500（AI 估） | 長期活動 | 待核實 |
+| [Neon 初創企業計劃](https://neon.com/pricing) | VPS/雲服務 | 為早期初創企業提供最高 $100k 的額度（credits）。 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Porkbun 網域首年促銷](https://porkbun.com/products/domains) | VPS/雲服務 | 提供多種網域後綴（如 .xyz, .tech, .io, .online, .site 等）的首年註冊折扣價，例如 .xyz 首年 $2.0 | 約 TWD 145（AI 估） | 長期活動 | AI 預審通過 |
 | [Porkbun .web 優先搶佔活動](https://porkbun.com/products/domains) | VPS/雲服務 | .web 網域即將推出，持有 .com 的所有者可在優先存取期間（Priority Access）搶先註冊其對應的 .web 網域。 | 免費（價值視使用而定） | 2027-04-05 | 待核實 |

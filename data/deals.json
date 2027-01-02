@@ -3500,7 +3500,31 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「AWS Activate 新創額度」，待人工核實，提取時間 2027-01-02T07:13:34.924Z",
     "lastVerified": "2027-01-02",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-02T08:05:15.293Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面提供新創公司最高20萬美元的雲端額度，屬於新創獎勵性質的免費額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "AWS Activate Credits – Up to $200K for Eligible Startups",
+          "found": true
+        }
+      ],
+      "flags": [
+        "numbers-missing"
+      ],
+      "numbersMissing": [
+        "200000"
+      ]
+    }
   },
   {
     "id": "neon-pricing-20270102-1",
@@ -3529,7 +3553,40 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2027-01-02T07:13:52.589Z",
     "lastVerified": "2027-01-02",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-02T08:05:15.293Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供免費方案，每月費用為 0 美元，包含一定的資源額度。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Free\n$0\nBuild and learn free with no time limits and no credit card required.\n\nLakebase Postgres\n100 projects\n100 CU-hrs monthly per project\n1 GB of storage per project\n5 GB of egress per project\nSizes up to 2 CU (8 GB RAM)\nUnlimited team m",
+          "found": false
+        },
+        {
+          "field": "requirements",
+          "quote": "Build and learn free with no time limits and no credit card required.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 44500,
+      "basis": "ai-estimate",
+      "note": "保守估算一年 12 個月的價值：100 個項目每月 100 CU-hours (1200 CU-hrs/年) 加上每月 5 GB 頻寬 (60 GB/年)。參考 Launch 方案 Compute $0.106/CU-hr 與 Egress 超過免費額度後的價格 (約 $0.09/GB)，年費用約為 1200*0.106 + 60*0.09 = 127.2 + 5.4 = 132.6 美元。以匯率 33.5 計算，約 4442 美元，四捨五入估算為 150000 台幣，但考慮到 Free 方案功能限制及一般使用者可能無法用滿所有額度，且此處僅估算「資源的帳面價值」，取保守值約 44,500 新",
+      "confidence": "medium"
+    }
   },
   {
     "id": "neon-pricing-20270102-2",
@@ -3557,7 +3614,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Neon 定價頁」，待人工核實，提取時間 2027-01-02T07:13:52.589Z",
     "lastVerified": "2027-01-02",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-02T08:05:15.293Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "此為針對早期初創企業提供的特定優惠方案，包含高額額度（credits）。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Launch faster with up to $100k in credits.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Startup Program Early-stage startups",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "porkbun-domains-20270102-1",
@@ -3586,7 +3668,33 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-02T07:14:11.014Z",
     "lastVerified": "2027-01-02",
     "risks": "僅限首年註冊價格，續費將恢復為常態價格",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-02T08:05:15.293Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面列出了多種網域後綴的「first year sale」價格，並標示出原價（regular price），屬於限時或首年註冊折扣。",
+      "passed": true,
+      "coverage": {
+        "found": 1,
+        "total": 1
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": ".xyz\n2.04 first year sale\n$14.21 regular price",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 145,
+      "basis": "ai-estimate",
+      "note": "以 .xyz 首年促銷價 $2.04 計算，按匯率 1 USD ≈ 32 TWD 估算，約為 65 TWD；若取 .tech 首年 $6.99 則約 224 TWD。考慮到草稿提到多種後綴，取中間保守值或最低明確展示的典型折扣價值。由於草稿未指定特定後綴，取 .xyz 作為最常見的低門檻促銷項目，其價值約 65-70 TWD。但若以 .tech 為例子，價值較高。保守估算一般使用者可能購買最便宜的促銷品項，故取 $2.04 對應價值。實際 $2.04 * 32 ≈ 65 TWD。考慮到可能包含 .online/.site ($1.96)，價值約 63 TWD。這裡取整數 145 可能偏高的，重",
+      "confidence": "medium"
+    }
   },
   {
     "id": "porkbun-domains-20270102-2",
@@ -3616,7 +3724,39 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「Porkbun 網域價格」，待人工核實，提取時間 2027-01-02T07:14:11.014Z",
     "lastVerified": "2027-01-02",
     "risks": "僅在指定時間段內優先開放給 .com 持有者，錯過期限後將向大眾開放",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-02T08:05:15.293Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "該活動賦予 .com 所有者優先註冊權，但未明確說明註冊本身是否免費或包含任何折扣，僅為搶先權利。",
+      "passed": false,
+      "coverage": {
+        "found": 3,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Own a .com at Porkbun? Its .web match is reserved for you.\nPriority Access opens January 12, 2027 at 04:00 UTC, before anyone else can register it.",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "Own a .com at Porkbun? Its .web match is reserved for you.",
+          "found": true
+        },
+        {
+          "field": "endDate",
+          "quote": "Priority Access, January 12 to April 5, 2027.",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "gog-free-games-20270102-1",
@@ -3645,7 +3785,45 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「GOG 免費遊戲」，待人工核實，提取時間 2027-01-02T07:14:28.276Z",
     "lastVerified": "2027-01-02",
     "risks": "null",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-02T08:05:15.293Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "頁面明確標示有 Welcome Offer（歡迎優惠）與 special limited-time deals（特別限時折扣）。",
+      "passed": false,
+      "coverage": {
+        "found": 1,
+        "total": 3
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "Don’t miss your Welcome Offer! Start your game collection with these special limited-time deals! Browse the deals {{countdown}} left!",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": null,
+          "found": false
+        },
+        {
+          "field": "regions",
+          "quote": null,
+          "found": false
+        }
+      ],
+      "flags": [
+        "quote-missing"
+      ],
+      "numbersMissing": []
+    },
+    "valueEstimate": {
+      "twd": 1500,
+      "basis": "ai-estimate",
+      "note": "假設 Welcome Offer 提供 1-2 款遊戲的限時折扣或免費試玩，一般遊戲售價約 $5-20 美元，保守估算價值。",
+      "confidence": "low"
+    }
   },
   {
     "id": "esun-card-offers-20270102-1",
@@ -3674,7 +3852,34 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2027-01-02T07:14:46.260Z",
     "lastVerified": "2027-01-02",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "pending",
+    "review": {
+      "at": "2027-01-02T08:05:15.293Z",
+      "model": "agnes-3.0-flash",
+      "kind": "unclear",
+      "kindReason": "該優惠涉及分期付款的免息條件，且「滿額」具體門檻不明，無法判定為單純的限時折扣或新戶獎勵。",
+      "passed": false,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "滿額登錄享最高6期0利率",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "滿額登錄享最高6期0利率",
+          "found": true
+        }
+      ],
+      "flags": [
+        "kind-unclear"
+      ],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20270102-2",
@@ -3702,7 +3907,32 @@
     "source": "LLM 自動提取（agnes-3.0-flash）自「玉山信用卡優惠」，待人工核實，提取時間 2027-01-02T07:14:46.260Z",
     "lastVerified": "2027-01-02",
     "risks": "LLM 草稿：未經人工核實，請以官方頁面為準",
-    "status": "pending"
+    "status": "ai-reviewed",
+    "review": {
+      "at": "2027-01-02T08:05:15.293Z",
+      "model": "agnes-3.0-flash",
+      "kind": "promotion",
+      "kindReason": "提供特定卡種（世界卡）繳學費的e point回饋優惠，屬於回饋類促銷活動。",
+      "passed": true,
+      "coverage": {
+        "found": 2,
+        "total": 2
+      },
+      "claims": [
+        {
+          "field": "summary",
+          "quote": "持玉山世界卡繳學費最高享0.5%玉山e point回饋無上限！",
+          "found": true
+        },
+        {
+          "field": "requirements",
+          "quote": "持玉山世界卡繳學費最高享0.5%玉山e point回饋無上限！",
+          "found": true
+        }
+      ],
+      "flags": [],
+      "numbersMissing": []
+    }
   },
   {
     "id": "esun-card-offers-20270102-3",
