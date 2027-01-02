@@ -1,6 +1,6 @@
 # I. 軟體與數位服務專區
 > 本檔案由 scripts/build-dashboards.mjs 自動產生，資料來源 data/deals.json。
-> 產生時間：2027-01-02T00:05:18.771Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
+> 產生時間：2027-01-02T02:05:19.146Z（UTC）。手動編輯會被下一輪覆蓋，要改內容請改資料檔案。
 
 | 活動名稱 | 類別 | 優惠內容 | 價值 | 截止 | 狀態 |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | [Notion Education 方案](https://education.github.com/pack) | 軟體/數位服務 | 獲得 Notion Education 方案（包含 Plus 方案所有功能、增强的分享與協作功能、更長的頁面歷史）並額外提供額外的 AI 回 | 約 TWD 3,600（AI 估） | 長期活動 | AI 預審通過 |
 | [Heroku 每月代金券](https://education.github.com/pack) | 軟體/數位服務 | 每個月 $13 美元（USD）的代金券，持續 24 個月。 | 約 TWD 9,984（AI 估） | 長期活動 | AI 預審通過 |
 | [GitHub Copilot Student](https://education.github.com/pack) | 軟體/數位服務 | 提供無限代碼自動完成功能，包含 GitHub AI Credits 額度，以及僅透過自動模型選擇可用的有限聊天和代理使用量。 | 約 TWD 7,000（AI 估） | 長期活動 | AI 預審通過 |
-| [Humble Bundle 新年新會員專屬優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以 $8 美元獲得 Humble Choice 訂閱服務。該方案包含 12 月的《DOOM: The Dar | 免費（價值視使用而定） | 2027-01-05 | 待核實 |
-| [Setapp 7 天免費試用與 AI 額度](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，訂閱 Mac、Mac+iOS 或 Power User 方案可分別獲得 1,000 或 2,000 AI 積分額度； | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，限個人使用。提供有限的 AI 功能試用（如生成文件、自動填充數據庫）、基礎表單、資料庫功能、5 MB 文件上傳限制、512 | 免費（價值視使用而定） | 長期活動 | 待核實 |
-| [Notion 年繳折扣促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式最高可節省 20%。 | 免費（價值視使用而定） | 長期活動 | 待核實 |
+| [Humble Bundle 新年新會員專屬優惠](https://www.humblebundle.com/) | 軟體/數位服務 | 使用代碼 NEWYEAR27 可以 $8 美元獲得 Humble Choice 訂閱服務。該方案包含 12 月的《DOOM: The Dar | 約 TWD 11,000（AI 估） | 2027-01-05 | 待核實 |
+| [Setapp 7 天免費試用與 AI 額度](https://setapp.com/pricing) | 軟體/數位服務 | 提供 7 天免費試用期，訂閱 Mac、Mac+iOS 或 Power User 方案可分別獲得 1,000 或 2,000 AI 積分額度； | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Notion 免費方案](https://www.notion.com/pricing) | 軟體/數位服務 | 每座位每月 $0，限個人使用。提供有限的 AI 功能試用（如生成文件、自動填充數據庫）、基礎表單、資料庫功能、5 MB 文件上傳限制、512 | 免費（價值視使用而定） | 長期活動 | AI 預審通過 |
+| [Notion 年繳折扣促銷](https://www.notion.com/pricing) | 軟體/數位服務 | 選擇年繳付款模式最高可節省 20%。 | 約 TWD 750（AI 估） | 長期活動 | 待核實 |
